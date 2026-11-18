@@ -1,4 +1,4 @@
-"""Path-traced kitchen still from the maintained GLB (Blender 5.2 LTS, Cycles).
+"""Path-traced room stills from the maintained GLB (Blender 5.2 LTS, Cycles).
 
 The GLB exported by walkthrough.html stays the single source of geometry.
 This script only re-dresses materials, lighting and camera for a still image;
@@ -6,8 +6,8 @@ it never writes back to the model.
 
 Usage (headless):
   Blender -b --factory-startup --python-exit-code 1 \
-    --python model/build-tools/blender_render_kitchen.py -- \
-    --mode day --samples 256 --width 1800 --height 1200 --out renders/blender-kitchen-day.png
+    --python model/build-tools/blender_render.py -- \
+    --view kitchen --mode day --samples 256 --width 1800 --height 1200 --out renders/blender-kitchen-day.png
 """
 import argparse, math, os, sys, json, time
 import bpy
@@ -37,6 +37,12 @@ VIEWS = {
     'kitchen': dict(pos=(px(429), 5.15, pz(698)), target=(px(247), 4.85, pz(827)), fov=62),
     'window-wall': dict(pos=(10.8, 5.3, 43.5), target=(7.4, 5.2, 49.2), fov=72),
     'ro-wall': dict(pos=(8.4, 5.0, 42.6), target=(1.5, 5.0, 42.7), fov=72),
+    'living': dict(pos=(px(459), 5.2, pz(653)), target=(px(323), 3.2, pz(490)), fov=62, exposure=2.4),
+    # tvPanelZ = livingWindowEnd 28.1325 + 0.20 + tvPanelWidth 7.55 / 2
+    'living-reverse': dict(pos=(px(360), 5.1, pz(463)), target=(18.0, 3.8, 32.1075), fov=62, exposure=2.0),
+    'tv-wall': dict(pos=(10.8, 4.8, 31.0), target=(18.2, 4.7, 32.1075), fov=60),
+    'sofa-wall': dict(pos=(14.6, 4.1, 30.0), target=(7.0, 1.9, 30.0), fov=58),
+    'living-table': dict(pos=(11.25, 4.55, 33.8), target=(13.90, 1.12, 29.75), fov=60),
 }
 
 def to_blender(p):  # three.js (x, y-up, z) in feet -> Blender (x, -z, z-up) in metres
@@ -178,6 +184,31 @@ for mat in bpy.data.materials:
         bsdf.inputs['Emission Color'].default_value = (1.0, 0.82, 0.62, 1)
         bsdf.inputs['Emission Strength'].default_value = 10.0 if args.mode == 'evening' else 3.0
         tag(mat.name, 'LED emitter')
+    elif 'upholster' in n or 'rug' in n or 'cotton' in n or 'bedding' in n:
+        set_rough(bsdf, 0.92 if 'rug' in n else 0.85)
+        bsdf.inputs['Sheen Weight'].default_value = 0.5 if 'rug' in n else 0.35
+        bsdf.inputs['Sheen Roughness'].default_value = 0.5
+        add_bevel_and_bump(mat, bsdf, 0.004, 0.25 if 'rug' in n else 0.08, noise(mat, 1800 if 'rug' in n else 2500, 4.0))
+        tag(mat.name, 'fabric')
+    elif 'liner' in n:
+        set_rough(bsdf, 0.8); tag(mat.name, 'fabric')
+    elif 'tv stone' in n or 'marble' in n or ('stone' in n and 'tile' not in n):
+        set_rough(bsdf, 0.3); coat(bsdf, 0.2, 0.2)
+        add_bevel_and_bump(mat, bsdf, 0.0015, 0.03, lum); tag(mat.name, 'honed stone')
+    elif 'fluting' in n:
+        set_rough(bsdf, 0.7); add_bevel_and_bump(mat, bsdf, 0.003); tag(mat.name, 'fluted panel')
+    elif 'mirror' in n:
+        bsdf.inputs['Metallic'].default_value = 1.0; set_rough(bsdf, 0.0)
+        bsdf.inputs['Base Color'].default_value = (0.92, 0.93, 0.93, 1); tag(mat.name, 'mirror')
+    elif 'tv dark screen' in n:
+        set_rough(bsdf, 0.08); coat(bsdf, 1.0, 0.02); tag(mat.name, 'screen')
+    elif 'fluted toughened glass' in n:
+        set_rough(bsdf, 0.25); bsdf.inputs['Transmission Weight'].default_value = 1.0
+        bsdf.inputs['IOR'].default_value = 1.5; tag(mat.name, 'frosted glass')
+    elif 'ceiling cove' in n:
+        bsdf.inputs['Emission Color'].default_value = (1.0, 0.80, 0.56, 1)
+        bsdf.inputs['Emission Strength'].default_value = 8.0 if args.mode == 'evening' else 0.0
+        tag(mat.name, 'cove LED')
     elif 'foliage' in n:
         bsdf.inputs['Subsurface Weight'].default_value = 0.2; set_rough(bsdf, 0.45); tag(mat.name, 'leaf')
 
@@ -255,7 +286,7 @@ vs = scene.view_settings
 # colours (AgX desaturated the #d0b48d sand towards khaki).
 views = [i.identifier for i in vs.bl_rna.properties['view_transform'].enum_items]
 vs.view_transform = args.view_transform if args.view_transform in views else 'AgX'
-vs.exposure = args.exposure if args.exposure is not None else (1.7 if args.mode == 'day' else 1.7)
+vs.exposure = args.exposure if args.exposure is not None else v.get('exposure', 1.7)
 if hasattr(vs, 'use_white_balance') and args.mode == 'day':
     vs.use_white_balance = True; vs.white_balance_temperature = args.wb
 out = args.out or os.path.join(ROOT, 'renders', f'blender-{args.view}-{args.mode}.png')

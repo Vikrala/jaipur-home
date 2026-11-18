@@ -15,7 +15,7 @@
    "path": "docs/PROJECT_HANDOFF.md",
    "role": "Human-readable approved design continuity",
    "authority_rank": 2,
-   "sha256": "122a002e7e831dfe8941666746c6dc6725221fec396195c773afcace112e656c"
+   "sha256": "f5d30fafaa1601a40b1f797d97b1c818f745e7c4bbdef5fc4784e5d4d87855d9"
   },
   {
    "id": "design-state",
@@ -43,14 +43,14 @@
    "path": "output/jaipur-home/README.md",
    "role": "Current maintained-model summary",
    "authority_rank": 2,
-   "sha256": "e215dddce945d285c11397349c1345970b5a8e9cf2c4db8c637b2c48b86772cf"
+   "sha256": "a5b022d2ba65759ab213b2531c6316c28ccccf72edc3b0f9b6df942a4c7905b2"
   },
   {
    "id": "baseline-changelog",
    "path": "output/jaipur-home/CHANGELOG.md",
    "role": "Dated approved revision history",
    "authority_rank": 2,
-   "sha256": "34b81ddbe5794d1a1a0d3cfeabe6dd76ef18948f449997844c83f209010d659c"
+   "sha256": "7918602358ee614cbd04d69d4932e609869ffa25a39262c42349ed441152e138"
   },
   {
    "id": "baseline-qa",

@@ -2,6 +2,13 @@
 
 This folder is the single maintained model. New revisions update these files directly.
 
+## 18 November 2026 - Blender stills extended to the living room (visualisation only)
+
+- Renamed the script to `model/build-tools/blender_render.py`, which now handles any room. It adds the walkthrough's living, living-reverse, TV-wall, sofa-wall and living-table viewpoints and sets exposure per view.
+- New render-copy materials: sofa, stool, throw and rug fabrics with sheen and fine weave bump; honed TV stone; dark fluting; mirror; glossy TV screen; frosted puja glass; and the concealed ceiling cove as a warm LED in the evening.
+- New stills: `renders/blender-living-day.png`, `renders/blender-living-evening.png`, `renders/blender-living-reverse-day.png` and `renders/blender-living-reverse-evening.png` (1800 × 1200, 256 samples). Compare them with `renders/final-living.png` and `renders/final-living-reverse.png`.
+- No design, dimension or material selection changed. The sun direction is still illustrative.
+
 ## 18 November 2026 - Blender path-traced kitchen pilot (visualisation only)
 
 - Added `model/build-tools/blender_render_kitchen.py`, which renders stills headlessly in Blender 5.2.4 LTS (Cycles, Metal GPU, OpenImageDenoise) from the unchanged `model/jaipur-first-floor.glb`. The GLB stays the only geometry source and nothing is written back to it.
