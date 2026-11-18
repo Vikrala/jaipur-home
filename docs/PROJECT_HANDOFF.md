@@ -101,6 +101,10 @@ The user requested a 3 ft 6 in / 1,067 mm long slab with storage, approximately 
 
 The client's [site-photo granite](../output/jaipur-home/kitchen-granite-reference.jpg) is rendered on both kitchen worktop runs for review. The model approximates a polished black base with crinkled copper/rust banding; the banding follows each run. It is **under consideration**, not a final stone selection. Confirm the actual slab batch, thickness, edge profile and L-corner cut/joint before fabrication. Other granite surfaces remain unchanged.
 
+### Blender path-traced kitchen stills (18 November 2026)
+
+A visualisation-only pipeline renders the kitchen from the maintained GLB in Blender 5.2.4 LTS (Cycles), using `output/jaipur-home/model/build-tools/blender_render_kitchen.py`. Outputs: `renders/blender-kitchen-day.png` and `renders/blender-kitchen-evening.png`. The script changes materials, lights and camera only in its render copy. Its two corrections (columns inset 2 mm to avoid coincident-face shadowing, and a dark-steel fridge to match the approved image) do not alter the model. The images are not approval evidence: the sun direction is illustrative, and material samples, light fittings and site dimensions remain unverified. Extend to other rooms by adding viewpoints to the script; do not hand-model a separate Blender copy.
+
 ### Controlling sources
 
 - Current visual/model: [`output/jaipur-home`](../output/jaipur-home/).

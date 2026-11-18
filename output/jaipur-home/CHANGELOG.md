@@ -2,6 +2,14 @@
 
 This folder is the single maintained model. New revisions update these files directly.
 
+## 18 November 2026 - Blender path-traced kitchen pilot (visualisation only)
+
+- Added `model/build-tools/blender_render_kitchen.py`, which renders stills headlessly in Blender 5.2.4 LTS (Cycles, Metal GPU, OpenImageDenoise) from the unchanged `model/jaipur-first-floor.glb`. The GLB stays the only geometry source and nothing is written back to it.
+- The render copy upgrades materials by name: polished granite with clear coat, wood-grain bump on the walnut laminate, matte sand laminate, glossy floor tile, brushed steel, thin window glass, and fine bevelled edges in the shading. Day light comes from a physical sky plus a sun lamp at the walkthrough's existing sun direction; the evening view uses only the modelled LED strips and ceiling lights. The view transform is Khronos PBR Neutral, so the specified #d0b48d sand and walnut hues hold.
+- Render-only corrections: the columns are inset 2 mm (they sit flush with the wall faces, and the path tracer drew them as black patches beside the window), and the fridge uses a dark-steel copy of the shared steel material to match the approved kitchen image.
+- New stills: `renders/blender-kitchen-day.png` and `renders/blender-kitchen-evening.png` (1800 × 1200, 256 samples, about 10–11 minutes each on the Apple M1). Compare them with `renders/current-kitchen-granite.png`.
+- No design, dimension, material or approval change. The sun direction is illustrative because the site orientation has not been recorded. The view outside the window is left blank rather than inventing surroundings.
+
 ## 1 November 2026 - Sofa plank stops at the kitchen–living ledge (RFI-016)
 
 - The walnut sofa service plank, its wall-wash LED and the south switch/USB charging panel no longer pass inside the R-019 ledge. The plank now ends 9 mm short of the ledge face, about 92 mm past the sofa arm instead of 360 mm; the charging panel moves with the plank end and stays reachable beside the arm. The ledge is unchanged.
