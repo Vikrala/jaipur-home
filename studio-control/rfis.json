@@ -136,6 +136,15 @@
       "added": "2026-11-01",
       "closed": "2026-11-01",
       "resolution": "User chose to stop the sofa plank at the ledge. The plank now ends 9 mm short of the ledge face (about 92 mm past the sofa arm instead of 360 mm); the south charging panel moves with the plank end and sits in the gap beside the sofa arm. Confirm the final gap, scribing and wiring on site under RFI-003/RFI-005."
+    },
+    {
+      "id": "RFI-017",
+      "status": "open",
+      "zone": "Master bedroom wardrobe wall, D1, dresser",
+      "question": "Before joinery drawings: (1) confirm on site which way D1 (rear-shaft door) is hung; the model opens it outward into the shaft. If it opens into the room, fit a ~85 degree stop or flush pull and stop the curtain rod at W1. (2) Site-measure the east wall column-face to D2-jamb run (modelled 3,468 mm), slab/beam soffit and skirting. (3) Get a hardware layout for the bi-folds: four 276 x ~2,316 mm leaves per bay, framed or anti-warp panels, rated top-hung track with bottom guide/pivot and meeting latch. (4) Confirm Wardrobe 1 sliding-panel track within the 305 mm overall depth (about 225 mm clear shelves). (5) Build a 50-60 mm boxed end panel with a metal back box for the entry switch and run conduit before fixing; confirm the dresser 6/16 A socket and downlight positions with the electrician.",
+      "owner": "User / designer / joinery fabricator / licensed electrician",
+      "reason": "Client sketch rev 2 built in the maintained model on 28 Nov 2026; independent QA site holds.",
+      "added": "2026-11-28"
     }
   ]
 }

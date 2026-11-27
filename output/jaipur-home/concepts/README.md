@@ -1,3 +1,7 @@
+# Master bedroom wardrobe wall — review sketches (28 Nov 2026)
+
+**Status:** `master-bedroom-three-wardrobe-sketch-2026-11-28-v2.png` is the client-approved plan and elevation (with bi-fold doors for Wardrobes 2–3 and no TV chosen afterwards) and is built in the maintained model. `master-bedroom-three-wardrobe-sketch-2026-11-28.png` is the first version (full-depth Wardrobe 1, dresser by the bathroom gate), superseded. `master-bedroom-hinged-door-swing-check-2026-11-28.png` checked hinged doors against the bed foot and led to the bi-fold choice. Plans are drawn from the traced architect geometry; dimensions are indicative.
+
 # Bedroom 2 bedside and wardrobe corner — review sketch
 
 **Status:** The client authorised the corrected closed/open pair for the maintained Bedroom 2 3D model on 1 November 2026. The images remain conceptual references; `../walkthrough.html`, `../model/interior.js` and `../renders/bedroom-2-wardrobe-*.png` show the implemented, operable model.

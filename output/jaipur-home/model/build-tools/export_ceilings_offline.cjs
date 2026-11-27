@@ -91,6 +91,9 @@ const raw = fs.readFileSync(glbPath);
 if (raw.toString('ascii', 0, 4) !== 'glTF') throw new Error('Invalid GLB input');
 const jsonLength = raw.readUInt32LE(12);
 const doc = JSON.parse(raw.toString('utf8', 20, 20 + jsonLength));
+// Since 28 Nov 2026 the maintained GLB is exported whole from the walkthrough (JAIPUR.glb()), ceilings and the
+// drawing-room rope wash included. Patching such a file would duplicate or orphan nodes, so only previews are written.
+const fullWalkthroughExport = !doc.extras?.jaipurCeilingExport && doc.nodes.some(n => n.name === 'Drawing room concealed rope-light wash');
 const binHeader = 20 + jsonLength;
 let oldBinary = raw.subarray(binHeader + 8, binHeader + 8 + raw.readUInt32LE(binHeader));
 if (doc.extras?.jaipurCeilingExport) {
@@ -207,8 +210,11 @@ header.writeUInt32LE(12 + 8 + jsonChunk.length + 8 + binChunk.length, 8);
 header.writeUInt32LE(jsonChunk.length, 12); header.write('JSON', 16);
 const chunkHeader = Buffer.alloc(8);
 chunkHeader.writeUInt32LE(binChunk.length, 0); chunkHeader.write('BIN\0', 4);
-fs.writeFileSync(glbPath, Buffer.concat([header, jsonChunk, chunkHeader, binChunk]));
-console.log(JSON.stringify({newCeilingAndFittingMeshes: meshes.length, glbBytes: fs.statSync(glbPath).size}));
+if (fullWalkthroughExport) console.log('GLB left unchanged: it is a full walkthrough export; writing ceiling previews only.');
+else {
+ fs.writeFileSync(glbPath, Buffer.concat([header, jsonChunk, chunkHeader, binChunk]));
+ console.log(JSON.stringify({newCeilingAndFittingMeshes: meshes.length, glbBytes: fs.statSync(glbPath).size}));
+}
 
 // Software previews use the same Three geometry. They are ceiling-only underside views.
 const views = [

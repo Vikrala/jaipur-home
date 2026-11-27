@@ -1,0 +1,75 @@
+{
+ "date": "2026-11-28",
+ "scope": "Master bedroom three-bay wardrobe wall, moved bed group, dresser, ceiling/services coordination (client sketch rev 2)",
+ "source_sketch": "concepts/master-bedroom-three-wardrobe-sketch-2026-11-28-v2.png",
+ "browserErrors": [],
+ "audit": {
+  "wardrobeRunMm": 3468,
+  "bayWidthMm": 1156,
+  "wardrobe1OverallDepthMm": 305,
+  "wardrobe1ClearShelfDepthMm": 225,
+  "wardrobe1FrontBehindColumnFaceMm": 38,
+  "wardrobes23OverallDepthMm": {
+   "lowerFace": 606,
+   "loftPulls": 616
+  },
+  "carcassTopMm": 2920,
+  "fillerToCeilingMm": 2981,
+  "bifoldModuleMm": 280,
+  "bifoldPanelMm": [
+   276,
+   2316
+  ],
+  "bifoldProjectionFoldedMm": 270,
+  "bedFootToClosedDoorsMm": 682,
+  "bedFootToFoldedBifoldsMm": 419,
+  "bedGroupShiftMm": 677,
+  "bedSouthEdgeToSouthWallMm": 1521,
+  "dresserMm": [
+   650,
+   457,
+   762
+  ],
+  "dresserToBedsideMm": 30,
+  "curvedPanelToWardrobeFrontMm": 203,
+  "loftDoorTopMm": 2874,
+  "hangingRailMm": 1798,
+  "internalDrawerPackerMm": 100,
+  "entrySwitchCentreMm": 1128,
+  "dresserSocketCentreMm": 960,
+  "d1AsModelled": "opens outward into the rear shaft; leaf clear of Wardrobe 1 throughout; opening x 7.125-10.6275 ft fully unobstructed",
+  "removed": [
+   "Master west wardrobe",
+   "Master upper TV storage",
+   "Master lower TV storage",
+   "Master TV console",
+   "Master TV",
+   "Master store mirror",
+   "Master TV power/data"
+  ],
+  "viewpointsClearOfColliders": [
+   "master",
+   "master-reverse",
+   "master-dresser",
+   "master-d1",
+   "master-ceiling"
+  ],
+  "drawerVsFoldedBifoldClashes": 0
+ },
+ "glb": {
+  "bytes": 21543536,
+  "nodes": 2788,
+  "khrLights": 8,
+  "ropeLightNodes": 4,
+  "staticState": "all master and Bedroom 2 wardrobe doors closed",
+  "exportedFrom": "walkthrough JAIPUR.glb() (full export; offline ceiling tool now writes previews only for such files)"
+ },
+ "views": [
+  "master",
+  "master-reverse",
+  "master-dresser",
+  "master-d1",
+  "master-wardrobe-open",
+  "master-ceiling"
+ ]
+}

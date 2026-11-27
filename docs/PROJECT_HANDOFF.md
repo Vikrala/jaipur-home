@@ -49,7 +49,7 @@ Git history records current model changes. A Git commit tracks the design state;
 
 | Zone | Printed drawing size / description | Status in current design |
 | --- | --- | --- |
-| Master bedroom | 11 ft × 15 ft 3 in | Existing layout retained; bed, wardrobes, TV storage and bedside furniture modelled |
+| Master bedroom | 11 ft × 15 ft 3 in | 28 Nov 2026: three-bay wardrobe wall (305 mm sliding Wardrobe 1 by D1, bi-fold Wardrobes 2–3), bed group moved 677 mm towards the gate, dresser by W1, no TV |
 | Bedroom 2 | 14 ft 1½ in × 12 ft 3 in | Bed group shifted toward almirah in latest revision; see §6 |
 | Bedroom 3 | 10 ft 6 in × 15 ft 6 in | East-wall run per the 14 Oct revised plan (R-011): 2 ft 9 in wardrobe, 2 ft store with mirror, 5 ft x 1 ft 9 in folding iron table, 1 ft 6 in shelf, 4 ft 3 in wardrobe |
 | Master bathroom | 5 ft 7½ in × 9 ft plus washing niche | Interior concept retained; wet-area details are not fabrication-issued |
@@ -214,8 +214,11 @@ These were included in the original coordinated whole-home model. They are not n
 
 ### Master bedroom
 
-- Modelled with 6 ft × 6 ft 6 in bed, bedside drawers, west wardrobe and TV-storage/console composition.
-- Original design intent: older-adult-friendly clear floor, bedside controls and closed storage.
+- **28 Nov 2026 (client sketch rev 2, D-024):** the former TV wall is a 3,468 mm run of three 1,156 mm wardrobes in the Bedroom 2 greige finish. Wardrobe 1, beside the shaft door D1, is 305 mm deep overall (sliding panels, about 225 mm shelves) so D1 and its opening stay clear; as modelled D1 opens outward into the shaft. Wardrobes 2–3 are about 610 mm deep with bi-fold lower doors (four 276 mm leaves per bay), hanging at about 1,800 mm, internal drawers behind a 100 mm packer and hinged lofts. No TV. The west wardrobe by the bathroom gate is removed.
+- Bed (6 ft × 6 ft 6 in), both bedsides, hidden locker, art, sconces and bedside charging moved 677 mm south; the gate-side bedside ends on the wardrobe end line. Bed foot to closed doors about 682 mm (419 mm when the bi-folds are folded open); 1,521 mm in front of the bathroom gate.
+- Dresser (about 650 × 457 × 762 mm) with mirror, stool and a 6/16 A socket in the north-west corner by W1. Entry switch on a boxed wardrobe end panel at the D2 latch jamb. Curved ceiling panel re-centred and kept about 203 mm off the wardrobe fronts.
+- Holds: RFI-017 (D1 hinge side on site, measured run, bi-fold hardware, Wardrobe 1 track, switch box) and RFI-014.
+- Original design intent retained: older-adult-friendly clear floor, bedside controls and closed storage.
 
 ### Bedroom 2 — latest change
 

@@ -271,8 +271,24 @@
     },
     "bedrooms": {
       "master": {
-        "modelled_layout": "6 ft x 6 ft 6 in bed, bedside drawers, west wardrobe, TV storage and console",
-        "intent": "clear floor, bedside controls, closed storage"
+        "modelled_layout": "28 Nov 2026 (client sketch rev 2): three-bay wardrobe wall on the former TV wall; bed 6 ft x 6 ft 6 in with both bedsides and hidden locker moved 677 mm towards the room gate; dresser with mirror by window W1; no TV",
+        "wardrobe_wall": {
+          "run_mm": 3468,
+          "bays_mm": 1156,
+          "wardrobe_1": "305 mm overall incl. panels, about 225 mm clear shelves, lower and loft sliding panel pairs, so D1 and its opening stay fully clear",
+          "wardrobes_2_3": "about 610 mm overall, hanging rail at about 1,800 mm with shelf above, shelf column, internal drawers behind a 100 mm packer, bi-fold lower doors (four 276 mm leaves per bay on a 280 mm module), paired hinged loft doors with tops at 2,874 mm",
+          "finish": "Bedroom 2 warm matte greige shutters, light grey carcass, walnut pulls; filler to the 2,981 mm false ceiling"
+        },
+        "clearances_mm": {
+          "bed_foot_to_closed_doors": 682,
+          "bed_foot_to_folded_bifolds": 419,
+          "bed_to_south_wall": 1521
+        },
+        "dresser": "about 650 x 457 x 762 mm, three drawers, west-wall mirror, stool, 6/16 A socket at about 960 mm",
+        "services": "entry switch on a boxed wardrobe end panel at the D2 latch jamb; downlights over the dresser, by the bathroom gate and washing the wardrobe fronts; surface light on the curved panel; fan moved with the bed",
+        "removed": "TV, console, both TV-wall stores, east-wall store mirror, west wardrobe by the bathroom gate",
+        "intent": "clear floor, bedside controls, closed storage",
+        "execution_hold": "RFI-017 (D1 hinge side, measured run, bi-fold hardware, Wardrobe 1 track, switch box) and RFI-014 (ceiling)"
       },
       "bedroom_2": {
         "r011_revised_layout": "TV unit replaced by a 5 ft x 1 ft 6 in study unit on the south wall (face 3 ft 9 in from bed foot); TV removed; AC moved from west wall to south wall over the unit; desk height and pedestal are assumptions (RFI-012)",
@@ -445,6 +461,7 @@
       "basis": "Modelled upper-cabinet fronts x = 1.95 ft (RO wall) and z = 48.0525 ft (window wall), provisional 1.37 ft loft shutter height and 2.10 ft light centreline setback. Verify actual hardware/swing/finished faces under RFI-014.",
       "nonoverlap": "Seven separated light channels, three downlight trims, fan and former central fixture checked in model plan; former central fixture removed; third downlight moved inward to x 12.85 ft, z 44.95 ft.",
       "closest_downlight_trim_to_conservative_room_edge_mm_approx": 718
-    }
+    },
+    "master_2026_11_28": "Master curved panel re-centred over the moved bed and narrowed: east edge about 203 mm short of the wardrobe fronts; main light now a surface fitting on the panel underside."
   }
 }

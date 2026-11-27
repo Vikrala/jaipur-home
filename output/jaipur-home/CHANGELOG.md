@@ -2,6 +2,18 @@
 
 This folder is the single maintained model. New revisions update these files directly.
 
+## 28 November 2026 - Master bedroom three-bay wardrobe wall, moved bed group and dresser
+
+- Built client sketch revision 2 (`concepts/master-bedroom-three-wardrobe-sketch-2026-11-28-v2.png`) with the client's choices of bi-fold doors and no TV. The former TV wall, from the column face to the room-gate jamb (3,468 mm), is now three 1,156 mm wardrobes in the Bedroom 2 greige finish, full height with a filler to the 2,981 mm false ceiling.
+- Wardrobe 1 beside the shaft door D1 is 305 mm deep overall including its panels and sits 38 mm behind the column line, so D1's opening is fully clear; D1 is modelled opening outward into the shaft. It holds shelves (about 225 mm clear) behind lower and loft sliding panel pairs, so nothing swings towards D1.
+- Wardrobes 2 and 3 are about 610 mm deep: hanging rail at about 1,800 mm with a shelf above, shelf column, two internal drawers behind a 100 mm packer, bi-fold lower doors (four 276 x 2,316 mm leaves per bay on a 280 mm module, about 270 mm projection folded) and paired hinged lofts with tops at 2,874 mm. Walkthrough controls added for all of them.
+- Removed the TV, console, both TV-wall stores, the east-wall store mirror, the TV power/data point and the west wardrobe beside the bathroom gate.
+- Moved the bed, both bedsides, hidden locker, art, sconces and bedside charging 677 mm south; the gate-side bedside ends on the wardrobe end line. Bed foot to closed doors about 682 mm (419 mm with the bi-folds folded open); 1,521 mm in front of the bathroom gate.
+- Added a dresser (about 650 x 457 x 762 mm, three drawers) with west-wall mirror, stool and a 6/16 A socket in the north-west corner by W1.
+- Services and ceiling: entry switch on a boxed wardrobe end panel at the D2 latch jamb; downlights over the dresser, by the bathroom gate and washing the wardrobe fronts; fan moved with the bed; curved panel re-centred and kept about 203 mm off the wardrobe fronts with its main light now on the panel underside. Master ceiling preview and reflected plan refreshed.
+- The static GLB is now exported whole from the walkthrough (doors closed) and carries the four drawing-room rope-light points itself; kitchen light lines and Bedroom 3 pendants are named in source. `export_ceilings_offline.cjs` now leaves such a GLB unchanged and writes previews only.
+- Independent QA (`studio-control/qa/QA-MASTER-2026-11-28/qa-record.json`) passed with a site hold; its drawer, viewpoint, rail-height, loft-door, panel-overlap, dresser, ceiling-light and exporter findings were fixed and re-checked. Holds: RFI-017 (D1 hinge side, measured run, bi-fold hardware, Wardrobe 1 track, switch box) and RFI-014.
+
 ## 27 November 2026 - Separated kitchen lights and recessed drawing room onyx
 
 - Separated all seven kitchen ceiling channels by at least about 183 mm centreline end gap; three downlight trims and the kitchen fan clear the lines and each other in plan. Removed the old ceiling light beside the fan in both the walkthrough and GLB. Shifted the third downlight inward to x 12.85 ft, z 44.95 ft; its trim is now about 718 mm from even the conservative east room edge, and all three downlights remain more than 600 mm from the modeled cabinet front/room bounds. Cabinet setback remains provisional and subject to RFI-014.

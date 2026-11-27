@@ -1,0 +1,111 @@
+{
+ "schema_version": "1.0",
+ "revision_id": "MASTER-WARDROBE-2026-11-28",
+ "authoring_specialist": "Design Director (maintained model editor, Claude)",
+ "independent_qa_specialist": "Independent QA sub-agent launched at the user's request after the 3D update (general-purpose agent, default session model); did not author the change",
+ "review_scope": [
+  "Geometry vs client sketch rev 2 and decisions (bi-fold Wardrobes 2-3, no TV)",
+  "Door operation D1/D2/D3, bi-folds, lofts, Wardrobe 1 sliding panels",
+  "Collisions, ceiling coordination, services",
+  "Walkthrough UI, GLB integrity, renders, code diff"
+ ],
+ "result": "passed-with-site-hold",
+ "findings_and_resolution": [
+  {
+   "id": 1,
+   "severity": "should-fix / site hold",
+   "finding": "D1 modelled opening outward into the shaft; sketch rev 2 drew it inward. If hung inward on site, an open leaf lever would touch Wardrobe 1's panel face and the leaf would mask ~2.8 ft of Wardrobe 1; the rear curtain rod is struck from 12 degrees.",
+   "resolution": "Kept as modelled (outward, fully clear). Held under RFI-017: confirm hinge side on site; if inward, add an ~85 degree stop or flush pull and stop the curtain rod at W1."
+  },
+  {
+   "id": 2,
+   "severity": "should-fix",
+   "finding": "Wardrobe 2-3 internal drawers jammed against folded north bi-fold stacks.",
+   "resolution": "Fixed: 100 mm packer; drawers start behind it. Re-check: 0 clashes with drawers pulled 0.6/1.0/1.3 ft."
+  },
+  {
+   "id": 3,
+   "severity": "should-fix",
+   "finding": "master-d1 and master-ceiling cameras started inside the moved bed collider.",
+   "resolution": "Fixed: both moved to the strip between bed foot and wardrobes; all five master viewpoints clear of colliders."
+  },
+  {
+   "id": 4,
+   "severity": "should-fix",
+   "finding": "Bi-fold leaf text said 289 mm; actual module 280 mm, panel 276 x 2,316 mm (slender). Folded bi-folds leave 419 mm to the bed foot.",
+   "resolution": "Text corrected; hardware spec (framed/anti-warp panels, rated top-hung track, bottom guide, meeting latch) and the 419 mm zone held under RFI-017 and reported to the client."
+  },
+  {
+   "id": 5,
+   "severity": "should-fix",
+   "finding": "Hanging rail at 2,170 mm too high for an older adults' room.",
+   "resolution": "Fixed: rail at about 1,800 mm with a shelf above."
+  },
+  {
+   "id": 6,
+   "severity": "should-fix",
+   "finding": "Entry switch cannot be flush-boxed in a 21 mm end gable.",
+   "resolution": "Boxed housing modelled behind the end gable; 50-60 mm boxed panel + metal box + early conduit held under RFI-017."
+  },
+  {
+   "id": 7,
+   "severity": "should-fix (low)",
+   "finding": "Open loft doors passed within 17-27 mm under the curved panel/cove.",
+   "resolution": "Fixed: loft door tops lowered to 9.43 ft (2,874 mm)."
+  },
+  {
+   "id": 8,
+   "severity": "note",
+   "finding": "Wardrobe 1 sliding panels overlapped end gables by 10.7 mm.",
+   "resolution": "Fixed: panels trimmed."
+  },
+  {
+   "id": 9,
+   "severity": "note",
+   "finding": "Bi-fold leaves overlap up to 18 mm at full fold (cosmetic).",
+   "resolution": "Accepted as visual approximation."
+  },
+  {
+   "id": 10,
+   "severity": "note",
+   "finding": "Dresser gap comment wrong (30 mm, not 100 mm); granite top 7 mm into Column 1; socket only 32 mm above top.",
+   "resolution": "Fixed: comment corrected, dresser starts 10 mm off the column, 6/16 A socket raised to ~960 mm and mirror raised above it."
+  },
+  {
+   "id": 11,
+   "severity": "note",
+   "finding": "Wardrobe 1 shelves ~225 mm clear: T-shirts/accessories, not shirts or linen.",
+   "resolution": "Reported to client."
+  },
+  {
+   "id": 12,
+   "severity": "note",
+   "finding": "Offline ceiling exporter would duplicate pendants / orphan rope lights if re-run on the new full GLB.",
+   "resolution": "Fixed: pendant names match the exporter pattern; exporter now leaves a full walkthrough GLB unchanged and writes previews only (verified: GLB hash unchanged)."
+  },
+  {
+   "id": 13,
+   "severity": "note",
+   "finding": "Master ceiling light hidden above the lowered panel, casting a hard square.",
+   "resolution": "Fixed: surface light on the panel underside at (7.55, 12.45) ft, outside the fan sweep."
+  },
+  {
+   "id": 14,
+   "severity": "note",
+   "finding": "Pre-existing: D2 leaf meets the master AC at ~77 degrees; rear curtain crosses D1; skirting behind joinery; rope-light range units.",
+   "resolution": "Not changed in this revision; noted."
+  }
+ ],
+ "verification_after_fixes": {
+  "pageErrors": 0,
+  "drawerClashes": 0,
+  "viewpointsBlocked": 0,
+  "loftDoorTopFt": 9.43,
+  "glbLights": 8,
+  "glbRopeLights": 4
+ },
+ "open_rfis": [
+  "RFI-014",
+  "RFI-017"
+ ]
+}
