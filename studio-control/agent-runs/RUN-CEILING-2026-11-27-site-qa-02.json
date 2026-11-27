@@ -1,0 +1,49 @@
+{
+  "schema_version": "1.0",
+  "run_id": "RUN-CEILING-2026-11-27-site-qa-02",
+  "revision_id": "CEILING-2026-11-27-NO-OVERLAP",
+  "agent_id": "CEILING-2026-11-27-site-qa-02",
+  "role": "site-qa-coordinator",
+  "launch_status": "completed",
+  "model": "gpt-6-sol",
+  "reasoning_effort": "medium",
+  "model_tier": "standard",
+  "consent_id": null,
+  "consent_status": "not-required",
+  "selection_rationale": "Standard, bounded routine site QA, explicitly routed.",
+  "runtime_available_models": [
+    "gpt-6.2-sol",
+    "gpt-6.2-astra",
+    "gpt-6.1-terra",
+    "gpt-6.1-sol",
+    "gpt-6-astra",
+    "gpt-6-sol",
+    "gpt-6-luna"
+  ],
+  "task": "Final independent read-only QA of first-floor ceiling work after adding four concealed living-room lights to GLB. Verify kitchen no-overlap among seven segments, three downlights and fan; cabinet face clearance; white living finish, ring recessed, no exposed yellow line; static GLB KHR lights present and idempotent; all five ceiling areas, exclusions and current check evidence. Return issues/risks and site holds. No edits.",
+  "artifact_scope": [
+    "output/jaipur-home/model/interior.js",
+    "output/jaipur-home/model/jaipur-first-floor.glb",
+    "output/jaipur-home/walkthrough.html",
+    "output/jaipur-home/renders/*ceiling*.png",
+    "output/jaipur-home/model/false-ceiling-checks.json",
+    "studio-control/rfis.json"
+  ],
+  "write_scope": "read-only",
+  "output_contract": "Concise independent QA with measured clearances, verified visual/structural checks, discrepancies, site holds and sources; no baseline edits.",
+  "contribution": "Verified four concealed living lights in active GLB, white fields and 43 mm recessed amber; confirmed positive kitchen fixture gaps. Noted third downlight was 459 mm from conservative east boundary and prompted its inward move, subsequently corrected.",
+  "sources_actually_used": [
+    "model/interior.js",
+    "model/jaipur-first-floor.glb",
+    "walkthrough.html",
+    "renders/drawing-room-ceiling.png",
+    "renders/kitchen-ceiling.png",
+    "model/false-ceiling-checks.json"
+  ],
+  "output_artifacts": [
+    "studio-control/agent-runs/RUN-CEILING-2026-11-27-site-qa-02.json"
+  ],
+  "started_at": "2026-11-27T18:10:05.689684+00:00",
+  "completed_at": "2026-11-27T18:13:45.472370+00:00",
+  "failure_reason": null
+}

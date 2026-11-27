@@ -408,9 +408,9 @@
   "kitchen_worktop_granite": "Under consideration (R-020, 28 Oct 2026): client site-photo granite, polished black base with crinkled banding and copper/rust flow; rendered on both kitchen runs with banding along each run; supplier trade name, batch, thickness and edge profile to confirm",
   "bathroom_wall_tile_height": "Floor to the assumed 10 ft slab soffit behind the proposed false ceiling on all walls of both bathrooms incl. master washing niche, above D3/D5, above W9/W4, and common bath north wall (R-018, 28 Oct 2026)",
   "false_ceiling": {
-    "date": "2026-11-01",
+    "date": "2026-11-27",
     "status": "User-authorised visual concept; site section and services coordination held under RFI-014",
-    "finish": "Matte white on all proposed false ceiling planes and dropped bands, visibly lighter than the warm chalk walls; decorative inset lines retained",
+    "finish": "Matte white gypsum in drawing room outer and centre fields matching kitchen, and other proposed rooms and dropped bands; recessed veined amber onyx-effect drawing room ring. Decorative inset lines retained elsewhere.",
     "assumed_slab_soffit_mm": 3048,
     "finished_centre_levels_mm_approx": {
       "master": 2981,
@@ -420,8 +420,31 @@
       "kitchen": 2932,
       "bathrooms_store_lobby_passage": 2993
     },
-    "design": "Shallow perimeter trays in all three bedrooms and living; simple flat kitchen; plain flat baths, washing niche, store, lobby and passage. Lift cabin remains a vendor item; stair and terrace remain open.",
-    "kitchen_coordination": "Approved module logic retained; ceiling loft and exhaust-service fronts end at proposed 2932 mm plane.",
-    "bedroom_2_coordination": "East perimeter drop covers the 2 ft wardrobe and projects a 250 mm band into the room from the upper-door face; underside at approximately 2,920 mm meets the wardrobe top. Slab soffit remains assumed at 3,048 mm; site checks under RFI-014/RFI-015."
+    "design": "Client PDF and 27 Nov latest correction: drawing room level matte-white outer and organic centre fields matching kitchen, recessed veined amber onyx-effect ring with concealed rope wash and one central fan; master softly curved white PoP centre and warm edge; Bedroom 2 eleven flowing ceiling ribs and rectangular warm recess retaining wardrobe-side band; Bedroom 3 two rounded stepped bands, warm edges and pendant cluster; kitchen seven separated right-angle lines, three downlights and fan on visible plane starting at upper-cabinet fronts. Other enclosed zones retain plain matte-white fields.",
+    "kitchen_coordination": "West and window-wall visible ceiling starts at upper-cabinet fronts (approx. model x 1.95 ft and z 48.05 ft); lofts meet the assumed slab above; site junction and service access pending RFI-014.",
+    "bedroom_2_coordination": "East perimeter drop covers the 2 ft wardrobe and projects a 250 mm band into the room from the upper-door face; underside at approximately 2,920 mm meets the wardrobe top. Slab soffit remains assumed at 3,048 mm; site checks under RFI-014/RFI-015.",
+    "explicit_exclusions": [
+      "Bedroom 2 wave wall panel behind bed",
+      "Stairwell skylight"
+    ],
+    "previews": "Five ceiling-only concept projections in output/jaipur-home/renders/; walkthrough and GLB carry the full house.",
+    "drawing_room_correction": {
+      "outer_and_centre_level_mm_approx": 2981,
+      "amber_onyx_lower_by_mm_approx": null,
+      "centre_fitting": "Single fan replaces centre globes and two central ceiling fixtures; perimeter downlights retained.",
+      "material": "Veined amber translucent onyx/backlit appearance derived conceptually from client PDF photograph; real panel and lighting require mock-up.",
+      "amber_onyx_recessed_above_white_by_mm_approx": 43,
+      "lighting": "Hidden warm rope wash; no visible yellow outline around the onyx."
+    },
+    "kitchen_light_clearance": {
+      "date": "2026-11-27",
+      "linear_light_segments": 7,
+      "closest_channel_edge_from_upper_cabinet_front_mm_approx": 623,
+      "recessed_downlights": 3,
+      "closest_downlight_trim_edge_from_upper_cabinet_front_mm": "more than 600",
+      "basis": "Modelled upper-cabinet fronts x = 1.95 ft (RO wall) and z = 48.0525 ft (window wall), provisional 1.37 ft loft shutter height and 2.10 ft light centreline setback. Verify actual hardware/swing/finished faces under RFI-014.",
+      "nonoverlap": "Seven separated light channels, three downlight trims, fan and former central fixture checked in model plan; former central fixture removed; third downlight moved inward to x 12.85 ft, z 44.95 ft.",
+      "closest_downlight_trim_to_conservative_room_edge_mm_approx": 718
+    }
   }
 }

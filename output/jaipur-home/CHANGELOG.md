@@ -2,6 +2,31 @@
 
 This folder is the single maintained model. New revisions update these files directly.
 
+## 27 November 2026 - Separated kitchen lights and recessed drawing room onyx
+
+- Separated all seven kitchen ceiling channels by at least about 183 mm centreline end gap; three downlight trims and the kitchen fan clear the lines and each other in plan. Removed the old ceiling light beside the fan in both the walkthrough and GLB. Shifted the third downlight inward to x 12.85 ft, z 44.95 ft; its trim is now about 718 mm from even the conservative east room edge, and all three downlights remain more than 600 mm from the modeled cabinet front/room bounds. Cabinet setback remains provisional and subject to RFI-014.
+- Changed the drawing room outer and organic central fields to the same matte white as the kitchen, both at 9.78 ft. Moved the veined amber onyx-effect field up to 9.92 ft behind 43 mm white vertical reveals. Removed the visible yellow tube outlines and used concealed point-light wash in the interactive walkthrough; the static GLB stores the emissive panel and four concealed point lights. Refreshed all ceiling previews and the reflected plan.
+- Rebuilt the offline walkthrough and GLB; recorded geometry and export checks in `model/false-ceiling-checks.json` and the requested independent QA record. Material transmission and rope diffuser remain conceptual until an illuminated full-size mock-up.
+
+## 27 November 2026 - Kitchen light clearance from upper cabinet shutters
+
+- Shifted and shortened the seven interrupted linear ceiling channels away from the RO-wall and window-wall upper cabinet fronts. The closest tube edge is about 623 mm from a cabinet face, leaving more than the modelled 417 mm loft shutter depth plus an indicative margin. All seven line segments and the central fan remain.
+- Moved the west and south recessed downlights inward and checked all three trims against the same cabinet fronts; the nearest modelled trim edge is more than 600 mm away. Rebuilt the standalone walkthrough, static GLB, kitchen ceiling preview and reflected ceiling plan.
+- These are provisional cabinet-front positions and shutter envelopes, not a hardware clearance certification. Confirm measured faces and the chosen door swing and light channel sections with the joiner and electrician under RFI-014.
+
+## 27 November 2026 - Corrected kitchen and drawing room ceiling interpretation
+
+- Moved the visible kitchen ceiling start to the upper-cabinet fronts: west run at x ≈ 1.95 ft and window-wall run at z ≈ 48.05 ft in the provisional plan. Loft tops and the assumed slab remain; cabinet/front and soffit junction must be site-measured.
+- Corrected the drawing room to a brown perimeter and an organic brown central field at the same model height (9.78 ft / about 2,981 mm). The thick veined amber onyx-effect ring between them hangs to 9.55 ft (approximately 70 mm lower). Replaced the suspended centre globes and two centre ceiling fixtures with one fan; retained perimeter downlights. Its textured luminous material is a procedural approximation of the user PDF photograph, not a selected onyx product or a buildable lighting detail.
+- Rebuilt the offline walkthrough, the textured GLB and the drawing-room/kitchen previews and reflected ceiling plan. Both model formats use one ceiling definition. RFI-014 continues to hold exact panel, diffusion, wiring, heat, access, structure and dimensions.
+
+## 26 November 2026 - Client PDF ceiling designs in the maintained model
+
+- Applied the five first-floor ceiling references to the drawing room, master bedroom, Bedroom 2, Bedroom 3 and kitchen. Drawing: amber flowing field, white organic centre, edge light and globe cluster. Master: curved white PoP centre and warm edge. Bedroom 2: flowing white ceiling ribs and rectangular warm cove, retaining the wardrobe-side band. Bedroom 3: two stepped rounded PoP frames and pendant cluster. Kitchen: interrupted right-angle warm light lines and ceiling fan.
+- Excluded the Bedroom 2 wave wall panel and stairwell skylight, as the client directed. Retained the other rooms' existing ceiling treatment and the architect-traced layout.
+- Rebuilt the standalone offline walkthrough, updated the static GLB and generated five ceiling-only concept previews and replaced the obsolete reflected ceiling plan. The offline exporter evaluates the same ceiling geometry as `model/interior.js`; GLB structure, active ceiling nodes and repeated export were checked. Local browser/WebGL and Blender visual QA could not run in the sandbox, so room-level appearance should be reviewed in the walkthrough.
+- Heights, supports, fan anchorage, electrical routing, driver/access locations, beam/duct clearances and kitchen loft junction await site coordination under RFI-014.
+
 ## 18 November 2026 - Blender stills extended to the living room (visualisation only)
 
 - Renamed the script to `model/build-tools/blender_render.py`, which now handles any room. It adds the walkthrough's living, living-reverse, TV-wall, sofa-wall and living-table viewpoints and sets exposure per view.

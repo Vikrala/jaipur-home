@@ -1,0 +1,57 @@
+{
+  "schema_version": "1.0",
+  "revision_id": "CEILING-2026-11-27-NO-OVERLAP",
+  "authoring_specialist": "Design Director (maintained model editor)",
+  "independent_qa_specialist": "CEILING-2026-11-27-site-qa-03 (final); -01 and -02 found and prompted corrections",
+  "review_scope": [
+    "Drawing room white fields, recessed amber and hidden rope wash",
+    "Kitchen cabinet clearance and all ceiling fitting non-overlap",
+    "Five first-floor PDF ceiling patterns, walkthrough, GLB and previews"
+  ],
+  "checks": [
+    {
+      "name": "Reference and room scope",
+      "status": "passed",
+      "evidence": "QA inspected five ceiling area meshes and reflected plan, Bedroom 2 wave wall panel and stairwell skylight excluded."
+    },
+    {
+      "name": "Kitchen ceiling fitting plan clearances",
+      "status": "passed",
+      "evidence": "Seven lines and three downlights and fan; source geometry minimum segment gap 149 mm, downlight-to-line 218 mm, fan-to-line 167 mm and fan-to-downlight 247 mm; all positive; old central kitchen fixture inactive."
+    },
+    {
+      "name": "Kitchen cabinet and conservative boundary clearance",
+      "status": "passed-with-site-hold",
+      "evidence": "Nearest channel edge 623 mm from nominal upper-cabinet fronts. After correction, downlight trim nearest conservative east room edge 718 mm, all three >600 mm. Actual shutter sweeps and fan blade diameter require on-site check RFI-014."
+    },
+    {
+      "name": "Drawing room white level and recess",
+      "status": "passed-with-site-hold",
+      "evidence": "Kitchen and drawing room white fields share matte-white material, outer/centre y9.78 ft, amber textured face y9.92 ft with 43 mm white reveals, no yellow tube geometry. Only 24 mm under assumed slab: site panel/support assembly under RFI-014."
+    },
+    {
+      "name": "Concealed rope light in both formats",
+      "status": "passed",
+      "evidence": "Four invisible point-light sources are active in walkthrough and four KHR_lights_punctual nodes active in static GLB; preview shows shadow and texture, not a live light simulation."
+    },
+    {
+      "name": "GLB and standalone walkthrough integrity",
+      "status": "passed",
+      "evidence": "GLB 2734 nodes/2678 reachable; structural header/buffer views valid; repeated export identical SHA; standalone HTML embeds exact interior.js source; five previews and reflected plan exist."
+    },
+    {
+      "name": "Professional/site holds maintained",
+      "status": "passed",
+      "evidence": "RFI-014 retains slab/beam survey, electrical access, fan anchorage, actual cabinet shutter envelope and illuminated panel mock-up."
+    },
+    {
+      "name": "Whole-project control-layer validator",
+      "status": "blocked-unrelated",
+      "evidence": "Read-only validator still reports an existing missing Kitchen-editable-layout-vivek.pptx in the unrelated local working tree and its existing parser rejects the policy's standard-design-delivery models list. Ceiling-specific JSON/hash/geometry checks passed; no unrelated files were restored or altered."
+    }
+  ],
+  "result": "passed-with-site-hold",
+  "open_rfis": [
+    "RFI-014"
+  ]
+}

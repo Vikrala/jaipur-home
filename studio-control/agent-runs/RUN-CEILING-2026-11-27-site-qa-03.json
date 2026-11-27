@@ -1,0 +1,50 @@
+{
+  "schema_version": "1.0",
+  "run_id": "RUN-CEILING-2026-11-27-site-qa-03",
+  "revision_id": "CEILING-2026-11-27-NO-OVERLAP",
+  "agent_id": "CEILING-2026-11-27-site-qa-03",
+  "role": "site-qa-coordinator",
+  "launch_status": "completed",
+  "model": "gpt-6-sol",
+  "reasoning_effort": "medium",
+  "model_tier": "standard",
+  "consent_id": null,
+  "consent_status": "not-required",
+  "selection_rationale": "Standard bounded routine site QA via routed policy.",
+  "runtime_available_models": [
+    "gpt-6.2-sol",
+    "gpt-6.2-astra",
+    "gpt-6.1-terra",
+    "gpt-6.1-sol",
+    "gpt-6-astra",
+    "gpt-6-sol",
+    "gpt-6-luna"
+  ],
+  "task": "Focused final independent read-only ceiling QA after third kitchen downlight moved to x12.85,z44.95. Recompute all kitchen light-to-light gaps, check every downlight within 600 mm of any cabinet/front/wall, GLB and walkthrough consistency, source/check hashes, living white/recessed ring/hidden rope light and five-area ceiling status; report blockers and site holds. No baseline edits.",
+  "artifact_scope": [
+    "output/jaipur-home/model/interior.js",
+    "output/jaipur-home/model/jaipur-first-floor.glb",
+    "output/jaipur-home/walkthrough.html",
+    "output/jaipur-home/renders/*ceiling*.png",
+    "output/jaipur-home/model/false-ceiling-checks.json",
+    "studio-control/rfis.json"
+  ],
+  "write_scope": "read-only",
+  "output_contract": "Concise independent QA with measured clearances, verified visual/structural checks, discrepancies, site holds and sources; no baseline edits.",
+  "contribution": "Independently rechecked final seven kitchen segments, three downlights and fan: 149 mm minimum intersegment gap, 218 mm downlight-to-line gap, 718 mm minimum conservative east-edge downlight clearance. Verified active four living GLB lights, matching white material, 43 mm physical amber recess, five room previews/exclusions and current SHA records; no new code issue.",
+  "sources_actually_used": [
+    "output/jaipur-home/model/interior.js",
+    "output/jaipur-home/model/jaipur-first-floor.glb",
+    "output/jaipur-home/walkthrough.html",
+    "output/jaipur-home/model/false-ceiling-checks.json",
+    "output/jaipur-home/renders/drawing-room-ceiling.png",
+    "output/jaipur-home/renders/kitchen-ceiling.png",
+    "output/jaipur-home/renders/false-ceiling-reflected-plan.png"
+  ],
+  "output_artifacts": [
+    "studio-control/qa/QA-CEILING-2026-11-27/qa-record.json"
+  ],
+  "started_at": "2026-11-27T18:13:45.473984+00:00",
+  "completed_at": "2026-11-27T18:15:06.167066+00:00",
+  "failure_reason": null
+}

@@ -166,6 +166,11 @@ const ceilingLevels={master:9.78,'bedroom-2':9.78,'bedroom-3':9.78,living:9.78,
 const falseCeilingPaint=mat('Matte white gypsum false ceiling','#ffffff',1),
  bathCeilingPaint=mat('Matte white moisture resistant bathroom ceiling finish','#ffffff',1),
  coveGlow=mat('Concealed warm ceiling cove','#ffe7c1',.5,0,{emissive:'#ffd9a4',emissiveIntensity:.72});
+const livingCeilingPaint=falseCeilingPaint; // same white gypsum finish as the kitchen
+// Upper cabinet fronts define the visible kitchen soffit; loft roofs remain closed above it.
+const kitchenWallCabinetDepth=1.20;
+const kitchenCeilingFootprint=[[.75,37.005],[15.375,37.005],[15.375,49.2525-kitchenWallCabinetDepth],
+ [.75+kitchenWallCabinetDepth,49.2525-kitchenWallCabinetDepth],[.75+kitchenWallCabinetDepth,pz(711)],[.75,pz(711)]];
 function ceilingRing(name,x0,z0,x1,z1,width,drop,accent,eastWidth=width){
  const y=ceilingLevels[name]-drop/2;
  box(x1-x0,drop,width,(x0+x1)/2,y,z0+width/2,falseCeilingPaint,ceilings,name+' north dropped band');
@@ -186,18 +191,134 @@ function ceilingRing(name,x0,z0,x1,z1,width,drop,accent,eastWidth=width){
 for(const r of P.rooms){if(r.id==='stairs')continue;polyPlane(r.polygon,.008,r.id==='bath-master'?masterBathFloor:r.finish==='bath'?bathStone:r.finish==='outdoor'?bathStone:stone,building,r.name+' flooring');
  if(!['stairs','terrace','lift'].includes(r.id)){
   const soffit=ivory.clone();soffit.side=T.DoubleSide;polyPlane(r.polygon,10,soffit,ceilings,r.name+' slab soffit');
-  const finish=(r.finish==='bath'?bathCeilingPaint:falseCeilingPaint).clone();finish.side=T.DoubleSide;
-  polyPlane(r.polygon,ceilingLevels[r.id],finish,ceilings,r.name+' false ceiling');
+  if(r.id==='living')continue; // a ring-shaped opening is cut below after its contours are defined
+  const finish=(r.finish==='bath'?bathCeilingPaint:r.id==='living'?livingCeilingPaint:falseCeilingPaint).clone();finish.side=T.DoubleSide;
+  polyPlane(r.id==='kitchen'?kitchenCeilingFootprint:r.polygon,ceilingLevels[r.id],finish,ceilings,r.name+' false ceiling');
  }
 }
-// A shallow perimeter tray gives the bedrooms and living room a deliberate ceiling composition.
-// The central panels stay high enough for the existing fan and room fittings.
-ceilingRing('master',.75,5.0025,11.7525,20.2575,.78,.20,brass);
-// Bedroom 2 east drop covers the 2 ft wardrobe and then projects the same 0.82 ft band into the room from the
-// upper-door face (x 24.1425 ft), so the tray reads from the wardrobe; its underside meets the loft at 9.58 ft.
-ceilingRing('bedroom-2',12.1275,.375,26.25,12.63,.82,.20,taupe,26.25-(24.1425-.82));
-ceilingRing('bedroom-3',15.75,39.5025,26.25,55.005,.78,.20,taupe);
-ceilingRing('living',6.75,22.1325,19.2525,37.005,.95,.23,coveGlow);
+// The five room ceilings translate pages 1–5 of the client's 25 November reference PDF.
+// Their levels and concealed supports are illustrative until slab, beam and services surveys.
+function amberOnyxTexture(){
+ const size=512,data=new Uint8Array(size*size*4);
+ const hash=(x,y)=>{let v=Math.sin(x*127.1+y*311.7)*43758.5453;return v-Math.floor(v);};
+ const noise=(x,y)=>{const ix=Math.floor(x),iy=Math.floor(y),u=x-ix,v=y-iy,s=u*u*(3-2*u),t=v*v*(3-2*v);
+  return (hash(ix,iy)*(1-s)+hash(ix+1,iy)*s)*(1-t)+(hash(ix,iy+1)*(1-s)+hash(ix+1,iy+1)*s)*t;};
+ for(let j=0;j<size;j++)for(let i=0;i<size;i++){
+  const u=i/size,v=j/size,warp=noise(u*5+2,v*5-3)-.5,
+   a=u*12+warp*1.7,b=v*10+(noise(u*4-4,v*4+8)-.5)*1.5,
+   cloudy=.56*noise(a*.45,b*.45)+.3*noise(a*1.25,b*1.25)+.14*noise(a*3,b*3);
+  let d1=100,d2=100;
+  for(let yy=Math.floor(b)-1;yy<=Math.floor(b)+1;yy++)for(let xx=Math.floor(a)-1;xx<=Math.floor(a)+1;xx++){
+   const dx=a-(xx+.18+.64*hash(xx,yy)),dy=b-(yy+.18+.64*hash(xx+19,yy-7)),dist=dx*dx+dy*dy;
+   if(dist<d1){d2=d1;d1=dist;}else if(dist<d2)d2=dist;
+  }
+  const edge=Math.exp(-Math.max(0,d2-d1)*42)*.19,
+   curve=Math.sin(a*1.83+b*.88+noise(a*.57,b*.57)*4.4),
+   branch=Math.sin(a*.73-b*1.78+noise(a*.43+5,b*.48)*5.1),
+   flowing=Math.exp(-Math.abs(curve)*25)*.82+Math.exp(-Math.abs(branch)*31)*.56;
+  const glow=Math.min(1,(edge+flowing)*(.45+.8*cloudy));
+  const k=(j*size+i)*4,m=cloudy-.5;
+  data[k]=Math.min(255,177+84*m+70*glow);data[k+1]=Math.min(255,108+77*m+114*glow);
+  data[k+2]=Math.min(255,55+55*m+118*glow);data[k+3]=255;
+ }
+ const texture=new T.DataTexture(data,size,size,T.RGBAFormat);texture.colorSpace=T.SRGBColorSpace;
+ texture.wrapS=texture.wrapT=T.ClampToEdgeWrapping;texture.needsUpdate=true;return texture;
+}
+const ceilingAmber=mat('Drawing room backlit veined amber onyx','#ffffff',.44,0,{map:amberOnyxTexture(),emissive:'#9d5528',emissiveIntensity:.35}),
+ ceilingWarm=mat('Concealed warm ceiling edge','#ffe1ad',.5,0,{emissive:'#ffc981',emissiveIntensity:1.2});
+function ceilingPath(points){const path=new T.Path();points.forEach(([x,z],i)=>i?path.lineTo(x,-z):path.moveTo(x,-z));path.closePath();return path;}
+function roundedCeilingPoints(x0,z0,x1,z1,r){
+ const points=[];
+ for(const [cx,cz,a] of [[x1-r,z0+r,-Math.PI/2],[x1-r,z1-r,0],[x0+r,z1-r,Math.PI/2],[x0+r,z0+r,Math.PI]])
+  for(let i=0;i<=12;i++){const t=a+i*Math.PI/24;points.push([cx+r*Math.cos(t),cz+r*Math.sin(t)]);}
+ return points;
+}
+function ceilingSurface(name,outer,inner,y,material,thickness=0){
+ const shape=new T.Shape();outer.forEach(([x,z],i)=>i?shape.lineTo(x,-z):shape.moveTo(x,-z));shape.closePath();
+ if(inner)shape.holes.push(ceilingPath(inner));
+ const finish=material.clone();finish.side=T.DoubleSide;
+ const geometry=thickness?new T.ExtrudeGeometry(shape,{depth:thickness,bevelEnabled:false,curveSegments:16}):new T.ShapeGeometry(shape);
+ if(material.map){const pos=geometry.attributes.position,uv=new Float32Array(pos.count*2);
+  for(let i=0;i<pos.count;i++){uv[2*i]=(pos.getX(i)-7.75)/10.45;uv[2*i+1]=(-pos.getY(i)-23.1)/13.1;}
+  geometry.setAttribute('uv',new T.Float32BufferAttribute(uv,2));}
+ const face=mesh(geometry,finish,ceilings,name);face.rotation.x=-Math.PI/2;face.position.y=y;
+ return face;
+}
+function ceilingEdge(name,points,y,material,r=.055){
+ const curve=new T.CatmullRomCurve3(points.map(([x,z])=>new T.Vector3(x,y,z)),true,'centripetal');
+ return mesh(new T.TubeGeometry(curve,Math.max(80,points.length*2),r,6,true),material,ceilings,name);
+}
+function ceilingReveal(name,points,y0,y1,material){
+ const vertices=[],indices=[];
+ for(let i=0;i<points.length;i++){
+  const [x,z]=points[i];vertices.push(x,y0,z,x,y1,z);
+  const k=i*2,n=((i+1)%points.length)*2;indices.push(k,k+1,n,k+1,n+1,n);
+ }
+ const geometry=new T.BufferGeometry();geometry.setAttribute('position',new T.Float32BufferAttribute(vertices,3));
+ geometry.setIndex(indices);geometry.computeVertexNormals();const finish=material.clone();finish.side=T.DoubleSide;
+ return mesh(geometry,finish,ceilings,name);
+}
+function roundedCeilingBand(room,outer,inner,y){
+ ceilingSurface(room+' rounded PoP band',outer,inner,y,falseCeilingPaint);
+ ceilingEdge(room+' concealed warm band edge',inner,y+.025,ceilingWarm,.065);
+}
+// Drawing room: white perimeter and centre share the kitchen finish at 9.78 ft.
+// The onyx sits 0.14 ft higher, behind a real reveal; hidden rope light washes the stone.
+const livingOuter=roundedCeilingPoints(7.75,23.1,18.20,36.2,1.15);
+const livingInner=[];
+for(let i=0;i<100;i++){
+ const a=i*Math.PI*2/100,w=1+.12*Math.sin(3*a+.5)+.075*Math.sin(5*a-1.2);
+ livingInner.push([13+3.75*w*Math.cos(a),29.65+5.15*w*Math.sin(a)]);
+}
+ceilingSurface('Living false ceiling',P.rooms.find(r=>r.id==='living').polygon,livingOuter,9.78,livingCeilingPaint);
+ceilingSurface('Drawing room recessed veined amber onyx ring',livingOuter,livingInner,9.92,ceilingAmber);
+ceilingSurface('Drawing room level white centre field',livingInner,null,9.78,livingCeilingPaint);
+ceilingReveal('Drawing room outer shadow reveal',livingOuter,9.78,9.92,livingCeilingPaint);
+ceilingReveal('Drawing room inner shadow reveal',livingInner,9.78,9.92,livingCeilingPaint);
+for(const [x,z] of [[13,24.65],[9.6,29.65],[16.5,29.65],[13,34.65]]){
+ const ropeWash=new T.PointLight('#ffd7a2',1.6,4.5,2);ropeWash.position.set(x,9.84,z);
+ scene.add(ropeWash);roomLights.push({room:'living',light:ropeWash,power:1.6,noShadow:true});
+}
+
+// Master bedroom: one organic, softly curved central field with a continuous warm edge.
+const masterCloud=[];
+for(let i=0;i<96;i++){
+ const a=i*Math.PI*2/96,w=1+.075*Math.sin(4*a+.4)+.045*Math.cos(7*a);
+ masterCloud.push([6.15+3.65*w*Math.cos(a),12.65+5.30*w*Math.sin(a)]);
+}
+ceilingSurface('Master softly curved PoP centre',masterCloud,null,9.62,falseCeilingPaint);
+ceilingEdge('Master curved warm cove',masterCloud,9.66,ceilingWarm,.075);
+
+// Bedroom 2: retain the approved east band over the wardrobe and its 250 mm projection.
+ceilingRing('bedroom-2',12.1275,.375,26.25,12.63,.82,.20,coveGlow,26.25-(24.1425-.82));
+const waveField=roundedCeilingPoints(13.15,1.25,23.18,11.65,.24);
+ceilingEdge('Bedroom 2 rectangular recessed warm cove',waveField,9.69,ceilingWarm,.065);
+for(let rib=0;rib<11;rib++){
+ const vertices=[],indices=[];
+ for(let j=0;j<=32;j++){
+  const z=1.55+j*9.65/32,x=13.7+rib*.87+.25*Math.sin((z-1.55)*.78+rib*.35);
+  vertices.push(x,9.735,z,x+.105,9.58+.055*Math.sin((z-1.55)*.82+rib*.42),z);
+  if(j<32){const k=j*2;indices.push(k,k+1,k+2,k+1,k+3,k+2);}
+ }
+ const geometry=new T.BufferGeometry();geometry.setAttribute('position',new T.Float32BufferAttribute(vertices,3));geometry.setIndex(indices);geometry.computeVertexNormals();
+ const finish=falseCeilingPaint.clone();finish.side=T.DoubleSide;
+ mesh(geometry,finish,ceilings,'Bedroom 2 flowing PoP rib '+(rib+1));
+}
+
+// Bedroom 3: two stepped, rounded frames with separate warm concealed lines.
+roundedCeilingBand('Bedroom 3 outer',roundedCeilingPoints(16.65,40.45,25.38,53.96,1.18),roundedCeilingPoints(17.20,41.15,24.83,53.26,1.12),9.59);
+roundedCeilingBand('Bedroom 3 inner',roundedCeilingPoints(17.65,41.8,24.38,52.6,1.02),roundedCeilingPoints(18.30,42.50,23.73,51.90,.85),9.66);
+
+// Keep the luminous channels at least 2.10 ft / 640 mm from the upper-cabinet fronts.
+// This allows a provisional 1.37 ft loft shutter to lift with about 180 mm to the fixture edge.
+const kitchenLightWestX=.75+kitchenWallCabinetDepth+2.10;
+const kitchenLightSouthZ=49.2525-kitchenWallCabinetDepth-2.10;
+const kitchenDownlightCentres=[[5.0,43.3],[10.4775,44.57],[12.85,44.95]];
+for(const [x0,z0,x1,z1] of [[kitchenLightWestX,40.0,kitchenLightWestX,44.05],
+ [kitchenLightWestX+.60,41.0,11.15,41.0],[kitchenLightWestX,39.35,12.65,39.35],
+ [13.25,39.35,13.25,44.1],[4.15,44.65,4.15,45.35],
+ [4.75,kitchenLightSouthZ,13.2,kitchenLightSouthZ],[11.85,41.60,11.85,43.0]])
+ lineTube([[x0,9.565,z0],[x1,9.565,z1]],.055,ceilingWarm,ceilings);
 for(const v of P.voids){const [a,b,c,d]=v.bounds;box(c-a,.05,d-b,(a+c)/2,.007,(b+d)/2,mat(v.id+' shaft depth cue','#6b736c',.98),building,v.name+' — termination provisional');}
 function wallSegment(w,a,b,sill,lintel){
  if(b-a<.00001||lintel-sill<.00001)return;const [x0,z0,x1,z1]=w.bounds;
@@ -366,6 +487,15 @@ function wallMirror(name,x,y,z,w,h,rotation=0,note='Architect plan: MIRROR'){
  feature(name,'mirror',x,z,Math.abs(Math.cos(rotation))>.5?w:.05,Math.abs(Math.sin(rotation))>.5?w:.05,y+h,note);return g;
 }
 function fan(name,x,z){const room=roomAt(x,z),h=ceilingLevels[room]||9.78;const g=new T.Group();g.position.set(x,h-1.08,z);building.add(g);cylinder(.045,.75,0,.63,0,charcoal,g);cylinder(.20,.15,0,.08,0,greige,g);for(let i=0;i<3;i++){const b=rb(1.7,.03,.27,.80,0,0,greige,g,.05,'Fan blade');const pivot=new T.Group();pivot.rotation.y=i*Math.PI*2/3;g.remove(b);pivot.add(b);g.add(pivot);}feature(name,'fan',x,z,3.5,3.5,h-1.08);}
+function ceilingPendantCluster(name,x,z,count,ceilingY){
+ for(let i=0;i<count;i++){
+  const a=i*2.399,r=i===0?0:.38+.22*(i%3),xx=x+r*Math.cos(a),zz=z+r*Math.sin(a);
+  const drop=1.15+.22*(i%4),y=ceilingY-drop;
+  cylinder(.055,drop,xx,ceilingY-drop/2,zz,charcoal);
+  sphere(.38,.38,.38,xx,y,zz,warmLight);
+ }
+ feature(name,'light',x,z,2.2,2.2,ceilingY-1.8,'Suspended cluster; secure to slab and coordinate headroom and wiring on site');
+}
 function sconce(x,z,rotation=0,y=4.6){const g=new T.Group();g.position.set(x,y,z);g.rotation.y=rotation;building.add(g);cylinder(.11,.15,0,0,.08,metal,g).rotation.x=Math.PI/2;lineTube([[0,0,.15],[0,.1,.4],[0,.32,.4]],.025,metal,g);const o=mesh(new T.CylinderGeometry(.17,.23,.32,20),warmLight,g,'Diffused bedside light');o.position.set(0,.32,.4);}
 function plant(x,z,h=2,parent=building){cylinder(h*.15,h*.26,x,h*.13,z,porcelain,parent,h*.12);cylinder(h*.13,.03,x,h*.265,z,soil,parent);for(let i=0;i<8;i++){let a=i*2.399,hh=h*(.5+.5*(i%3)/2),dx=Math.cos(a)*h*.25,dz=Math.sin(a)*h*.25;lineTube([[x,h*.25,z],[x+dx*.5,hh*.8,z+dz*.5],[x+dx,hh,z+dz]],.012,leaf,parent);const l=sphere(h*.15,h*.4,h*.04,x+dx,hh-.1,z+dz,leaf,parent);l.rotation.set(.35,a,-.3);}}
 
@@ -584,7 +714,7 @@ art(px(446),5.0,pz(830),2.6,3,Math.PI/2,['#e8e0d1','#8297a5','#a87658']);
 ac('Bedroom 3 AC',px(536),pz(708.5),0);
 switchPanel('Bedroom 3 entry controls',px(446),3.7,pz(776),Math.PI/2,4);
 for(const zz of [773,883])switchPanel('Bedroom 3 bedside charging',px(446),2.0,pz(zz),Math.PI/2,2,true);
-ceilingLight('bedroom-3',px(552),pz(830),26);for(const [x,z] of [[478,745],[563,765],[480,914],[555,914]])downlight('bedroom-3',px(x),pz(z));fan('Bedroom 3 fan',px(499),pz(825));
+ceilingLight('bedroom-3',px(552),pz(830),26);for(const [x,z] of [[478,745],[563,765],[480,914],[555,914]])downlight('bedroom-3',px(x),pz(z));ceilingPendantCluster('Bedroom 3 hanging light cluster',21,47.3,4,9.66);
 
 function sofaRun(name,x,z,w,d,rotation=0,armStart=false,armEnd=false){
  const g=new T.Group();g.position.set(x,0,z);g.rotation.y=rotation;g.name=name;building.add(g);
@@ -698,8 +828,7 @@ feature('Living TV concealed service route','electrical',18.35,tvConsoleZ,tvCons
 ac('Living AC — centred on left wall',9.44,21.10,0);
 switchPanel('Living entry controls — below W5',19.06,2.15,(livingWindowStart+livingWindowEnd)/2,-Math.PI/2,5);
 switchPanel('Living TV power/data',px(498.7),1.1,tvPanelZ,-Math.PI/2,4,true);
-ceilingLight('living',px(405),pz(525),34);ceilingLight('living',px(406),pz(629),28);
-for(const [x,z] of [[350,476],[468,476],[350,596],[468,646]])downlight('living',px(x),pz(z));fan('Living fan',px(406),pz(552));
+for(const [x,z] of [[350,476],[468,476],[350,596],[468,646]])downlight('living',px(x),pz(z));fan('Drawing room centre ceiling fan',13,29.65);
 
 function tap(x,y,z,rotation=0,parent=building,finish=metal){const g=new T.Group();g.position.set(x,y,z);g.rotation.y=rotation;parent.add(g);cylinder(.065,.055,0,.028,0,finish,g);lineTube([[0,.04,0],[0,.43,0],[0,.59,.16],[0,.48,.35]],.04,finish,g);box(.18,.035,.08,.12,.12,.03,finish,g,'Lever tap handle');g.updateWorldMatrix(true,false);const v=g.getWorldPosition(new T.Vector3());feature('Single lever mixer tap','tap',v.x,v.z,.4,.4,v.y+.59);return g;}
 function basin(name,x,z,w,d,y=3,rotation=0,kitchen=false,parent=building,tapFinish=metal){
@@ -730,7 +859,7 @@ function chair(x,z,rotation=0,label='Dining chair'){const g=new T.Group();g.posi
 // Cabinet/appliance dimensions are concept dimensions in feet, not a shop drawing.
 const kitchenSand=mat('Kitchen matte sand laminate','#d0b48d',1,0,{...pbr(TX.suede,.5),bevel:true});
 const K={counterTop:2.96,cabinetTop:2.91,plinth:.20,depth:2.25,
- wallBottom:5.10,tier:8.25,ceiling:ceilingLevels.kitchen,slabHeight:10,wallDepth:1.20,
+ wallBottom:5.10,tier:8.25,ceiling:ceilingLevels.kitchen,slabHeight:10,wallDepth:kitchenWallCabinetDepth,
  windowStart:6.1275,windowEnd:10.3725,windowMullion:8.25,
  counterStart:.75,counterEnd:15.375,back:49.2525,front:47.0025,
  westStart:pz(711),westEnd:pz(826.92),sinkCentre:pz(755.6),sinkWidth:3.30};
@@ -941,7 +1070,8 @@ for(const zz of [733,787])switchPanel('Kitchen switched worktop socket',px(205.4
 switchPanel('Fridge isolator',px(205.4),6.7,pz(712),Math.PI/2,2,true);
 switchPanel('Chimney service isolator',K.hobCentre,7.1,49.10,Math.PI,1,true);
 switchPanel('Kitchen entry controls',px(431),3.7,pz(861.1),Math.PI,4);
-ceilingLight('kitchen',px(317),pz(788),32);for(const [x,z] of [[248,747],[360,788],[390,830]])downlight('kitchen',px(x),pz(z));
+for(const [x,z] of kitchenDownlightCentres)downlight('kitchen',x,z);
+fan('Kitchen ceiling fan concept',7.6,43.7);
 // Dining table/chairs/pendants and the living-to-kitchen handwash removed as approved.
 // R-019 current working model: the ledge sits back towards the sofa and meets
 // the west wall along its side. The 3.5 ft length, 600 mm depth, 762 mm height
@@ -1352,12 +1482,12 @@ viewpoints.pooja={name:'Pooja',pos:[poojaX,4.35,poojaZ-7.2],target:[poojaX,3.55,
 viewpoints['window-wall']={name:'Kitchen window wall',pos:[10.8,5.3,43.5],target:[7.4,5.2,49.2],room:'kitchen',fov:72,detail:'Single wide drawer bay · one lift-up chimney shutter · exhaust aligned to right pane'};
 viewpoints['ro-wall']={name:'Kitchen RO and sink wall',pos:[8.4,5.0,42.6],target:[1.5,5.0,42.7],room:'kitchen',fov:72,detail:'Rack and sink share one width · two sink cupboard doors · geyser below sink'};
 viewpoints['corner-storage']={name:'Kitchen corner shelf',pos:[4.4,3.2,44.6],target:[3.65,1.65,48.1],room:'kitchen',fov:58,detail:'Open kitchen access doors to inspect the single fixed shelf beneath the hob'};
-viewpoints['living-ceiling']={name:'Living false ceiling',pos:[13.0,5.25,31.8],target:[13.0,9.55,29.5],room:'living',fov:76,detail:'Shallow warm cove perimeter around a high central plane; exact drop and lighting require site coordination'};
-viewpoints['master-ceiling']={name:'Master bedroom false ceiling',pos:[6.2,5.2,13.7],target:[6.2,9.55,12.3],room:'master',fov:76,detail:'Warm inset line and shallow perimeter tray around the fan'};
-viewpoints['bedroom-2-ceiling']={name:'Bedroom 2 false ceiling',pos:[19.1,5.2,7.0],target:[19.1,9.55,6.3],room:'bedroom-2',fov:76,detail:'Clean stepped tray with a muted blue inset line around the fan'};
+viewpoints['living-ceiling']={name:'Drawing room flowing ceiling',pos:[13.0,5.25,31.8],target:[13.0,9.78,29.5],room:'living',fov:76,detail:'White outer and centre fields match the kitchen · veined amber ring recessed behind white reveals · diffuse concealed rope wash · centre fan'};
+viewpoints['master-ceiling']={name:'Master bedroom curved ceiling',pos:[6.2,5.2,13.7],target:[6.2,9.55,12.3],room:'master',fov:76,detail:'Softly curved white central panel with warm cove and retained fan'};
+viewpoints['bedroom-2-ceiling']={name:'Bedroom 2 wave ceiling',pos:[19.1,5.2,7.0],target:[19.1,9.55,6.3],room:'bedroom-2',fov:76,detail:'Parallel flowing PoP ribs in a warm rectangular recess; wardrobe junction retained'};
 viewpoints['bedroom-2-niche']={name:'Bedroom 2 bedside niche',pos:[20.9,4.7,1.45],target:[26.0,4.3,1.38],room:'bedroom-2',fov:72,detail:'About 600 mm open niche aligned with the floating bedside · four equal lit tiers · mirror stops below the corner upper door'};
-viewpoints['bedroom-3-ceiling']={name:'Bedroom 3 false ceiling',pos:[21.0,5.2,48.0],target:[21.0,9.55,47.0],room:'bedroom-3',fov:76,detail:'Shallow tray with a dusty blue inset line around the fan'};
-viewpoints['kitchen-ceiling']={name:'Kitchen flat false ceiling',pos:[8.0,5.1,43.2],target:[8.0,9.5,44.2],room:'kitchen',fov:76,detail:'One plain flat plane; loft tops meet its underside, subject to measured site clearance'};
+viewpoints['bedroom-3-ceiling']={name:'Bedroom 3 nested ceiling',pos:[21.0,5.2,48.0],target:[21.0,9.55,47.0],room:'bedroom-3',fov:76,detail:'Two rounded stepped PoP bands · warm cove lines · suspended light cluster'};
+viewpoints['kitchen-ceiling']={name:'Kitchen linear ceiling',pos:[8.0,5.1,43.2],target:[8.0,9.5,44.2],room:'kitchen',fov:76,detail:'Visible ceiling begins at upper cabinet fronts · separated right-angle lights and downlights · central fan'};
 for(const v of P.voids){const [a,b,c,d]=v.bounds;viewpoints[v.id]={name:v.name,pos:[(a+c)/2,14,(b+d)/2+.4],target:[(a+c)/2,1,(b+d)/2],fov:60,detail:'Ventilation void retained · light washable walls · vertical termination provisional'};}
 const guide=root.querySelector('.view-detail'),roomName=root.querySelector('.view-name'),select=root.querySelector('select.room-select'),modeBtn=root.querySelector('[data-action="mode"]'),lightBtn=root.querySelector('[data-action="light"]'),doorBtn=root.querySelector('[data-action="doors"]'),hint=root.querySelector('.hint');
 for(const [id,v] of Object.entries(viewpoints)){const o=document.createElement('option');o.value=id;o.textContent=v.name;select.appendChild(o);}
@@ -1376,7 +1506,7 @@ function go(id,keepTour=false){if(!keepTour)stopTour();selected=id;const v=viewp
  camera.updateProjectionMatrix();modeBtn.textContent=mode==='overview'?'Walk inside':'Whole floor';hint.textContent=mode==='overview'?'Drag to orbit · scroll to zoom · choose a room to enter':'Drag to look · W A S D / arrow keys to move · choose a room to jump';
  root.classList.toggle('inside',mode==='walk');updateLights();updateWindowLights();render();
 }
-function updateLights(){const rid=viewpoints[selected]?.room||selected;roomLights.forEach(({room,light,power})=>{let adjacent=(rid==='living'&&['kitchen','store','lobby'].includes(room))||(rid==='kitchen'&&['living','store'].includes(room));light.intensity=power*(night?2.1:1)*(mode==='overview'||room===rid?1:adjacent?.45:.08);light.castShadow=mode==='walk'&&room===rid&&room!=='terrace';if(light.castShadow){light.shadow.mapSize.set(2048,2048);light.shadow.bias=-.001;light.shadow.normalBias=.025;}});}
+function updateLights(){const rid=viewpoints[selected]?.room||selected;roomLights.forEach(({room,light,power,noShadow})=>{let adjacent=(rid==='living'&&['kitchen','store','lobby'].includes(room))||(rid==='kitchen'&&['living','store'].includes(room));light.intensity=power*(night?2.1:1)*(mode==='overview'||room===rid?1:adjacent?.45:.08);light.castShadow=!noShadow&&mode==='walk'&&room===rid&&room!=='terrace';if(light.castShadow){light.shadow.mapSize.set(2048,2048);light.shadow.bias=-.001;light.shadow.normalBias=.025;}});}
 function updateLook(){camera.rotation.order='YXZ';camera.rotation.set(pitch,yaw,0);}
 function updateOrbit(){camera.position.set(orbitTarget.x+orbitRadius*Math.sin(orbitTheta)*Math.sin(orbitPhi),orbitTarget.y+orbitRadius*Math.cos(orbitPhi),orbitTarget.z+orbitRadius*Math.cos(orbitTheta)*Math.sin(orbitPhi));camera.lookAt(orbitTarget);}
 function updateDoorBounds(){building.updateMatrixWorld(true);doorPivots.forEach(p=>{const b=new T.Box3().setFromObject(p.hinge);p.solidBounds=[b.min.x,b.min.z,b.max.x,b.max.z];});}

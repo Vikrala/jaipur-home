@@ -199,6 +199,47 @@
     "output/jaipur-home/model/floor-tile-reference.png"
    ],
    "verbatim": "Update the flooring with this tile and show me how the house will look like. tile is 2feet by 4feet; ... work directly on the main/base model directly"
+  },
+  {
+   "id": "D-020",
+   "status": "approved",
+   "topic": "Five first-floor ceiling references",
+   "decision": "26 Nov 2026: apply the PDF ceiling patterns to drawing room, master, Bedroom 2, Bedroom 3 and kitchen. Exclude Bedroom 2 wave wall panel and stairwell skylight. Ceiling execution remains under RFI-014.",
+   "sources": [
+    "user-supplied-ceiling-PDF",
+    "user-clarification"
+   ]
+  },
+  {
+   "id": "D-021",
+   "status": "approved",
+   "topic": "Drawing room and kitchen ceiling correction",
+   "decision": "27 Nov 2026: kitchen false ceiling starts at the upper-cabinet fronts. Drawing room brown field is inside the flowing form; outer boundary and organic central field are the same height. Use a veined amber backlit onyx-effect band from the reference and replace its central lights with a fan. Physical panel, illumination and setting-out remain RFI-014.",
+   "sources": [
+    "user-correction",
+    "Ghar deisgns.pdf, pages 1 and 5"
+   ]
+  },
+  {
+   "id": "D-022",
+   "status": "approved",
+   "topic": "Kitchen ceiling lights clear cabinet door travel",
+   "decision": "27 Nov 2026: move or shorten kitchen ceiling lines and downlights away from upper cabinets so doors can open without their fixtures interfering. Retain seven interrupted line segments, kitchen fan and existing cabinet arrangement; confirm actual door swing and cabinet faces on site under RFI-014.",
+   "sources": [
+    "user-clarification",
+    "current kitchen layout and PDF ceiling reference"
+   ]
+  },
+  {
+   "id": "D-023",
+   "status": "approved",
+   "topic": "Kitchen light non-overlap and drawing room recessed onyx with white fields",
+   "decision": "27 Nov 2026: keep all kitchen linear fixtures physically separated from each other, downlights and fan. Remove the old central light near the fan. Match the drawing room outer and organic centre ceiling fields to the kitchen white, recess the textured amber field above them, and show concealed rope light as a diffuse wash without an exposed yellow outline. Actual lighting and attachment remain under RFI-014.",
+   "sources": [
+    "user-clarification",
+    "Ghar deisgns.pdf p1 and p5",
+    "current maintained 3D model"
+   ]
   }
  ]
 }

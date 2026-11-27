@@ -1,6 +1,6 @@
 {
  "schema_version": "1.0",
- "generated_for": "RFI-016-SOFA-PLANK-STOPS-AT-LEDGE-2026-11-01",
+ "generated_for": "CEILING-2026-11-27-NO-OVERLAP-FINAL-QA",
  "hash_algorithm": "sha256",
  "artifacts": [
   {
@@ -15,14 +15,14 @@
    "path": "docs/PROJECT_HANDOFF.md",
    "role": "Human-readable approved design continuity",
    "authority_rank": 2,
-   "sha256": "f5d30fafaa1601a40b1f797d97b1c818f745e7c4bbdef5fc4784e5d4d87855d9"
+   "sha256": "6cb1765e7be3305f17966a210d693c04bb0092a985dbcd7e13ae6dc1b0b4d3f8"
   },
   {
    "id": "design-state",
    "path": "docs/LATEST_COMPLETE_HOUSE_DESIGN.json",
    "role": "Structured approved design context",
    "authority_rank": 2,
-   "sha256": "bdc542b4b7e7745ee112671d0934bc16bff70fbc46d1a4ac628ec9c182df68f7"
+   "sha256": "fde8975f6f0c3837f3765f22e1531dc17d37fb306a7a28b08ee56c21fbcdc933"
   },
   {
    "id": "architect-layout",
@@ -43,14 +43,14 @@
    "path": "output/jaipur-home/README.md",
    "role": "Current maintained-model summary",
    "authority_rank": 2,
-   "sha256": "a5b022d2ba65759ab213b2531c6316c28ccccf72edc3b0f9b6df942a4c7905b2"
+   "sha256": "da565a4c3b6e7c3604ada606e5227af69011d5dd1f4dec6bf51e9eb04c60bc1c"
   },
   {
    "id": "baseline-changelog",
    "path": "output/jaipur-home/CHANGELOG.md",
    "role": "Dated approved revision history",
    "authority_rank": 2,
-   "sha256": "7918602358ee614cbd04d69d4932e609869ffa25a39262c42349ed441152e138"
+   "sha256": "fe84b69a45695b7a20e78d13dc32914c124711abe2e7f32c2c8404e06a75006b"
   },
   {
    "id": "baseline-qa",
@@ -92,28 +92,28 @@
    "path": "output/jaipur-home/model/interior.js",
    "role": "Single maintained 3D model scene logic",
    "authority_rank": 2,
-   "sha256": "bf340ffe46468b858740038f42c58465070eaaa5cf2bed7d3817d0313e86549e"
+   "sha256": "2238e01931562a6cbabb65a078c922f2c6541626f4475f53dc853629e3969924"
   },
   {
    "id": "jaipur-first-floor.glb",
    "path": "output/jaipur-home/model/jaipur-first-floor.glb",
    "role": "Single maintained 3D model (GLB, metres)",
    "authority_rank": 2,
-   "sha256": "428eb6fe3a36881e8b68f7c9eb97fb1753bb9690a2d79972731604ecbf3ed87f"
+   "sha256": "00081949b548efc9ce61f8a30bf64b1b739cbc5f07da12965ed9e5381e80fe05"
   },
   {
    "id": "walkthrough.html",
    "path": "output/jaipur-home/walkthrough.html",
    "role": "Standalone walkthrough of the single model",
    "authority_rank": 2,
-   "sha256": "b660ee1b809ad6011afd9e228774dcc3b95e941845cdad837f6054507da6957c"
+   "sha256": "ea84dada0a033397aec90ce1bcec6981b4c8366294b623edac9323d756a9cbe1"
   },
   {
    "id": "rfis.json",
    "path": "studio-control/rfis.json",
    "role": "RFI register",
    "authority_rank": 2,
-   "sha256": "414e58b27df6660eb0646a603998c153b600b6bd8c2284ea916a990c0012fc9f"
+   "sha256": "ff63bd55db1cc6bcf72c2ca5f9eba7da3913ea4148b2f17341a2f2ea2cc5c0f1"
   },
   {
    "id": "floor-tile-image",
@@ -188,16 +188,16 @@
   {
    "id": "false-ceiling-plan",
    "path": "output/jaipur-home/renders/false-ceiling-reflected-plan.png",
-   "role": "Historical reflected ceiling concept plan; Bedroom 2 east band is superseded by current model and dedicated ceiling render",
+   "role": "Current reflected ceiling concept plan for the five client PDF rooms and retained utility zones",
    "authority_rank": 2,
-   "sha256": "f7b7e61bba70498f4463f66e4ce6b0c725a6e5220ee27b66e8db4e91ec51b98b"
+   "sha256": "ad0fdb28d21e9346d97d78385ed185d683a6388de8a3d70a8865ee778092fdc4"
   },
   {
    "id": "false-ceiling-checks",
    "path": "output/jaipur-home/model/false-ceiling-checks.json",
    "role": "Static GLB and ceiling-coordinate verification",
    "authority_rank": 2,
-   "sha256": "dcdec83472f1a499b7b040cf29a44fc7c20859a0a27cba349c26ef0d0b171814"
+   "sha256": "3049e06300eaaae1cfd3b96799ea9eb780fef3ff377d388fc319e09e0ace1258"
   },
   {
    "id": "living-table-reference",
@@ -352,6 +352,90 @@
    "role": "Current Bedroom 2 overall view after approved joinery revision",
    "authority_rank": 2,
    "sha256": "38c316e8134e378c444baf33e1eb24bbbc266f5d142d6b7a22d4bfe627d60d5d"
+  },
+  {
+   "id": "decision-log",
+   "path": "studio-control/decision-log.json",
+   "role": "Current ceiling design source, documentation or preview",
+   "authority_rank": 2,
+   "sha256": "c26b958d71fee51e6800a1551ee756de62b7cce6d1d0c4dc0b5ac009b232452b"
+  },
+  {
+   "id": "project-state",
+   "path": "studio-control/project-state.json",
+   "role": "Current ceiling design source, documentation or preview",
+   "authority_rank": 2,
+   "sha256": "6c263b3b368badd860dc3c75a14258798070e88d0c4a0ec83e130ad399b9a06d"
+  },
+  {
+   "id": "drawing-room-ceiling",
+   "path": "output/jaipur-home/renders/drawing-room-ceiling.png",
+   "role": "Current ceiling design source, documentation or preview",
+   "authority_rank": 2,
+   "sha256": "9bf4bfb5cebda442e8e8a0232e544f83fa733fb37b4ddb1ae77b0eb4355e7f1d"
+  },
+  {
+   "id": "master-ceiling",
+   "path": "output/jaipur-home/renders/master-ceiling.png",
+   "role": "Current ceiling design source, documentation or preview",
+   "authority_rank": 2,
+   "sha256": "3fb822a51a5f6529fc4f6c96a4a7486c1076e9ef48274c33aa8a2c137f9b3dc1"
+  },
+  {
+   "id": "bedroom-2-wave-ceiling",
+   "path": "output/jaipur-home/renders/bedroom-2-wave-ceiling.png",
+   "role": "Current ceiling design source, documentation or preview",
+   "authority_rank": 2,
+   "sha256": "6cfc6963413ec997b67d350ad08ef7cc4a3d0dec08328d18f7081a73c1c4f65f"
+  },
+  {
+   "id": "bedroom-3-ceiling",
+   "path": "output/jaipur-home/renders/bedroom-3-ceiling.png",
+   "role": "Current ceiling design source, documentation or preview",
+   "authority_rank": 2,
+   "sha256": "02f69cdb22bc7ddcdaf49080dcbebb6ffeeeda744dcc096f0b349675dfae7f9f"
+  },
+  {
+   "id": "kitchen-ceiling",
+   "path": "output/jaipur-home/renders/kitchen-ceiling.png",
+   "role": "Current ceiling design source, documentation or preview",
+   "authority_rank": 2,
+   "sha256": "9c9eb23f677c961176d3db1c67923227a482b731bbd5082ceb35fa682889c0a9"
+  },
+  {
+   "id": "export_ceilings_offline",
+   "path": "output/jaipur-home/model/build-tools/export_ceilings_offline.cjs",
+   "role": "Current ceiling design source, documentation or preview",
+   "authority_rank": 2,
+   "sha256": "bf928a427ff66f1ad3b8fa9336272962da7210423542aea26541b6b582eeaea1"
+  },
+  {
+   "id": "qa-record",
+   "path": "studio-control/qa/QA-CEILING-2026-11-27/qa-record.json",
+   "role": "Independent ceiling QA and routed specialist review record",
+   "authority_rank": 3,
+   "sha256": "33abbce23c7be3379aedc887ade926f3d67eff92a9f3d5ed0955a27374a93fdc"
+  },
+  {
+   "id": "RUN-CEILING-2026-11-27-site-qa-01",
+   "path": "studio-control/agent-runs/RUN-CEILING-2026-11-27-site-qa-01.json",
+   "role": "Independent ceiling QA and routed specialist review record",
+   "authority_rank": 3,
+   "sha256": "e849bc917dbe9c6dea3f2fc3bfe0c9ae2b4280b4b379ae8d351691ee9962dd57"
+  },
+  {
+   "id": "RUN-CEILING-2026-11-27-site-qa-02",
+   "path": "studio-control/agent-runs/RUN-CEILING-2026-11-27-site-qa-02.json",
+   "role": "Independent ceiling QA and routed specialist review record",
+   "authority_rank": 3,
+   "sha256": "575d961001797313d479ce668943e8ebbac5d25d59e9ed168ccdfeb98ae5c6d5"
+  },
+  {
+   "id": "RUN-CEILING-2026-11-27-site-qa-03",
+   "path": "studio-control/agent-runs/RUN-CEILING-2026-11-27-site-qa-03.json",
+   "role": "Independent ceiling QA and routed specialist review record",
+   "authority_rank": 3,
+   "sha256": "36fd6ab31e9880ac4d37b356f378878043c9114961f30cec55cc64167b4843fe"
   }
  ],
  "verification_rule": "A hash mismatch triggers targeted source review. User-authorised main-model changes are recorded by Git."

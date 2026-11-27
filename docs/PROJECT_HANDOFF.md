@@ -68,6 +68,22 @@ The current model adds matte white false ceilings to every enclosed room and the
 
 These heights are visual assumptions, not a measured section or reflected ceiling construction drawing. Before work, close RFI-014: measure slab and beams; coordinate AC/chimney/exhaust ducts, light fitting and driver depths, access panels, fan anchorage to structure, kitchen loft tops, and moisture-resistant bathroom details. Maintain ventilation and service access. Bathroom wall tile still runs to the assumed slab level behind the new ceiling.
 
+### Client PDF ceiling update — 26 November 2026
+
+The current walkthrough and GLB incorporate the five ceiling patterns: drawing room amber flowing frame, white centre and globe cluster; master curved white PoP centre and warm edge; Bedroom 2 eleven flowing ceiling ribs and warm rectangular recess; Bedroom 3 two stepped rounded white frames and pendant cluster; kitchen interrupted right-angle light lines and a fan. The previously modelled Bedroom 2 east band remains at the wardrobe face. The Bedroom 2 wave **wall** panel and stairwell skylight are expressly excluded. Other ceiling zones stay as recorded above. Five labelled ceiling-only previews and a refreshed reflected ceiling plan live in `output/jaipur-home/renders/`. The earlier 1 November description above records provenance where a pattern has since been superseded. These are visual approximations of the client PDF; RFI-014 still governs measured setting-out and service coordination.
+
+### 27 November 2026 ceiling correction
+
+The kitchen false ceiling is clipped to the fronts of its upper cabinets on the west and window walls. The drawing room perimeter and centre are both warm brown and level at about 2,981 mm; the intervening translucent-looking, veined amber band drops about 70 mm and has warm edge light. The centre globe cluster and two former central ceiling fixtures were replaced by one fan, with perimeter downlights retained. The 26 November interpretation above is historical where it conflicts with this correction. The pattern approximates the reference image; confirm physical material, diffusion, fan support, service access and actual heights under RFI-014.
+
+### 27 November 2026 white field, recessed amber and separated kitchen lights
+
+The current drawing room outer boundary and organic central field match the kitchen matte-white false ceiling and share the 9.78 ft model level. The textured amber field is behind 43 mm vertical white reveals at 9.92 ft: a hidden rope-light wash replaces the visible yellow outline. In the kitchen all seven linear fittings have physical gaps from each other, and the three downlights and central fan do not overlap those lines in plan. The earlier central kitchen light beside the fan was removed. The third downlight was moved inward; all three trim edges are over 600 mm from the modelled cabinet fronts and conservative east boundary. All lighting and dimensions remain conceptual under RFI-014, including real illuminated panel, drivers, cabinet shutters and fan anchorage. The following earlier dated paragraphs remain historical.
+
+### 27 November 2026 kitchen light clearance
+
+The kitchen's seven interrupted ceiling channels were shifted or shortened so their closest modelled fixture edges are about 623 mm inboard of the upper cabinet fronts on the RO and window walls. Two recessed downlights moved farther into the open ceiling; all three trims now clear the same fronts by more than 600 mm. The ceiling still begins at the upper cabinet fronts. This nominal buffer allows the current 417 mm loft shutter height plus a margin, but the actual door opening angle, hardware, channel profile and finished faces must be measured and checked before setting out (RFI-014). The under-cabinet task LEDs remain where they are, below the shutters.
+
 ### Ventilation shafts — retained, not fillable rooms
 
 - Rear shaft: confirmed by client on 14 September 2026. The 14 Oct revised plan draws a 1 ft 9 in x 4 ft 3 in kota/granite shelf on its west wall (R-011, RFI-011); the shaft itself is unchanged.
