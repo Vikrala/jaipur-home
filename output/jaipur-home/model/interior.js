@@ -418,13 +418,17 @@ for(const w of P.walls){const start=w.axis==='x'?w.bounds[0]:w.bounds[1],end=w.a
 }
 for(const c of P.columns){const [a,b,d,e]=c.bounds;const o=box(d-a,10,e-b,(a+d)/2,5,(b+e)/2,ivory,building,c.name);o.userData={architectural:true,pdf:c.pdf};collision(c.name,a,b,d,e);}
 
-function cabinet(name,x,z,w,d,h,rotation=0,finish=oak,drawers=false,parent=building){
+function cabinet(name,x,z,w,d,h,rotation=0,finish=oak,drawers=false,parent=building,loftY=0){
  const g=new T.Group();g.name=name;g.position.set(x,0,z);g.rotation.y=rotation;parent.add(g);
  for(const sx of [-1,1])box(.06,h-.2,d,sx*(w/2-.03),h/2+.1,0,finish,g,'Cabinet side');
  box(w-.12,h-.2,.05,0,h/2+.1,-d/2+.025,finish,g,'Cabinet back');
  box(w-.12,.055,d-.05,0,.25,0,finish,g,'Cabinet base');box(w-.1,.2,d-.08,0,.10,0,charcoal,g,'Recessed plinth');
  let n=Math.max(1,Math.round(w/1.8)),sw=w/n;
  if(drawers){for(let j=0;j<3;j++){let yy=.25+(h-.3)*(j+.5)/3;box(w-.065,(h-.3)/3-.055,.055,0,yy,d/2+.035,finish,g,'Drawer front');box(.45,.035,.055,0,yy+.14,d/2+.085,metal,g,'Drawer pull');}}
+ else if(loftY){ // 28 Nov 2026: full-height wardrobe; lower shutters + loft shutters stopping ~6 mm under the false ceiling
+  box(w-.12,.07,d-.08,0,loftY,0,finish,g,'Loft deck');box(w,.06,d,0,h-.03,0,finish,g,'Top beneath false ceiling');
+  for(let j=0;j<n;j++){let xx=-w/2+sw*(j+.5);box(sw-.06,loftY-.29,.055,xx,.25+(loftY-.29)/2,d/2+.035,finish,g,'Laminate shutter');box(.025,.38,.06,xx+sw/2-.12,3.45,d/2+.085,metal,g,'Easy grip handle');
+   box(sw-.06,h-loftY-.065,.055,xx,loftY+.05+(h-loftY-.065)/2,d/2+.035,finish,g,'Laminate loft shutter');box(.025,.26,.06,xx+sw/2-.12,loftY+.40,d/2+.085,metal,g,'Loft handle');}}
  else for(let j=0;j<n;j++){let xx=-w/2+sw*(j+.5);box(sw-.06,h-.3,.055,xx,(h+.15)/2,d/2+.035,finish,g,'Laminate shutter');box(.025,.38,.06,xx+sw/2-.12,h*.48,d/2+.085,metal,g,'Easy grip handle');}
  if(h<4)box(w+.045,.06,d+.045,0,h+.025,0,granite,g,'Granite top');
  if(parent===building){const sw90=Math.abs(Math.sin(rotation))>.5;let W=sw90?d:w,D=sw90?w:d;collision(name,x-W/2,z-D/2,x+W/2,z+D/2,h,'cabinet');furniture.push({name,type:'cabinet',x,z,w:W,d:D,h});}
@@ -628,8 +632,8 @@ function buildBedroom2Wardrobe(){
    const isLeft=half==='outer-left',hinge=new T.Group();
    hinge.name='Bedroom 2 '+side+' upper '+half+' hinged shutter';hinge.position.set(isLeft?a+.045:b-.045,0,D/2+.08);main.add(hinge);
    const center=isLeft?doorW/2:-doorW/2;
-   box(doorW,H-loftY-.10,.055,center,(H+loftY)/2,0,b2Face,hinge,'Bedroom 2 upper hinged shutter face');
-   box(.018,H-loftY-.13,.012,isLeft?doorW-.02:-doorW+.02,(H+loftY)/2,.047,charcoal,hinge,'Bedroom 2 upper shutter meeting-edge reveal');
+   box(doorW,H-loftY-.065,.055,center,loftY+.05+(H-loftY-.065)/2,0,b2Face,hinge,'Bedroom 2 upper hinged shutter face'); // 28 Nov 2026: top ~5 mm under the ceiling drop (clearance for the shutter swinging under it)
+   box(.018,H-loftY-.095,.012,isLeft?doorW-.02:-doorW+.02,loftY+.05+(H-loftY-.065)/2,.047,charcoal,hinge,'Bedroom 2 upper shutter meeting-edge reveal');
    box(.035,.32,.05,isLeft?doorW-.16:-doorW+.16,(H+loftY)/2,.052,oak,hinge,'Bedroom 2 upper shutter pull');
    upperDoors.push({side,hinge,openAngle:isLeft?-1.25:1.25});
   }
@@ -648,7 +652,7 @@ function buildBedroom2Wardrobe(){
  }
  const nicheUpperHinge=new T.Group();nicheUpperHinge.name='Bedroom 2 corner upper cabinet hinge';
  nicheUpperHinge.position.set(-NW/2+.04,0,D/2+.07);niche.add(nicheUpperHinge);
- box(NW-.09,H-loftY-.10,.06,(NW-.09)/2,(H+loftY)/2,0,b2Face,nicheUpperHinge,'Bedroom 2 corner upper cabinet hinged shutter');
+ box(NW-.09,H-loftY-.065,.06,(NW-.09)/2,loftY+.05+(H-loftY-.065)/2,0,b2Face,nicheUpperHinge,'Bedroom 2 corner upper cabinet hinged shutter');
  box(.028,.30,.05,NW-.24,(H+loftY)/2,.055,oak,nicheUpperHinge,'Bedroom 2 corner upper cabinet pull');
  // Floating bedside at mattress-top height (1.39 ft): back just in front of the mirror, front flush with the
  // niche face less a 9 mm gap, so the north sliding leaf runs clear.
@@ -669,12 +673,12 @@ function buildBedroom2Wardrobe(){
 }
 const bedroom2Wardrobe=buildBedroom2Wardrobe();
 // MASTER WARDROBE WALL — client sketch revision 2 (28 Nov 2026). East wall from the column face (z 5.3775 ft) to the
-// D2 north jamb (z 16.755 ft): three equal bays of 3.7925 ft (1,156 mm), Bedroom 2 finishes, top at 9.58 ft with a
-// filler to the false ceiling. Rev 4 (28 Nov 2026): the shallow north bay (Wardrobe 1) is replaced by a full-length
+// D2 north jamb (z 16.755 ft): three equal bays of 3.7925 ft (1,156 mm), Bedroom 2 finishes. 28 Nov 2026 (client): carcass
+// runs to the 9.78 ft false ceiling and the loft shutters stop about 6 mm under it (no recessed filler band). Rev 4 (28 Nov 2026): the shallow north bay (Wardrobe 1) is replaced by a full-length
 // mirror and stool beside the shaft door D1; a hinged corner wardrobe is added on the west wall. Wardrobes 2 and 3 are 2 ft deep with hanging space, two bi-fold pairs per bay
 // (four leaves on a 280 mm module, about 270 mm projection when folded) and paired hinged loft doors.
 function buildMasterWardrobe(){
- const Z0=5.3775,Z1=16.755,bay=(Z1-Z0)/3,H=9.58,loftY=7.88,ceil=ceilingLevels.master,wallX=11.7525;
+ const Z0=5.3775,Z1=16.755,bay=(Z1-Z0)/3,H=ceilingLevels.master-.005,loftY=7.88,wallX=11.7525;
  const doorBottom=.24,doorTop=loftY-.04,doorH=doorTop-doorBottom;
  function carcass(g,W,D,label,endFinish){
   box(W,.20,D-.06,0,.10,-.03,charcoal,g,label+' recessed plinth');
@@ -683,7 +687,6 @@ function buildMasterWardrobe(){
   box(W-.12,.07,D-.08,0,.245,-.03,b2Inside,g,label+' base');
   box(W-.12,.07,D-.08,0,loftY,-.03,b2Inside,g,label+' loft deck');
   box(W,.06,D,0,H-.03,0,b2Face,g,label+' top beneath false ceiling');
-  box(W,ceil-H,.05,0,(H+ceil)/2,D/2-.025,b2Face,g,label+' ceiling filler strip');
  }
  // SHAFT-SIDE CORNER WARDROBE (client, 28 Nov 2026 rev 4): replaces the dresser between the column face (z 5.3775 ft)
  // and the shaft-side bed table. 3 ft 8 in (1,118 mm) wide, 2 ft (610 mm) overall depth from the west wall, full height
@@ -712,7 +715,7 @@ function buildMasterWardrobe(){
   box(.035,.56,.035,dir*(cdW-.14),3.45,.045,oak,lower,'Master corner wardrobe '+side+' door pull');
   cornerDoors.push({kind:'lower',hinge:lower,openAngle:isLeft?-1.45:1.45});
   const loft=new T.Group();loft.name='Master corner wardrobe '+side+' loft door';loft.position.set(hx,0,CD/2+.08);corner.add(loft);
-  box(cdW,H-loftY-.20,.055,dir*cdW/2,loftY+.05+(H-loftY-.20)/2,0,b2Face,loft,'Master corner wardrobe '+side+' loft door face');
+  box(cdW,H-loftY-.065,.055,dir*cdW/2,loftY+.05+(H-loftY-.065)/2,0,b2Face,loft,'Master corner wardrobe '+side+' loft door face');
   box(.035,.30,.035,dir*(cdW-.16),(H+loftY)/2,.045,oak,loft,'Master corner wardrobe '+side+' loft pull');
   cornerDoors.push({kind:'loft',hinge:loft,openAngle:isLeft?-1.25:1.25});
  }
@@ -761,7 +764,7 @@ function buildMasterWardrobe(){
    const hinge=new T.Group();hinge.name='Master wardrobe '+n+' loft '+(isLeft?'north':'south')+' hinged door';
    hinge.position.set(isLeft?bayA+.045:bayB-.045,0,D/2+.08);main.add(hinge);
    const c=isLeft?doorW/2:-doorW/2;
-   box(doorW,H-loftY-.20,.055,c,loftY+.05+(H-loftY-.20)/2,0,b2Face,hinge,'Master wardrobe '+n+' loft door face');
+   box(doorW,H-loftY-.065,.055,c,loftY+.05+(H-loftY-.065)/2,0,b2Face,hinge,'Master wardrobe '+n+' loft door face');
    box(.035,.30,.035,isLeft?doorW-.16:-doorW+.16,(H+loftY)/2,.045,oak,hinge,'Master wardrobe '+n+' loft door pull');
    upperDoors.push({bay:n,hinge,openAngle:isLeft?-1.25:1.25});
   }
@@ -769,13 +772,15 @@ function buildMasterWardrobe(){
  collision('Master wardrobes 2–3',wallX-2,Z0+bay,wallX,Z1,H,'cabinet');
  furniture.push({name:'Master wardrobes 2–3',type:'cabinet',x:wallX-1,z:Z0+bay+W/2,w:2,d:W,h:H});
  feature('Master wardrobes 2–3 — bi-fold','joinery',wallX-1,Z0+bay+W/2,2,W,H,'Client choice 28 Nov 2026: bi-fold lower doors (four leaves per 1,156 mm bay on a 280 mm module, 276 mm panels x 2,316 mm high, about 270 mm projection folded; 419 mm left to the bed foot when open), paired hinged loft doors; 2 ft deep with hanging rail and shelf column. Use a rated top-hung bi-fold track with a bottom guide for 2.3 m leaves');
- // Entry switches move from the old TV wall onto the wardrobe end panel at the D2 latch jamb.
- switchPanel('Master entry controls — on wardrobe end panel at D2',wallX-1.0,3.7,Z1+.01,0,4);
- box(.75,.62,.22,wallX-1.0,3.7,Z1-.07-.11,b2Inside,building,'Master entry switch boxed housing behind end gable');
- feature('Master entry switch on joinery','electrical',wallX-1.0,Z1+.02,.4,.1,3.9,'4-module plate on the wardrobe end at the D2 latch jamb: build a boxed/double end panel at least 50–60 mm deep with a metal back box, and run conduit before the joinery is fixed (site check)');
  return {corner,cornerDoors,main,bifolds,upperDoors,bay,foldAngle:1.45,W,D,H,loftY,Z0,Z1};
 }
 const masterWardrobe=buildMasterWardrobe();
+// MASTER ENTRY CONTROLS (client, 28 Nov 2026): not on the wardrobe end panel. The wardrobe runs to the D2 latch jamb, so the
+// 4-module plate goes on the south wall just beyond the open D2 leaf. D2 hinges at the south corner and its leaf (about
+// 1,020 mm) folds back along the south wall to x ≈ 8.59 ft; plate centre x 8.0 ft (about 1,145 mm from the room's
+// south-east corner, roughly 75 mm clear of the open leaf), 3.7 ft (1,128 mm) high, under the AC.
+switchPanel('Master entry controls — south wall beyond the open D2 leaf',8.0,3.7,20.2575-.02,Math.PI,4);
+feature('Master entry controls location','electrical',8.0,20.2575-.03,.68,.1,3.9,'Client 28 Nov 2026: 4-module plate on the south wall just past the open room door (about 1,145 mm from the corner to plate centre); hidden while the door is only part open. Fit a door stopper so the leaf cannot hit the plate; confirm leaf width and conduit route on site (RFI-017)');
 
 // MASTER FULL-LENGTH MIRROR AND STOOL (rev 4, 28 Nov 2026): in place of the former shallow Wardrobe 1, on the east wall
 // between the corner column and the north bi-fold wardrobe, beside the sliding shaft door D1. Mirror 2 ft x 6 ft
@@ -824,11 +829,13 @@ const clay=mat('Dusty blue cotton throw','#71899b',1,0,{...pbr(TX.linen,1.3),phy
 bed('Bedroom 3 bed 5 ft 6 in × 6 ft 3 in',px(498.42),pz(827.94),5.5,6.25,Math.PI/2,clay);
 bedside(px(458),pz(773),Math.PI/2);bedside(px(458),pz(883),Math.PI/2);
 // R-011: revised east-wall chain (north to south) 2 ft 9 in wardrobe + 2 ft store + 5 ft iron table + 1 ft 6 in shelf + 4 ft 3 in wardrobe = 15 ft 6 in.
-cabinet('Bedroom 3 north wardrobe 2 ft 9 in',px(596.4),40.875,2.75,2,8.6,-Math.PI/2,taupe);
+// 28 Nov 2026 (client): wardrobes run to the false ceiling (9.775 ft; was 8.6 ft) with a loft split at 7.88 ft. Where the
+// rounded PoP band (soffit 9.59 ft) passes over the wardrobe front, the band meets the shutters; on site the band is cut at the wardrobe face.
+cabinet('Bedroom 3 north wardrobe 2 ft 9 in',px(596.4),40.875,2.75,2,9.775,-Math.PI/2,taupe,false,building,7.88);
 // R-011: store and shelf x set to 25.75 so their back faces sit exactly on the east wall face (26.25); px(604.0) had left them 0.0225 ft (7 mm) into the wall.
-cabinet('Bedroom 3 store 2 ft (mirror on face)',25.75,43.25,2,1,8.6,-Math.PI/2,taupe);
+cabinet('Bedroom 3 store 2 ft (mirror on face)',25.75,43.25,2,1,9.775,-Math.PI/2,taupe,false,building,7.88);
 wallMirror('Bedroom 3 store mirror',25.1675,1.3,43.25,1.8,5.4,-Math.PI/2,'Architect plan: MIRROR on the 2 ft store beside the folding iron table');
-cabinet('Bedroom 3 south wardrobe 4 ft 3 in',px(596.4),pz(920.88),4.25,2,8.6,-Math.PI/2,oak);
+cabinet('Bedroom 3 south wardrobe 4 ft 3 in',px(596.4),pz(920.88),4.25,2,9.775,-Math.PI/2,oak,false,building,7.88);
 // R-006/R-011: open shelf (plan label SELF) between the iron table and the south wardrobe; 11 in on the 10 Sep plan, 1 ft 6 in on the 14 Oct revision (z 49.25-50.75 ft).
 {const cz=50.0,sw=1.5,sd=1.0,sh=new T.Group();sh.name='Bedroom 3 open shelf 1 ft 6 in';sh.position.set(25.75,0,cz);sh.rotation.y=-Math.PI/2;building.add(sh);
  for(const sx of [-1,1])box(.04,6.5,sd,sx*(sw/2-.02),3.25,0,oak,sh,'Shelf side');for(let i=0;i<6;i++)box(sw-.04,.04,sd-.02,0,.3+i*1.2,0,oak,sh,'Shelf board');box(sw-.04,6.4,.03,0,3.25,-sd/2+.015,oak,sh,'Shelf back');

@@ -10,8 +10,7 @@
    "lowerFace": 606,
    "loftPulls": 616
   },
-  "carcassTopMm": 2920,
-  "fillerToCeilingMm": 2981,
+  "carcassTopMm": 2979,
   "bifoldModuleMm": 280,
   "bifoldPanelMm": [
    276,
@@ -23,7 +22,7 @@
   "bedGroupShiftMm": 1128,
   "bedSouthEdgeToSouthWallMm": 1070,
   "curvedPanelToWardrobeFrontMm": 203,
-  "loftDoorTopMm": 2874,
+  "loftDoorTopMm": 2975,
   "hangingRailMm": 1798,
   "internalDrawerPackerMm": 100,
   "entrySwitchCentreMm": 1128,
@@ -58,7 +57,7 @@
   "cornerWardrobeMm": {
    "width": 1118,
    "overallDepth": 616,
-   "heightToCeiling": 2981,
+   "heightToCeiling": 2979,
    "zFt": [
     5.3775,
     9.0442
@@ -85,11 +84,19 @@
   "mirrorStoolFt": [
    10.95,
    8.62
-  ]
+  ],
+  "entrySwitch": {
+   "wall": "south wall, just beyond the open D2 leaf (not on joinery)",
+   "plateCentreFromSouthEastCornerMm": 1145,
+   "plateCentreHeightMm": 1128,
+   "clearToOpenLeafMm": 76,
+   "openLeafReachFromCornerMm": 1020,
+   "note": "hidden while the door is part open (client accepted 28 Nov 2026); door stopper required"
+  }
  },
  "glb": {
-  "bytes": 21004864,
-  "nodes": 2788,
+  "bytes": 21328652,
+  "nodes": 2782,
   "khrLights": 8,
   "ropeLightNodes": 4,
   "staticState": "all master and Bedroom 2 wardrobe doors closed",
@@ -104,7 +111,22 @@
   "master-door",
   "master-corner-wardrobe",
   "master-corner-wardrobe-open",
-  "master-mirror"
+  "master-mirror",
+  "master-entry-switch"
  ],
- "date_rev3": "2026-11-28"
+ "date_rev3": "2026-11-28",
+ "fullHeight_2026_11_28": {
+  "method": "vertical ray from the top of every loft/upper shutter to the ceiling group, ceilings visible",
+  "gapsMm": {
+   "master corner and bi-fold lofts": 6.1,
+   "Bedroom 3 wardrobes and store lofts": 6.1,
+   "Bedroom 2 uppers to east ceiling drop": 4.6
+  },
+  "previousGapsMm": {
+   "master lofts (recessed filler above)": 107,
+   "Bedroom 2 uppers": 20,
+   "Bedroom 3 (no loft, 8 ft 7 in units)": 360
+  },
+  "browserErrors": []
+ }
 }

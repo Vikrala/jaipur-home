@@ -2,6 +2,18 @@
 
 This folder is the single maintained model. New revisions update these files directly.
 
+## 28 November 2026 - Wardrobes to the ceiling; master entry switch off the joinery
+
+- Client: none of the wardrobes visibly reached the ceiling. All are now full height, with loft or upper shutters stopping a small shadow gap under the ceiling. No recessed filler bands remain.
+  - **Master** (corner wardrobe and bi-fold Wardrobes 2–3): the carcass runs to the 2,981 mm false ceiling. The loft doors rise from 2,874 mm to about 2,975 mm, about 6 mm under the ceiling. The recessed 61 mm filler strip is removed.
+  - **Bedroom 2:** the upper hinged shutters and the corner upper door rise by about 14 mm, to about 5 mm under the east ceiling drop they swing under. The approved east drop and layout are unchanged.
+  - **Bedroom 3:** both wardrobes and the 2 ft mirror store rise from 2,621 mm (8 ft 7 in) to full height. They get a loft split at 2,402 mm and loft shutters about 6 mm under the 2,981 mm ceiling. Where the outer rounded PoP band (soffit about 2,923 mm) passes over the wardrobe fronts, the band meets the shutters. On site the band is cut at the wardrobe face (RFI-014).
+- Client: a switchboard cannot sit on the wardrobe. The master entry controls move off the wardrobe end panel (boxed housing removed) to the south wall, just beyond the open D2 leaf.
+  - Plate centre is about 1,145 mm from the room's south-east corner, at 1,128 mm high, under the AC. It is about 75 mm clear of the open leaf, which folds back along the south wall to about 1,020 mm.
+  - Accepted trade-off: the plate is hidden while the door is only part open. Fit a door stopper so the leaf cannot strike the plate.
+  - New render: `renders/master-entry-switch.png`.
+- Rebuilt the walkthrough, the static GLB (all wardrobe doors closed) and the affected master, Bedroom 2 and Bedroom 3 renders. A ray check from every loft/upper shutter top found gaps of 6.1 mm (master, Bedroom 3) and 4.6 mm (Bedroom 2 drop). No browser errors.
+
 ## 28 November 2026 - Master corner wardrobe and full-length mirror (rev 4)
 
 - Beside the bed only the side tables remain, with the wall lamps, headboard art and bedside charging sockets kept (client choice). Removed the dresser, its mirror, stool and dresser socket.
