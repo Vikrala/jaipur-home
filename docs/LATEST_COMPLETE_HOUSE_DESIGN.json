@@ -271,11 +271,11 @@
     },
     "bedrooms": {
       "master": {
-        "modelled_layout": "28 Nov 2026 (client sketch rev 2, then rev 3): three-bay wardrobe wall on the former TV wall; bed 6 ft x 6 ft 6 in with both bedsides and hidden locker moved 1,128 mm towards the bathroom so, looking straight in through D2, the bathroom-side bedside is in the door line and the bed edge stops on the wardrobe-end line; dresser with mirror by window W1; no TV",
+        "modelled_layout": "28 Nov 2026 rev 4: east wall = full-length mirror and stool beside the sliding shaft door, then two 2 ft bi-fold wardrobes with hinged lofts; west wall = hinged 3 ft 8 in corner wardrobe by the shaft, then bed 6 ft x 6 ft 6 in between side tables, moved 1,128 mm so the bathroom-side table is in the D2 door line; no TV, no dresser",
         "wardrobe_wall": {
           "run_mm": 3468,
           "bays_mm": 1156,
-          "wardrobe_1": "305 mm overall incl. panels, about 225 mm clear shelves, lower and loft sliding panel pairs, so D1 and its opening stay fully clear",
+          "wardrobe_1": "removed in rev 4; replaced by a 610 x 1,830 mm full-length mirror (bottom at 305 mm) and a stool",
           "wardrobes_2_3": "about 610 mm overall, hanging rail at about 1,800 mm with shelf above, shelf column, internal drawers behind a 100 mm packer, bi-fold lower doors (four 276 mm leaves per bay on a 280 mm module), paired hinged loft doors with tops at 2,874 mm",
           "finish": "Bedroom 2 warm matte greige shutters, light grey carcass, walnut pulls; filler to the 2,981 mm false ceiling"
         },
@@ -284,12 +284,13 @@
           "bed_foot_to_folded_bifolds": 419,
           "bed_edge_to_south_wall_in_front_of_bathroom_gate": 1070
         },
-        "dresser": "about 1,100 x 457 x 762 mm filling the corner to the north bedside, three drawers, west-wall mirror, stool, 6/16 A socket at about 960 mm",
         "services": "entry switch on a boxed wardrobe end panel at the D2 latch jamb; downlights over the dresser, by the bathroom gate and washing the wardrobe fronts; surface light on the curved panel; fan moved with the bed",
         "removed": "TV, console, both TV-wall stores, east-wall store mirror, west wardrobe by the bathroom gate",
         "intent": "clear floor, bedside controls, closed storage",
         "execution_hold": "RFI-017 (D1 slider frame/glazing/lock, measured run, bi-fold hardware, Wardrobe 1 track, switch box) and RFI-014 (ceiling)",
-        "shaft_door_d1": "two-panel, two-track sliding door in the wall thickness (client confirmation 28 Nov 2026); glazing and charcoal frame assumed to match W1; about 490 mm clear with one panel parked"
+        "shaft_door_d1": "two-panel, two-track sliding door in the wall thickness (client confirmation 28 Nov 2026); glazing and charcoal frame assumed to match W1; about 490 mm clear with one panel parked",
+        "corner_wardrobe": "west wall by the shaft, z 5.3775-9.044 ft: 1,118 mm (3 ft 8 in, client choice) x 610 mm overall, full height to the false ceiling; two outward-opening hinged doors (about 545 mm each, 83 degree stops) and two hinged loft doors; hanging at about 1,800 mm, shelf column, two internal drawers; Bedroom 2 greige finish",
+        "bedside": "only side tables, wall lamps, headboard art and bedside charging sockets"
       },
       "bedroom_2": {
         "r011_revised_layout": "TV unit replaced by a 5 ft x 1 ft 6 in study unit on the south wall (face 3 ft 9 in from bed foot); TV removed; AC moved from west wall to south wall over the unit; desk height and pedestal are assumptions (RFI-012)",

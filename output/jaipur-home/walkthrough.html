@@ -19,10 +19,10 @@
 <div class="workspace">
  <div class="viewport"><canvas class="scene" tabindex="0" aria-label="Interactive first-floor 3D model. Drag to orbit; choose a room to walk inside. Use W A S D or arrow keys to move."></canvas><div class="labels"></div><div class="view-caption"><div class="view-name" aria-live="polite"></div><div class="view-detail"></div></div><div class="hint"></div></div>
  <aside class="controls" aria-label="Walkthrough controls">
-  <div><label for="room-select">Explore the home</label><select id="room-select" class="room-select" aria-label="Choose a room"></select><div class="control-buttons"><button type="button" data-action="mode">Walk inside</button><button type="button" data-action="light">Evening</button><button type="button" data-action="ao" aria-pressed="true">Soft shadows: On</button><button type="button" data-action="rug" aria-pressed="true">Living rug: On</button><button type="button" data-action="doors">Close doors</button><button type="button" data-action="full">Full screen</button></div><button type="button" class="wide-button" data-action="twoway" title="D6 (living-lobby) and D9 (Bedroom 3-terrace) are drawn with swing arcs on both sides">Flip two-way doors D6 / D9</button><button type="button" class="wide-button" data-action="tour">Guided tour</button><button type="button" class="wide-button" data-action="storage" aria-pressed="false">Open kitchen access doors</button><button type="button" class="wide-button" data-action="iron-table" aria-pressed="true">Fold iron table up</button><button type="button" class="wide-button" data-action="pooja-doors" aria-pressed="false">Open puja cabinet</button><button type="button" class="wide-button" data-action="pooja-tray" aria-pressed="false">Pull out diya tray</button><fieldset class="bedroom2-controls"><legend>Bedroom 2 wardrobe</legend><div class="control-buttons"><button type="button" data-b2-slide="left" aria-pressed="false">Open left bay</button><button type="button" data-b2-slide="right" aria-pressed="false">Open right bay</button><button type="button" data-b2-slide="closed" aria-pressed="true">Close lower doors</button><button type="button" data-b2-upper="left" aria-pressed="false">Open upper left doors</button><button type="button" data-b2-upper="right" aria-pressed="false">Open upper right doors</button><button type="button" data-b2-upper="corner" aria-pressed="false">Open corner upper door</button></div></fieldset><fieldset class="bedroom2-controls master-controls"><legend>Master wardrobe</legend><div class="control-buttons"><button type="button" data-mw-w1="left" aria-pressed="false">Slide Wardrobe 1 left</button><button type="button" data-mw-w1="right" aria-pressed="false">Slide Wardrobe 1 right</button><button type="button" data-mw-w1="closed" aria-pressed="true">Close Wardrobe 1</button><button type="button" data-mw-fold="2" aria-pressed="false">Open Wardrobe 2 bi-folds</button><button type="button" data-mw-fold="3" aria-pressed="false">Open Wardrobe 3 bi-folds</button><button type="button" data-mw-upper="2" aria-pressed="false">Open Wardrobe 2 loft</button><button type="button" data-mw-upper="3" aria-pressed="false">Open Wardrobe 3 loft</button></div></fieldset><button type="button" class="wide-button" data-action="model">Download 3D model</button><button type="button" class="wide-button" data-action="image">Save this view</button></div>
+  <div><label for="room-select">Explore the home</label><select id="room-select" class="room-select" aria-label="Choose a room"></select><div class="control-buttons"><button type="button" data-action="mode">Walk inside</button><button type="button" data-action="light">Evening</button><button type="button" data-action="ao" aria-pressed="true">Soft shadows: On</button><button type="button" data-action="rug" aria-pressed="true">Living rug: On</button><button type="button" data-action="doors">Close doors</button><button type="button" data-action="full">Full screen</button></div><button type="button" class="wide-button" data-action="twoway" title="D6 (living-lobby) and D9 (Bedroom 3-terrace) are drawn with swing arcs on both sides">Flip two-way doors D6 / D9</button><button type="button" class="wide-button" data-action="tour">Guided tour</button><button type="button" class="wide-button" data-action="storage" aria-pressed="false">Open kitchen access doors</button><button type="button" class="wide-button" data-action="iron-table" aria-pressed="true">Fold iron table up</button><button type="button" class="wide-button" data-action="pooja-doors" aria-pressed="false">Open puja cabinet</button><button type="button" class="wide-button" data-action="pooja-tray" aria-pressed="false">Pull out diya tray</button><fieldset class="bedroom2-controls"><legend>Bedroom 2 wardrobe</legend><div class="control-buttons"><button type="button" data-b2-slide="left" aria-pressed="false">Open left bay</button><button type="button" data-b2-slide="right" aria-pressed="false">Open right bay</button><button type="button" data-b2-slide="closed" aria-pressed="true">Close lower doors</button><button type="button" data-b2-upper="left" aria-pressed="false">Open upper left doors</button><button type="button" data-b2-upper="right" aria-pressed="false">Open upper right doors</button><button type="button" data-b2-upper="corner" aria-pressed="false">Open corner upper door</button></div></fieldset><fieldset class="bedroom2-controls master-controls"><legend>Master wardrobe</legend><div class="control-buttons"><button type="button" data-mw-corner="lower" aria-pressed="false">Open corner wardrobe doors</button><button type="button" data-mw-corner="loft" aria-pressed="false">Open corner wardrobe loft</button><button type="button" data-mw-fold="2" aria-pressed="false">Open north bi-folds</button><button type="button" data-mw-fold="3" aria-pressed="false">Open south bi-folds</button><button type="button" data-mw-upper="2" aria-pressed="false">Open north bi-fold loft</button><button type="button" data-mw-upper="3" aria-pressed="false">Open south bi-fold loft</button></div></fieldset><button type="button" class="wide-button" data-action="model">Download 3D model</button><button type="button" class="wide-button" data-action="image">Save this view</button></div>
   <div class="movement"><label>Move inside</label><div class="move-grid"><span class="blank"></span><button type="button" data-move="w" aria-label="Move forward">↑</button><span class="blank"></span><button type="button" data-move="a" aria-label="Move left">←</button><button type="button" data-move="s" aria-label="Move backward">↓</button><button type="button" data-move="d" aria-label="Move right">→</button></div></div>
   <div class="palette"><label>One continuous palette</label><div class="swatches" aria-label="Warm chalk, walnut, terracotta, dusty blue, stone"><span class="swatch" style="background:#f1e9dc"></span><span class="swatch" style="background:#876349"></span><span class="swatch" style="background:#b88872"></span><span class="swatch" style="background:#8496a1"></span><span class="swatch" style="background:#eee9e1"></span></div><p>Warm chalk walls, walnut laminate, glossy ivory floor tile, terracotta and dusty blue accents, with brushed steel fittings.</p></div>
-  <div class="plan-note">Living TV backing clears W5 and rises to the ceiling; the 75 in screen is mounted 1 ft higher. The AC is centred on the solid left wall, entry controls sit below W5, and the sofa has an illuminated walnut service plank with switches and charging.<br><br>The puja cabinet has working pocket-fold doors and a full-width pull-out diya tray. Pulling out the tray automatically opens the shrine; closing the shrine retracts the tray first.<br><br>Bedroom 2 now has two lower sliding wardrobe shutters, four upper hinged shutters, a 229 mm right compartment, a mattress-height floating bedside and a tall mirror; use the Bedroom 2 wardrobe controls to explore them.<br><br>Master bedroom (28 Nov 2026): the TV wall is now three wardrobes — a 305 mm deep sliding shelf unit by the shaft door D1, then two 2 ft bi-fold wardrobes with hinged lofts. The bed group moved 677 mm towards the room gate and a dresser sits by window W1. No TV in this room.<br><br>R-011 (15 Oct 2026) follows the revised architect layout: Bedroom 2 study unit with the AC on the south wall, lobby shoe rack, rear-shaft kota shelf and the Bedroom 3 east-wall run.<br><br>Master bathroom (R-012 to R-016, 27 Oct 2026): open shower with no glass, a flush linear drain on the back wall under the mixer, a floating vanity, a 25 L vertical geyser and a raised washer in the niche. Floor tile joints are 1 mm throughout.<br><br>The R-019 kitchen-living ledge is set back near the sofa and meets the west wall, with kitchen-facing drawers. Its 1,067 mm length, approximately 600 mm depth and 762 mm top are concept dimensions; verify the sofa gap, wall fit and anti-tip detail on site.<br><br>R-020 shows the client-considered black-and-copper granite on both kitchen worktop runs. The texture approximates the site photo; select the actual slab and agree the L-corner joint before fabrication.<br><br>All traced windows, walls, columns and ventilation shafts are retained. Joinery and appliance sizes require site measurement before fabrication.</div>
+  <div class="plan-note">Living TV backing clears W5 and rises to the ceiling; the 75 in screen is mounted 1 ft higher. The AC is centred on the solid left wall, entry controls sit below W5, and the sofa has an illuminated walnut service plank with switches and charging.<br><br>The puja cabinet has working pocket-fold doors and a full-width pull-out diya tray. Pulling out the tray automatically opens the shrine; closing the shrine retracts the tray first.<br><br>Bedroom 2 now has two lower sliding wardrobe shutters, four upper hinged shutters, a 229 mm right compartment, a mattress-height floating bedside and a tall mirror; use the Bedroom 2 wardrobe controls to explore them.<br><br>Master bedroom (28 Nov 2026): the old TV wall holds a full-length mirror and stool beside the sliding shaft door, then two 2 ft bi-fold wardrobes with hinged lofts. A 3 ft 8 in full-height corner wardrobe with outward-opening hinged doors stands by the shaft on the bed wall. The bed group sits out of the room-gate door line. No TV in this room.<br><br>R-011 (15 Oct 2026) follows the revised architect layout: Bedroom 2 study unit with the AC on the south wall, lobby shoe rack, rear-shaft kota shelf and the Bedroom 3 east-wall run.<br><br>Master bathroom (R-012 to R-016, 27 Oct 2026): open shower with no glass, a flush linear drain on the back wall under the mixer, a floating vanity, a 25 L vertical geyser and a raised washer in the niche. Floor tile joints are 1 mm throughout.<br><br>The R-019 kitchen-living ledge is set back near the sofa and meets the west wall, with kitchen-facing drawers. Its 1,067 mm length, approximately 600 mm depth and 762 mm top are concept dimensions; verify the sofa gap, wall fit and anti-tip detail on site.<br><br>R-020 shows the client-considered black-and-copper granite on both kitchen worktop runs. The texture approximates the site photo; select the actual slab and agree the L-corner joint before fabrication.<br><br>All traced windows, walls, columns and ventilation shafts are retained. Joinery and appliance sizes require site measurement before fabrication.</div>
  </aside>
 </div>
 <footer class="footnote"><p>Design visualization for review. Joinery, appliance connections and service points require site verification.</p><p><a href="index.html">Revision summary</a> · Source: Suresh Ji OP–1, revised layout of 14 Oct 2026</p></footer>
@@ -4587,7 +4587,7 @@ function plant(x,z,h=2,parent=building){cylinder(h*.15,h*.26,x,h*.13,z,porcelain
 // after Bedroom 2 below, as it shares that wardrobe's finishes); the west wardrobe beside the bathroom gate, the TV,
 // its console, both TV-wall stores and the store mirror are removed. The bed, both bedsides, the hidden locker, the
 // art, sconces and bedside charging move south together (see masterShift below). The freed corner by window W1 takes
-// a dresser. No TV.
+// a hinged corner wardrobe (rev 4; it replaced the dresser). No TV.
 // 28 Nov 2026 (client): the group moves a further 450 mm towards the bathroom so that, looking straight in through
 // the room gate D2 (z 16.755-20.2575 ft), the bathroom-side bedside is in view while the bed itself stays behind the
 // wardrobe-end line: bed base south edge at z 16.745 ft. Total shift from the architect position 3.70 ft (1,128 mm).
@@ -4607,7 +4607,7 @@ ac('Master AC',px(333),pz(397.4),Math.PI);
 {const x=7.55,z=13.75,h=9.62;cylinder(.40,.06,x,h-.03,z,trim);cylinder(.32,.02,x,h-.065,z,warmLight);
  const light=new T.PointLight('#ffe5bc',29,16,2);light.position.set(x,h-.6,z);scene.add(light);roomLights.push({room:'master',light,power:29});
  feature('master ceiling light','light',x,z,.8,.8,h-.03,'Surface light on the curved panel underside, outside the fan sweep (moved 28 Nov 2026 from above the lowered panel)');}
-for(const [x,z] of [[2.45,7.20],[2.62,19.10],[8.75,7.60],[8.85,16.40]])downlight('master',x,z);fan('Master fan',px(276),pz(239)+masterShift);
+for(const [x,z] of [[3.65,7.20],[2.62,19.10],[8.75,7.60],[8.85,16.40]])downlight('master',x,z);fan('Master fan',px(276),pz(239)+masterShift);
 
 // REAR SHAFT (R-011): revised plan draws a KOTTA/GRENITE SELF along the shaft's west wall: 1 ft 9 in deep (x 0.75-2.50 ft) over the full
 // 4 ft 3 in length of the shaft (z 0.375-4.6275 ft). Height (2 ft 6 in), slab thickness and corbel supports are assumptions, and the shaft
@@ -4732,9 +4732,8 @@ function buildBedroom2Wardrobe(){
 const bedroom2Wardrobe=buildBedroom2Wardrobe();
 // MASTER WARDROBE WALL — client sketch revision 2 (28 Nov 2026). East wall from the column face (z 5.3775 ft) to the
 // D2 north jamb (z 16.755 ft): three equal bays of 3.7925 ft (1,156 mm), Bedroom 2 finishes, top at 9.58 ft with a
-// filler to the false ceiling. Wardrobe 1 (north) is only 1 ft (305 mm) deep for its full height so the shaft door D1
-// and its 3.5 ft opening stay completely clear; it holds shelves (no hanging) behind two pairs of sliding panels, so
-// nothing swings towards D1. Wardrobes 2 and 3 are 2 ft deep with hanging space, two bi-fold pairs per bay
+// filler to the false ceiling. Rev 4 (28 Nov 2026): the shallow north bay (Wardrobe 1) is replaced by a full-length
+// mirror and stool beside the shaft door D1; a hinged corner wardrobe is added on the west wall. Wardrobes 2 and 3 are 2 ft deep with hanging space, two bi-fold pairs per bay
 // (four leaves on a 280 mm module, about 270 mm projection when folded) and paired hinged loft doors.
 function buildMasterWardrobe(){
  const Z0=5.3775,Z1=16.755,bay=(Z1-Z0)/3,H=9.58,loftY=7.88,ceil=ceilingLevels.master,wallX=11.7525;
@@ -4748,28 +4747,40 @@ function buildMasterWardrobe(){
   box(W,.06,D,0,H-.03,0,b2Face,g,label+' top beneath false ceiling');
   box(W,ceil-H,.05,0,(H+ceil)/2,D/2-.025,b2Face,g,label+' ceiling filler strip');
  }
- // Wardrobe 1: shallow shelves, own twin track; each side slides as one lower + one loft panel.
- const D1d=1.0,w1=new T.Group();w1.name='Master wardrobe 1 — 1 ft deep sliding shelf unit';
- w1.position.set(wallX-D1d/2,0,Z0+bay/2);w1.rotation.y=-Math.PI/2;building.add(w1);
- carcass(w1,bay,D1d,'Master wardrobe 1',b2Face);
- // Overall depth 1 ft including the panels: the twin track sits inside the gables, leaving about 225 mm clear shelf depth.
- const shD=D1d-.26,shZ=-D1d/2+.04+shD/2;
- for(const yy of [1.55,2.90,4.25,5.60,6.85])box(bay-.14,.055,shD,0,yy,shZ,b2Inside,w1,'Master wardrobe 1 fixed shelf');
- box(bay-.14,.055,shD,0,8.72,shZ,b2Inside,w1,'Master wardrobe 1 loft shelf');
- const stacks=[linen,greige,taupe,sage,linen,greige];
- [[.25,.70],[1.60,.62],[2.95,.70],[4.30,.55],[5.65,.62]].forEach(([y,h],k)=>{for(const xx of [-.9,0,.9])box(.70,h*(.8+.2*((k+Math.round(xx))%2)),.55,xx,y+.03+h*.4,-.14,stacks[(k+Math.round(xx+2))%6],w1,'Master wardrobe 1 folded clothes');});
- const ovl=.115,w1SlideX=bay/4-ovl/4,w1Slides={};
- for(const zz of [D1d/2-.07,D1d/2-.17])for(const yy of [.26,loftY-.055,loftY+.06,H-.07])box(bay-.16,.022,.03,0,yy,zz,metal,w1,'Master wardrobe 1 sliding track');
- for(const side of ['left','right']){
-  const leaf=new T.Group();leaf.name='Master wardrobe 1 '+side+' sliding panels';
-  leaf.position.set(side==='left'?-w1SlideX:w1SlideX,0,D1d/2-(side==='left'?.17:.07));w1.add(leaf);
-  box(bay/2+ovl/2-.15,doorH,.06,0,doorBottom+doorH/2,0,b2Face,leaf,'Master wardrobe 1 '+side+' lower sliding panel');
-  box(bay/2+ovl/2-.15,H-loftY-.14,.06,0,(H+loftY)/2+.01,0,b2Face,leaf,'Master wardrobe 1 '+side+' loft sliding panel');
-  const hx=(side==='left'?-1:1)*((bay/2+ovl/2-.15)/2-.14);
-  box(.035,.56,.03,hx,3.45,.04,oak,leaf,'Master wardrobe 1 '+side+' recessed vertical pull');
-  box(.035,.30,.03,hx,(H+loftY)/2,.04,oak,leaf,'Master wardrobe 1 '+side+' loft pull');
-  w1Slides[side]=leaf;
+ // SHAFT-SIDE CORNER WARDROBE (client, 28 Nov 2026 rev 4): replaces the dresser between the column face (z 5.3775 ft)
+ // and the shaft-side bed table. 3 ft 8 in (1,118 mm) wide, 2 ft (610 mm) overall depth from the west wall, full height
+ // to the false ceiling; hinged doors that open outward into the room (no sliders): one pair below, one pair of lofts.
+ // The client chose 3 ft 8 in because a full 4 ft does not fit without slimming the bed table or moving the bed.
+ const CZ0=5.3775,CW=3.6667,CD=1.88,corner=new T.Group();corner.name='Master shaft-side corner wardrobe — hinged';
+ corner.position.set(.75+CD/2,0,CZ0+CW/2);corner.rotation.y=Math.PI/2;building.add(corner);
+ carcass(corner,CW,CD,'Master corner wardrobe',b2Face);
+ {const a=-CW/2+.07,b=CW/2-.07,colW=1.20,split=b-colW-.03;
+  box(.055,loftY-.28,CD-.16,split,(loftY+.28)/2,-.03,b2Inside,corner,'Master corner wardrobe hanging / shelf-column gable');
+  for(const yy of [1.30,2.65,4.00,5.35,6.70])box(colW,.055,CD-.20,split+.03+colW/2,yy,-.04,b2Inside,corner,'Master corner wardrobe shelf');
+  const rod=cylinder(.03,split-a-.10,(a+split)/2,5.90,-.10,metal,corner);rod.rotation.z=Math.PI/2;rod.name='Master corner wardrobe hanging rail';
+  box(split-a,.055,CD-.16,(a+split)/2,6.65,-.03,b2Inside,corner,'Master corner wardrobe shelf above rail');
+  for(let k=0;k<3;k++)box(.34,2.15,.11,a+.32+k*(split-a-.64)/2,4.75,-.10,[taupe,linen,sage][k],corner,'Master corner wardrobe hanging garment');
+  for(const [y,h] of [[.30,.75],[1.10,.80]]){box(split-a-.04,h-.05,1.50,(a+split)/2,y+h/2,0,b2Inside,corner,'Master corner wardrobe drawer box');
+   box(split-a-.02,h-.04,.05,(a+split)/2,y+h/2,.79,b2Face,corner,'Master corner wardrobe internal drawer front');
+   box(.40,.035,.04,(a+split)/2,y+h-.14,.83,metal,corner,'Master corner wardrobe drawer pull');}
+  box(split-a,.055,CD-.16,(a+split)/2,1.94,-.03,b2Inside,corner,'Master corner wardrobe hanging-zone base shelf');
+  box(CW-.14,.055,CD-.16,0,8.72,-.03,b2Inside,corner,'Master corner wardrobe loft shelf');}
+ const cornerDoors=[],cdW=(CW-.09)/2-.002;
+ for(const isLeft of [true,false]){
+  // local -x is the south (bed-table) end; local +x the north (column) end. Both hinge on their outer edge.
+  const side=isLeft?'south':'north',hx=isLeft?-CW/2+.045:CW/2-.045,dir=isLeft?1:-1;
+  const lower=new T.Group();lower.name='Master corner wardrobe '+side+' hinged door';lower.position.set(hx,0,CD/2+.045);corner.add(lower);
+  box(cdW,doorH,.06,dir*cdW/2,doorBottom+doorH/2,0,b2Face,lower,'Master corner wardrobe '+side+' door face');
+  box(.035,.56,.035,dir*(cdW-.14),3.45,.045,oak,lower,'Master corner wardrobe '+side+' door pull');
+  cornerDoors.push({kind:'lower',hinge:lower,openAngle:isLeft?-1.45:1.45});
+  const loft=new T.Group();loft.name='Master corner wardrobe '+side+' loft door';loft.position.set(hx,0,CD/2+.08);corner.add(loft);
+  box(cdW,H-loftY-.20,.055,dir*cdW/2,loftY+.05+(H-loftY-.20)/2,0,b2Face,loft,'Master corner wardrobe '+side+' loft door face');
+  box(.035,.30,.035,dir*(cdW-.16),(H+loftY)/2,.045,oak,loft,'Master corner wardrobe '+side+' loft pull');
+  cornerDoors.push({kind:'loft',hinge:loft,openAngle:isLeft?-1.25:1.25});
  }
+ collision('Master shaft-side corner wardrobe',.75,CZ0,2.75,CZ0+CW,H,'cabinet');
+ furniture.push({name:'Master shaft-side corner wardrobe',type:'cabinet',x:1.75,z:CZ0+CW/2,w:2,d:CW,h:H});
+ feature('Master shaft-side corner wardrobe','joinery',1.75,CZ0+CW/2,2,CW,H,'Client 28 Nov 2026: full-height wardrobe on the west wall by the shaft, 1,118 mm (3 ft 8 in, client choice) x 610 mm overall, two outward-opening hinged doors (about 550 mm each, stop at about 83 degrees to clear the W1 curtain) and a hinged loft pair; hanging at about 1,800 mm, shelf column, two internal drawers. Confirm wall, column and bed-table clearances on site (RFI-017)');
  // Wardrobes 2–3: 2 ft deep, hanging + shelf column, bi-fold lower doors, hinged lofts.
  // Carcass 1.88 ft: the bi-fold leaves, loft doors and pulls finish inside the 2 ft (610 mm) overall depth.
  const W=2*bay,D=1.88,main=new T.Group();main.name='Master wardrobes 2–3 — bi-fold';
@@ -4817,31 +4828,25 @@ function buildMasterWardrobe(){
    upperDoors.push({bay:n,hinge,openAngle:isLeft?-1.25:1.25});
   }
  }
- collision('Master wardrobe 1 (1 ft deep)',wallX-D1d,Z0,wallX,Z0+bay,H,'cabinet');
  collision('Master wardrobes 2–3',wallX-2,Z0+bay,wallX,Z1,H,'cabinet');
- furniture.push({name:'Master wardrobe 1 (1 ft deep)',type:'cabinet',x:wallX-D1d/2,z:Z0+bay/2,w:D1d,d:bay,h:H});
  furniture.push({name:'Master wardrobes 2–3',type:'cabinet',x:wallX-1,z:Z0+bay+W/2,w:2,d:W,h:H});
- feature('Master wardrobe 1 — shallow sliding shelf unit','joinery',wallX-D1d/2,Z0+bay/2,D1d,bay,H,'Client sketch rev 2, 28 Nov 2026: 305 mm deep full height so D1 and its 3 ft 6 in opening stay clear; shelves only; two sliding panel pairs (lower and loft) on its own twin track. Confirm internal shelf spacing and track hardware with the joiner');
  feature('Master wardrobes 2–3 — bi-fold','joinery',wallX-1,Z0+bay+W/2,2,W,H,'Client choice 28 Nov 2026: bi-fold lower doors (four leaves per 1,156 mm bay on a 280 mm module, 276 mm panels x 2,316 mm high, about 270 mm projection folded; 419 mm left to the bed foot when open), paired hinged loft doors; 2 ft deep with hanging rail and shelf column. Use a rated top-hung bi-fold track with a bottom guide for 2.3 m leaves');
  // Entry switches move from the old TV wall onto the wardrobe end panel at the D2 latch jamb.
  switchPanel('Master entry controls — on wardrobe end panel at D2',wallX-1.0,3.7,Z1+.01,0,4);
  box(.75,.62,.22,wallX-1.0,3.7,Z1-.07-.11,b2Inside,building,'Master entry switch boxed housing behind end gable');
  feature('Master entry switch on joinery','electrical',wallX-1.0,Z1+.02,.4,.1,3.9,'4-module plate on the wardrobe end at the D2 latch jamb: build a boxed/double end panel at least 50–60 mm deep with a metal back box, and run conduit before the joinery is fixed (site check)');
- return {w1,main,w1Slides,w1SlideX,bifolds,upperDoors,bay,foldAngle:1.45,W,D,D1d,H,loftY,Z0,Z1};
+ return {corner,cornerDoors,main,bifolds,upperDoors,bay,foldAngle:1.45,W,D,H,loftY,Z0,Z1};
 }
 const masterWardrobe=buildMasterWardrobe();
 
-// MASTER DRESSER (28 Nov 2026): in the north-west corner freed by moving the bed, filling the space between the column
-// face (z 5.3775 ft, 10 mm clear) and the north bedside (30 mm gap): about 1,100 mm wide x 450 mm deep x 760 mm high,
-// three drawers, mirror on the west wall above, side daylight from window W1, a stool and a 6/16 A socket for a hair dryer.
-{const dz0=5.3775+.035,dz1=pz(174.4)+masterShift-.80-.10,dw=dz1-dz0,dd=1.5,dh=2.5,dzc=(dz0+dz1)/2;
- cabinet('Master dresser — three drawers',.75+dd/2,dzc,dw,dd,dh,Math.PI/2,oak,true);
- wallMirror('Master dresser mirror',.78,3.45,dzc,dw-.30,3.35,Math.PI/2,'Client sketch rev 2, 28 Nov 2026: mirror above the dresser on the west wall; size indicative');
- const st=new T.Group();st.name='Master dresser stool';st.position.set(2.95,0,dzc);building.add(st);
+// MASTER FULL-LENGTH MIRROR AND STOOL (rev 4, 28 Nov 2026): in place of the former shallow Wardrobe 1, on the east wall
+// between the corner column and the north bi-fold wardrobe, beside the sliding shaft door D1. Mirror 2 ft x 6 ft
+// (610 x 1,830 mm) from 1 ft (305 mm) above the floor; a stool beside it, clear of the mirror's lower half.
+wallMirror('Master full-length mirror',11.7525-.03,1.0,7.0,2.0,6.0,-Math.PI/2,'Client 28 Nov 2026: full-length mirror replaces Wardrobe 1; 610 x 1,830 mm indicative, safety-backed glass fixed to the wall');
+{const st=new T.Group();st.name='Master mirror stool';st.position.set(10.95,0,8.62);building.add(st);
  cylinder(.50,.12,0,1.40,0,linen,st,.50);cylinder(.48,1.28,0,.70,0,oak,st,.42);
- collision('Master dresser stool',2.45,dzc-.5,3.45,dzc+.5,1.46,'stool');
- switchPanel('Master dresser 6/16 A socket (hair dryer)',.865,3.15,dzc+dw/2-.22,Math.PI/2,2,true);
- feature('Master dresser and mirror','furniture',.75+dd/2,dzc,dd,dw,dh,'Client sketch rev 2, 28 Nov 2026: dresser in the window corner, filling the available space to the north bedside after the second bed move; about 1,100 x 450 x 760 mm, no knee recess (stool parks in front); overhead downlight and side daylight from W1');}
+ collision('Master mirror stool',10.45,8.12,11.45,9.12,1.46,'stool');
+ feature('Master mirror stool','furniture',10.95,8.62,1.0,1.0,1.46,'Client 28 Nov 2026: stool beside the full-length mirror');}
 
 // R-011 (revised architect plan 14 Oct 2026): the Bedroom 2 TV unit is replaced by a STUDY UNIT, 5 ft wide x 1 ft 6 in deep
 // (outline measured from the PDF vectors: x 16.19-21.19 ft, z 10.88-12.37 ft). Its face is 3 ft 9 in from the bed foot (plan dimension
@@ -5657,8 +5662,8 @@ const viewpoints={
  'r019-living-face':{name:'Kitchen-living ledge — living face',pos:[13.0,4.45,31.8],target:[8.5,1.7,35.3],room:'living',fov:60,detail:'Working model · set back towards sofa and flush to west wall · 1,067 × about 600 mm, top 762 mm · site fit pending'},
  'r019-storage':{name:'Kitchen-living ledge — kitchen drawers',pos:[12.2,4.45,40.6],target:[8.5,1.8,36.5],room:'kitchen',fov:60,detail:'Working model · kitchen-facing two-stack drawer storage · floor-supported, no dining or appliance change'},
  'kitchen-detail':{name:'Kitchen worktop',pos:[px(397),4.95,pz(783)],target:[px(247),4.8,pz(814)],room:'kitchen',detail:'One lift-up hood gate · sink-width rack · direct RO tap · accessible fixed corner shelf'},
- master:{name:'Master bedroom',pos:[8.4,5.1,19.5],target:[3.3,3.0,11.6],detail:'Bed group moved towards the bathroom · dresser by window W1 · three-bay wardrobe wall · no TV'},
- 'master-reverse':{name:'Master wardrobe wall',pos:[3.2,5.0,18.9],target:[10.6,4.4,11.0],room:'master',fov:78,detail:'1 ft deep sliding Wardrobe 1 by the shaft door · bi-fold Wardrobes 2–3 · hinged lofts · use the master wardrobe controls'},
+ master:{name:'Master bedroom',pos:[8.4,5.1,19.5],target:[3.3,3.0,11.6],detail:'Bed out of the door line · hinged corner wardrobe by the shaft · two bi-fold wardrobes and a full-length mirror · no TV'},
+ 'master-reverse':{name:'Master wardrobe wall',pos:[3.2,5.0,18.9],target:[10.6,4.4,11.0],room:'master',fov:78,detail:'Full-length mirror and stool by the shaft door · two bi-fold wardrobes with hinged lofts · use the master wardrobe controls'},
  'bedroom-2':{name:'Bedroom 2',pos:[px(415),5.15,pz(266)],target:[px(520),3.2,pz(120)],detail:'Mattress-height floating bedside · tall mirror · two-bay sliding wardrobe with paired upper shutters'},
  'bedroom-2-wardrobe':{name:'Bedroom 2 wardrobe',pos:[16.0,4.6,9.0],target:[25.0,4.6,7.2],room:'bedroom-2',fov:84,detail:'Two full-width lower sliding shutters; each upper bay has two hinged doors. Use the Bedroom 2 controls to open either bay'},
  'bedroom-2-wardrobe-detail':{name:'Bedroom 2 wardrobe detail',pos:[18.1,4.55,10.35],target:[24.6,4.75,6.5],room:'bedroom-2',fov:73,detail:'Closer view of the sliding shutters, upper hinges, split pull-outs and the full 229 mm clear right compartment'},
@@ -5685,9 +5690,10 @@ viewpoints['ro-wall']={name:'Kitchen RO and sink wall',pos:[8.4,5.0,42.6],target
 viewpoints['corner-storage']={name:'Kitchen corner shelf',pos:[4.4,3.2,44.6],target:[3.65,1.65,48.1],room:'kitchen',fov:58,detail:'Open kitchen access doors to inspect the single fixed shelf beneath the hob'};
 viewpoints['living-ceiling']={name:'Drawing room flowing ceiling',pos:[13.0,5.25,31.8],target:[13.0,9.78,29.5],room:'living',fov:76,detail:'White outer and centre fields match the kitchen · veined amber ring recessed behind white reveals · diffuse concealed rope wash · centre fan'};
 viewpoints['master-ceiling']={name:'Master bedroom curved ceiling',pos:[8.6,5.2,16.2],target:[5.4,9.55,12.4],room:'master',fov:76,detail:'Softly curved white central panel over the moved bed, kept clear of the wardrobe fronts; warm cove and fan'};
-viewpoints['master-dresser']={name:'Master dresser corner',pos:[7.6,5.0,9.4],target:[1.0,3.7,7.2],room:'master',fov:70,detail:'About 1,100 mm dresser with mirror between the column and the bedside · side light from window W1'};
+viewpoints['master-corner-wardrobe']={name:'Master shaft-side corner wardrobe',pos:[7.0,5.0,8.2],target:[1.4,4.6,7.2],room:'master',fov:72,detail:'3 ft 8 in x 2 ft full-height wardrobe with outward-opening hinged doors and lofts, between the column and the bed table'};
+viewpoints['master-mirror']={name:'Master full-length mirror',pos:[5.6,5.0,7.3],target:[11.7,3.4,7.6],room:'master',fov:56,detail:'Full-length mirror and stool beside the sliding shaft door, where Wardrobe 1 was'};
 viewpoints['master-door']={name:'Master bedroom from the room gate',pos:[12.6,5.2,18.5],target:[0.8,3.6,18.5],room:'master',fov:46,detail:'Straight in through D2: the door line meets the bathroom-side bedside; the bed sits just outside it, behind the wardrobe-end line (its side is still seen at an angle)'};
-viewpoints['master-d1']={name:'Master shaft door D1',pos:[8.3,5.3,14.2],target:[10.2,4.4,5.8],room:'master',fov:78,detail:'Two-panel sliding door to the rear shaft; Wardrobe 1 beside it is only 305 mm deep, so nothing obstructs the opening'};
+viewpoints['master-d1']={name:'Master shaft door D1',pos:[8.3,5.3,14.2],target:[10.2,4.4,5.8],room:'master',fov:78,detail:'Two-panel sliding door to the rear shaft; the full-length mirror and stool sit beside it'};
 viewpoints['bedroom-2-ceiling']={name:'Bedroom 2 wave ceiling',pos:[19.1,5.2,7.0],target:[19.1,9.55,6.3],room:'bedroom-2',fov:76,detail:'Parallel flowing PoP ribs in a warm rectangular recess; wardrobe junction retained'};
 viewpoints['bedroom-2-niche']={name:'Bedroom 2 bedside niche',pos:[20.9,4.7,1.45],target:[26.0,4.3,1.38],room:'bedroom-2',fov:72,detail:'About 600 mm open niche aligned with the floating bedside · four equal lit tiers · mirror stops below the corner upper door'};
 viewpoints['bedroom-3-ceiling']={name:'Bedroom 3 nested ceiling',pos:[21.0,5.2,48.0],target:[21.0,9.55,47.0],room:'bedroom-3',fov:76,detail:'Two rounded stepped PoP bands · warm cove lines · suspended light cluster'};
@@ -5788,25 +5794,21 @@ root.querySelectorAll('[data-b2-upper]').forEach(btn=>btn.addEventListener('clic
 }));
 updateBedroom2WardrobeButtons();
 // Master wardrobe controls (28 Nov 2026): Wardrobe 1 sliding pairs, Wardrobes 2–3 bi-folds and lofts.
-let masterW1State='closed';
-const masterW1Targets={left:-masterWardrobe.w1SlideX,right:masterWardrobe.w1SlideX},
- masterFoldOpen={2:false,3:false},masterUpperOpen={2:false,3:false};
+const masterCornerOpen={lower:false,loft:false},masterFoldOpen={2:false,3:false},masterUpperOpen={2:false,3:false};
 function applyMasterFold(f){f.outer.rotation.y=-f.dir*f.theta;f.inner.rotation.y=2*f.dir*f.theta;}
 function updateMasterWardrobeButtons(){
  const q=sel=>root.querySelector(sel);
- for(const state of ['left','right','closed']){const b=q('[data-mw-w1="'+state+'"]');if(b)b.setAttribute('aria-pressed',String(masterW1State===state));}
+ for(const kind of ['lower','loft']){const b=q('[data-mw-corner="'+kind+'"]');if(b){b.textContent=(masterCornerOpen[kind]?'Close':'Open')+(kind==='lower'?' corner wardrobe doors':' corner wardrobe loft');b.setAttribute('aria-pressed',String(masterCornerOpen[kind]));}}
  for(const n of [2,3]){
   const f=q('[data-mw-fold="'+n+'"]'),u=q('[data-mw-upper="'+n+'"]');
-  if(f){f.textContent=(masterFoldOpen[n]?'Close':'Open')+' Wardrobe '+n+' bi-folds';f.setAttribute('aria-pressed',String(masterFoldOpen[n]));}
-  if(u){u.textContent=(masterUpperOpen[n]?'Close':'Open')+' Wardrobe '+n+' loft';u.setAttribute('aria-pressed',String(masterUpperOpen[n]));}
+  if(f){f.textContent=(masterFoldOpen[n]?'Close':'Open')+(n===2?' north':' south')+' bi-folds';f.setAttribute('aria-pressed',String(masterFoldOpen[n]));}
+  if(u){u.textContent=(masterUpperOpen[n]?'Close':'Open')+(n===2?' north':' south')+' bi-fold loft';u.setAttribute('aria-pressed',String(masterUpperOpen[n]));}
  }
 }
-function setMasterWardrobe1(state,instant=false,repaint=true){
- if(!['left','right','closed'].includes(state))throw new Error('Unknown master Wardrobe 1 state');
- masterW1State=state;
- masterW1Targets.left=state==='left'?masterWardrobe.w1SlideX:-masterWardrobe.w1SlideX;
- masterW1Targets.right=state==='right'?-masterWardrobe.w1SlideX:masterWardrobe.w1SlideX;
- if(instant)for(const side of ['left','right'])masterWardrobe.w1Slides[side].position.x=masterW1Targets[side];
+function setMasterCornerDoors(kind,open,instant=false,repaint=true){
+ if(!['lower','loft'].includes(kind))throw new Error('Unknown master corner wardrobe door set');
+ masterCornerOpen[kind]=!!open;
+ if(instant)for(const p of masterWardrobe.cornerDoors.filter(p=>p.kind===kind))p.hinge.rotation.y=open?p.openAngle:0;
  updateMasterWardrobeButtons();if(repaint)render();
 }
 function setMasterBifold(n,open,instant=false,repaint=true){
@@ -5821,7 +5823,7 @@ function setMasterUpperDoors(n,open,instant=false,repaint=true){
  if(instant)for(const p of masterWardrobe.upperDoors.filter(p=>p.bay===+n))p.hinge.rotation.y=open?p.openAngle:0;
  updateMasterWardrobeButtons();if(repaint)render();
 }
-root.querySelectorAll('[data-mw-w1]').forEach(btn=>btn.addEventListener('click',()=>{if(!selected.startsWith('master'))go('master-reverse');setMasterWardrobe1(btn.dataset.mwW1);}));
+root.querySelectorAll('[data-mw-corner]').forEach(btn=>btn.addEventListener('click',()=>{if(!selected.startsWith('master'))go('master-corner-wardrobe');const k=btn.dataset.mwCorner;setMasterCornerDoors(k,!masterCornerOpen[k]);}));
 root.querySelectorAll('[data-mw-fold]').forEach(btn=>btn.addEventListener('click',()=>{if(!selected.startsWith('master'))go('master-reverse');const n=+btn.dataset.mwFold;setMasterBifold(n,!masterFoldOpen[n]);}));
 root.querySelectorAll('[data-mw-upper]').forEach(btn=>btn.addEventListener('click',()=>{if(!selected.startsWith('master'))go('master-reverse');const n=+btn.dataset.mwUpper;setMasterUpperDoors(n,!masterUpperOpen[n]);}));
 updateMasterWardrobeButtons();
@@ -5871,8 +5873,8 @@ function animate(t){const dt=Math.min((t-lastTime)/1000,.05)||.016;lastTime=t;
  }
  for(const p of bedroom2Wardrobe.upperDoors){const target=bedroom2UpperOpen[p.side]?p.openAngle:0;
   if(Math.abs(p.hinge.rotation.y-target)>.002){p.hinge.rotation.y+=(target-p.hinge.rotation.y)*kDoor;dirty=true;renderer.shadowMap.needsUpdate=true;}}
- for(const side of ['left','right']){const p=masterWardrobe.w1Slides[side],t=masterW1Targets[side];
-  if(Math.abs(p.position.x-t)>.002){p.position.x+=(t-p.position.x)*kDoor;dirty=true;renderer.shadowMap.needsUpdate=true;}}
+ for(const p of masterWardrobe.cornerDoors){const t=masterCornerOpen[p.kind]?p.openAngle:0;
+  if(Math.abs(p.hinge.rotation.y-t)>.002){p.hinge.rotation.y+=(t-p.hinge.rotation.y)*kDoor;dirty=true;renderer.shadowMap.needsUpdate=true;}}
  for(const f of masterWardrobe.bifolds){const t=masterFoldOpen[f.bay]?masterWardrobe.foldAngle:0;
   if(Math.abs(f.theta-t)>.002){f.theta+=(t-f.theta)*kDoor;applyMasterFold(f);dirty=true;renderer.shadowMap.needsUpdate=true;}}
  for(const p of masterWardrobe.upperDoors){const t=masterUpperOpen[p.bay]?p.openAngle:0;
@@ -5881,23 +5883,23 @@ function animate(t){const dt=Math.min((t-lastTime)/1000,.05)||.016;lastTime=t;
  if(Math.abs(bedroom2Wardrobe.nicheUpperHinge.rotation.y-cornerTarget)>.002){bedroom2Wardrobe.nicheUpperHinge.rotation.y+=(cornerTarget-bedroom2Wardrobe.nicheUpperHinge.rotation.y)*kDoor;dirty=true;renderer.shadowMap.needsUpdate=true;}
  if(dirty){dirty=false;draw();}
  requestAnimationFrame(animate);}
-window.JAIPUR={scene,building,renderer,camera,go,viewpoints,fixtures,furniture,colliders,P,ceilings,doorPivots,kitchenStorage,kitchenFronts,kitchenDoorPivots,poojaDoorPivots,poojaTrayGroup,kitchenQA,r019Ledge,bedroom2Wardrobe,setBedroom2Sliding,setBedroom2UpperDoors,masterWardrobe,setMasterWardrobe1,setMasterBifold,setMasterUpperDoors,setStorageInspection,setPoojaOpen,setDiyaTrayOpen,setNight,setIronTable,setAO,setLivingRugVisible,
+window.JAIPUR={scene,building,renderer,camera,go,viewpoints,fixtures,furniture,colliders,P,ceilings,doorPivots,kitchenStorage,kitchenFronts,kitchenDoorPivots,poojaDoorPivots,poojaTrayGroup,kitchenQA,r019Ledge,bedroom2Wardrobe,setBedroom2Sliding,setBedroom2UpperDoors,masterWardrobe,setMasterCornerDoors,setMasterBifold,setMasterUpperDoors,setStorageInspection,setPoojaOpen,setDiyaTrayOpen,setNight,setIronTable,setAO,setLivingRugVisible,
  render,draw,width:27,ceiling:10,
  capture(id,w=1920,h=1280){go(id);renderer.setPixelRatio(1);renderer.setSize(w,h,false);composer.setPixelRatio(1);composer.setSize(w,h);camera.aspect=w/h;camera.updateProjectionMatrix();render();return canvas.toDataURL('image/png');},
  overhead(){go('overview');renderer.clippingPlanes=[new T.Plane(new T.Vector3(0,-1,0),3.8)];camera.position.set(13.5,85,27);camera.up.set(0,0,-1);camera.lookAt(13.5,0,27);camera.fov=39;camera.updateProjectionMatrix();render();return canvas.toDataURL('image/png');},
  resetUp(){camera.up.set(0,1,0);go('overview');},
  async glb(){
   const e=new window.JAIPUR_GLTFExporter(),saved=ceilings.visible,poojaWasOpen=poojaOpen,trayWasOpen=diyaTrayOpen;
-  const b2SlideWas=bedroom2SlideState,b2UpperWas={...bedroom2UpperOpen},mW1Was=masterW1State,mFoldWas={...masterFoldOpen},mUpperWas={...masterUpperOpen};
+  const b2SlideWas=bedroom2SlideState,b2UpperWas={...bedroom2UpperOpen},mCornerWas={...masterCornerOpen},mFoldWas={...masterFoldOpen},mUpperWas={...masterUpperOpen};
   ceilings.visible=true;
   const angles=kitchenDoorPivots.map(p=>p.hinge.rotation[p.axis]);
   kitchenDoorPivots.forEach(p=>p.hinge.rotation[p.axis]=0);
   const ironWas=ironOpen;setIronTable(true);setPoojaOpen(false);
   setBedroom2Sliding('closed',true,false);
   for(const side of ['left','right','corner'])setBedroom2UpperDoors(side,false,true,false);
-  setMasterWardrobe1('closed',true,false);for(const n of [2,3]){setMasterBifold(n,false,true,false);setMasterUpperDoors(n,false,true,false);}
+  for(const k of ['lower','loft'])setMasterCornerDoors(k,false,true,false);for(const n of [2,3]){setMasterBifold(n,false,true,false);setMasterUpperDoors(n,false,true,false);}
   const exportRoot=building.clone(true);
-  setMasterWardrobe1(mW1Was,true,false);for(const n of [2,3]){setMasterBifold(n,mFoldWas[n],true,false);setMasterUpperDoors(n,mUpperWas[n],true,false);}
+  for(const k of ['lower','loft'])setMasterCornerDoors(k,mCornerWas[k],true,false);for(const n of [2,3]){setMasterBifold(n,mFoldWas[n],true,false);setMasterUpperDoors(n,mUpperWas[n],true,false);}
   setBedroom2Sliding(b2SlideWas,true,false);
   for(const side of ['left','right','corner'])setBedroom2UpperDoors(side,b2UpperWas[side],true,false);
   setIronTable(ironWas);kitchenDoorPivots.forEach((p,i)=>p.hinge.rotation[p.axis]=angles[i]);
@@ -5905,7 +5907,7 @@ window.JAIPUR={scene,building,renderer,camera,go,viewpoints,fixtures,furniture,c
   // The concealed drawing-room rope wash lives on the scene, not the building: carry it into the static GLB.
   scene.children.filter(o=>o.isPointLight&&o.name==='Drawing room concealed rope-light wash').forEach(l=>{const c=l.clone();c.intensity=1.6;exportRoot.add(c);});
   exportRoot.scale.setScalar(ft);exportRoot.name='Suresh Ji first floor — metres';
-  exportRoot.userData={source:P.source,ceiling_m:10*ft,optional_partition:'omitted',ventilation_shafts:'three confirmed',kitchen:'Approved 14 September: four burners, double bowl sink, equal-width drying rack, hidden RO cutout, sink geyser, single lift-up chimney, fixed corner shelf',pooja:'Operable four-leaf pocket-fold cabinet with full-width fire-safe pull-out diya tray',r019:'Kitchen-living ledge in current working model; site measurements and joinery details pending',bedroom_2:'Two broad lower sliding shutters; paired hinged upper shutters per bay; 229 mm outer right compartment; export closed',master:'28 Nov 2026: three-bay wardrobe wall (1 ft deep sliding Wardrobe 1; bi-fold Wardrobes 2-3 with hinged lofts), bed group moved 1,128 mm south so only the bathroom-side bedside is in the D2 sightline, dresser by W1, no TV, D1 two-panel sliding door; export closed',provisional:P.provisional};
+  exportRoot.userData={source:P.source,ceiling_m:10*ft,optional_partition:'omitted',ventilation_shafts:'three confirmed',kitchen:'Approved 14 September: four burners, double bowl sink, equal-width drying rack, hidden RO cutout, sink geyser, single lift-up chimney, fixed corner shelf',pooja:'Operable four-leaf pocket-fold cabinet with full-width fire-safe pull-out diya tray',r019:'Kitchen-living ledge in current working model; site measurements and joinery details pending',bedroom_2:'Two broad lower sliding shutters; paired hinged upper shutters per bay; 229 mm outer right compartment; export closed',master:'28 Nov 2026 rev 4: two bi-fold wardrobes with hinged lofts and a full-length mirror with stool on the east wall; hinged 3 ft 8 in corner wardrobe by the shaft on the west wall; bed group out of the D2 door line; no TV; D1 two-panel sliding door; export closed',provisional:P.provisional};
   const out=await e.parseAsync(exportRoot,{binary:true,onlyVisible:false,maxTextureSize:512});
   ceilings.visible=saved;render();return Array.from(new Uint8Array(out));
  }

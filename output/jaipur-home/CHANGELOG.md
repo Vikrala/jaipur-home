@@ -2,6 +2,13 @@
 
 This folder is the single maintained model. New revisions update these files directly.
 
+## 28 November 2026 - Master corner wardrobe and full-length mirror (rev 4)
+
+- Beside the bed only the side tables remain, with the wall lamps, headboard art and bedside charging sockets kept (client choice). Removed the dresser, its mirror, stool and dresser socket.
+- Added a full-height hinged wardrobe on the west wall by the shaft, between the corner column and the shaft-side bed table: 1,118 mm (3 ft 8 in) x 610 mm overall, up to the 2,981 mm false ceiling. The client chose 3 ft 8 in because a 4 ft unit needs about 80-90 mm more than the 1,140 mm available. Two outward-opening hinged doors (about 545 mm each, stops at about 83 degrees so the north door clears the W1 curtain by about 20 mm) and a hinged loft pair; hanging at about 1,800 mm, shelf column and two internal drawers; Bedroom 2 greige finish. Its downlight moved in front of the doors.
+- Replaced the shallow Wardrobe 1 on the east wall with a 610 x 1,830 mm full-length mirror (bottom at 305 mm) and a stool beside it, next to the sliding shaft door.
+- Walkthrough: new corner wardrobe door/loft controls and viewpoints ("Master shaft-side corner wardrobe", "Master full-length mirror"); bi-fold controls relabelled north/south; Wardrobe 1 controls and the dresser viewpoint removed. Renders and static GLB rebuilt; `renders/master-dresser.png` deleted.
+
 ## 28 November 2026 - Master bed out of the door line; sliding rear-shaft door (rev 3)
 
 - Moved the master bed, both bedsides, hidden locker, art, sconces and bedside charging a further 450 mm towards the bathroom (1,128 mm from the architect position). Looking straight in through the room gate D2 (z 16.755-20.258 ft) you now face the bathroom-side bedside; the bed base stops at z 16.745 ft, just behind the wardrobe-end line. From inside the doorway the bed is still seen side-on at an angle. Plan: `concepts/master-bedroom-plan-rev3-2026-11-28.png`; view: `renders/master-door.png` and the new "Master bedroom from the room gate" viewpoint.

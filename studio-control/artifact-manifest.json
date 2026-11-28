@@ -1,6 +1,6 @@
 {
  "schema_version": "1.0",
- "generated_for": "MASTER-BED-DOORLINE-2026-11-28",
+ "generated_for": "MASTER-CORNER-WARDROBE-2026-11-28",
  "hash_algorithm": "sha256",
  "artifacts": [
   {
@@ -15,14 +15,14 @@
    "path": "docs/PROJECT_HANDOFF.md",
    "role": "Human-readable approved design continuity",
    "authority_rank": 2,
-   "sha256": "52c3b3711efb903603f9c737c5d46d0ab0e52f522c3bae5ade136092faaa0279"
+   "sha256": "4238b795f73a38f3ad7a9861b3585169e6ec6fbfd29a08626cdf9b7b3a38e003"
   },
   {
    "id": "design-state",
    "path": "docs/LATEST_COMPLETE_HOUSE_DESIGN.json",
    "role": "Structured approved design context",
    "authority_rank": 2,
-   "sha256": "de19d1a8246954f81782d425d8514b99159fb505f01751c81e7f28fcdbe349f6"
+   "sha256": "ece25126d8ffea17f85e83be3dc33977880b092f32aec7cfaf8e6234f45b14a6"
   },
   {
    "id": "architect-layout",
@@ -43,14 +43,14 @@
    "path": "output/jaipur-home/README.md",
    "role": "Current maintained-model summary",
    "authority_rank": 2,
-   "sha256": "dbed1820b9cb5659ea962169d92d9b5b740ae08c0e140fd94991b9cc57a8d447"
+   "sha256": "9c26a000dd42b850bc4a2851cc31dc2190e7848a326004b03240751efb5372f3"
   },
   {
    "id": "baseline-changelog",
    "path": "output/jaipur-home/CHANGELOG.md",
    "role": "Dated approved revision history",
    "authority_rank": 2,
-   "sha256": "a4d7768d3faf1cb79d27569cebff820c72fccf7d10b672e9d824aa2aa2cb9f88"
+   "sha256": "e15ea67024a8651a823d8ee40713212fd792bd8c325269c09c5958b9aa005d07"
   },
   {
    "id": "baseline-qa",
@@ -92,28 +92,28 @@
    "path": "output/jaipur-home/model/interior.js",
    "role": "Single maintained 3D model scene logic",
    "authority_rank": 2,
-   "sha256": "ec41153073379a6ff27e051b2e0261d45e0f46a8ce6d59db61d1d2e7acb28f80"
+   "sha256": "86e48f69e91f23ff3c0e50fd46c2cf3692a89864e7e4baf5e96107eda90a01a7"
   },
   {
    "id": "jaipur-first-floor.glb",
    "path": "output/jaipur-home/model/jaipur-first-floor.glb",
    "role": "Single maintained 3D model (GLB, metres)",
    "authority_rank": 2,
-   "sha256": "2d5cb8367ab93f77fa87bab2f55cfc5ad0b38f21146bf3c99fa9fcac7758f8a1"
+   "sha256": "07666a9f024ceec751844c509b800aea99edb3581b4741be8391b32555db9135"
   },
   {
    "id": "walkthrough.html",
    "path": "output/jaipur-home/walkthrough.html",
    "role": "Standalone walkthrough of the single model",
    "authority_rank": 2,
-   "sha256": "fcd33bd85ad3309d83f02db2c35796e217d2da092d6d518f5a11f57a79628b6e"
+   "sha256": "a2706408ee52580bb2d72b3f8e535d6f14ab626332cb740fa4618e0f5c14f0d0"
   },
   {
    "id": "rfis.json",
    "path": "studio-control/rfis.json",
    "role": "RFI register",
    "authority_rank": 2,
-   "sha256": "53650b6641543aa7c0570f797883178873a4239fc25764b5bf1d1317491cb844"
+   "sha256": "cf6b9043fa5d33f412488f9e0e39b52b84bec00b495639abbe1935183cb5ddc8"
   },
   {
    "id": "floor-tile-image",
@@ -141,7 +141,7 @@
    "path": "output/jaipur-home/walkthrough.template.html",
    "role": "Standalone walkthrough source template",
    "authority_rank": 2,
-   "sha256": "f93d5ff89b419829dfd3c424eb5a513af91cd690c47ebc1665a53e4d80f24dc2"
+   "sha256": "236978eb2270612a551ddc7a11b071af90d26d358bb7cee01c56ef3bfe8d58e1"
   },
   {
    "id": "main-index",
@@ -358,14 +358,14 @@
    "path": "studio-control/decision-log.json",
    "role": "Current ceiling design source, documentation or preview",
    "authority_rank": 2,
-   "sha256": "e1e963a845ce5abf4c04b65001e1124744f59c31dc9e311d9b3047b05d9137e3"
+   "sha256": "5d2cabbc22262ce50a2c2ba22c9346ea5584118e7bde3224f976596112e58426"
   },
   {
    "id": "project-state",
    "path": "studio-control/project-state.json",
    "role": "Current ceiling design source, documentation or preview",
    "authority_rank": 2,
-   "sha256": "10c46f36bcc275e9113cc7854b92f75477f9356b50e345a189f9e52b8ff7ae82"
+   "sha256": "61d482e3ff901b2f2b98b9f408dfe34f93a4ef6ba5931198c0fbe49bc0e74c99"
   },
   {
    "id": "drawing-room-ceiling",
@@ -442,42 +442,35 @@
    "path": "output/jaipur-home/model/master-bedroom-wardrobe-checks.json",
    "role": "Master bedroom wardrobe/bed/dresser geometry checks",
    "authority_rank": 3,
-   "sha256": "a82ae2f5a0d49608c028fe44d15e3bc5d1f8a0d70a0436535cfdc910cbd1757c"
+   "sha256": "48aa7e6d900114804a0880f9b8803ede1122e7417fc118b96b1ede11cd20cd5a"
   },
   {
    "id": "master-render",
    "path": "output/jaipur-home/renders/master.png",
    "role": "Master bedroom view",
    "authority_rank": 3,
-   "sha256": "449e26f62265d09103c6dd4f5ee23a76a0283aa961514ebc1429b51c1d6885b5"
+   "sha256": "a02e23038854b46f5361d40b4b277519e241876a6db32291d6e809afead7701b"
   },
   {
    "id": "master-reverse-render",
    "path": "output/jaipur-home/renders/master-reverse.png",
    "role": "Master wardrobe wall view",
    "authority_rank": 3,
-   "sha256": "e5f6283510a32434ff63e68bdec20b7e21b4783e907347742f78f2de4c5698b9"
-  },
-  {
-   "id": "master-dresser-render",
-   "path": "output/jaipur-home/renders/master-dresser.png",
-   "role": "Master dresser corner view",
-   "authority_rank": 3,
-   "sha256": "3d288e67612f6aedb19c704021df521c77928c40d92fa7ab81b0525d6120350d"
+   "sha256": "4c24549675a9f0a7a20bbaa55f0efbf44cc8f6e484dff6fda22ebeeccd2f579e"
   },
   {
    "id": "master-d1-render",
    "path": "output/jaipur-home/renders/master-d1.png",
    "role": "Master shaft door D1 view",
    "authority_rank": 3,
-   "sha256": "ff6d7dcf77207e95d7c90dcccf5bad8b6c1ece5d2a8943bf8d4fb1a635f16b95"
+   "sha256": "dbe54d0ae1ee514daaf7406e9206fc16a35d545987c1615a289f71ddbaabf1d9"
   },
   {
    "id": "master-wardrobe-open-render",
    "path": "output/jaipur-home/renders/master-wardrobe-open.png",
    "role": "Master wardrobes with bi-fold, loft and sliding doors open",
    "authority_rank": 3,
-   "sha256": "1fc3dce4b7b6c9abefc7c3a591a10e1dd0d609333d4e6883e1f9f1ab06a0b12d"
+   "sha256": "64d4830bc165043db870788f43cbf37c7e9579af1f482dd165f603053477bada"
   },
   {
    "id": "master-sketch-v2",
@@ -512,7 +505,7 @@
    "path": "output/jaipur-home/renders/master-door.png",
    "role": "Master bedroom straight view in through the room gate",
    "authority_rank": 3,
-   "sha256": "b2e62241986b56ec96711f417a179335bd42d633fe0d4375bf13e085152d7c44"
+   "sha256": "74b8d2ddc48c2e8eeeccb4fac0383d7cc6dc8c22779bd0f04489df36b94d2cac"
   },
   {
    "id": "master-plan-rev3",
@@ -520,6 +513,27 @@
    "role": "Master bedroom revision 3 plan as built",
    "authority_rank": 3,
    "sha256": "2a1b908803212936392af2fc5127d747adbdb2099726cc8b518a011ffbe330a0"
+  },
+  {
+   "id": "master-corner-wardrobe-render",
+   "path": "output/jaipur-home/renders/master-corner-wardrobe.png",
+   "role": "Master shaft-side corner wardrobe",
+   "authority_rank": 3,
+   "sha256": "edeac68bdad7c270d69a7527d0bff9cb6b0a753647c250b75ebe8d8fe58af3dc"
+  },
+  {
+   "id": "master-corner-wardrobe-open-render",
+   "path": "output/jaipur-home/renders/master-corner-wardrobe-open.png",
+   "role": "Master corner wardrobe doors and loft open",
+   "authority_rank": 3,
+   "sha256": "d09856f7e76846ade9d86008390a27069b98d905297dc26f886b62cefdaaae42"
+  },
+  {
+   "id": "master-mirror-render",
+   "path": "output/jaipur-home/renders/master-mirror.png",
+   "role": "Master full-length mirror and stool",
+   "authority_rank": 3,
+   "sha256": "51ed2288226147f3c8a38261fe7159dc0ab43d48c7d92e9ba952f61c99b09126"
   }
  ],
  "verification_rule": "A hash mismatch triggers targeted source review. User-authorised main-model changes are recorded by Git."

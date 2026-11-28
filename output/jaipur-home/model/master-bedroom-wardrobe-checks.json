@@ -6,9 +6,6 @@
  "audit": {
   "wardrobeRunMm": 3468,
   "bayWidthMm": 1156,
-  "wardrobe1OverallDepthMm": 305,
-  "wardrobe1ClearShelfDepthMm": 225,
-  "wardrobe1FrontBehindColumnFaceMm": 38,
   "wardrobes23OverallDepthMm": {
    "lowerFace": 606,
    "loftPulls": 616
@@ -25,18 +22,11 @@
   "bedFootToFoldedBifoldsMm": 419,
   "bedGroupShiftMm": 1128,
   "bedSouthEdgeToSouthWallMm": 1070,
-  "dresserMm": [
-   1113,
-   457,
-   762
-  ],
-  "dresserToBedsideMm": 30,
   "curvedPanelToWardrobeFrontMm": 203,
   "loftDoorTopMm": 2874,
   "hangingRailMm": 1798,
   "internalDrawerPackerMm": 100,
   "entrySwitchCentreMm": 1128,
-  "dresserSocketCentreMm": 960,
   "removed": [
    "Master west wardrobe",
    "Master upper TV storage",
@@ -63,10 +53,42 @@
    0,
    457
   ],
-  "d1": "two-track two-panel sliding door in the wall thickness; clear opening about 490 mm with one panel parked; glazing/frame assumed to match W1"
+  "d1": "two-track two-panel sliding door in the wall thickness; clear opening about 490 mm with one panel parked; glazing/frame assumed to match W1",
+  "rev4": "28 Nov 2026: Wardrobe 1 replaced by a full-length mirror and stool; dresser group removed; hinged corner wardrobe added",
+  "cornerWardrobeMm": {
+   "width": 1118,
+   "overallDepth": 616,
+   "heightToCeiling": 2981,
+   "zFt": [
+    5.3775,
+    9.0442
+   ]
+  },
+  "cornerWardrobeToBedTableMm": {
+   "granite": 16,
+   "carcass": 24
+  },
+  "cornerDoorsMm": {
+   "leafWidth": 545,
+   "openAngleDeg": 83,
+   "reachFromWallMm": 1124,
+   "northLeafToCurtainMm": 21
+  },
+  "cornerDoorSweepClashes": 0,
+  "fullLengthMirrorMm": {
+   "glass": [
+    610,
+    1830
+   ],
+   "bottom": 305
+  },
+  "mirrorStoolFt": [
+   10.95,
+   8.62
+  ]
  },
  "glb": {
-  "bytes": 21428376,
+  "bytes": 21004864,
   "nodes": 2788,
   "khrLights": 8,
   "ropeLightNodes": 4,
@@ -76,11 +98,13 @@
  "views": [
   "master",
   "master-reverse",
-  "master-dresser",
   "master-d1",
   "master-wardrobe-open",
   "master-ceiling",
-  "master-door"
+  "master-door",
+  "master-corner-wardrobe",
+  "master-corner-wardrobe-open",
+  "master-mirror"
  ],
  "date_rev3": "2026-11-28"
 }
