@@ -252,6 +252,17 @@
     "concepts/master-bedroom-hinged-door-swing-check-2026-11-28.png",
     "current maintained 3D model"
    ]
+  },
+  {
+   "id": "D-025",
+   "status": "approved",
+   "topic": "Master bed out of the door line; sliding rear-shaft door",
+   "decision": "28 Nov 2026: move the master bed group a further 450 mm (1,128 mm in total) towards the bathroom so that, looking straight in through the room gate D2, the bathroom-side bedside is in the door line and the bed stays behind the wardrobe-end line (its side remains visible at an angle). The dresser fills the corner to the north bedside (about 1,100 mm). D1 to the rear ventilation shaft is a sliding door (client confirmation): modelled as a two-panel, two-track slider in the wall thickness.",
+   "sources": [
+    "user-clarification",
+    "concepts/master-bedroom-plan-rev3-2026-11-28.png",
+    "current maintained 3D model"
+   ]
   }
  ]
 }

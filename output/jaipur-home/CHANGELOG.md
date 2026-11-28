@@ -2,6 +2,14 @@
 
 This folder is the single maintained model. New revisions update these files directly.
 
+## 28 November 2026 - Master bed out of the door line; sliding rear-shaft door (rev 3)
+
+- Moved the master bed, both bedsides, hidden locker, art, sconces and bedside charging a further 450 mm towards the bathroom (1,128 mm from the architect position). Looking straight in through the room gate D2 (z 16.755-20.258 ft) you now face the bathroom-side bedside; the bed base stops at z 16.745 ft, just behind the wardrobe-end line. From inside the doorway the bed is still seen side-on at an angle. Plan: `concepts/master-bedroom-plan-rev3-2026-11-28.png`; view: `renders/master-door.png` and the new "Master bedroom from the room gate" viewpoint.
+- Clearances: bed foot to closed wardrobe doors about 670 mm (419 mm with the bi-folds folded open); 1,070 mm clear in front of the bathroom gate; about 610 mm between the south bedside and the south wall.
+- The dresser fills the corner up to the north bedside (about 1,100 x 457 x 762 mm) with a wider mirror; its downlight follows it.
+- D1 to the rear ventilation shaft is a sliding door (client confirmation): two-panel, two-track aluminium slider in the wall thickness, glazing and charcoal frame assumed to match W1; about 490 mm clear with one panel parked. "Close doors" in the walkthrough slides it shut. RFI-017 item 1 now asks for frame, glazing and lock.
+- Curved ceiling panel, its surface light and the fan re-centred over the bed; one wardrobe-side downlight nudged clear of the panel. Master ceiling preview, reflected plan, master renders and the static GLB rebuilt.
+
 ## 28 November 2026 - Master bedroom three-bay wardrobe wall, moved bed group and dresser
 
 - Built client sketch revision 2 (`concepts/master-bedroom-three-wardrobe-sketch-2026-11-28-v2.png`) with the client's choices of bi-fold doors and no TV. The former TV wall, from the column face to the room-gate jamb (3,468 mm), is now three 1,156 mm wardrobes in the Bedroom 2 greige finish, full height with a filler to the 2,981 mm false ceiling.

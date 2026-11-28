@@ -21,12 +21,12 @@
    2316
   ],
   "bifoldProjectionFoldedMm": 270,
-  "bedFootToClosedDoorsMm": 682,
+  "bedFootToClosedDoorsMm": 670,
   "bedFootToFoldedBifoldsMm": 419,
-  "bedGroupShiftMm": 677,
-  "bedSouthEdgeToSouthWallMm": 1521,
+  "bedGroupShiftMm": 1128,
+  "bedSouthEdgeToSouthWallMm": 1070,
   "dresserMm": [
-   650,
+   1113,
    457,
    762
   ],
@@ -37,7 +37,6 @@
   "internalDrawerPackerMm": 100,
   "entrySwitchCentreMm": 1128,
   "dresserSocketCentreMm": 960,
-  "d1AsModelled": "opens outward into the rear shaft; leaf clear of Wardrobe 1 throughout; opening x 7.125-10.6275 ft fully unobstructed",
   "removed": [
    "Master west wardrobe",
    "Master upper TV storage",
@@ -54,10 +53,20 @@
    "master-d1",
    "master-ceiling"
   ],
-  "drawerVsFoldedBifoldClashes": 0
+  "drawerVsFoldedBifoldClashes": 0,
+  "bedBaseSouthEdgeFt": 16.745,
+  "doorBandZFt": [
+   16.755,
+   20.2575
+  ],
+  "bathroomSideBedsideInDoorBandMm": [
+   0,
+   457
+  ],
+  "d1": "two-track two-panel sliding door in the wall thickness; clear opening about 490 mm with one panel parked; glazing/frame assumed to match W1"
  },
  "glb": {
-  "bytes": 21543536,
+  "bytes": 21428376,
   "nodes": 2788,
   "khrLights": 8,
   "ropeLightNodes": 4,
@@ -70,6 +79,8 @@
   "master-dresser",
   "master-d1",
   "master-wardrobe-open",
-  "master-ceiling"
- ]
+  "master-ceiling",
+  "master-door"
+ ],
+ "date_rev3": "2026-11-28"
 }
