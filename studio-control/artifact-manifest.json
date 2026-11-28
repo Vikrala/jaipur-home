@@ -1,6 +1,6 @@
 {
  "schema_version": "1.0",
- "generated_for": "MASTER-SLIDING-WARDROBES-2026-11-28",
+ "generated_for": "MASTER-WARDROBE-SWAP-2026-11-28",
  "hash_algorithm": "sha256",
  "artifacts": [
   {
@@ -15,14 +15,14 @@
    "path": "docs/PROJECT_HANDOFF.md",
    "role": "Human-readable approved design continuity",
    "authority_rank": 2,
-   "sha256": "562d4d7a7791ca6e360502748edc313512ef92cd1c37fcdbbfe245362df7b390"
+   "sha256": "d5ed6dd4c61a6a1e9ab8365cfa103842e84c0fc0a87cb141808b3cde9d44c856"
   },
   {
    "id": "design-state",
    "path": "docs/LATEST_COMPLETE_HOUSE_DESIGN.json",
    "role": "Structured approved design context",
    "authority_rank": 2,
-   "sha256": "957510fa17c1b72a535405c6c08b2a6a06e86ac09a3afc9203181963cb8f7c2f"
+   "sha256": "36bb35e3fd6559b6a38a0f5700902932d8a2d0c976b2191c5c753d675b541a42"
   },
   {
    "id": "architect-layout",
@@ -43,14 +43,14 @@
    "path": "output/jaipur-home/README.md",
    "role": "Current maintained-model summary",
    "authority_rank": 2,
-   "sha256": "08393f0c46a8bfe7651bb776c6b4805f28226db0fbdd7e9cbddfcaf8f4b04492"
+   "sha256": "90742dd53b0b67a6cf35ff69f4d3ff63e86aae07cd52474f4385414f8f4c971b"
   },
   {
    "id": "baseline-changelog",
    "path": "output/jaipur-home/CHANGELOG.md",
    "role": "Dated approved revision history",
    "authority_rank": 2,
-   "sha256": "b205074fd43a53ab60cca1649a4b0eb28d33549bd5c1ac42dbe1efc2bdbc4ee6"
+   "sha256": "46367c2529494192d37ed6c38a871f4cdda3e33f62ad165b67cf9b175b9980bc"
   },
   {
    "id": "baseline-qa",
@@ -92,28 +92,28 @@
    "path": "output/jaipur-home/model/interior.js",
    "role": "Single maintained 3D model scene logic",
    "authority_rank": 2,
-   "sha256": "a099cb1a58a9429b1f84e94ba62f1c5b9b3455f20d12973b2cf01bf29967635f"
+   "sha256": "6bb0af61be9fad4a7dbaf9a757b5074741299c9602186d1e56768dd998477990"
   },
   {
    "id": "jaipur-first-floor.glb",
    "path": "output/jaipur-home/model/jaipur-first-floor.glb",
    "role": "Single maintained 3D model (GLB, metres)",
    "authority_rank": 2,
-   "sha256": "ea192cf7e9578f292d6f16389f6d418cb4703e5f689ae553a1652fd741203e7a"
+   "sha256": "87093ed630a98bd6f3ef0d60eee0d4c89c4c3f487045b9d8e8ec6e2ef936ca02"
   },
   {
    "id": "walkthrough.html",
    "path": "output/jaipur-home/walkthrough.html",
    "role": "Standalone walkthrough of the single model",
    "authority_rank": 2,
-   "sha256": "e2cee0b59c52713d48ff31619b92567ab67715dacf573a03c1956e7cec7c9c6b"
+   "sha256": "fd38f2f495b58e5fb46880f8d3a0c6746159ded005571cd51fc40ebe44213542"
   },
   {
    "id": "rfis.json",
    "path": "studio-control/rfis.json",
    "role": "RFI register",
    "authority_rank": 2,
-   "sha256": "470d74507e3ad3087d5fb23d05964039061b6c1f56036c2b7e4d7c9aaacaed80"
+   "sha256": "f80a0662cc8e96b9b68ec10dcc3736a881c04e0f95d9c32b33ce6f0357176561"
   },
   {
    "id": "floor-tile-image",
@@ -141,7 +141,7 @@
    "path": "output/jaipur-home/walkthrough.template.html",
    "role": "Standalone walkthrough source template",
    "authority_rank": 2,
-   "sha256": "2f02ab8aa93cbc7145671ed8a9a16f571f05045c38b3d59517029a4dbeccdebf"
+   "sha256": "60efc6d5b187bad95f12dbc47bb6292fa67afb774c15c6f4d1f490c001d36393"
   },
   {
    "id": "main-index",
@@ -358,7 +358,7 @@
    "path": "studio-control/decision-log.json",
    "role": "Current ceiling design source, documentation or preview",
    "authority_rank": 2,
-   "sha256": "d9b4dbaca61d5c2f6e23489723cd41a6a8ef2434f86bcbec61c478129facb620"
+   "sha256": "a97c408e57006d459125b4eafeced8c8adb0a8caddaf12cd5db195ec1f80343a"
   },
   {
    "id": "project-state",
@@ -442,35 +442,35 @@
    "path": "output/jaipur-home/model/master-bedroom-wardrobe-checks.json",
    "role": "Master bedroom wardrobe/bed/dresser geometry checks",
    "authority_rank": 3,
-   "sha256": "31e260fda12354a8a98175002b37ad4990e72d5bb423740765fee7803fad3f28"
+   "sha256": "e45136836c5aedb09f1bcb7ae765e1fa854c3581305cd28c2f5f3f6bc7e82e90"
   },
   {
    "id": "master-render",
    "path": "output/jaipur-home/renders/master.png",
    "role": "Master bedroom view",
    "authority_rank": 3,
-   "sha256": "4470099718a41fc82024a3951d039c5758fd4f9ea4495651714e7fafb419231d"
+   "sha256": "433b2a9a18fb21078fe5b134a81250c66ae6329b785dd43a2421b9fa960c6245"
   },
   {
    "id": "master-reverse-render",
    "path": "output/jaipur-home/renders/master-reverse.png",
    "role": "Master wardrobe wall view",
    "authority_rank": 3,
-   "sha256": "b3f5f82a4a3f5eb26816b45b323cc91d545ac7f5975b66b845d6632c30facfc9"
+   "sha256": "9b310c863b37d7a9359ea5401303ba021c1dc48c18eb1b1a409778898e5dc07f"
   },
   {
    "id": "master-d1-render",
    "path": "output/jaipur-home/renders/master-d1.png",
    "role": "Master shaft door D1 view",
    "authority_rank": 3,
-   "sha256": "424609a011982ed712d4526fe059394c07349bd447a1482c407469452ea624b0"
+   "sha256": "51a00c2a3ecf9fc63d87be2847b6db5d5f56f80758c04b9894e08a2bfe738374"
   },
   {
    "id": "master-wardrobe-open-render",
    "path": "output/jaipur-home/renders/master-wardrobe-open.png",
    "role": "Master wardrobes with bi-fold, loft and sliding doors open",
    "authority_rank": 3,
-   "sha256": "b160dd25ebb734185f0db7b438f6696f9eb14b47007a446dfe528e7f6a333396"
+   "sha256": "af9ec70d3bb8de1b5a427efea2cb911b909d47b53bd199ed6c73f72000ae8b1b"
   },
   {
    "id": "master-sketch-v2",
@@ -505,7 +505,7 @@
    "path": "output/jaipur-home/renders/master-door.png",
    "role": "Master bedroom straight view in through the room gate",
    "authority_rank": 3,
-   "sha256": "9548b3a74a12e6817ea2ba92f2db9c342dbaecb253b433461ce96d05b829650c"
+   "sha256": "f3c387ff5f4b6e75e80143c56a8894cccb50b8eb49894ace6d8938075a48ef5e"
   },
   {
    "id": "master-plan-rev3",
@@ -533,7 +533,7 @@
    "path": "output/jaipur-home/renders/master-mirror.png",
    "role": "Master full-length mirror and stool",
    "authority_rank": 3,
-   "sha256": "f266f3d135f550caf31853e7627abceb525d03ac4fa612ec9edb15fffe8cdde3"
+   "sha256": "7b8940d1ab5bc9a0a12c1fe09af6675018e3cb643b03d8c4208ba7f21a269ac8"
   }
  ],
  "verification_rule": "A hash mismatch triggers targeted source review. User-authorised main-model changes are recorded by Git."

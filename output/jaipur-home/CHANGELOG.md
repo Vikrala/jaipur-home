@@ -2,6 +2,15 @@
 
 This folder is the single maintained model. New revisions update these files directly.
 
+## 28 November 2026 - Master wardrobes moved to the shaft end; mirror and stool beside the room door
+
+- Client: the two sliding-door wardrobes on the east wall move north, to the column face by the rear shaft (now z 5.378–12.963 ft, 2,312 mm). The full-length mirror and stool move to the south end of that wall, beside the room door D2.
+  - The mirror is 610 x 1,830 mm, 305 mm off the floor, centred about 1,410 mm from the door opening. Its frame stops about 108 mm short of the D2 opening.
+  - The stool sits between the mirror and the wardrobe end, about 88 mm off the wardrobe.
+- Consequence at D1 (rear-shaft sliding door): the wardrobe's north end now stands about 114 mm in front of the east half of D1, overlapping it by about 267 mm. D1 opens on its west half as modelled, so the ~490 mm clear opening is unchanged. The east glazed panel becomes the parked/fixed panel behind the wardrobe end and some shaft light on that side is lost. Added to RFI-017.
+- The bed foot now faces the wardrobes for only about 690 mm of its length, and the mirror and stool for the rest. The downlight at the south end now lights the mirror; the other still washes the wardrobe fronts.
+- Walkthrough text, the mirror and D1 viewpoints, the static GLB and the master renders were rebuilt. Collider check: no overlaps between master furniture, no master viewpoint inside an object, no browser errors.
+
 ## 28 November 2026 - Master wardrobes in front of the bed: sliding doors instead of bi-folds
 
 - Client: the two wardrobes on the east wall facing the bed foot (Wardrobes 2–3) now have sliding doors in place of the bi-folds. They use two broad sliding shutters, one per 1,156 mm bay, about 1,174 x 2,304 mm each with a 35 mm overlap, on a two-track system (north leaf inner track, south leaf outer). This is the same principle as Bedroom 2. Opening one leaf parks it over the other bay, so one bay is fully open at a time. The pulls are flush finger-pull strips so the inner leaf passes behind the outer.

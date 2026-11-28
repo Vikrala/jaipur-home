@@ -725,7 +725,11 @@ function buildMasterWardrobe(){
  // Wardrobes 2–3: 2 ft deep, hanging + shelf column, two sliding lower shutters, hinged lofts (client, 28 Nov 2026).
  // Carcass 1.84 ft (561 mm) + a 49 mm two-track sliding zone = 2 ft (610 mm) overall, so the bed-foot passage is unchanged.
  const W=2*bay,D=1.84,main=new T.Group();main.name='Master wardrobes 2–3 — sliding';
- main.position.set(wallX-D/2,0,Z0+bay+W/2);main.rotation.y=-Math.PI/2;building.add(main);
+ // Client 28 Nov 2026 (later): the two wardrobes slide north to the column face by the rear shaft (z 5.3775-12.9625 ft);
+ // the mirror and stool move to the south end beside the room door D2. The wardrobe's north 267 mm sits in front of the
+ // east half of the shaft door D1 (114 mm off the wall face); D1 opens on its west half (as modelled), so its ~490 mm
+ // clear opening is unaffected, but the east glazed panel becomes a fixed/parked panel behind the wardrobe end (RFI-017).
+ main.position.set(wallX-D/2,0,Z0+W/2);main.rotation.y=-Math.PI/2;building.add(main);
  carcass(main,W,D,'Master wardrobes 2–3',b2Face);
  box(.07,H-.20,D-.06,0,(H+.20)/2,-.03,b2Inside,main,'Master wardrobe 2/3 central divider');
  const colW=1.30,upperDoors=[];
@@ -768,9 +772,9 @@ function buildMasterWardrobe(){
   box(.04,.62,.012,hx,3.45,.031,oak,leaf,'Master wardrobe '+n+' flush finger-pull strip');
   slides[n]=leaf;
  }
- collision('Master wardrobes 2–3',wallX-2,Z0+bay,wallX,Z1,H,'cabinet');
- furniture.push({name:'Master wardrobes 2–3',type:'cabinet',x:wallX-1,z:Z0+bay+W/2,w:2,d:W,h:H});
- feature('Master wardrobes 2–3 — sliding','joinery',wallX-1,Z0+bay+W/2,2,W,H,'Client 28 Nov 2026: two broad sliding lower shutters (about 1,174 x 2,304 mm, 35 mm overlap) on a two-track system replace the bi-folds; nothing swings towards the bed, so the full ~670 mm bed-foot passage stays clear with a bay open; one bay open at a time. Paired hinged loft doors; 2 ft (610 mm) overall with hanging rail and shelf column. Use a rated top-hung or bottom-rolling heavy-duty sliding system with anti-jump stops and soft-close for 2.3 m leaves (RFI-017)');
+ collision('Master wardrobes 2–3',wallX-2,Z0,wallX,Z0+W,H,'cabinet');
+ furniture.push({name:'Master wardrobes 2–3',type:'cabinet',x:wallX-1,z:Z0+W/2,w:2,d:W,h:H});
+ feature('Master wardrobes 2–3 — sliding','joinery',wallX-1,Z0+W/2,2,W,H,'Client 28 Nov 2026: two broad sliding lower shutters (about 1,174 x 2,304 mm, 35 mm overlap) on a two-track system replace the bi-folds; nothing swings towards the bed, so the full ~670 mm bed-foot passage stays clear with a bay open; one bay open at a time. Paired hinged loft doors; 2 ft (610 mm) overall with hanging rail and shelf column. Use a rated top-hung or bottom-rolling heavy-duty sliding system with anti-jump stops and soft-close for 2.3 m leaves (RFI-017)');
  return {corner,cornerDoors,main,slides,slideX,upperDoors,bay,W,D,H,loftY,Z0,Z1};
 }
 const masterWardrobe=buildMasterWardrobe();
@@ -781,14 +785,15 @@ const masterWardrobe=buildMasterWardrobe();
 switchPanel('Master entry controls — south wall beyond the open D2 leaf',8.0,3.7,20.2575-.02,Math.PI,4);
 feature('Master entry controls location','electrical',8.0,20.2575-.03,.68,.1,3.9,'Client 28 Nov 2026: 4-module plate on the south wall just past the open room door (about 1,145 mm from the corner to plate centre); hidden while the door is only part open. Fit a door stopper so the leaf cannot hit the plate; confirm leaf width and conduit route on site (RFI-017)');
 
-// MASTER FULL-LENGTH MIRROR AND STOOL (rev 4, 28 Nov 2026): in place of the former shallow Wardrobe 1, on the east wall
-// between the corner column and the north sliding-door wardrobe, beside the sliding shaft door D1. Mirror 2 ft x 6 ft
-// (610 x 1,830 mm) from 1 ft (305 mm) above the floor; a stool beside it, clear of the mirror's lower half.
-wallMirror('Master full-length mirror',11.7525-.03,1.0,7.0,2.0,6.0,-Math.PI/2,'Client 28 Nov 2026: full-length mirror replaces Wardrobe 1; 610 x 1,830 mm indicative, safety-backed glass fixed to the wall');
-{const st=new T.Group();st.name='Master mirror stool';st.position.set(10.95,0,8.62);building.add(st);
+// MASTER FULL-LENGTH MIRROR AND STOOL (rev 4, 28 Nov 2026; moved later the same day at the client's request): on the east
+// wall at the south end, between the sliding-door wardrobes (end at z 12.9625 ft) and the room door D2 (jamb z 16.755 ft).
+// Mirror 2 ft x 6 ft (610 x 1,830 mm) from 1 ft (305 mm) above the floor, centred z 15.35 ft (frame about 108 mm off the
+// D2 opening); the stool sits north of it, between the mirror and the wardrobe end, clear of the mirror's lower half.
+wallMirror('Master full-length mirror',11.7525-.03,1.0,15.35,2.0,6.0,-Math.PI/2,'Client 28 Nov 2026: full-length mirror on the east wall beside the room door D2; 610 x 1,830 mm indicative, safety-backed glass fixed to the wall');
+{const st=new T.Group();st.name='Master mirror stool';st.position.set(10.95,0,13.75);building.add(st);
  cylinder(.50,.12,0,1.40,0,linen,st,.50);cylinder(.48,1.28,0,.70,0,oak,st,.42);
- collision('Master mirror stool',10.45,8.12,11.45,9.12,1.46,'stool');
- feature('Master mirror stool','furniture',10.95,8.62,1.0,1.0,1.46,'Client 28 Nov 2026: stool beside the full-length mirror');}
+ collision('Master mirror stool',10.45,13.25,11.45,14.25,1.46,'stool');
+ feature('Master mirror stool','furniture',10.95,13.75,1.0,1.0,1.46,'Client 28 Nov 2026: stool beside the full-length mirror, near the room door');}
 
 // R-011 (revised architect plan 14 Oct 2026): the Bedroom 2 TV unit is replaced by a STUDY UNIT, 5 ft wide x 1 ft 6 in deep
 // (outline measured from the PDF vectors: x 16.19-21.19 ft, z 10.88-12.37 ft). Its face is 3 ft 9 in from the bed foot (plan dimension
@@ -1607,7 +1612,7 @@ const viewpoints={
  'r019-storage':{name:'Kitchen-living ledge — kitchen drawers',pos:[12.2,4.45,40.6],target:[8.5,1.8,36.5],room:'kitchen',fov:60,detail:'Working model · kitchen-facing two-stack drawer storage · floor-supported, no dining or appliance change'},
  'kitchen-detail':{name:'Kitchen worktop',pos:[px(397),4.95,pz(783)],target:[px(247),4.8,pz(814)],room:'kitchen',detail:'One lift-up hood gate · sink-width rack · direct RO tap · accessible fixed corner shelf'},
  master:{name:'Master bedroom',pos:[8.4,5.1,19.5],target:[3.3,3.0,11.6],detail:'Bed out of the door line · hinged corner wardrobe by the shaft · two sliding-door wardrobes and a full-length mirror · no TV'},
- 'master-reverse':{name:'Master wardrobe wall',pos:[3.2,5.0,18.9],target:[10.6,4.4,11.0],room:'master',fov:78,detail:'Full-length mirror and stool by the shaft door · two sliding-door wardrobes with hinged lofts · use the master wardrobe controls'},
+ 'master-reverse':{name:'Master wardrobe wall',pos:[3.2,5.0,18.9],target:[10.6,4.4,11.0],room:'master',fov:78,detail:'Two sliding-door wardrobes by the shaft door · full-length mirror and stool beside the room door · use the master wardrobe controls'},
  'bedroom-2':{name:'Bedroom 2',pos:[px(415),5.15,pz(266)],target:[px(520),3.2,pz(120)],detail:'Mattress-height floating bedside · tall mirror · two-bay sliding wardrobe with paired upper shutters'},
  'bedroom-2-wardrobe':{name:'Bedroom 2 wardrobe',pos:[16.0,4.6,9.0],target:[25.0,4.6,7.2],room:'bedroom-2',fov:84,detail:'Two full-width lower sliding shutters; each upper bay has two hinged doors. Use the Bedroom 2 controls to open either bay'},
  'bedroom-2-wardrobe-detail':{name:'Bedroom 2 wardrobe detail',pos:[18.1,4.55,10.35],target:[24.6,4.75,6.5],room:'bedroom-2',fov:73,detail:'Closer view of the sliding shutters, upper hinges, split pull-outs and the full 229 mm clear right compartment'},
@@ -1635,9 +1640,9 @@ viewpoints['corner-storage']={name:'Kitchen corner shelf',pos:[4.4,3.2,44.6],tar
 viewpoints['living-ceiling']={name:'Drawing room flowing ceiling',pos:[13.0,5.25,31.8],target:[13.0,9.78,29.5],room:'living',fov:76,detail:'White outer and centre fields match the kitchen · veined amber ring recessed behind white reveals · diffuse concealed rope wash · centre fan'};
 viewpoints['master-ceiling']={name:'Master bedroom curved ceiling',pos:[8.6,5.2,16.2],target:[5.4,9.55,12.4],room:'master',fov:76,detail:'Softly curved white central panel over the moved bed, kept clear of the wardrobe fronts; warm cove and fan'};
 viewpoints['master-corner-wardrobe']={name:'Master shaft-side corner wardrobe',pos:[7.0,5.0,8.2],target:[1.4,4.6,7.2],room:'master',fov:72,detail:'3 ft 8 in x 2 ft full-height wardrobe with outward-opening hinged doors and lofts, between the column and the bed table'};
-viewpoints['master-mirror']={name:'Master full-length mirror',pos:[5.6,5.0,7.3],target:[11.7,3.4,7.6],room:'master',fov:56,detail:'Full-length mirror and stool beside the sliding shaft door, where Wardrobe 1 was'};
+viewpoints['master-mirror']={name:'Master full-length mirror',pos:[5.6,5.0,14.6],target:[11.7,3.4,14.9],room:'master',fov:60,detail:'Full-length mirror and stool on the east wall beside the room door, south of the sliding-door wardrobes'};
 viewpoints['master-door']={name:'Master bedroom from the room gate',pos:[12.6,5.2,18.5],target:[0.8,3.6,18.5],room:'master',fov:46,detail:'Straight in through D2: the door line meets the bathroom-side bedside; the bed sits just outside it, behind the wardrobe-end line (its side is still seen at an angle)'};
-viewpoints['master-d1']={name:'Master shaft door D1',pos:[8.3,5.3,14.2],target:[10.2,4.4,5.8],room:'master',fov:78,detail:'Two-panel sliding door to the rear shaft; the full-length mirror and stool sit beside it'};
+viewpoints['master-d1']={name:'Master shaft door D1',pos:[8.3,5.3,14.2],target:[10.2,4.4,5.8],room:'master',fov:78,detail:'Two-panel sliding door to the rear shaft; the north sliding-door wardrobe ends beside it, in front of its east (parked) panel'};
 viewpoints['bedroom-2-ceiling']={name:'Bedroom 2 wave ceiling',pos:[19.1,5.2,7.0],target:[19.1,9.55,6.3],room:'bedroom-2',fov:76,detail:'Parallel flowing PoP ribs in a warm rectangular recess; wardrobe junction retained'};
 viewpoints['bedroom-2-niche']={name:'Bedroom 2 bedside niche',pos:[20.9,4.7,1.45],target:[26.0,4.3,1.38],room:'bedroom-2',fov:72,detail:'About 600 mm open niche aligned with the floating bedside · four equal lit tiers · mirror stops below the corner upper door'};
 viewpoints['bedroom-3-ceiling']={name:'Bedroom 3 nested ceiling',pos:[21.0,5.2,48.0],target:[21.0,9.55,47.0],room:'bedroom-3',fov:76,detail:'Two rounded stepped PoP bands · warm cove lines · suspended light cluster'};
@@ -1853,7 +1858,7 @@ window.JAIPUR={scene,building,renderer,camera,go,viewpoints,fixtures,furniture,c
   // The concealed drawing-room rope wash lives on the scene, not the building: carry it into the static GLB.
   scene.children.filter(o=>o.isPointLight&&o.name==='Drawing room concealed rope-light wash').forEach(l=>{const c=l.clone();c.intensity=1.6;exportRoot.add(c);});
   exportRoot.scale.setScalar(ft);exportRoot.name='Suresh Ji first floor — metres';
-  exportRoot.userData={source:P.source,ceiling_m:10*ft,optional_partition:'omitted',ventilation_shafts:'three confirmed',kitchen:'Approved 14 September: four burners, double bowl sink, equal-width drying rack, hidden RO cutout, sink geyser, single lift-up chimney, fixed corner shelf',pooja:'Operable four-leaf pocket-fold cabinet with full-width fire-safe pull-out diya tray',r019:'Kitchen-living ledge in current working model; site measurements and joinery details pending',bedroom_2:'Two broad lower sliding shutters; paired hinged upper shutters per bay; 229 mm outer right compartment; export closed',master:'28 Nov 2026 rev 4 (sliding doors 28 Nov): two sliding-door wardrobes with hinged lofts and a full-length mirror with stool on the east wall; hinged 3 ft 8 in corner wardrobe by the shaft on the west wall; bed group out of the D2 door line; no TV; D1 two-panel sliding door; export closed',provisional:P.provisional};
+  exportRoot.userData={source:P.source,ceiling_m:10*ft,optional_partition:'omitted',ventilation_shafts:'three confirmed',kitchen:'Approved 14 September: four burners, double bowl sink, equal-width drying rack, hidden RO cutout, sink geyser, single lift-up chimney, fixed corner shelf',pooja:'Operable four-leaf pocket-fold cabinet with full-width fire-safe pull-out diya tray',r019:'Kitchen-living ledge in current working model; site measurements and joinery details pending',bedroom_2:'Two broad lower sliding shutters; paired hinged upper shutters per bay; 229 mm outer right compartment; export closed',master:'28 Nov 2026 rev 4 (sliding doors 28 Nov): two sliding-door wardrobes with hinged lofts and a full-length mirror with stool beside the room door on the east wall; hinged 3 ft 8 in corner wardrobe by the shaft on the west wall; bed group out of the D2 door line; no TV; D1 two-panel sliding door; export closed',provisional:P.provisional};
   const out=await e.parseAsync(exportRoot,{binary:true,onlyVisible:false,maxTextureSize:512});
   ceilings.visible=saved;render();return Array.from(new Uint8Array(out));
  }

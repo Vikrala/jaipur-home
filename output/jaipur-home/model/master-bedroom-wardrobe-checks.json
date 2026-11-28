@@ -69,11 +69,13 @@
     610,
     1830
    ],
-   "bottom": 305
+   "bottom": 305,
+   "centreZFt": 15.35,
+   "frameToD2OpeningMm": 108
   },
   "mirrorStoolFt": [
    10.95,
-   8.62
+   13.75
   ],
   "entrySwitch": {
    "wall": "south wall, just beyond the open D2 leaf (not on joinery)",
@@ -102,7 +104,17 @@
     "Open north sliding door",
     "Close north sliding door"
    ]
-  }
+  },
+  "wardrobes23Zft": [
+   5.3775,
+   12.9625
+  ],
+  "d1Overlap": {
+   "wardrobeEndInFrontOfD1EastHalfMm": 267,
+   "gapToWallFaceMm": 114,
+   "d1OpensOn": "west half (~490 mm clear)"
+  },
+  "masterColliderOverlaps": 0
  },
  "glb": {
   "bytes": 21143896,

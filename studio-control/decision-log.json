@@ -293,6 +293,16 @@
     "user-clarification",
     "current maintained 3D model"
    ]
+  },
+  {
+   "id": "D-029",
+   "status": "approved",
+   "topic": "Master wardrobes to the shaft end; mirror and stool beside the room door",
+   "decision": "28 Nov 2026 (client): the two sliding-door wardrobes on the master east wall move north to the column face by the rear shaft, and the full-length mirror and stool move to the south end beside the room door D2. Accepted consequence: the wardrobe end stands in front of the east half of the shaft door D1, which opens on its west half only.",
+   "sources": [
+    "user-clarification",
+    "current maintained 3D model"
+   ]
   }
  ]
 }
