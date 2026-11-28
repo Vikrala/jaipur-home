@@ -271,23 +271,23 @@
     },
     "bedrooms": {
       "master": {
-        "modelled_layout": "28 Nov 2026 rev 4: east wall = full-length mirror and stool beside the sliding shaft door, then two 2 ft bi-fold wardrobes with hinged lofts; west wall = hinged 3 ft 8 in corner wardrobe by the shaft, then bed 6 ft x 6 ft 6 in between side tables, moved 1,128 mm so the bathroom-side table is in the D2 door line; no TV, no dresser",
+        "modelled_layout": "28 Nov 2026 rev 4: east wall = full-length mirror and stool beside the sliding shaft door, then two 2 ft sliding-door wardrobes with hinged lofts; west wall = hinged 3 ft 8 in corner wardrobe by the shaft, then bed 6 ft x 6 ft 6 in between side tables, moved 1,128 mm so the bathroom-side table is in the D2 door line; no TV, no dresser",
         "wardrobe_wall": {
           "run_mm": 3468,
           "bays_mm": 1156,
           "wardrobe_1": "removed in rev 4; replaced by a 610 x 1,830 mm full-length mirror (bottom at 305 mm) and a stool",
-          "wardrobes_2_3": "about 610 mm overall, hanging rail at about 1,800 mm with shelf above, shelf column, internal drawers behind a 100 mm packer, bi-fold lower doors (four 276 mm leaves per bay on a 280 mm module), paired hinged loft doors with tops about 6 mm under the 2,981 mm false ceiling (28 Nov 2026)",
+          "wardrobes_2_3": "about 610 mm overall (561 mm carcass + 49 mm two-track sliding zone), hanging rail at about 1,800 mm with shelf above, shelf column, full-width internal drawers, two broad sliding shutters (one per bay, about 1,174 x 2,304 mm, 35 mm overlap; client 28 Nov 2026, replaced the bi-folds), paired hinged loft doors with tops about 6 mm under the 2,981 mm false ceiling",
           "finish": "Bedroom 2 warm matte greige shutters, light grey carcass, walnut pulls; carcass to the 2,981 mm false ceiling, no filler strip"
         },
         "clearances_mm": {
           "bed_foot_to_closed_doors": 670,
-          "bed_foot_to_folded_bifolds": 419,
-          "bed_edge_to_south_wall_in_front_of_bathroom_gate": 1070
+          "bed_edge_to_south_wall_in_front_of_bathroom_gate": 1070,
+          "bed_foot_to_closed_or_open_sliding_doors": 670
         },
         "services": "entry switchboard on the south wall just beyond the open D2 leaf (plate centre about 1,145 mm from the south-east corner, 1,128 mm high; door stopper; hidden while the door is part open, client accepted 28 Nov 2026) - not on joinery; downlights by the bathroom gate and washing the wardrobe fronts; surface light on the curved panel; fan moved with the bed",
         "removed": "TV, console, both TV-wall stores, east-wall store mirror, west wardrobe by the bathroom gate",
         "intent": "clear floor, bedside controls, closed storage",
-        "execution_hold": "RFI-017 (D1 slider frame/glazing/lock, measured run, bi-fold hardware, corner wardrobe fit, switch conduit and door stopper) and RFI-014 (ceiling)",
+        "execution_hold": "RFI-017 (D1 slider frame/glazing/lock, measured run, heavy-duty wardrobe sliding hardware, corner wardrobe fit, switch conduit and door stopper) and RFI-014 (ceiling)",
         "shaft_door_d1": "two-panel, two-track sliding door in the wall thickness (client confirmation 28 Nov 2026); glazing and charcoal frame assumed to match W1; about 490 mm clear with one panel parked",
         "corner_wardrobe": "west wall by the shaft, z 5.3775-9.044 ft: 1,118 mm (3 ft 8 in, client choice) x 610 mm overall, full height to the false ceiling; two outward-opening hinged doors (about 545 mm each, 83 degree stops) and two hinged loft doors; hanging at about 1,800 mm, shelf column, two internal drawers; Bedroom 2 greige finish",
         "bedside": "only side tables, wall lamps, headboard art and bedside charging sockets"

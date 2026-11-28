@@ -283,6 +283,16 @@
     "user-clarification",
     "current maintained 3D model"
    ]
+  },
+  {
+   "id": "D-028",
+   "status": "approved",
+   "topic": "Master wardrobes in front of the bed: sliding doors instead of bi-folds",
+   "decision": "28 Nov 2026 (client): Wardrobes 2–3 on the east wall facing the bed use sliding doors, not bi-folds. Modelled as two broad sliding shutters, one per 1,156 mm bay, on a two-track system with a 35 mm overlap (as in Bedroom 2); one bay open at a time; 610 mm overall depth kept; hinged lofts unchanged. Supersedes the bi-fold part of D-024.",
+   "sources": [
+    "user-clarification",
+    "current maintained 3D model"
+   ]
   }
  ]
 }

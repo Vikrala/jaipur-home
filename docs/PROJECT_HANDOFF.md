@@ -49,7 +49,7 @@ Git history records current model changes. A Git commit tracks the design state;
 
 | Zone | Printed drawing size / description | Status in current design |
 | --- | --- | --- |
-| Master bedroom | 11 ft × 15 ft 3 in | 28 Nov 2026: three-bay wardrobe wall (305 mm sliding Wardrobe 1 by D1, bi-fold Wardrobes 2–3), bed group moved 677 mm towards the gate, dresser by W1, no TV |
+| Master bedroom | 11 ft × 15 ft 3 in | 28 Nov 2026: three-bay wardrobe wall (305 mm sliding Wardrobe 1 by D1, Wardrobes 2–3, sliding doors from 28 Nov), bed group moved 677 mm towards the gate, dresser by W1, no TV |
 | Bedroom 2 | 14 ft 1½ in × 12 ft 3 in | Bed group shifted toward almirah in latest revision; see §6 |
 | Bedroom 3 | 10 ft 6 in × 15 ft 6 in | East-wall run per the 14 Oct revised plan (R-011): 2 ft 9 in wardrobe, 2 ft store with mirror, 5 ft x 1 ft 9 in folding iron table, 1 ft 6 in shelf, 4 ft 3 in wardrobe |
 | Master bathroom | 5 ft 7½ in × 9 ft plus washing niche | Interior concept retained; wet-area details are not fabrication-issued |
@@ -218,7 +218,8 @@ These were included in the original coordinated whole-home model. They are not n
 - **Rev 3 (28 Nov 2026, D-025):** bed (6 ft × 6 ft 6 in), both bedsides, hidden locker, art, sconces and bedside charging moved 1,128 mm south in total. Looking straight in through the room gate D2 you face the bathroom-side bedside; the bed edge stops on the wardrobe-end line (the bed is still seen side-on at an angle). Bed foot to closed doors about 670 mm (419 mm with the bi-folds folded open); 1,070 mm clear in front of the bathroom gate. D1 to the rear shaft is a two-panel sliding door in the wall thickness.
 - **Rev 4 (28 Nov 2026, D-026):** the dresser group is removed (beside the bed: only side tables, lamps, art and sockets). A full-height hinged corner wardrobe, 1,118 mm (3 ft 8 in, client choice) × 610 mm, stands on the west wall by the shaft between the column and the bed table; doors open outward. The shallow Wardrobe 1 on the east wall is replaced by a 610 × 1,830 mm full-length mirror and a stool. Curved ceiling panel re-centred and kept about 203 mm off the wardrobe fronts.
 - **28 Nov 2026 (D-027):** all wardrobes run to the ceiling: master and Bedroom 3 loft shutters stop about 6 mm under the 2,981 mm false ceiling, Bedroom 2 uppers about 5 mm under the east drop; Bedroom 3 wardrobes and store rise from 8 ft 7 in to full height with a loft split. The master entry switchboard is not on joinery: it is on the south wall just beyond the open D2 leaf (plate centre about 1,145 mm from the corner, 1,128 mm high); door stopper required; hidden while the door is part open (client accepted).
-- Holds: RFI-017 (D1 hinge side on site, measured run, bi-fold hardware, Wardrobe 1 track, switch box) and RFI-014.
+- **28 Nov 2026 (D-028):** Wardrobes 2–3 in front of the bed have two broad sliding shutters (one per bay, two-track, 35 mm overlap) instead of bi-folds; 610 mm overall kept (561 mm carcass + 49 mm sliding zone); bed-foot passage about 670 mm with nothing swinging into it; drawer packer removed; hinged lofts unchanged.
+- Holds: RFI-017 (D1 slider details, measured run, heavy-duty wardrobe sliding hardware, corner wardrobe fit, switch conduit and door stopper) and RFI-014.
 - Original design intent retained: older-adult-friendly clear floor, bedside controls and closed storage.
 
 ### Bedroom 2 — latest change

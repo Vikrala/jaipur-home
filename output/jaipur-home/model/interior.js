@@ -675,8 +675,8 @@ const bedroom2Wardrobe=buildBedroom2Wardrobe();
 // MASTER WARDROBE WALL — client sketch revision 2 (28 Nov 2026). East wall from the column face (z 5.3775 ft) to the
 // D2 north jamb (z 16.755 ft): three equal bays of 3.7925 ft (1,156 mm), Bedroom 2 finishes. 28 Nov 2026 (client): carcass
 // runs to the 9.78 ft false ceiling and the loft shutters stop about 6 mm under it (no recessed filler band). Rev 4 (28 Nov 2026): the shallow north bay (Wardrobe 1) is replaced by a full-length
-// mirror and stool beside the shaft door D1; a hinged corner wardrobe is added on the west wall. Wardrobes 2 and 3 are 2 ft deep with hanging space, two bi-fold pairs per bay
-// (four leaves on a 280 mm module, about 270 mm projection when folded) and paired hinged loft doors.
+// mirror and stool beside the shaft door D1; a hinged corner wardrobe is added on the west wall. Wardrobes 2 and 3 (in front of the bed) are 2 ft deep with hanging space,
+// two broad sliding shutters on a two-track system (client, 28 Nov 2026; replaced the bi-folds) and paired hinged loft doors.
 function buildMasterWardrobe(){
  const Z0=5.3775,Z1=16.755,bay=(Z1-Z0)/3,H=ceilingLevels.master-.005,loftY=7.88,wallX=11.7525;
  const doorBottom=.24,doorTop=loftY-.04,doorH=doorTop-doorBottom;
@@ -722,57 +722,56 @@ function buildMasterWardrobe(){
  collision('Master shaft-side corner wardrobe',.75,CZ0,2.75,CZ0+CW,H,'cabinet');
  furniture.push({name:'Master shaft-side corner wardrobe',type:'cabinet',x:1.75,z:CZ0+CW/2,w:2,d:CW,h:H});
  feature('Master shaft-side corner wardrobe','joinery',1.75,CZ0+CW/2,2,CW,H,'Client 28 Nov 2026: full-height wardrobe on the west wall by the shaft, 1,118 mm (3 ft 8 in, client choice) x 610 mm overall, two outward-opening hinged doors (about 550 mm each, stop at about 83 degrees to clear the W1 curtain) and a hinged loft pair; hanging at about 1,800 mm, shelf column, two internal drawers. Confirm wall, column and bed-table clearances on site (RFI-017)');
- // Wardrobes 2–3: 2 ft deep, hanging + shelf column, bi-fold lower doors, hinged lofts.
- // Carcass 1.88 ft: the bi-fold leaves, loft doors and pulls finish inside the 2 ft (610 mm) overall depth.
- const W=2*bay,D=1.88,main=new T.Group();main.name='Master wardrobes 2–3 — bi-fold';
+ // Wardrobes 2–3: 2 ft deep, hanging + shelf column, two sliding lower shutters, hinged lofts (client, 28 Nov 2026).
+ // Carcass 1.84 ft (561 mm) + a 49 mm two-track sliding zone = 2 ft (610 mm) overall, so the bed-foot passage is unchanged.
+ const W=2*bay,D=1.84,main=new T.Group();main.name='Master wardrobes 2–3 — sliding';
  main.position.set(wallX-D/2,0,Z0+bay+W/2);main.rotation.y=-Math.PI/2;building.add(main);
  carcass(main,W,D,'Master wardrobes 2–3',b2Face);
  box(.07,H-.20,D-.06,0,(H+.20)/2,-.03,b2Inside,main,'Master wardrobe 2/3 central divider');
- const colW=1.30,bifolds=[],upperDoors=[];
+ const colW=1.30,upperDoors=[];
  for(let i=0;i<2;i++){
   const n=i+2,a=-W/2+i*bay+(i?.035:.07),b=-W/2+(i+1)*bay-(i?.07:.035),split=b-colW-.03;
   box(.055,loftY-.28,D-.16,split,(loftY+.28)/2,-.03,b2Inside,main,'Master wardrobe '+n+' hanging / shelf-column gable');
   for(const yy of [1.30,2.65,4.00,5.35,6.70])box(colW,.055,D-.20,split+.03+colW/2,yy,-.04,b2Inside,main,'Master wardrobe '+n+' shelf');
-  // QA 28 Nov: rail at 1.80 m (reachable without a step in an older adults' room), shelf above it; the internal drawers
-  // start behind a 100 mm packer so they pull out clear of the folded north bi-fold stack (about 85 mm deep).
+  // QA 28 Nov: rail at 1.80 m (reachable without a step in an older adults' room), shelf above it. With sliding shutters
+  // there is no folded stack, so the internal drawers run the full width of the hanging zone (packer removed).
   const rod=cylinder(.03,split-a-.10,(a+split)/2,5.90,-.10,metal,main);rod.rotation.z=Math.PI/2;rod.name='Master wardrobe '+n+' hanging rail';
   box(split-a,.055,D-.16,(a+split)/2,6.65,-.03,b2Inside,main,'Master wardrobe '+n+' shelf above rail');
   for(let k=0;k<4;k++)box(.34,2.15,.11,a+.32+k*(split-a-.64)/3,4.75,-.10,[linen,taupe,greige,sage][(k+i)%4],main,'Master wardrobe '+n+' hanging garment');
-  const dA=a+.33;
-  box(.30,1.62,.05,a+.15,1.11,.82,b2Inside,main,'Master wardrobe '+n+' 100 mm drawer packer');
+  const dA=a+.04;
   for(const [y,h] of [[.30,.75],[1.10,.80]]){box(split-dA-.04,h-.05,1.55,(dA+split)/2,y+h/2,0,b2Inside,main,'Master wardrobe '+n+' drawer box');
    box(split-dA-.02,h-.04,.05,(dA+split)/2,y+h/2,.82,b2Face,main,'Master wardrobe '+n+' internal drawer front');
    box(.40,.035,.04,(dA+split)/2,y+h-.14,.86,metal,main,'Master wardrobe '+n+' drawer pull');}
   box(split-a,.055,D-.16,(a+split)/2,1.94,-.03,b2Inside,main,'Master wardrobe '+n+' hanging-zone base shelf');
   box(bay-.14,.055,D-.16,-W/2+(i+.5)*bay,8.72,-.03,b2Inside,main,'Master wardrobe '+n+' loft shelf');
-  // Bi-fold pairs: outer leaf hinged at the bay edge, inner leaf hinged to it; the free edge runs in the top track.
-  const bayA=-W/2+i*bay,bayB=bayA+bay,lw=(bay-.12)/4;
-  box(bay-.06,.03,.05,(bayA+bayB)/2,doorTop+.035,D/2+.04,metal,main,'Master wardrobe '+n+' bi-fold top track');
-  for(const dir of [1,-1]){
-   const outer=new T.Group();outer.name='Master wardrobe '+n+' bi-fold pair '+(dir>0?'north':'south');
-   outer.position.set(dir>0?bayA+.06:bayB-.06,0,D/2+.045);main.add(outer);
-   box(lw-.012,doorH,.06,dir*lw/2,doorBottom+doorH/2,0,b2Face,outer,'Master wardrobe '+n+' bi-fold outer leaf');
-   const inner=new T.Group();inner.position.set(dir*lw,0,0);outer.add(inner);
-   box(lw-.012,doorH,.06,dir*lw/2,doorBottom+doorH/2,0,b2Face,inner,'Master wardrobe '+n+' bi-fold inner leaf');
-   box(.03,.52,.035,dir*.10,3.45,.045,oak,inner,'Master wardrobe '+n+' bi-fold pull at the fold');
-   box(.012,doorH-.04,.012,0,doorBottom+doorH/2,.034,charcoal,inner,'Master wardrobe '+n+' bi-fold hinge line');
-   bifolds.push({bay:n,dir,outer,inner,theta:0});
-  }
   // Loft: paired hinged doors per bay, as in Bedroom 2.
-  const doorW=bay/2-.06;
+  const bayA=-W/2+i*bay,bayB=bayA+bay,doorW=bay/2-.06;
   for(const isLeft of [true,false]){
    const hinge=new T.Group();hinge.name='Master wardrobe '+n+' loft '+(isLeft?'north':'south')+' hinged door';
-   hinge.position.set(isLeft?bayA+.045:bayB-.045,0,D/2+.08);main.add(hinge);
+   hinge.position.set(isLeft?bayA+.045:bayB-.045,0,D/2+.10);main.add(hinge);
    const c=isLeft?doorW/2:-doorW/2;
    box(doorW,H-loftY-.065,.055,c,loftY+.05+(H-loftY-.065)/2,0,b2Face,hinge,'Master wardrobe '+n+' loft door face');
    box(.035,.30,.035,isLeft?doorW-.16:-doorW+.16,(H+loftY)/2,.045,oak,hinge,'Master wardrobe '+n+' loft door pull');
    upperDoors.push({bay:n,hinge,openAngle:isLeft?-1.25:1.25});
   }
  }
+ // Two-track sliding shutters, one per bay (as in Bedroom 2): each leaf laps 17.5 mm past the centre (35 mm overlap).
+ // North leaf on the inner track, south leaf on the outer track; opening one parks it over the other bay, so one bay
+ // is fully open at a time. Flush finger-pull strips, so the inner leaf passes behind the outer one.
+ const ovl=.115,slideX=bay/2-ovl/4,leafW=bay+ovl/2,slides={};
+ for(const zz of [D/2+.05,D/2+.13])for(const yy of [.26,loftY-.055])box(W-.08,.025,.035,0,yy,zz,metal,main,'Master wardrobe sliding-door track');
+ for(const n of [2,3]){
+  const north=n===2,leaf=new T.Group();leaf.name='Master wardrobe '+n+' sliding shutter ('+(north?'north, inner track':'south, outer track')+')';
+  leaf.position.set(north?-slideX:slideX,0,D/2+(north?.05:.13));main.add(leaf);
+  box(leafW,loftY-.32,.06,0,(loftY+.20)/2,0,b2Face,leaf,'Master wardrobe '+n+' sliding shutter face');
+  const hx=(north?1:-1)*(leafW/2-.17);
+  box(.04,.62,.012,hx,3.45,.031,oak,leaf,'Master wardrobe '+n+' flush finger-pull strip');
+  slides[n]=leaf;
+ }
  collision('Master wardrobes 2–3',wallX-2,Z0+bay,wallX,Z1,H,'cabinet');
  furniture.push({name:'Master wardrobes 2–3',type:'cabinet',x:wallX-1,z:Z0+bay+W/2,w:2,d:W,h:H});
- feature('Master wardrobes 2–3 — bi-fold','joinery',wallX-1,Z0+bay+W/2,2,W,H,'Client choice 28 Nov 2026: bi-fold lower doors (four leaves per 1,156 mm bay on a 280 mm module, 276 mm panels x 2,316 mm high, about 270 mm projection folded; 419 mm left to the bed foot when open), paired hinged loft doors; 2 ft deep with hanging rail and shelf column. Use a rated top-hung bi-fold track with a bottom guide for 2.3 m leaves');
- return {corner,cornerDoors,main,bifolds,upperDoors,bay,foldAngle:1.45,W,D,H,loftY,Z0,Z1};
+ feature('Master wardrobes 2–3 — sliding','joinery',wallX-1,Z0+bay+W/2,2,W,H,'Client 28 Nov 2026: two broad sliding lower shutters (about 1,174 x 2,304 mm, 35 mm overlap) on a two-track system replace the bi-folds; nothing swings towards the bed, so the full ~670 mm bed-foot passage stays clear with a bay open; one bay open at a time. Paired hinged loft doors; 2 ft (610 mm) overall with hanging rail and shelf column. Use a rated top-hung or bottom-rolling heavy-duty sliding system with anti-jump stops and soft-close for 2.3 m leaves (RFI-017)');
+ return {corner,cornerDoors,main,slides,slideX,upperDoors,bay,W,D,H,loftY,Z0,Z1};
 }
 const masterWardrobe=buildMasterWardrobe();
 // MASTER ENTRY CONTROLS (client, 28 Nov 2026): not on the wardrobe end panel. The wardrobe runs to the D2 latch jamb, so the
@@ -783,7 +782,7 @@ switchPanel('Master entry controls — south wall beyond the open D2 leaf',8.0,3
 feature('Master entry controls location','electrical',8.0,20.2575-.03,.68,.1,3.9,'Client 28 Nov 2026: 4-module plate on the south wall just past the open room door (about 1,145 mm from the corner to plate centre); hidden while the door is only part open. Fit a door stopper so the leaf cannot hit the plate; confirm leaf width and conduit route on site (RFI-017)');
 
 // MASTER FULL-LENGTH MIRROR AND STOOL (rev 4, 28 Nov 2026): in place of the former shallow Wardrobe 1, on the east wall
-// between the corner column and the north bi-fold wardrobe, beside the sliding shaft door D1. Mirror 2 ft x 6 ft
+// between the corner column and the north sliding-door wardrobe, beside the sliding shaft door D1. Mirror 2 ft x 6 ft
 // (610 x 1,830 mm) from 1 ft (305 mm) above the floor; a stool beside it, clear of the mirror's lower half.
 wallMirror('Master full-length mirror',11.7525-.03,1.0,7.0,2.0,6.0,-Math.PI/2,'Client 28 Nov 2026: full-length mirror replaces Wardrobe 1; 610 x 1,830 mm indicative, safety-backed glass fixed to the wall');
 {const st=new T.Group();st.name='Master mirror stool';st.position.set(10.95,0,8.62);building.add(st);
@@ -1607,8 +1606,8 @@ const viewpoints={
  'r019-living-face':{name:'Kitchen-living ledge — living face',pos:[13.0,4.45,31.8],target:[8.5,1.7,35.3],room:'living',fov:60,detail:'Working model · set back towards sofa and flush to west wall · 1,067 × about 600 mm, top 762 mm · site fit pending'},
  'r019-storage':{name:'Kitchen-living ledge — kitchen drawers',pos:[12.2,4.45,40.6],target:[8.5,1.8,36.5],room:'kitchen',fov:60,detail:'Working model · kitchen-facing two-stack drawer storage · floor-supported, no dining or appliance change'},
  'kitchen-detail':{name:'Kitchen worktop',pos:[px(397),4.95,pz(783)],target:[px(247),4.8,pz(814)],room:'kitchen',detail:'One lift-up hood gate · sink-width rack · direct RO tap · accessible fixed corner shelf'},
- master:{name:'Master bedroom',pos:[8.4,5.1,19.5],target:[3.3,3.0,11.6],detail:'Bed out of the door line · hinged corner wardrobe by the shaft · two bi-fold wardrobes and a full-length mirror · no TV'},
- 'master-reverse':{name:'Master wardrobe wall',pos:[3.2,5.0,18.9],target:[10.6,4.4,11.0],room:'master',fov:78,detail:'Full-length mirror and stool by the shaft door · two bi-fold wardrobes with hinged lofts · use the master wardrobe controls'},
+ master:{name:'Master bedroom',pos:[8.4,5.1,19.5],target:[3.3,3.0,11.6],detail:'Bed out of the door line · hinged corner wardrobe by the shaft · two sliding-door wardrobes and a full-length mirror · no TV'},
+ 'master-reverse':{name:'Master wardrobe wall',pos:[3.2,5.0,18.9],target:[10.6,4.4,11.0],room:'master',fov:78,detail:'Full-length mirror and stool by the shaft door · two sliding-door wardrobes with hinged lofts · use the master wardrobe controls'},
  'bedroom-2':{name:'Bedroom 2',pos:[px(415),5.15,pz(266)],target:[px(520),3.2,pz(120)],detail:'Mattress-height floating bedside · tall mirror · two-bay sliding wardrobe with paired upper shutters'},
  'bedroom-2-wardrobe':{name:'Bedroom 2 wardrobe',pos:[16.0,4.6,9.0],target:[25.0,4.6,7.2],room:'bedroom-2',fov:84,detail:'Two full-width lower sliding shutters; each upper bay has two hinged doors. Use the Bedroom 2 controls to open either bay'},
  'bedroom-2-wardrobe-detail':{name:'Bedroom 2 wardrobe detail',pos:[18.1,4.55,10.35],target:[24.6,4.75,6.5],room:'bedroom-2',fov:73,detail:'Closer view of the sliding shutters, upper hinges, split pull-outs and the full 229 mm clear right compartment'},
@@ -1738,16 +1737,16 @@ root.querySelectorAll('[data-b2-upper]').forEach(btn=>btn.addEventListener('clic
  const side=btn.dataset.b2Upper;setBedroom2UpperDoors(side,!bedroom2UpperOpen[side]);
 }));
 updateBedroom2WardrobeButtons();
-// Master wardrobe controls (28 Nov 2026): Wardrobe 1 sliding pairs, Wardrobes 2–3 bi-folds and lofts.
-const masterCornerOpen={lower:false,loft:false},masterFoldOpen={2:false,3:false},masterUpperOpen={2:false,3:false};
-function applyMasterFold(f){f.outer.rotation.y=-f.dir*f.theta;f.inner.rotation.y=2*f.dir*f.theta;}
+// Master wardrobe controls (28 Nov 2026): corner wardrobe doors, Wardrobes 2–3 sliding shutters and lofts.
+const masterCornerOpen={lower:false,loft:false},masterUpperOpen={2:false,3:false};let masterSlideState='closed';
+const masterSlideTargets={2:-masterWardrobe.slideX,3:masterWardrobe.slideX};
 function updateMasterWardrobeButtons(){
  const q=sel=>root.querySelector(sel);
  for(const kind of ['lower','loft']){const b=q('[data-mw-corner="'+kind+'"]');if(b){b.textContent=(masterCornerOpen[kind]?'Close':'Open')+(kind==='lower'?' corner wardrobe doors':' corner wardrobe loft');b.setAttribute('aria-pressed',String(masterCornerOpen[kind]));}}
  for(const n of [2,3]){
-  const f=q('[data-mw-fold="'+n+'"]'),u=q('[data-mw-upper="'+n+'"]');
-  if(f){f.textContent=(masterFoldOpen[n]?'Close':'Open')+(n===2?' north':' south')+' bi-folds';f.setAttribute('aria-pressed',String(masterFoldOpen[n]));}
-  if(u){u.textContent=(masterUpperOpen[n]?'Close':'Open')+(n===2?' north':' south')+' bi-fold loft';u.setAttribute('aria-pressed',String(masterUpperOpen[n]));}
+  const f=q('[data-mw-slide="'+n+'"]'),u=q('[data-mw-upper="'+n+'"]');
+  if(f){f.textContent=(masterSlideState===n?'Close':'Open')+(n===2?' north':' south')+' sliding door';f.setAttribute('aria-pressed',String(masterSlideState===n));}
+  if(u){u.textContent=(masterUpperOpen[n]?'Close':'Open')+(n===2?' north':' south')+' wardrobe loft';u.setAttribute('aria-pressed',String(masterUpperOpen[n]));}
  }
 }
 function setMasterCornerDoors(kind,open,instant=false,repaint=true){
@@ -1756,10 +1755,12 @@ function setMasterCornerDoors(kind,open,instant=false,repaint=true){
  if(instant)for(const p of masterWardrobe.cornerDoors.filter(p=>p.kind===kind))p.hinge.rotation.y=open?p.openAngle:0;
  updateMasterWardrobeButtons();if(repaint)render();
 }
-function setMasterBifold(n,open,instant=false,repaint=true){
- if(![2,3].includes(+n))throw new Error('Unknown master bi-fold bay');
- masterFoldOpen[+n]=!!open;
- if(instant)for(const f of masterWardrobe.bifolds.filter(f=>f.bay===+n)){f.theta=open?masterWardrobe.foldAngle:0;applyMasterFold(f);}
+function setMasterSliding(state,instant=false,repaint=true){
+ if(state!=='closed')state=+state;
+ if(!['closed',2,3].includes(state))throw new Error('Unknown master sliding-door state');
+ masterSlideState=state;const x=masterWardrobe.slideX;
+ masterSlideTargets[2]=state===2?x:-x;masterSlideTargets[3]=state===3?-x:x;
+ if(instant)for(const n of [2,3])masterWardrobe.slides[n].position.x=masterSlideTargets[n];
  updateMasterWardrobeButtons();if(repaint)render();
 }
 function setMasterUpperDoors(n,open,instant=false,repaint=true){
@@ -1769,7 +1770,7 @@ function setMasterUpperDoors(n,open,instant=false,repaint=true){
  updateMasterWardrobeButtons();if(repaint)render();
 }
 root.querySelectorAll('[data-mw-corner]').forEach(btn=>btn.addEventListener('click',()=>{if(!selected.startsWith('master'))go('master-corner-wardrobe');const k=btn.dataset.mwCorner;setMasterCornerDoors(k,!masterCornerOpen[k]);}));
-root.querySelectorAll('[data-mw-fold]').forEach(btn=>btn.addEventListener('click',()=>{if(!selected.startsWith('master'))go('master-reverse');const n=+btn.dataset.mwFold;setMasterBifold(n,!masterFoldOpen[n]);}));
+root.querySelectorAll('[data-mw-slide]').forEach(btn=>btn.addEventListener('click',()=>{if(!selected.startsWith('master'))go('master-reverse');const n=+btn.dataset.mwSlide;setMasterSliding(masterSlideState===n?'closed':n);}));
 root.querySelectorAll('[data-mw-upper]').forEach(btn=>btn.addEventListener('click',()=>{if(!selected.startsWith('master'))go('master-reverse');const n=+btn.dataset.mwUpper;setMasterUpperDoors(n,!masterUpperOpen[n]);}));
 updateMasterWardrobeButtons();
 const twoWayBtn=root.querySelector('[data-action="twoway"]');
@@ -1820,31 +1821,31 @@ function animate(t){const dt=Math.min((t-lastTime)/1000,.05)||.016;lastTime=t;
   if(Math.abs(p.hinge.rotation.y-target)>.002){p.hinge.rotation.y+=(target-p.hinge.rotation.y)*kDoor;dirty=true;renderer.shadowMap.needsUpdate=true;}}
  for(const p of masterWardrobe.cornerDoors){const t=masterCornerOpen[p.kind]?p.openAngle:0;
   if(Math.abs(p.hinge.rotation.y-t)>.002){p.hinge.rotation.y+=(t-p.hinge.rotation.y)*kDoor;dirty=true;renderer.shadowMap.needsUpdate=true;}}
- for(const f of masterWardrobe.bifolds){const t=masterFoldOpen[f.bay]?masterWardrobe.foldAngle:0;
-  if(Math.abs(f.theta-t)>.002){f.theta+=(t-f.theta)*kDoor;applyMasterFold(f);dirty=true;renderer.shadowMap.needsUpdate=true;}}
+ for(const n of [2,3]){const leaf=masterWardrobe.slides[n],t=masterSlideTargets[n];
+  if(Math.abs(leaf.position.x-t)>.002){leaf.position.x+=(t-leaf.position.x)*kDoor;dirty=true;renderer.shadowMap.needsUpdate=true;}}
  for(const p of masterWardrobe.upperDoors){const t=masterUpperOpen[p.bay]?p.openAngle:0;
   if(Math.abs(p.hinge.rotation.y-t)>.002){p.hinge.rotation.y+=(t-p.hinge.rotation.y)*kDoor;dirty=true;renderer.shadowMap.needsUpdate=true;}}
  const cornerTarget=bedroom2UpperOpen.corner?-1.25:0;
  if(Math.abs(bedroom2Wardrobe.nicheUpperHinge.rotation.y-cornerTarget)>.002){bedroom2Wardrobe.nicheUpperHinge.rotation.y+=(cornerTarget-bedroom2Wardrobe.nicheUpperHinge.rotation.y)*kDoor;dirty=true;renderer.shadowMap.needsUpdate=true;}
  if(dirty){dirty=false;draw();}
  requestAnimationFrame(animate);}
-window.JAIPUR={scene,building,renderer,camera,go,viewpoints,fixtures,furniture,colliders,P,ceilings,doorPivots,kitchenStorage,kitchenFronts,kitchenDoorPivots,poojaDoorPivots,poojaTrayGroup,kitchenQA,r019Ledge,bedroom2Wardrobe,setBedroom2Sliding,setBedroom2UpperDoors,masterWardrobe,setMasterCornerDoors,setMasterBifold,setMasterUpperDoors,setStorageInspection,setPoojaOpen,setDiyaTrayOpen,setNight,setIronTable,setAO,setLivingRugVisible,
+window.JAIPUR={scene,building,renderer,camera,go,viewpoints,fixtures,furniture,colliders,P,ceilings,doorPivots,kitchenStorage,kitchenFronts,kitchenDoorPivots,poojaDoorPivots,poojaTrayGroup,kitchenQA,r019Ledge,bedroom2Wardrobe,setBedroom2Sliding,setBedroom2UpperDoors,masterWardrobe,setMasterCornerDoors,setMasterSliding,setMasterUpperDoors,setStorageInspection,setPoojaOpen,setDiyaTrayOpen,setNight,setIronTable,setAO,setLivingRugVisible,
  render,draw,width:27,ceiling:10,
  capture(id,w=1920,h=1280){go(id);renderer.setPixelRatio(1);renderer.setSize(w,h,false);composer.setPixelRatio(1);composer.setSize(w,h);camera.aspect=w/h;camera.updateProjectionMatrix();render();return canvas.toDataURL('image/png');},
  overhead(){go('overview');renderer.clippingPlanes=[new T.Plane(new T.Vector3(0,-1,0),3.8)];camera.position.set(13.5,85,27);camera.up.set(0,0,-1);camera.lookAt(13.5,0,27);camera.fov=39;camera.updateProjectionMatrix();render();return canvas.toDataURL('image/png');},
  resetUp(){camera.up.set(0,1,0);go('overview');},
  async glb(){
   const e=new window.JAIPUR_GLTFExporter(),saved=ceilings.visible,poojaWasOpen=poojaOpen,trayWasOpen=diyaTrayOpen;
-  const b2SlideWas=bedroom2SlideState,b2UpperWas={...bedroom2UpperOpen},mCornerWas={...masterCornerOpen},mFoldWas={...masterFoldOpen},mUpperWas={...masterUpperOpen};
+  const b2SlideWas=bedroom2SlideState,b2UpperWas={...bedroom2UpperOpen},mCornerWas={...masterCornerOpen},mSlideWas=masterSlideState,mUpperWas={...masterUpperOpen};
   ceilings.visible=true;
   const angles=kitchenDoorPivots.map(p=>p.hinge.rotation[p.axis]);
   kitchenDoorPivots.forEach(p=>p.hinge.rotation[p.axis]=0);
   const ironWas=ironOpen;setIronTable(true);setPoojaOpen(false);
   setBedroom2Sliding('closed',true,false);
   for(const side of ['left','right','corner'])setBedroom2UpperDoors(side,false,true,false);
-  for(const k of ['lower','loft'])setMasterCornerDoors(k,false,true,false);for(const n of [2,3]){setMasterBifold(n,false,true,false);setMasterUpperDoors(n,false,true,false);}
+  for(const k of ['lower','loft'])setMasterCornerDoors(k,false,true,false);setMasterSliding('closed',true,false);for(const n of [2,3])setMasterUpperDoors(n,false,true,false);
   const exportRoot=building.clone(true);
-  for(const k of ['lower','loft'])setMasterCornerDoors(k,mCornerWas[k],true,false);for(const n of [2,3]){setMasterBifold(n,mFoldWas[n],true,false);setMasterUpperDoors(n,mUpperWas[n],true,false);}
+  for(const k of ['lower','loft'])setMasterCornerDoors(k,mCornerWas[k],true,false);setMasterSliding(mSlideWas,true,false);for(const n of [2,3])setMasterUpperDoors(n,mUpperWas[n],true,false);
   setBedroom2Sliding(b2SlideWas,true,false);
   for(const side of ['left','right','corner'])setBedroom2UpperDoors(side,b2UpperWas[side],true,false);
   setIronTable(ironWas);kitchenDoorPivots.forEach((p,i)=>p.hinge.rotation[p.axis]=angles[i]);
@@ -1852,7 +1853,7 @@ window.JAIPUR={scene,building,renderer,camera,go,viewpoints,fixtures,furniture,c
   // The concealed drawing-room rope wash lives on the scene, not the building: carry it into the static GLB.
   scene.children.filter(o=>o.isPointLight&&o.name==='Drawing room concealed rope-light wash').forEach(l=>{const c=l.clone();c.intensity=1.6;exportRoot.add(c);});
   exportRoot.scale.setScalar(ft);exportRoot.name='Suresh Ji first floor — metres';
-  exportRoot.userData={source:P.source,ceiling_m:10*ft,optional_partition:'omitted',ventilation_shafts:'three confirmed',kitchen:'Approved 14 September: four burners, double bowl sink, equal-width drying rack, hidden RO cutout, sink geyser, single lift-up chimney, fixed corner shelf',pooja:'Operable four-leaf pocket-fold cabinet with full-width fire-safe pull-out diya tray',r019:'Kitchen-living ledge in current working model; site measurements and joinery details pending',bedroom_2:'Two broad lower sliding shutters; paired hinged upper shutters per bay; 229 mm outer right compartment; export closed',master:'28 Nov 2026 rev 4: two bi-fold wardrobes with hinged lofts and a full-length mirror with stool on the east wall; hinged 3 ft 8 in corner wardrobe by the shaft on the west wall; bed group out of the D2 door line; no TV; D1 two-panel sliding door; export closed',provisional:P.provisional};
+  exportRoot.userData={source:P.source,ceiling_m:10*ft,optional_partition:'omitted',ventilation_shafts:'three confirmed',kitchen:'Approved 14 September: four burners, double bowl sink, equal-width drying rack, hidden RO cutout, sink geyser, single lift-up chimney, fixed corner shelf',pooja:'Operable four-leaf pocket-fold cabinet with full-width fire-safe pull-out diya tray',r019:'Kitchen-living ledge in current working model; site measurements and joinery details pending',bedroom_2:'Two broad lower sliding shutters; paired hinged upper shutters per bay; 229 mm outer right compartment; export closed',master:'28 Nov 2026 rev 4 (sliding doors 28 Nov): two sliding-door wardrobes with hinged lofts and a full-length mirror with stool on the east wall; hinged 3 ft 8 in corner wardrobe by the shaft on the west wall; bed group out of the D2 door line; no TV; D1 two-panel sliding door; export closed',provisional:P.provisional};
   const out=await e.parseAsync(exportRoot,{binary:true,onlyVisible:false,maxTextureSize:512});
   ceilings.visible=saved;render();return Array.from(new Uint8Array(out));
  }

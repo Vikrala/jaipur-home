@@ -2,6 +2,14 @@
 
 This folder is the single maintained model. New revisions update these files directly.
 
+## 28 November 2026 - Master wardrobes in front of the bed: sliding doors instead of bi-folds
+
+- Client: the two wardrobes on the east wall facing the bed foot (Wardrobes 2–3) now have sliding doors in place of the bi-folds. They use two broad sliding shutters, one per 1,156 mm bay, about 1,174 x 2,304 mm each with a 35 mm overlap, on a two-track system (north leaf inner track, south leaf outer). This is the same principle as Bedroom 2. Opening one leaf parks it over the other bay, so one bay is fully open at a time. The pulls are flush finger-pull strips so the inner leaf passes behind the outer.
+- Overall depth stays 2 ft (about 612 mm): the carcass is 561 mm (was 573 mm) plus a 49 mm sliding zone. The bed-foot passage stays about 670 mm, and nothing now swings into it. The bi-folds left only 419 mm when folded open.
+- Without a folded stack, the 100 mm drawer packer is removed and the internal drawers run the full hanging-zone width. The hinged loft pairs are unchanged; their hinge line moves 6 mm forward to sit closer to the sliding faces.
+- Walkthrough: "Open north / south sliding door" replaces the bi-fold controls (one open at a time); the loft buttons now say "wardrobe loft". Static GLB rebuilt with both leaves closed. Renders rebuilt: master, wardrobe wall, wardrobe open (north open, lofts open), new `master-wardrobe-south-open.png`, door, D1, mirror and entry-switch views.
+- Hold (RFI-017): a rated heavy-duty sliding system for 2.3 m leaves (top-hung or bottom-rolling, anti-jump and soft-close), and the actual leaf-to-leaf gap from the hardware supplier. The model allows only about 4 mm between leaves.
+
 ## 28 November 2026 - Wardrobes to the ceiling; master entry switch off the joinery
 
 - Client: none of the wardrobes visibly reached the ceiling. All are now full height, with loft or upper shutters stopping a small shadow gap under the ceiling. No recessed filler bands remain.

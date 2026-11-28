@@ -7,24 +7,15 @@
   "wardrobeRunMm": 3468,
   "bayWidthMm": 1156,
   "wardrobes23OverallDepthMm": {
-   "lowerFace": 606,
-   "loftPulls": 616
+   "closedSlidingFace": 612
   },
   "carcassTopMm": 2979,
-  "bifoldModuleMm": 280,
-  "bifoldPanelMm": [
-   276,
-   2316
-  ],
-  "bifoldProjectionFoldedMm": 270,
   "bedFootToClosedDoorsMm": 670,
-  "bedFootToFoldedBifoldsMm": 419,
   "bedGroupShiftMm": 1128,
   "bedSouthEdgeToSouthWallMm": 1070,
   "curvedPanelToWardrobeFrontMm": 203,
   "loftDoorTopMm": 2975,
   "hangingRailMm": 1798,
-  "internalDrawerPackerMm": 100,
   "entrySwitchCentreMm": 1128,
   "removed": [
    "Master west wardrobe",
@@ -42,7 +33,6 @@
    "master-d1",
    "master-ceiling"
   ],
-  "drawerVsFoldedBifoldClashes": 0,
   "bedBaseSouthEdgeFt": 16.745,
   "doorBandZFt": [
    16.755,
@@ -92,14 +82,34 @@
    "clearToOpenLeafMm": 76,
    "openLeafReachFromCornerMm": 1020,
    "note": "hidden while the door is part open (client accepted 28 Nov 2026); door stopper required"
+  },
+  "slidingDoors": {
+   "date": "2026-11-28",
+   "leaves": 2,
+   "leafMm": [
+    1174,
+    2304
+   ],
+   "overlapMm": 35,
+   "tracks": "two (north leaf inner, south leaf outer)",
+   "carcassDepthMm": 561,
+   "slidingZoneMm": 49,
+   "leafToLeafGapMm": 4,
+   "bayClearWhenOpenMm": 1117,
+   "bedFootToDoorsMm": 670,
+   "oneBayOpenAtATime": true,
+   "buttonsTested": [
+    "Open north sliding door",
+    "Close north sliding door"
+   ]
   }
  },
  "glb": {
-  "bytes": 21328652,
-  "nodes": 2782,
+  "bytes": 21143896,
+  "nodes": 2764,
   "khrLights": 8,
   "ropeLightNodes": 4,
-  "staticState": "all master and Bedroom 2 wardrobe doors closed",
+  "staticState": "all master and Bedroom 2 wardrobe doors closed (master sliding leaves closed)",
   "exportedFrom": "walkthrough JAIPUR.glb() (full export; offline ceiling tool now writes previews only for such files)"
  },
  "views": [
@@ -112,13 +122,14 @@
   "master-corner-wardrobe",
   "master-corner-wardrobe-open",
   "master-mirror",
-  "master-entry-switch"
+  "master-entry-switch",
+  "master-wardrobe-south-open"
  ],
  "date_rev3": "2026-11-28",
  "fullHeight_2026_11_28": {
   "method": "vertical ray from the top of every loft/upper shutter to the ceiling group, ceilings visible",
   "gapsMm": {
-   "master corner and bi-fold lofts": 6.1,
+   "master corner and sliding-wardrobe lofts": 6.1,
    "Bedroom 3 wardrobes and store lofts": 6.1,
    "Bedroom 2 uppers to east ceiling drop": 4.6
   },
