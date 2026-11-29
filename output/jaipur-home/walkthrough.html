@@ -5525,9 +5525,9 @@ switchPanel('Kitchen entry controls',px(431),3.7,pz(861.1),Math.PI,4);
 for(const [x,z] of kitchenDownlightCentres)downlight('kitchen',x,z);
 fan('Kitchen ceiling fan concept',7.6,43.7);
 // Dining table/chairs/pendants and the living-to-kitchen handwash removed as approved.
-// D-044: approved full-height marble end partition and compact matka shelf below existing RO.
+// D-044 partition and compact matka shelf; D-045 sets 460 mm RO gap and 12 mm stone.
 // All dimensions below are concept assumptions, pending actual pot/appliance and support details.
-const kitchenPartitionPotLayout={decision:'D-044',wallX:.75,endZ:K.westStart,depth:K.depth,ceiling:K.ceiling,partitionMm:20,shelfWidthMm:327,shelfProjectionMm:310,shelfThicknessMm:24,shelfTopMm:1035,potDiameterMm:280,potHeightMm:350,roBayWidthMm:roW*304.8,roBottomMm:K.wallBottom*304.8};
+const kitchenPartitionPotLayout={decision:'D-045',wallX:.75,endZ:K.westStart,depth:K.depth,ceiling:K.ceiling,partitionMm:20,shelfWidthMm:327,shelfProjectionMm:310,shelfThicknessMm:12,shelfTopMm:K.wallBottom*304.8-460,potDiameterMm:280,potHeightMm:350,roBayWidthMm:roW*304.8,roBottomMm:K.wallBottom*304.8};
 function buildKitchenPartitionPot(){
  const L=kitchenPartitionPotLayout,mm=v=>v/304.8,g=new T.Group();g.name='Kitchen marble partition and matka shelf';g.userData={decision:L.decision,layout:L,support:'Concealed frame/restraints and shelf anchors require fabricator/professional design; no gypsum fixing assumed'};building.add(g);
  function eased(w,h,d,x,y,z,m,name,r=3){const o=mesh(new FX.RoundedBoxGeometry(w,h,d,3,Math.min(mm(r),Math.min(w,h,d)*.2)),m,g,name);o.position.set(x,y,z);if(m.map)planarUV(o.geometry,x,y,z,false,w,h,d);return o;}
@@ -5537,7 +5537,7 @@ function buildKitchenPartitionPot(){
  const r=mm(55),outline=new T.Shape();outline.moveTo(x,-z);outline.lineTo(x+sd-r,-z);outline.quadraticCurveTo(x+sd,-z,x+sd,-z-r);outline.lineTo(x+sd,-z-sw+r);outline.quadraticCurveTo(x+sd,-z-sw,x+sd-r,-z-sw);outline.lineTo(x,-z-sw);outline.closePath();
  const sg=new T.ExtrudeGeometry(outline,{depth:st-mm(4),bevelEnabled:true,bevelSize:mm(2),bevelThickness:mm(2),bevelSegments:3,curveSegments:20});sg.translate(0,0,mm(2));sg.rotateX(-Math.PI/2);planarUV(sg,0,sy-st,0,false,sd,st,sw);const shelf=mesh(sg,masterBathMarble,g,'Matka rounded pale stone corner shelf');shelf.position.y=sy-st;
  // Schematic steel channels are recessed into the shelf thickness; fixings and safe load are site holds.
- for(const zz of [z+mm(55),z+sw-mm(55)])eased(sd-mm(35),mm(12),mm(18),x+(sd-mm(35))/2,sy-st/2,zz,metal,'Matka concealed shelf support (schematic)',1);
+ for(const zz of [z+mm(55),z+sw-mm(55)])eased(sd-mm(35),mm(6),mm(18),x+(sd-mm(35))/2,sy-st/2,zz,metal,'Matka concealed shelf support (schematic)',1);
  const cx=x+mm(155),cz=z+sw/2,rr=mm(L.potDiameterMm/2),h=mm(L.potHeightMm);
  const terracotta=mat('Unglazed terracotta matka','#b75e3d',.92,0),pot=new T.Group();pot.name='Compact terracotta drinking-water pot';pot.position.set(cx,sy,cz);g.add(pot);
  // Outer body returns down the inner wall to form a genuinely open, thick-walled vessel under a loose lid.

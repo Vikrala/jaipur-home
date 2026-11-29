@@ -1,7 +1,7 @@
 {
   "date": "2026-11-29",
-  "glbSha256": "17b610dcc5b1616c1dd5ef95e5d993fea693b9975e77c6d210ff1f9e6c5db32d",
-  "sourceSha256": "037ce7040661d9fb9a54b26cca5bd3cb3f121ad4951cdad07f71090fed5b10d7",
+  "glbSha256": "a5b77fba6aa4b2ca9231a0e4ca5728ffb716f0cf78216e6240767de8bfb7b0f3",
+  "sourceSha256": "5c36d6674456edd8e18daf750db95ae9c588081e700fed29f239f9f229cb21a0",
   "method": "Software geometry inspection; not a photometric or path-traced render",
   "views": [
     {

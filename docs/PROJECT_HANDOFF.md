@@ -1,5 +1,10 @@
 # Jaipur Home — Complete Project Handoff
 
+## Matka shelf dimensional correction — D-045
+
+D-045, 29 November 2026: client correction sets the rounded matka shelf top exactly 460 mm below the existing RO cabinet underside (model cabinet datum 1554.48 mm, shelf top 1094.48 mm) and reduces the visible stone thickness from 24 to 12 mm. The shelf remains 327 mm wide by 310 mm projection; bottom is 1082.48 mm, about 180 mm above the 902.21 mm model platform top. The 280 mm diameter x 350 mm pot remains; about 98 mm is left above its lid, and about 196 mm from tap outlet to the existing removable platform tray. Its schematic concealed steel channels are reduced to 6 mm and remain inside the 12 mm stone; actual support/fixings and filled-pot load need design and physical mock-up. All other D-044 geometry remains unchanged. The D-044 shelf dimensions below are historical.
+
+
 ## Current counter and kitchen addition — D-044
 
 D-044, 29 November 2026: shorten the living counter and matching canopy to 1066.8 mm (3 ft 6 in), retaining 600 mm depth, 900 mm height, walnut/ivory finishes, rounded edges, D-038 shelf-edge curve and the full-depth cupboard/three drawers. Use one stool and one centred pendant. Add a fixed pale-marble platform-end partition beside the fridge, floor to existing 2932 mm finished ceiling, 686 mm platform depth and provisional 20 mm skin. Add a rounded 327 x 310 x 24 mm pale stone shelf at 1035 mm beneath the existing RO, with a compact 280 mm diameter x 350 mm terracotta pot, loose lid, forward tap and removable drip tray. Concealed supports are schematic. Move the conflicting decorative plant and jar along the existing worktop; retain kitchen cabinetry/appliances/RO, architecture and all other rooms. Source/GLB and counter movement checks pass; 2886 unaffected scene nodes compare exactly. Software inspection views are illustrative; site dimensions, actual pot weight/capacity, supports/fixings, refill/service/glass access and fridge ventilation/door clearance remain holds.

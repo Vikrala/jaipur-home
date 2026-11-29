@@ -17,7 +17,7 @@ def signature(loaded):
   length=a['count']*sizes[a['type']]*types[a['componentType']]
   return [a['type'],a['componentType'],a['count'],hashlib.sha256(binary[off:off+length]).hexdigest()]
  def excluded_node(n):
-  return n.get('name') in ['Living-kitchen walnut counter and canopy','Kitchen marble partition and matka shelf','Kitchen countertop accessories']
+  return n.get('name') in ['Kitchen marble partition and matka shelf']
  def node(i):
   nonlocal count
   n=d['nodes'][i]
@@ -32,5 +32,5 @@ def signature(loaded):
  return trees,count,excluded
 before=load(sys.argv[1]);after=load(sys.argv[2] if len(sys.argv)>2 else root/'model/jaipur-first-floor.glb')
 a,ca,ea=signature(before);b,cb,eb=signature(after)
-result={'date':'2026-11-29','passed':a==b,'beforeSha256':hashlib.sha256(before[0]).hexdigest(),'afterSha256':hashlib.sha256(after[0]).hexdigest(),'unchangedNodesBefore':ca,'unchangedNodesAfter':cb,'method':'Canonical unaffected scene tree: exact local transforms, raw position/normal/UV/index bytes and material definitions; ignores scene metadata and buffer offsets.','excludedBefore':ea,'excludedAfter':eb,'limit':'D-044 excludes the living counter, new kitchen partition/pot and countertop accessory branches (plant and jar relocated clear of shelf). All architecture, other joinery, appliances, RO, ceilings, lights and other rooms compared exactly.'}
+result={'date':'2026-11-29','passed':a==b,'beforeSha256':hashlib.sha256(before[0]).hexdigest(),'afterSha256':hashlib.sha256(after[0]).hexdigest(),'unchangedNodesBefore':ca,'unchangedNodesAfter':cb,'method':'Canonical unaffected scene tree: exact local transforms, raw position/normal/UV/index bytes and material definitions; ignores scene metadata and buffer offsets.','excludedBefore':ea,'excludedAfter':eb,'limit':'D-045 excludes only the kitchen partition/pot branch. The counter, accessories, architecture, appliances, RO, ceilings, lights and other rooms compare exactly.'}
 out=Path(sys.argv[3] if len(sys.argv)>3 else root/'model/bedroom-3-preservation-checks.json');out.write_text(json.dumps(result,indent=2)+'\n');print(json.dumps(result,indent=2));sys.exit(0 if result['passed'] else 1)

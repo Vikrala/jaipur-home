@@ -1,19 +1,16 @@
 {
   "date": "2026-11-29",
   "passed": true,
-  "beforeSha256": "e0ff5d32933798332559af5e234f44cca4b66b4d0f56c8031b0a35c3372a9e27",
-  "afterSha256": "17b610dcc5b1616c1dd5ef95e5d993fea693b9975e77c6d210ff1f9e6c5db32d",
-  "unchangedNodesBefore": 2886,
-  "unchangedNodesAfter": 2886,
+  "beforeSha256": "17b610dcc5b1616c1dd5ef95e5d993fea693b9975e77c6d210ff1f9e6c5db32d",
+  "afterSha256": "a5b77fba6aa4b2ca9231a0e4ca5728ffb716f0cf78216e6240767de8bfb7b0f3",
+  "unchangedNodesBefore": 3046,
+  "unchangedNodesAfter": 3046,
   "method": "Canonical unaffected scene tree: exact local transforms, raw position/normal/UV/index bytes and material definitions; ignores scene metadata and buffer offsets.",
   "excludedBefore": [
-    "Kitchen countertop accessories",
-    "Living-kitchen walnut counter and canopy"
+    "Kitchen marble partition and matka shelf"
   ],
   "excludedAfter": [
-    "Living-kitchen walnut counter and canopy",
-    "Kitchen marble partition and matka shelf",
-    "Kitchen countertop accessories"
+    "Kitchen marble partition and matka shelf"
   ],
-  "limit": "D-044 excludes the living counter, new kitchen partition/pot and countertop accessory branches (plant and jar relocated clear of shelf). All architecture, other joinery, appliances, RO, ceilings, lights and other rooms compared exactly."
+  "limit": "D-045 excludes only the kitchen partition/pot branch. The counter, accessories, architecture, appliances, RO, ceilings, lights and other rooms compare exactly."
 }

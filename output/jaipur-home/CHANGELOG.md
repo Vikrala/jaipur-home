@@ -1,5 +1,11 @@
 # Jaipur Home 3D Model - Change Log
 
+## 29 November 2026 — Matka shelf gap and stone thickness (D-045)
+
+- D-045, 29 November 2026: client correction sets the rounded matka shelf top exactly 460 mm below the existing RO cabinet underside (model cabinet datum 1554.48 mm, shelf top 1094.48 mm) and reduces the visible stone thickness from 24 to 12 mm. The shelf remains 327 mm wide by 310 mm projection; bottom is 1082.48 mm, about 180 mm above the 902.21 mm model platform top. The 280 mm diameter x 350 mm pot remains; about 98 mm is left above its lid, and about 196 mm from tap outlet to the existing removable platform tray. Its schematic concealed steel channels are reduced to 6 mm and remain inside the 12 mm stone; actual support/fixings and filled-pot load need design and physical mock-up. All other D-044 geometry remains unchanged.
+- Source/GLB dimensions, pot/glass clearances, 3,046 unaffected scene nodes and refreshed kitchen inspection views checked. RFI-022 retains support and refill holds.
+
+
 ## 29 November 2026 — Short counter, kitchen partition and matka shelf (D-044)
 
 - Living counter is now **1,067 x 600 mm at 900 mm high**, with a matching shortened canopy, one stool and one centred pendant. A full-height pale marble partition ends the kitchen platform beside the fridge. A rounded pale stone shelf and compact terracotta pot sit below the existing RO, with a forward tap and removable tray. Conflicting decorative accessories were moved along the worktop.

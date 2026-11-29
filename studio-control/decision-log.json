@@ -479,6 +479,17 @@
         "Attached Pinterest screenshot; Pinterest URL inaccessible",
         "output/jaipur-home/model/kitchen-matka-reference.png"
       ]
+    },
+    {
+      "id": "D-045",
+      "status": "implemented-user-authorised-correction",
+      "topic": "Matka shelf 460 mm below RO cabinet and 12 mm stone thickness",
+      "decision": "D-045, 29 November 2026: client correction sets the rounded matka shelf top exactly 460 mm below the existing RO cabinet underside (model cabinet datum 1554.48 mm, shelf top 1094.48 mm) and reduces the visible stone thickness from 24 to 12 mm. The shelf remains 327 mm wide by 310 mm projection; bottom is 1082.48 mm, about 180 mm above the 902.21 mm model platform top. The 280 mm diameter x 350 mm pot remains; about 98 mm is left above its lid, and about 196 mm from tap outlet to the existing removable platform tray. Its schematic concealed steel channels are reduced to 6 mm and remain inside the 12 mm stone; actual support/fixings and filled-pot load need design and physical mock-up. All other D-044 geometry remains unchanged.",
+      "sources": [
+        "User correction 29 November 2026",
+        "D-044 maintained model and kitchen-matka checks",
+        "output/jaipur-home/model/kitchen-matka-checks.json"
+      ]
     }
   ]
 }
