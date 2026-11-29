@@ -1,0 +1,14 @@
+{
+  "date": "2026-11-29",
+  "file": "renders/interior-layout-plan.png",
+  "glbSha256": "841fdf25d99e7e93f74e255cc050d4ee8c5a3e322357efee34c42bd8350040fb",
+  "planSha256": "e1deccb37655369d086923ddaa645c3c48fc297a98a62a8c9b60609cf81669f3",
+  "cutHeightMm": 1200,
+  "meshesDrawn": 1652,
+  "tallItemFootprints": 302,
+  "size": [
+    1726,
+    2316
+  ],
+  "method": "Orthographic CPU raster of the GLB clipped at 1,200 mm, walls/openings/labels from plan-geometry.json; not a dimensioned construction drawing"
+}

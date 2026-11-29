@@ -1,5 +1,9 @@
 # Jaipur Home 3D Model - Change Log
 
+## 29 November 2026 — Furnished interior layout plan
+
+- New 2D furnished layout of the whole first floor, generated from the current GLB (state to D-049) and the traced architect walls/openings in `model/plan-geometry.json`. Orthographic plan cut at 1,200 mm: furniture, counters and tall joinery bodies shown; lofts, upper shutters, false ceilings and lights omitted. Room sizes are the architect layout printed sizes. No model geometry changed. Concept/coordination drawing only, not for construction. Script: `model/build-tools/render_interior_layout.cjs`; record: `model/interior-layout-plan-checks.json`; view: renders/interior-layout-plan.png.
+
 ## 29 November 2026 — Store shelves raised 2 ft (D-049)
 
 - D-049, 29 November 2026: at the client's instruction, all five open shelves in the store beside the kitchen, with their pantry containers, lids and labels, are raised 2 ft (609.6 mm). Shelf tops are now about 1003, 1405, 1807, 2210 and 2612 mm (previously about 393 to 2002 mm); spacing, 5.4 ft width and 1.0 ft depth are unchanged. The floor zone below about 978 mm is now open for bulk bins or a step stool. The tallest top-shelf containers end about 2838 mm, about 155 mm below the 2993 mm model store ceiling and about 119 mm clear of the ceiling light. The top shelf needs a step stool; keep heavy items low. Shelf brackets, wall fixing, loads and the measured store ceiling height remain site checks under RFI-014.
