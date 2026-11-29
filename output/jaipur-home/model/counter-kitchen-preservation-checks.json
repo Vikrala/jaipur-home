@@ -1,18 +1,36 @@
 {
   "date": "2026-11-29",
   "passed": true,
-  "beforeSha256": "a5b77fba6aa4b2ca9231a0e4ca5728ffb716f0cf78216e6240767de8bfb7b0f3",
-  "afterSha256": "d467f29807e46dfd514a539e4870b3f61657296e28967054a2483f02f427edd1",
-  "unchangedNodesBefore": 3034,
-  "unchangedNodesAfter": 3034,
+  "beforeSha256": "d467f29807e46dfd514a539e4870b3f61657296e28967054a2483f02f427edd1",
+  "afterSha256": "91333e07bf0f37823e6e5b29f4c849d991199635c50bb7bcd05dadf73069ad4a",
+  "unchangedNodesBefore": 2917,
+  "unchangedNodesAfter": 2917,
   "method": "Canonical unaffected scene tree: exact local transforms, raw position/normal/UV/index bytes and material definitions; ignores scene metadata and buffer offsets.",
   "excludedBefore": [
+    "RO loft",
+    "Rack loft",
+    "Cookware loft",
+    "RO corner loft",
+    "Window corner loft",
+    "Single chimney loft gate",
+    "Right-window-pane exhaust service cupboard",
+    "Other window-pane loft",
+    "Between-window lofts",
+    "W8 ceiling lofts",
     "Fridge upper storage",
     "Fridge ceiling loft"
   ],
   "excludedAfter": [
     "Fridge upper storage",
-    "Fridge ceiling loft"
+    "Fridge ceiling loft",
+    "RO loft",
+    "Rack loft",
+    "Cookware loft",
+    "Single chimney loft gate",
+    "Right-window-pane exhaust service cupboard",
+    "Other window-pane loft",
+    "Between-window lofts",
+    "W8 ceiling lofts"
   ],
-  "limit": "D-046 excludes only the two fridge upper units. The matka shelf/partition, counter, architecture, appliances, RO, ceilings, lights and other rooms compare exactly."
+  "limit": "D-047 excludes only the two fridge upper units and the ten replaced kitchen loft-level units (two old corner lofts removed). The matka shelf/partition, counter, architecture, appliances, RO, ceilings, lights and other rooms compare exactly."
 }

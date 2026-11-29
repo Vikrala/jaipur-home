@@ -1,0 +1,86 @@
+{
+  "date": "2026-11-29",
+  "decision": "D-047",
+  "passed": true,
+  "failures": [],
+  "sourceGlbMeshChecks": 79,
+  "sourceGlbTransformChecks": 98,
+  "lofts": [
+    {
+      "name": "RO loft",
+      "wall": "RO/fridge west wall",
+      "faceFromWallMm": 685.8,
+      "shutters": 1
+    },
+    {
+      "name": "Rack loft",
+      "wall": "RO/fridge west wall",
+      "faceFromWallMm": 685.8,
+      "shutters": 2
+    },
+    {
+      "name": "Cookware loft",
+      "wall": "RO/fridge west wall",
+      "faceFromWallMm": 685.8,
+      "shutters": 1
+    },
+    {
+      "name": "Single chimney loft gate",
+      "wall": "window wall",
+      "faceFromWallMm": 685.8,
+      "shutters": 1
+    },
+    {
+      "name": "Right-window-pane exhaust service cupboard",
+      "wall": "window wall",
+      "faceFromWallMm": 685.8,
+      "shutters": 1
+    },
+    {
+      "name": "Other window-pane loft",
+      "wall": "window wall",
+      "faceFromWallMm": 685.8,
+      "shutters": 1
+    },
+    {
+      "name": "Between-window lofts",
+      "wall": "window wall",
+      "faceFromWallMm": 685.8,
+      "shutters": 2
+    },
+    {
+      "name": "W8 ceiling lofts",
+      "wall": "window wall",
+      "faceFromWallMm": 685.8,
+      "shutters": 2
+    },
+    {
+      "name": "Fridge ceiling loft",
+      "wall": "RO/fridge west wall",
+      "faceFromWallMm": 685.8,
+      "shutters": 2
+    }
+  ],
+  "blindCornerReachMm": 685.8,
+  "loftOverlaps": 0,
+  "nearestCeilingLightLineToLoftFaceMm": {
+    "westRun": 303,
+    "windowRun": 303
+  },
+  "nearestFanBoundToLoftFaceMm": 550,
+  "layout": {
+    "carcassDepthFt": 2.195,
+    "platformDepthFt": 2.25,
+    "westWallX": 0.75,
+    "windowWallZ": 49.2525,
+    "shutterProjectionFt": 0.055,
+    "tier": 8.25,
+    "ceiling": 9.62,
+    "upperCabinetDepthFt": 1.2
+  },
+  "limits": [
+    "Model dimensions only; CPU geometry checks, not live WebGL",
+    "Actual wall plumb/finish, false-ceiling edge, shutter hinges, loft fixings and safe shelf loads need site/vendor coordination",
+    "Exhaust cupboard depth increased: duct route to the window pane needs services coordination"
+  ]
+}

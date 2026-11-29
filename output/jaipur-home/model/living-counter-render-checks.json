@@ -1,7 +1,7 @@
 {
   "date": "2026-11-29",
-  "glbSha256": "d467f29807e46dfd514a539e4870b3f61657296e28967054a2483f02f427edd1",
-  "sourceSha256": "11aefd295e6fc4378de51e59a333af6ebcf6bce42c4ac80889fcc49fed096f70",
+  "glbSha256": "91333e07bf0f37823e6e5b29f4c849d991199635c50bb7bcd05dadf73069ad4a",
+  "sourceSha256": "955399aede1955957bc45a4089fa25fd777dbe09ec1dfcaa693eb3bc7256c771",
   "method": "Software geometry inspection; not a photometric or path-traced render",
   "views": [
     {
@@ -97,6 +97,26 @@
     {
       "view": "kitchen-fridge-storage",
       "file": "kitchen-fridge-storage.png",
+      "state": "closed",
+      "size": [
+        1200,
+        800
+      ],
+      "method": "CPU z-buffer, baked base textures and illustrative surface shading"
+    },
+    {
+      "view": "window-wall",
+      "file": "kitchen-window-wall.png",
+      "state": "closed",
+      "size": [
+        1200,
+        800
+      ],
+      "method": "CPU z-buffer, baked base textures and illustrative surface shading"
+    },
+    {
+      "view": "kitchen-lofts",
+      "file": "kitchen-lofts.png",
       "state": "closed",
       "size": [
         1200,
