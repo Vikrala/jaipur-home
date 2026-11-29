@@ -14,5 +14,5 @@ module.exports=function evaluateLivingCounter(T,{controls=false}={}){
   nodes.set('[data-counter-status]',{textContent:''});context.nodes=nodes;context.root={querySelector:s=>nodes.get(s)||null};context.render=()=>{};context.go=id=>{context.selected=id;};
   vm.runInContext('const livingCounter=counter;'+portion('let counterStorageOpen=false,','let ironOpen=true;'),context);
  }
- return {building:context.building,counter:context.counter,layout:context.layout,colliders:context.colliders,nodes:context.nodes,setStorage:context.setLivingCounterStorage,setStools:context.setLivingCounterStools,selected:()=>context.selected};
+ return {building:context.building,counter:context.counter,layout:context.layout,colliders:context.colliders,nodes:context.nodes,setStorage:context.setLivingCounterStorage,setStools:context.setLivingCounterStools,context,selected:()=>context.selected};
 };

@@ -1,12 +1,12 @@
 {
   "date": "2026-11-29",
-  "decision": "D-041",
+  "decision": "D-044",
   "passed": true,
   "failures": [],
   "roomOptions": 15,
-  "totalPreservedViews": 55,
+  "totalPreservedViews": 56,
   "maxViewsPerRoom": 9,
-  "routesChecked": 55,
+  "routesChecked": 56,
   "panelOpenCloseEscapeAndFocus": true,
   "onlySelectedRoomControls": true,
   "realHandlerChecks": [
@@ -14,13 +14,13 @@
     "All3 dressing toggles twice",
     "Counter chairs/storage interlock"
   ],
-  "sourceSceneConstructionUnchanged": true,
-  "glbSha256": "129e44365c577e0864ffc2edabc8cb8715162af106462b0fcfc0663107f0ca37",
-  "sourceSha256": "8f02be65b0d56264704ea2b8775215d3259e66a16f97f384618692e70454f935",
+  "sourceSceneConstructionUnchanged": false,
+  "glbSha256": "17b610dcc5b1616c1dd5ef95e5d993fea693b9975e77c6d210ff1f9e6c5db32d",
+  "sourceSha256": "037ce7040661d9fb9a54b26cca5bd3cb3f121ad4951cdad07f71090fed5b10d7",
   "templateSha256": "25a44d6722f2717b063b722231e6007c368441064eb4e981947dc457eb43f6b7",
   "layout": "Full-window flex layout, canvas fills workspace, hidden overlay controls; responsive two-row toolbar on phones",
   "limits": [
     "No live browser visual or measured responsive layout verification: file protocol blocked and local TCP bind denied",
-    "Source scene and static GLB unchanged; no render/geometry rebuild required"
+    "D-044 authorised geometry rebuilt; current scene embedded exactly"
   ]
 }

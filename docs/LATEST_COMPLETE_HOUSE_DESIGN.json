@@ -4,7 +4,8 @@
     "prepared_on": "2026-10-07",
     "status": "single Git-tracked working model for design coordination; site verification remains required",
     "authoritative_model_root": "output/jaipur-home",
-    "continuation_rule": "Make authorized model edits in output/jaipur-home, rebuild affected outputs and commit each coherent change to Git. Do not create a routine separate 3D draft folder."
+    "continuation_rule": "Make authorized model edits in output/jaipur-home, rebuild affected outputs and commit each coherent change to Git. Do not create a routine separate 3D draft folder.",
+    "updated_on": "2026-11-29"
   },
   "authority_order": [
     "output/jaipur-home/architect-layout.pdf and output/jaipur-home/model/plan-geometry.json",
@@ -215,7 +216,8 @@
           "older_R019_counter": 1066.8,
           "sofa_return_at_far_end": 1639.062
         }
-      }
+      },
+      "current_partition_matka_D044": "D-044, 29 November 2026: shorten the living counter and matching canopy to 1066.8 mm (3 ft 6 in), retaining 600 mm depth, 900 mm height, walnut/ivory finishes, rounded edges, D-038 shelf-edge curve and the full-depth cupboard/three drawers. Use one stool and one centred pendant. Add a fixed pale-marble platform-end partition beside the fridge, floor to existing 2932 mm finished ceiling, 686 mm platform depth and provisional 20 mm skin. Add a rounded 327 x 310 x 24 mm pale stone shelf at 1035 mm beneath the existing RO, with a compact 280 mm diameter x 350 mm terracotta pot, loose lid, forward tap and removable drip tray. Concealed supports are schematic. Move the conflicting decorative plant and jar along the existing worktop; retain kitchen cabinetry/appliances/RO, architecture and all other rooms. Source/GLB and counter movement checks pass; 2886 unaffected scene nodes compare exactly. Software inspection views are illustrative; site dimensions, actual pot weight/capacity, supports/fixings, refill/service/glass access and fridge ventilation/door clearance remain holds."
     },
     "living_hall": {
       "envelope": "12 ft 6 in x 18 ft 1.5 in",
@@ -294,7 +296,8 @@
           "older_R019_counter": 1066.8,
           "sofa_return_at_far_end": 1639.062
         }
-      }
+      },
+      "current_counter_D044": "D-044, 29 November 2026: shorten the living counter and matching canopy to 1066.8 mm (3 ft 6 in), retaining 600 mm depth, 900 mm height, walnut/ivory finishes, rounded edges, D-038 shelf-edge curve and the full-depth cupboard/three drawers. Use one stool and one centred pendant. Add a fixed pale-marble platform-end partition beside the fridge, floor to existing 2932 mm finished ceiling, 686 mm platform depth and provisional 20 mm skin. Add a rounded 327 x 310 x 24 mm pale stone shelf at 1035 mm beneath the existing RO, with a compact 280 mm diameter x 350 mm terracotta pot, loose lid, forward tap and removable drip tray. Concealed supports are schematic. Move the conflicting decorative plant and jar along the existing worktop; retain kitchen cabinetry/appliances/RO, architecture and all other rooms. Source/GLB and counter movement checks pass; 2886 unaffected scene nodes compare exactly. Software inspection views are illustrative; site dimensions, actual pot weight/capacity, supports/fixings, refill/service/glass access and fridge ventilation/door clearance remain holds."
     },
     "puja": {
       "envelope": "42 in wide x max 13.5 in deep x approx. 84 in high",
@@ -500,7 +503,19 @@
       "checks": "output/jaipur-home/model/walkthrough-ui-checks.json",
       "static_glb_unchanged": true
     },
-    "current_bedroom_2_ceiling_checks": "output/jaipur-home/model/bedroom-2-ceiling-checks.json"
+    "current_bedroom_2_ceiling_checks": "output/jaipur-home/model/bedroom-2-ceiling-checks.json",
+    "current_counter_kitchen_checks": {
+      "decision": "D-044",
+      "counter": "output/jaipur-home/model/living-counter-checks.json",
+      "kitchen": "output/jaipur-home/model/kitchen-matka-checks.json",
+      "preservation": "output/jaipur-home/model/counter-kitchen-preservation-checks.json",
+      "site_holds": [
+        "RFI-001",
+        "RFI-014",
+        "RFI-018",
+        "RFI-022"
+      ]
+    }
   },
   "history": [
     {

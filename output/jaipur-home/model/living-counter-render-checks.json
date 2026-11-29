@@ -1,7 +1,7 @@
 {
   "date": "2026-11-29",
-  "glbSha256": "32b59a1ad6b55da6f07a6013aa9053d48ca4f364b9998741f58c86e5e6373f40",
-  "sourceSha256": "5e7ea53c6c27b4fbb1830a4e26b5a5aadddbdf52956a38a494cce6d2adb2525e",
+  "glbSha256": "17b610dcc5b1616c1dd5ef95e5d993fea693b9975e77c6d210ff1f9e6c5db32d",
+  "sourceSha256": "037ce7040661d9fb9a54b26cca5bd3cb3f121ad4951cdad07f71090fed5b10d7",
   "method": "Software geometry inspection; not a photometric or path-traced render",
   "views": [
     {
@@ -47,6 +47,46 @@
     {
       "view": "living-counter-ceiling",
       "file": "living-counter-ceiling.png",
+      "state": "closed",
+      "size": [
+        1200,
+        800
+      ],
+      "method": "CPU z-buffer, baked base textures and illustrative surface shading"
+    },
+    {
+      "view": "kitchen",
+      "file": "kitchen.png",
+      "state": "closed",
+      "size": [
+        1200,
+        800
+      ],
+      "method": "CPU z-buffer, baked base textures and illustrative surface shading"
+    },
+    {
+      "view": "kitchen-detail",
+      "file": "kitchen-detail.png",
+      "state": "closed",
+      "size": [
+        1200,
+        800
+      ],
+      "method": "CPU z-buffer, baked base textures and illustrative surface shading"
+    },
+    {
+      "view": "ro-wall",
+      "file": "kitchen-ro-wall.png",
+      "state": "closed",
+      "size": [
+        1200,
+        800
+      ],
+      "method": "CPU z-buffer, baked base textures and illustrative surface shading"
+    },
+    {
+      "view": "kitchen-matka",
+      "file": "kitchen-matka.png",
       "state": "closed",
       "size": [
         1200,

@@ -4396,7 +4396,7 @@ function cutCeilingForJoinery(object,zones){
 }
 // D-037: kitchen and living white perimeter/centre share the 9.62 ft level.
 // Keep the onyx 0.14 ft recessed above the white fields; shift its washes and fittings with it.
-const livingCounterLayout={x0:6.75,x1:6.75+1500/304.8,z0:34.84,z1:34.84+600/304.8,top:900/304.8,depthMm:600,baseDepthMm:500,baseFront:34.84+500/304.8,chairSetbackMm:100,freeCornerRadiusMm:60,edgeEaseMm:6,joineryEdgeRadiusMm:6,canopyEdgeRadiusMm:12,shelfDepthMm:250,ceilingY:9.62,amberY:9.76,ropeY:9.68,canopyTop:9.62,canopyBottom:9.14,ceilingSouth:34.2,fanX:13,fanZ:28.65,innerZRadius:4.30,downlightPixels:[[350,476],[468,476],[350,596],[468,646]],ropeWashes:[[13,23.9],[9.0,28.65],[17.2,28.65],[13,33.6]]};
+const livingCounterLayout={x0:6.75,x1:6.75+1066.8/304.8,z0:34.84,z1:34.84+600/304.8,top:900/304.8,depthMm:600,baseDepthMm:500,baseFront:34.84+500/304.8,chairSetbackMm:100,freeCornerRadiusMm:60,edgeEaseMm:6,joineryEdgeRadiusMm:6,canopyEdgeRadiusMm:12,shelfDepthMm:250,ceilingY:9.62,amberY:9.76,ropeY:9.68,canopyTop:9.62,canopyBottom:9.14,ceilingSouth:34.2,fanX:13,fanZ:28.65,innerZRadius:4.30,downlightPixels:[[350,476],[468,476],[350,596],[468,646]],ropeWashes:[[13,23.9],[9.0,28.65],[17.2,28.65],[13,33.6]]};
 const livingOuter=roundedCeilingPoints(7.75,23.1,18.20,livingCounterLayout.ceilingSouth,1.15);
 const livingInner=[];
 for(let i=0;i<100;i++){
@@ -5504,14 +5504,14 @@ for(const xx of [-.48,-.16,.16,.48])cylinder(.055,.04,xx,.07,.64,metal,gas).name
 gas.userData={kitchen:true,burners:4,centre:K.hobCentre};feature('Four burner gas hob','appliance',K.hobCentre,windowZ,2.5,1.55,3.2);
 // A few countertop accessories reflect the accepted render, leaving the prep run clear.
 const kitchenDecor=new T.Group();kitchenDecor.name='Kitchen countertop accessories';kitchenDecor.position.y=3.0;building.add(kitchenDecor);
-plant(8.8,48.85,.85,kitchenDecor);plant(1.50,40.2,.75,kitchenDecor);
+plant(8.8,48.85,.85,kitchenDecor);plant(1.50,46.4,.75,kitchenDecor);
 for(const [x,z,h] of [[11.2,48.85,.6],[11.8,48.85,.45],[2.6,45.6,.45]]){
  cylinder(.15,h,x,h/2,z,white,kitchenDecor).name='Kitchen sealed canister';
  cylinder(.16,.04,x,h+.02,z,oak,kitchenDecor).name='Canister lid';}
 rb(.68,1.08,.065,11.95,.54,49.06,oak,kitchenDecor,.08,'Chopping board');
 cylinder(.18,.50,11.0,.25,48.9,white,kitchenDecor).name='Spoon utensil holder';
 for(let i=0;i<4;i++){lineTube([[10.9+i*.055,.30,48.9],[10.9+i*.055,.84,48.9]],.018,oak,kitchenDecor).name='Wooden spoon handle';sphere(.10,.16,.025,10.9+i*.055,.89,48.9,oak,kitchenDecor).name='Wooden spoon head';}
-cylinder(.20,.46,1.25,.23,40.30,porcelain,kitchenDecor).name='Kitchen lidded pot';
+cylinder(.20,.46,1.25,.23,45.60,porcelain,kitchenDecor).name='Kitchen lidded pot';
 // Warm task lighting with sources under the cabinets; no sun at night.
 box(.055,.025,K.westEnd-K.westStart,1.95,K.wallBottom-.04,(K.westEnd+K.westStart)/2,warmLight,building,'RO-wall continuous under-cabinet LED');
 box(2.25,.025,.055,11.4975,K.wallBottom-.04,48.045,warmLight,building,'Window-wall prep LED');
@@ -5525,10 +5525,40 @@ switchPanel('Kitchen entry controls',px(431),3.7,pz(861.1),Math.PI,4);
 for(const [x,z] of kitchenDownlightCentres)downlight('kitchen',x,z);
 fan('Kitchen ceiling fan concept',7.6,43.7);
 // Dining table/chairs/pendants and the living-to-kitchen handwash removed as approved.
+// D-044: approved full-height marble end partition and compact matka shelf below existing RO.
+// All dimensions below are concept assumptions, pending actual pot/appliance and support details.
+const kitchenPartitionPotLayout={decision:'D-044',wallX:.75,endZ:K.westStart,depth:K.depth,ceiling:K.ceiling,partitionMm:20,shelfWidthMm:327,shelfProjectionMm:310,shelfThicknessMm:24,shelfTopMm:1035,potDiameterMm:280,potHeightMm:350,roBayWidthMm:roW*304.8,roBottomMm:K.wallBottom*304.8};
+function buildKitchenPartitionPot(){
+ const L=kitchenPartitionPotLayout,mm=v=>v/304.8,g=new T.Group();g.name='Kitchen marble partition and matka shelf';g.userData={decision:L.decision,layout:L,support:'Concealed frame/restraints and shelf anchors require fabricator/professional design; no gypsum fixing assumed'};building.add(g);
+ function eased(w,h,d,x,y,z,m,name,r=3){const o=mesh(new FX.RoundedBoxGeometry(w,h,d,3,Math.min(mm(r),Math.min(w,h,d)*.2)),m,g,name);o.position.set(x,y,z);if(m.map)planarUV(o.geometry,x,y,z,false,w,h,d);return o;}
+ const t=mm(L.partitionMm),x=L.wallX,z=L.endZ,sw=mm(L.shelfWidthMm),sd=mm(L.shelfProjectionMm),st=mm(L.shelfThicknessMm),sy=mm(L.shelfTopMm);
+ // Platform-side broad face aligns exactly with the existing slab end. Fridge remains in place.
+ eased(L.depth,L.ceiling,t,x+L.depth/2,L.ceiling/2,z-t/2,masterBathMarble,'Floor-to-ceiling pale marble platform end partition');
+ const r=mm(55),outline=new T.Shape();outline.moveTo(x,-z);outline.lineTo(x+sd-r,-z);outline.quadraticCurveTo(x+sd,-z,x+sd,-z-r);outline.lineTo(x+sd,-z-sw+r);outline.quadraticCurveTo(x+sd,-z-sw,x+sd-r,-z-sw);outline.lineTo(x,-z-sw);outline.closePath();
+ const sg=new T.ExtrudeGeometry(outline,{depth:st-mm(4),bevelEnabled:true,bevelSize:mm(2),bevelThickness:mm(2),bevelSegments:3,curveSegments:20});sg.translate(0,0,mm(2));sg.rotateX(-Math.PI/2);planarUV(sg,0,sy-st,0,false,sd,st,sw);const shelf=mesh(sg,masterBathMarble,g,'Matka rounded pale stone corner shelf');shelf.position.y=sy-st;
+ // Schematic steel channels are recessed into the shelf thickness; fixings and safe load are site holds.
+ for(const zz of [z+mm(55),z+sw-mm(55)])eased(sd-mm(35),mm(12),mm(18),x+(sd-mm(35))/2,sy-st/2,zz,metal,'Matka concealed shelf support (schematic)',1);
+ const cx=x+mm(155),cz=z+sw/2,rr=mm(L.potDiameterMm/2),h=mm(L.potHeightMm);
+ const terracotta=mat('Unglazed terracotta matka','#b75e3d',.92,0),pot=new T.Group();pot.name='Compact terracotta drinking-water pot';pot.position.set(cx,sy,cz);g.add(pot);
+ // Outer body returns down the inner wall to form a genuinely open, thick-walled vessel under a loose lid.
+ const profile=[[0,0],[.57,.0],[.75,.04],[.93,.20],[1,.46],[.94,.68],[.71,.86],[.62,.92],[.62,.97],[.55,.97],[.55,.92],[.64,.84],[.87,.66],[.93,.46],[.87,.23],[.70,.09],[0,.09]].map(([a,b])=>new T.Vector2(a*rr,b*h));
+ mesh(new T.LatheGeometry(profile,64),terracotta,pot,'Matka hollow terracotta body');
+ cylinder(rr*.66,mm(12),0,h-mm(6),0,terracotta,pot).name='Matka removable terracotta lid';sphere(mm(24),mm(18),mm(24),0,h+mm(3),0,terracotta,pot).name='Matka lid grip';
+ for(const y of [.76,.81]){const ring=mesh(new T.TorusGeometry(rr*(y===.76?.85:.78),mm(2),6,64),terracotta,pot,'Matka incised shoulder band');ring.rotation.x=Math.PI/2;ring.position.y=h*y;}
+ const ty=mm(55);lineTube([[rr*.79,ty,0],[rr+mm(60),ty,0],[rr+mm(60),ty-mm(20),0]],mm(7),metal,pot).name='Matka forward-facing dispensing tap';
+ eased(mm(24),mm(5),mm(10),cx+rr+mm(43),sy+ty+mm(19),cz,metal,'Matka tap lever',1);
+ // Tap points into the kitchen (+x), with an accessible removable tray on the existing worktop.
+ eased(mm(100),mm(8),mm(140),cx+rr+mm(60),K.counterTop+.09,cz,metal,'Matka removable drip tray',3);
+ collision('Kitchen marble platform end partition',x,z-t,x+L.depth,z,L.ceiling,'cabinet');
+ feature(g.name,'furniture',x+sd/2,z+sw/2,sd,sw,sy+h,'D-044: compact pot under unchanged RO; filled load, anchors, lid/tap access and fridge clearances require site verification');
+ return {group:g,layout:L};
+}
+const kitchenPartitionPot=buildKitchenPartitionPot();
+
 // D-036: approved walnut counter, full-depth kitchen storage and west-wall display canopy.
 function buildLivingCounter(){
  const L=livingCounterLayout,mm=v=>v/304.8,{x0,x1,z0,z1,top,baseFront}=L,cz=(z0+z1)/2;
- const group=new T.Group();group.name='Living-kitchen walnut counter and canopy';group.userData={decision:'D-038',layout:L};building.add(group);
+ const group=new T.Group();group.name='Living-kitchen walnut counter and canopy';group.userData={decision:'D-044',layout:L};building.add(group);
  const drawers=[],stools=[],movingColliders=[];
  // Rounded exposed arrises throughout this unit, independent of the realism toggle.
  function counterBox(w,h,d,x,y,z,m,parent=group,name='',radius=mm(L.joineryEdgeRadiusMm)){
@@ -5595,14 +5625,14 @@ function buildLivingCounter(){
  c.moveTo(x0,curveStartY);c.lineTo(x0,yTop);c.lineTo(x1-tip,yTop);c.quadraticCurveTo(x1,yTop,x1,(yTop+yBottom)/2);c.quadraticCurveTo(x1,yBottom,x1-tip,yBottom);c.lineTo(curveEndX,yBottom);c.bezierCurveTo(curveEndX-k*curveRadius,yBottom,curveStartX,curveStartY+k*curveRadius,curveStartX,curveStartY);c.closePath();
  const cg=easedExtrusion(c,z1-z0,mm(L.canopyEdgeRadiusMm));cg.translate(0,0,z0);planarUV(cg,0,0,0,true,x1-x0,yTop-shelfTop,z1-z0);const canopy=mesh(cg,oak,group,'Counter walnut canopy — towards puja');canopy.userData={edgeRadiusMm:L.canopyEdgeRadiusMm,wallCeilingJunction:'Square fitted profile; exposed front/back arrises rounded',curveStart:[curveStartX,curveStartY],curveRadiusMm:curveRadius*304.8,curveStartReference:'Outer top edge of upper display shelf'};
  for(const z of [z0+mm(9),z1-mm(9)])counterBox(x1-x0-1.15,mm(7),mm(8),(x0+1+x1-.15)/2,yTop+mm(5),z,warmLight,group,'Counter concealed canopy edge strip');
- const pendantXs=[x0+mm(650),x0+mm(1210)];
+ const pendantXs=[(x0+x1)/2];
  for(const [i,x] of pendantXs.entries()){
   const bulbY=5.8;const cord=cylinder(mm(4),yBottom-bulbY,x,(yBottom+bulbY)/2,cz,charcoal,group);cord.name='Counter pendant '+(i+1)+' cord';
   cylinder(mm(30),mm(14),x,yBottom-mm(7),cz,charcoal,group).name='Counter pendant canopy cap';
   sphere(mm(140),mm(140),mm(140),x,bulbY,cz,glass,group).name='Counter pendant '+(i+1)+' glass';
   sphere(mm(45),mm(65),mm(45),x,bulbY,cz,warmLight,group).name='Counter pendant '+(i+1)+' warm bulb';
  }
- for(const [i,x] of [x0+mm(450),x0+mm(1150)].entries()){
+ for(const [i,x] of [x0+(towerD+x1-x0)/2].entries()){
   const z=baseFront+mm(232),st=new T.Group();st.name='Counter kitchen stool '+(i+1);st.position.set(x,0,z);st.userData={tuckedZ:z,parkedZ:z+mm(950)};group.add(st);stools.push(st);
   cylinder(mm(165),mm(18),0,mm(9),0,charcoal,st).name='Counter stool stable base';cylinder(mm(18),mm(600),0,mm(315),0,charcoal,st).name='Counter stool post';
   cylinder(mm(220),mm(55),0,mm(622.5),0,linen,st).name='Counter ivory stool cushion';
@@ -5989,7 +6019,7 @@ const viewpoints={
  'tv-wall':{name:'Living TV wall',pos:[10.8,4.8,31.0],target:[18.2,4.7,tvPanelZ],room:'living',fov:60,detail:'Ceiling-height backing shifted right of W5 · console extends beneath half the window'},
  'sofa-wall':{name:'Living sofa service plank',pos:[14.6,4.1,30.0],target:[7.0,1.9,30.0],room:'living',fov:58,detail:'Walnut plank extends beyond both sofa arms · integrated switches, 6A socket, USB-A and USB-C'},
  kitchen:{name:'Approved kitchen',pos:[px(429),5.15,pz(698)],target:[px(247),4.85,pz(827)],detail:'Approved sand and walnut kitchen · double sink · four burners · hidden RO and geyser'},
- 'r019-living-face':{name:'Living counter and display canopy',pos:[10.3,6.7,29.5],target:[11.4,5.2,36.4],room:'living',fov:90,detail:'Walnut and warm ivory · canopy towards puja · 1500 ×600 mm top at900 mm · amber ceiling retained'},
+ 'r019-living-face':{name:'Living counter and display canopy',pos:[10.3,6.7,29.5],target:[11.4,5.2,36.4],room:'living',fov:90,detail:'Walnut and warm ivory · canopy towards puja · 1067 ×600 mm top at900 mm · amber ceiling retained'},
  'r019-storage':{name:'Counter — kitchen storage',pos:[13.3,5.5,40.2],target:[8.2,5.3,35.7],room:'kitchen',fov:78,detail:'Full-height cupboard and three equal deep drawers · 500 mm nominal base ·100 mm partial chair tuck · move stools before opening'},
  'living-counter-storage-detail':{name:'Counter — deep drawers and cupboard',pos:[12.6,4.7,40.2],target:[9.1,2.25,36.4],room:'kitchen',fov:70,detail:'Full available box depth in all three equal drawers · use counter storage controls'},
  'living-counter-ceiling':{name:'Counter canopy and amber ceiling',pos:[11.3,5.2,38.7],target:[12.8,9.49,29.9],room:'living',fov:86,detail:'Kitchen and living perimeter at one level · rounded canopy edges · retained amber ring and centre fan'},
@@ -6019,6 +6049,7 @@ viewpoints['lobby-shoe-rack']={name:'Lobby shoe rack',pos:[20.9,4.6,23.2],target
 viewpoints['rear-shaft-shelf']={name:'Rear shaft kota shelf',pos:[9.2,5.0,4.3],target:[1.6,2.2,2.5],room:'master',fov:72,detail:'Kota/granite shelf 1 ft 9 in x 4 ft 3 in along the shaft west wall · height assumed · shaft termination not supplied'};
 viewpoints.pooja={name:'Pooja',pos:[poojaX,4.35,poojaZ-7.2],target:[poojaX,3.55,poojaZ],room:'living',fov:55,detail:'Operable pocket-fold doors · full-width fire-safe diya tray · washable liner · daily and bulk storage'};
 viewpoints['window-wall']={name:'Kitchen window wall',pos:[10.8,5.3,43.5],target:[7.4,5.2,49.2],room:'kitchen',fov:72,detail:'Single wide drawer bay · one lift-up chimney shutter · exhaust aligned to right pane'};
+viewpoints['kitchen-matka']={name:'Kitchen marble partition and pot shelf',pos:[6.5,5.8,42.2],target:[1.55,4.5,40.05],room:'kitchen',fov:65,detail:'Full-height marble end panel · compact terracotta pot below existing RO'};
 viewpoints['ro-wall']={name:'Kitchen RO and sink wall',pos:[8.4,5.0,42.6],target:[1.5,5.0,42.7],room:'kitchen',fov:72,detail:'Rack and sink share one width · two sink cupboard doors · geyser below sink'};
 viewpoints['corner-storage']={name:'Kitchen corner shelf',pos:[4.4,3.2,44.6],target:[3.65,1.65,48.1],room:'kitchen',fov:58,detail:'Open kitchen access doors to inspect the single fixed shelf beneath the hob'};
 viewpoints['living-ceiling']={name:'Drawing room flowing ceiling',pos:[13.0,5.25,31.8],target:[13.0,9.62,29.5],room:'living',fov:76,detail:'White outer and centre fields match the kitchen level and finish · veined amber ring recessed behind white reveals · diffuse concealed rope wash · centre fan'};
@@ -6041,7 +6072,7 @@ const guide=root.querySelector('.view-detail'),roomName=root.querySelector('.vie
 const walkthroughNav=[
  {id:'overview',name:'Whole floor',detail:'Choose a room to explore.',views:[['overview','Overview']]},
  {id:'living',name:'Living room',detail:'Seating, TV wall and storage table.',views:[['living','Room'],['tv-wall','TV wall'],['living-reverse','TV wall — wide'],['sofa-wall','Sofa'],['living-table','Coffee table'],['living-ceiling','Ceiling']]},
- {id:'kitchen',name:'Kitchen',detail:'Walnut cabinets, granite worktops and concealed utilities.',views:[['kitchen','Room'],['kitchen-detail','Worktop'],['window-wall','Window wall'],['ro-wall','Sink & RO'],['corner-storage','Corner storage'],['kitchen-ceiling','Ceiling']]},
+ {id:'kitchen',name:'Kitchen',detail:'Walnut cabinets, granite worktops and concealed utilities.',views:[['kitchen','Room'],['kitchen-detail','Worktop'],['window-wall','Window wall'],['ro-wall','Sink & RO'],['kitchen-matka','Pot shelf'],['corner-storage','Corner storage'],['kitchen-ceiling','Ceiling']]},
  {id:'counter',name:'Counter',detail:'Counter seating and kitchen-facing storage.',views:[['r019-living-face','From living room'],['r019-storage','From kitchen'],['living-counter-storage-detail','Storage'],['living-counter-detail','Rounded end'],['living-counter-ceiling','Canopy & ceiling']]},
  {id:'pooja',name:'Puja',detail:'Folding cabinet doors and pull-out diya tray.',views:[['pooja','Cabinet']]},
  {id:'master',name:'Master bedroom',detail:'Sliding wardrobes, curved dressing unit and corner storage.',views:[['master','Room'],['master-reverse','Wardrobes'],['master-mirror','Dressing'],['master-mirror-open','Mirror opening'],['master-corner-wardrobe','Corner wardrobe'],['master-ceiling','Ceiling'],['master-door','Entrance'],['master-d1','Shaft door'],['rear-shaft-shelf','Shaft shelf']]},
@@ -6324,7 +6355,7 @@ function animate(t){const dt=Math.min((t-lastTime)/1000,.05)||.016;lastTime=t;
  if(Math.abs(bedroom2Wardrobe.nicheUpperHinge.rotation.y-cornerTarget)>.002){bedroom2Wardrobe.nicheUpperHinge.rotation.y+=(cornerTarget-bedroom2Wardrobe.nicheUpperHinge.rotation.y)*kDoor;dirty=true;renderer.shadowMap.needsUpdate=true;}
  if(dirty){dirty=false;draw();}
  requestAnimationFrame(animate);}
-window.JAIPUR={scene,building,renderer,camera,go,viewpoints,fixtures,furniture,colliders,P,ceilings,doorPivots,kitchenStorage,kitchenFronts,kitchenDoorPivots,poojaDoorPivots,poojaTrayGroup,kitchenQA,r019Ledge,livingCounter,livingCounterLayout,setLivingCounterStorage,setLivingCounterStools,bedroom3Joinery,bedroom3Layout,setBedroom3Lofts,setBedroom3Wardrobes,setBedroom3Mirror,bedroom2Wardrobe,setBedroom2Sliding,setBedroom2UpperDoors,bedroom2Ceiling,bedroom2CeilingFixtures,bedroom2CeilingLayout,masterWardrobe,masterDressing,masterDressingLayout,masterDressingState,setMasterDressing,lobbyStairs,setMasterCornerDoors,setMasterSliding,setMasterUpperDoors,setStorageInspection,setPoojaOpen,setDiyaTrayOpen,setNight,setIronTable,setAO,setLivingRugVisible,
+window.JAIPUR={scene,building,renderer,camera,go,viewpoints,fixtures,furniture,colliders,P,ceilings,doorPivots,kitchenStorage,kitchenFronts,kitchenDoorPivots,poojaDoorPivots,poojaTrayGroup,kitchenQA,r019Ledge,kitchenPartitionPot,kitchenPartitionPotLayout,livingCounter,livingCounterLayout,setLivingCounterStorage,setLivingCounterStools,bedroom3Joinery,bedroom3Layout,setBedroom3Lofts,setBedroom3Wardrobes,setBedroom3Mirror,bedroom2Wardrobe,setBedroom2Sliding,setBedroom2UpperDoors,bedroom2Ceiling,bedroom2CeilingFixtures,bedroom2CeilingLayout,masterWardrobe,masterDressing,masterDressingLayout,masterDressingState,setMasterDressing,lobbyStairs,setMasterCornerDoors,setMasterSliding,setMasterUpperDoors,setStorageInspection,setPoojaOpen,setDiyaTrayOpen,setNight,setIronTable,setAO,setLivingRugVisible,
  render,draw,width:27,ceiling:10,
  capture(id,w=1920,h=1280){go(id);renderer.setPixelRatio(1);renderer.setSize(w,h,false);composer.setPixelRatio(1);composer.setSize(w,h);camera.aspect=w/h;camera.updateProjectionMatrix();render();return canvas.toDataURL('image/png');},
  overhead(){go('overview');renderer.clippingPlanes=[new T.Plane(new T.Vector3(0,-1,0),3.8)];camera.position.set(13.5,85,27);camera.up.set(0,0,-1);camera.lookAt(13.5,0,27);camera.fov=39;camera.updateProjectionMatrix();render();return canvas.toDataURL('image/png');},
@@ -6354,7 +6385,7 @@ window.JAIPUR={scene,building,renderer,camera,go,viewpoints,fixtures,furniture,c
   // The concealed drawing-room rope wash lives on the scene, not the building: carry it into the static GLB.
   scene.children.filter(o=>o.isPointLight&&o.name==='Drawing room concealed rope-light wash').forEach(l=>{const c=l.clone();c.intensity=1.6;exportRoot.add(c);});
   exportRoot.scale.setScalar(ft);exportRoot.name='Suresh Ji first floor — metres';
-  exportRoot.userData={source:P.source,ceiling_m:10*ft,optional_partition:'omitted',ventilation_shafts:'three confirmed',kitchen:'Approved 14 September: four burners, double bowl sink, equal-width drying rack, hidden RO cutout, sink geyser, single lift-up chimney, fixed corner shelf',pooja:'Operable four-leaf pocket-fold cabinet with full-width fire-safe pull-out diya tray',r019:'D-038: canopy curve starts at outer top shelf edge; matched kitchen/living ceiling level and rounded exposed counter/shelf/canopy edges;1500x600x900mm walnut/ivory counter;500mm nominal full-depth base with three equal large drawers and full-height cupboard;100mm kitchen setback; rounded free tip; west shelf/canopy towards puja; widened white ceiling band retains amber ring; site supports/hardware/services pending',living_counter_layout:livingCounterLayout,bedroom_2:'Two broad lower sliding shutters; paired hinged upper shutters per bay; 229 mm outer right compartment; export closed',master:'D-039: curved mirror dressing storage by shaft, straight right hinge/pull curved edge, continuous fixed lower arc, floating two drawers, lit tower and wardrobe-aligned loft; existing wardrobes/bed retained; export closed',master_dressing_layout:masterDressingLayout,stairs:lobbyStairs.layout,bedroom_3:'29 Nov 2026 D-034: dusty blue wall-end paired wardrobes and inner single bays; matching loft hands; mirror on north inner single door; complete walnut shelf/table composition with marble-look1220x533mm top; retained610mm loft; central fan and perimeter downlights only; stair rail contained; export joinery closed and mirror stowed',provisional:P.provisional};
+  exportRoot.userData={source:P.source,ceiling_m:10*ft,optional_partition:'omitted',ventilation_shafts:'three confirmed',kitchen:'Approved 14 September: four burners, double bowl sink, equal-width drying rack, hidden RO cutout, sink geyser, single lift-up chimney, fixed corner shelf',pooja:'Operable four-leaf pocket-fold cabinet with full-width fire-safe pull-out diya tray',r019:'D-044: shortened to1066.8mm with one stool and centred pendant; D-038: canopy curve starts at outer top shelf edge; matched kitchen/living ceiling level and rounded exposed counter/shelf/canopy edges;1066.8x600x900mm walnut/ivory counter;500mm nominal full-depth base with three equal large drawers and full-height cupboard;100mm kitchen setback; rounded free tip; west shelf/canopy towards puja; widened white ceiling band retains amber ring; site supports/hardware/services pending',living_counter_layout:livingCounterLayout,kitchen_partition_pot_layout:kitchenPartitionPotLayout,bedroom_2:'Two broad lower sliding shutters; paired hinged upper shutters per bay; 229 mm outer right compartment; export closed',master:'D-039: curved mirror dressing storage by shaft, straight right hinge/pull curved edge, continuous fixed lower arc, floating two drawers, lit tower and wardrobe-aligned loft; existing wardrobes/bed retained; export closed',master_dressing_layout:masterDressingLayout,stairs:lobbyStairs.layout,bedroom_3:'29 Nov 2026 D-034: dusty blue wall-end paired wardrobes and inner single bays; matching loft hands; mirror on north inner single door; complete walnut shelf/table composition with marble-look1220x533mm top; retained610mm loft; central fan and perimeter downlights only; stair rail contained; export joinery closed and mirror stowed',provisional:P.provisional};
   const out=await e.parseAsync(exportRoot,{binary:true,onlyVisible:false,maxTextureSize:512});
   ceilings.visible=saved;render();return Array.from(new Uint8Array(out));
  }

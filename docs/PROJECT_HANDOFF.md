@@ -1,5 +1,11 @@
 # Jaipur Home — Complete Project Handoff
 
+## Current counter and kitchen addition — D-044
+
+D-044, 29 November 2026: shorten the living counter and matching canopy to 1066.8 mm (3 ft 6 in), retaining 600 mm depth, 900 mm height, walnut/ivory finishes, rounded edges, D-038 shelf-edge curve and the full-depth cupboard/three drawers. Use one stool and one centred pendant. Add a fixed pale-marble platform-end partition beside the fridge, floor to existing 2932 mm finished ceiling, 686 mm platform depth and provisional 20 mm skin. Add a rounded 327 x 310 x 24 mm pale stone shelf at 1035 mm beneath the existing RO, with a compact 280 mm diameter x 350 mm terracotta pot, loose lid, forward tap and removable drip tray. Concealed supports are schematic. Move the conflicting decorative plant and jar along the existing worktop; retain kitchen cabinetry/appliances/RO, architecture and all other rooms. Source/GLB and counter movement checks pass; 2886 unaffected scene nodes compare exactly. Software inspection views are illustrative; site dimensions, actual pot weight/capacity, supports/fixings, refill/service/glass access and fridge ventilation/door clearance remain holds.
+
+[Counter view](../output/jaipur-home/renders/living-counter-kitchen.png) · [Pot/partition view](../output/jaipur-home/renders/kitchen-matka.png) · [Checks](../output/jaipur-home/model/kitchen-matka-checks.json). Earlier entries describing the 1500 mm counter and two stools/pendants are superseded for those features.
+
 **Prepared:** 7 October 2026  
 **Purpose:** a precise continuation brief for any architect, designer, visualisation artist, or agent supporting contractor coordination.
 

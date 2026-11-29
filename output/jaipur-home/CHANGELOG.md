@@ -1,5 +1,11 @@
 # Jaipur Home 3D Model - Change Log
 
+## 29 November 2026 — Short counter, kitchen partition and matka shelf (D-044)
+
+- Living counter is now **1,067 x 600 mm at 900 mm high**, with a matching shortened canopy, one stool and one centred pendant. A full-height pale marble partition ends the kitchen platform beside the fridge. A rounded pale stone shelf and compact terracotta pot sit below the existing RO, with a forward tap and removable tray. Conflicting decorative accessories were moved along the worktop.
+- Checks pass: exact source/GLB geometry and material matching; 202 sampled counter storage/stool poses with no clashes; actual controls; pot/lid/glass fit; and 2,886 unaffected scene nodes preserved exactly. Nine actual-GLB software inspection views were refreshed; shading is illustrative, with no live WebGL or site certification. RFI-001/014/018/022 remain open.
+- Approved interpretation confirmed by the user before modelling. Photo-visible shelf/terracotta form follows the attached reference; hidden supports and model dimensions are inferred. No specialists activated.
+
 This folder is the single maintained model. New revisions update these files directly.
 
 

@@ -1,20 +1,20 @@
 {
   "date": "2026-11-29",
-  "decision": "D-038",
+  "decision": "D-044",
   "passed": true,
   "failures": [],
-  "sourceSha256": "5e7ea53c6c27b4fbb1830a4e26b5a5aadddbdf52956a38a494cce6d2adb2525e",
-  "glbSha256": "32b59a1ad6b55da6f07a6013aa9053d48ca4f364b9998741f58c86e5e6373f40",
-  "glbBytes": 33994984,
-  "nodes": 2897,
-  "meshes": 1838,
+  "sourceSha256": "037ce7040661d9fb9a54b26cca5bd3cb3f121ad4951cdad07f71090fed5b10d7",
+  "glbSha256": "17b610dcc5b1616c1dd5ef95e5d993fea693b9975e77c6d210ff1f9e6c5db32d",
+  "glbBytes": 34086920,
+  "nodes": 3060,
+  "meshes": 1948,
   "sourceExactComparison": {
-    "matrices": 138,
-    "meshes": 131,
+    "matrices": 111,
+    "meshes": 105,
     "materialNamesAndUVs": true
   },
   "dimensionsMm": {
-    "width": 1500,
+    "width": 1067,
     "depth": 600,
     "top": 900,
     "nominalBaseDepth": 500,
@@ -24,10 +24,10 @@
     "freePlanRadius": 60,
     "easedEdge": 6,
     "ceilingWhiteBand": 855,
-    "eastApproach": 1129
+    "eastApproach": 1562
   },
   "movement": {
-    "nearbySceneMeshObstacles": 27,
+    "nearbySceneMeshObstacles": 26,
     "storageSamples": 101,
     "storageClashes": [],
     "stoolSamples": 101,
@@ -53,7 +53,7 @@
     "outwardCurveProbe": true
   },
   "roundedEdges": {
-    "joineryBoxes": 105,
+    "joineryBoxes": 88,
     "canopyNominalRadiusMm": 12,
     "canopyFrontCutAt1mmBelowTopMm": 7.5,
     "canopyBackCutAt1mmBelowTopMm": 7.5,
