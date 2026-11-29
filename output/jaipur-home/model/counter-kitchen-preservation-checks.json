@@ -1,24 +1,22 @@
 {
   "date": "2026-11-29",
   "passed": true,
-  "beforeSha256": "d467f29807e46dfd514a539e4870b3f61657296e28967054a2483f02f427edd1",
-  "afterSha256": "91333e07bf0f37823e6e5b29f4c849d991199635c50bb7bcd05dadf73069ad4a",
+  "beforeSha256": "91333e07bf0f37823e6e5b29f4c849d991199635c50bb7bcd05dadf73069ad4a",
+  "afterSha256": "8e2176ace03e952df94b07d89fa315efc523412e89e686e5adf1b0de236e070d",
   "unchangedNodesBefore": 2917,
   "unchangedNodesAfter": 2917,
   "method": "Canonical unaffected scene tree: exact local transforms, raw position/normal/UV/index bytes and material definitions; ignores scene metadata and buffer offsets.",
   "excludedBefore": [
+    "Fridge upper storage",
+    "Fridge ceiling loft",
     "RO loft",
     "Rack loft",
     "Cookware loft",
-    "RO corner loft",
-    "Window corner loft",
     "Single chimney loft gate",
     "Right-window-pane exhaust service cupboard",
     "Other window-pane loft",
     "Between-window lofts",
-    "W8 ceiling lofts",
-    "Fridge upper storage",
-    "Fridge ceiling loft"
+    "W8 ceiling lofts"
   ],
   "excludedAfter": [
     "Fridge upper storage",

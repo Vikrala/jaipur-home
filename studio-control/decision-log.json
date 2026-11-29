@@ -512,6 +512,16 @@
         "D-046 fridge ceiling loft precedent in the maintained model",
         "output/jaipur-home/model/kitchen-loft-checks.json"
       ]
+    },
+    {
+      "id": "D-048",
+      "status": "implemented-user-authorised",
+      "topic": "W8 kitchen loft extended to the east wall",
+      "decision": "D-048, 29 November 2026: client correction from a walkthrough screenshot. The W8 ceiling loft on the window wall now runs past the W8 jamb to the east kitchen wall (Bedroom 3 entry wall face, x 15.375 ft), closing the former 114 mm gap. It grows from 724.6 mm to 838.9 mm long and keeps two shutters (about 419 mm each), the 685.8 mm platform-line face, 2514.6 mm underside and 2932.2 mm top. Nothing else changes. Actual wall plumb and scribe at the wall remain site checks under RFI-022.",
+      "sources": [
+        "User instruction and walkthrough screenshot 29 November 2026",
+        "output/jaipur-home/model/kitchen-loft-checks.json"
+      ]
     }
   ]
 }

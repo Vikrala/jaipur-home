@@ -1,6 +1,6 @@
 {
   "date": "2026-11-29",
-  "decision": "D-047",
+  "decision": "D-048",
   "passed": true,
   "failures": [],
   "sourceGlbMeshChecks": 79,
@@ -63,6 +63,7 @@
   ],
   "blindCornerReachMm": 685.8,
   "loftOverlaps": 0,
+  "w8LoftEndToEastWallMm": 0,
   "nearestCeilingLightLineToLoftFaceMm": {
     "westRun": 303,
     "windowRun": 303

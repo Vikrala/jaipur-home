@@ -15,8 +15,8 @@
     "Counter chairs/storage interlock"
   ],
   "sourceSceneConstructionUnchanged": false,
-  "glbSha256": "91333e07bf0f37823e6e5b29f4c849d991199635c50bb7bcd05dadf73069ad4a",
-  "sourceSha256": "955399aede1955957bc45a4089fa25fd777dbe09ec1dfcaa693eb3bc7256c771",
+  "glbSha256": "8e2176ace03e952df94b07d89fa315efc523412e89e686e5adf1b0de236e070d",
+  "sourceSha256": "393d6f084d8b1a0d31e283866a5f65030b340f6bbe13e47b6681ec141e8766a5",
   "templateSha256": "25a44d6722f2717b063b722231e6007c368441064eb4e981947dc457eb43f6b7",
   "layout": "Full-window flex layout, canvas fills workspace, hidden overlay controls; responsive two-row toolbar on phones",
   "limits": [

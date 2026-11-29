@@ -1431,7 +1431,9 @@ for(let i=0;i<10;i++)box(exhaustWidth-.38,.017,.035,0,.32+i*.073,.132,metal,ef,'
 exhaustGate.userData.serviceSpan=[K.windowStart,K.windowMullion];exhaustGate.userData.frontCount=1;
 overhead('Other window-pane loft',(K.windowMullion+K.windowEnd)/2,loftWallZ,K.windowEnd-K.windowMullion,Math.PI,K.tier,K.ceiling,1,1,loftCarcassDepth);
 overhead('Between-window lofts',11.4975,loftWallZ,2.25,Math.PI,K.tier,K.ceiling,1,2,loftCarcassDepth);
-overhead('W8 ceiling lofts',13.81125,loftWallZ,2.3775,Math.PI,K.tier,K.ceiling,0,2,loftCarcassDepth);
+// D-048: the W8 loft runs past the window jamb to the east kitchen wall (no gap at the wall).
+const w8LoftStart=12.6225,w8LoftEnd=K.counterEnd;
+overhead('W8 ceiling lofts',(w8LoftStart+w8LoftEnd)/2,loftWallZ,w8LoftEnd-w8LoftStart,Math.PI,K.tier,K.ceiling,0,2,loftCarcassDepth);
 // End D-047 loft block.
 // Standard four-burner 2x2 hob, aligned exactly beneath the chimney.
 const gas=new T.Group();gas.name='Four burner modular hob';gas.position.set(K.hobCentre,3.055,windowZ);gas.rotation.y=Math.PI;building.add(gas);

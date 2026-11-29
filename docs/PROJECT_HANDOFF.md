@@ -1,5 +1,9 @@
 # Jaipur Home — Complete Project Handoff
 
+## W8 loft extension — D-048
+
+D-048, 29 November 2026: client correction from a walkthrough screenshot. The W8 ceiling loft on the window wall now runs past the W8 jamb to the east kitchen wall (Bedroom 3 entry wall face, x 15.375 ft), closing the former 114 mm gap. It grows from 724.6 mm to 838.9 mm long and keeps two shutters (about 419 mm each), the 685.8 mm platform-line face, 2514.6 mm underside and 2932.2 mm top. Nothing else changes. Actual wall plumb and scribe at the wall remain site checks under RFI-022.
+
 ## Kitchen loft depth revision — D-047
 
 D-047, 29 November 2026: at the client's instruction, every kitchen ceiling loft now matches the D-046 fridge loft depth. RO, rack and cookware lofts on the RO wall and the corner, chimney, exhaust-service, other-window-pane, between-window and W8 lofts on the window wall have a 669.0 mm carcass with the shutter face 685.8 mm from the wall, flush with the platform front (handles project about 22 mm). Lofts keep the 2514.6 mm underside and run to the 2932.2 mm false ceiling (417.6 mm high), so they now project about 303 mm beyond the unchanged 1.20 ft lower upper cabinets. Two full-depth runs leave the corner square with no open face, so the former RO-corner and window-corner lofts are replaced by running the cookware loft through to the window wall as a blind corner: its single 855.7 mm shutter stays on the open bay and about 686 mm of reach-in corner storage sits behind it, closed by a scribe filler against the chimney loft. Upper cabinets, base units, fridge upper tier, appliances, ceiling lights and the ceiling outline are unchanged. Kitchen luminous ceiling lines are now about 303 mm from the loft faces (previously about 640 mm) and the fan blade sweep about 550 mm. Loft hardware, fixings, safe loads, blind-corner access, exhaust ducting through the deeper cupboard and the false-ceiling edge remain site holds under RFI-014 and RFI-022.
