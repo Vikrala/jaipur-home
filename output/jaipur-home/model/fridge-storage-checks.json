@@ -1,0 +1,24 @@
+{
+  "date": "2026-11-29",
+  "decision": "D-046",
+  "passed": true,
+  "failures": [],
+  "sourceGlbMeshChecks": 20,
+  "sourceGlbTransformChecks": 26,
+  "bayWidthMm": 818.9619999091633,
+  "upperOverallDepthMm": 404.6220077211859,
+  "loftOverallDepthIncludingHandlesMm": 707.89799028039,
+  "loftShutterFrontFromWallMm": 685.7999997956158,
+  "fridgeTopClearanceMm": 166.11599915975384,
+  "layout": {
+    "wallZ": 37.005,
+    "partitionFaceZ": 39.69188320209974,
+    "widthFt": 2.686883202099736,
+    "upperDepthFt": 1.2,
+    "loftDepthFt": 2.25,
+    "loftCarcassDepthFt": 2.195
+  },
+  "limits": [
+    "Model dimensions only; actual wall finish, partition tolerance, fridge cut sheet, ventilation, shutter hinges and shelf loads need site/vendor coordination"
+  ]
+}

@@ -4,9 +4,9 @@
   "passed": true,
   "failures": [],
   "roomOptions": 15,
-  "totalPreservedViews": 56,
+  "totalPreservedViews": 57,
   "maxViewsPerRoom": 9,
-  "routesChecked": 56,
+  "routesChecked": 57,
   "panelOpenCloseEscapeAndFocus": true,
   "onlySelectedRoomControls": true,
   "realHandlerChecks": [
@@ -15,8 +15,8 @@
     "Counter chairs/storage interlock"
   ],
   "sourceSceneConstructionUnchanged": false,
-  "glbSha256": "a5b77fba6aa4b2ca9231a0e4ca5728ffb716f0cf78216e6240767de8bfb7b0f3",
-  "sourceSha256": "5c36d6674456edd8e18daf750db95ae9c588081e700fed29f239f9f229cb21a0",
+  "glbSha256": "d467f29807e46dfd514a539e4870b3f61657296e28967054a2483f02f427edd1",
+  "sourceSha256": "11aefd295e6fc4378de51e59a333af6ebcf6bce42c4ac80889fcc49fed096f70",
   "templateSha256": "25a44d6722f2717b063b722231e6007c368441064eb4e981947dc457eb43f6b7",
   "layout": "Full-window flex layout, canvas fills workspace, hidden overlay controls; responsive two-row toolbar on phones",
   "limits": [

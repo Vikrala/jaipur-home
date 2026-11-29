@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "generated_for": "MATKA-SHELF-GAP-THICKNESS-D045-2026-11-29",
+  "generated_for": "FRIDGE-UPPER-STORAGE-D046-2026-11-29",
   "hash_algorithm": "sha256",
   "artifacts": [
     {
@@ -15,14 +15,14 @@
       "path": "docs/PROJECT_HANDOFF.md",
       "role": "Human-readable approved design continuity",
       "authority_rank": 2,
-      "sha256": "d8ac604fe3dc433dc0b4fac970a6febb6a236dff22d903bbf6d5be62722e6a4f"
+      "sha256": "bcdd8134b91322a286edbe5a478d23e3c8442b41e7cb0ac4e95ac4f45dd23faa"
     },
     {
       "id": "design-state",
       "path": "docs/LATEST_COMPLETE_HOUSE_DESIGN.json",
       "role": "Structured approved design context",
       "authority_rank": 2,
-      "sha256": "4cfe926191a0955c84fa3aba643293e912a25971d545085b5f9ca55479a983b1"
+      "sha256": "5c423ce5de009cd3a38a198714388f97a72095388e148b113907f77aeffb3538"
     },
     {
       "id": "architect-layout",
@@ -43,14 +43,14 @@
       "path": "output/jaipur-home/README.md",
       "role": "Current maintained-model summary",
       "authority_rank": 2,
-      "sha256": "5f8fd2e251a3689d25d9e9995f56ee347c1f4ffcf0769931e97aaa35c28ce49c"
+      "sha256": "2ec36ffe496ec95f9fcf0098a5c2dc568b4bf5763a32d12a3415f30069105434"
     },
     {
       "id": "baseline-changelog",
       "path": "output/jaipur-home/CHANGELOG.md",
       "role": "Dated approved revision history",
       "authority_rank": 2,
-      "sha256": "52c94e965bca8d61748ad15a24efad6955ae02f8abcb7095aa6a655f8f92359a"
+      "sha256": "945bde1934a54737a4bb87c8817ab1e8fd471726acb8a472637209920e1a91cd"
     },
     {
       "id": "baseline-qa",
@@ -92,28 +92,28 @@
       "path": "output/jaipur-home/model/interior.js",
       "role": "Single maintained 3D model scene logic",
       "authority_rank": 2,
-      "sha256": "5c36d6674456edd8e18daf750db95ae9c588081e700fed29f239f9f229cb21a0"
+      "sha256": "11aefd295e6fc4378de51e59a333af6ebcf6bce42c4ac80889fcc49fed096f70"
     },
     {
       "id": "jaipur-first-floor.glb",
       "path": "output/jaipur-home/model/jaipur-first-floor.glb",
       "role": "Single maintained 3D model (GLB, metres)",
       "authority_rank": 2,
-      "sha256": "a5b77fba6aa4b2ca9231a0e4ca5728ffb716f0cf78216e6240767de8bfb7b0f3"
+      "sha256": "d467f29807e46dfd514a539e4870b3f61657296e28967054a2483f02f427edd1"
     },
     {
       "id": "walkthrough.html",
       "path": "output/jaipur-home/walkthrough.html",
       "role": "Standalone walkthrough of the single model",
       "authority_rank": 2,
-      "sha256": "e31c75cd1983ca4d7303b4034af776b08034115dc2e29b7f22f33569e122cf71"
+      "sha256": "1eecde357d38b011f5873c034fec1fe5d4865ed008015959b95bf14e7b588da4"
     },
     {
       "id": "rfis.json",
       "path": "studio-control/rfis.json",
       "role": "RFI register",
       "authority_rank": 2,
-      "sha256": "f6208c09514ecb41557ee48a9d0544e15911836f446db5325cb3327fc8335562"
+      "sha256": "b2b99462d8618a1b4ce319040c95a2b03a4f4d9638dc07608ce7504df6defe4b"
     },
     {
       "id": "floor-tile-image",
@@ -358,14 +358,14 @@
       "path": "studio-control/decision-log.json",
       "role": "Current ceiling design source, documentation or preview",
       "authority_rank": 2,
-      "sha256": "b1e170274170cc2a08505580e6d539efcba79c40ece8ee981cce3defa7141471"
+      "sha256": "7928b5402491609dcb25c35c557cd5a075f67900137cca16ad4019d587271bad"
     },
     {
       "id": "project-state",
       "path": "studio-control/project-state.json",
       "role": "Current ceiling design source, documentation or preview",
       "authority_rank": 2,
-      "sha256": "76be21b38483a1d9a63dc9b7b1ba08cee1a4a1c2a76e8f8c9e6b183a4e627a8d"
+      "sha256": "9f20391486ba1b364fb375b0e98ac3afe7ad9059d43ba093229bd3a68f14b912"
     },
     {
       "id": "drawing-room-ceiling",
@@ -568,7 +568,7 @@
       "path": "output/jaipur-home/model/build-tools/render_coordination_software.cjs",
       "role": "CPU inspection renderer for affected room views",
       "authority_rank": 2,
-      "sha256": "f9f07d9c7ac7b5aa6417fd57081f62ae3382640017597f0d7e4f7d51f4c47382"
+      "sha256": "a8256a7502b8396ae25dff803802c3cf009139c8d91498593c3fe7168bf7256f"
     },
     {
       "id": "coordination-correction-qa",
@@ -799,7 +799,7 @@
       "path": "output/jaipur-home/renders/living-counter-kitchen.png",
       "role": "D-036 maintained model, source-derived visual/check or delivery record",
       "authority_rank": 2,
-      "sha256": "18f36ff8538e0755cd43a139faea90a19196a4f7c5c89ead4997134a7fdcc2d5"
+      "sha256": "d5872256d10884903fd17b5b3a5ec1508b952a685d9fbecfd1e8f051d80a0d3d"
     },
     {
       "id": "d036-output-jaipur-home-renders-living-counter-rounded-end-png",
@@ -848,7 +848,7 @@
       "path": "output/jaipur-home/model/living-counter-render-checks.json",
       "role": "D-036 maintained model, source-derived visual/check or delivery record",
       "authority_rank": 2,
-      "sha256": "36876bc2ad357df0ebae5ada565e4a64b264ae78acfd6a20cbbcbbaf47553bc1"
+      "sha256": "323eb0bb4e79175d30dcb6e898e51a5429205b49299a4c1aec433318c7dbfa14"
     },
     {
       "id": "d036-studio-control-qa-QA-COUNTER-2026-11-29-living-counter-checks-json",
@@ -1114,7 +1114,7 @@
       "path": "output/jaipur-home/model/walkthrough-ui-checks.json",
       "role": "Walkthrough interface/navigation and control-handler checks",
       "authority_rank": 2,
-      "sha256": "9e2d3306bfe59502ab4a40095e85b66fa5da635122440a5d6a8db52aa7933701"
+      "sha256": "33c05e4ea49e1bb7e665917b6532c86062ec7a3597e1b566a6fc5a08a7822270"
     },
     {
       "id": "check_walkthrough_ui.cjs-D041",
@@ -1219,21 +1219,35 @@
       "path": "output/jaipur-home/model/counter-kitchen-preservation-checks.json",
       "role": "D-044 reference, author check or current actual-model inspection view",
       "authority_rank": 2,
-      "sha256": "cf2d0ff9810d654ed500abb5df0104705572adafb7aa1eac3723e4f8ec8eb3a4"
+      "sha256": "6985a6347692bf11e0474da7213a81463034fe24f038b8978a36ab748816def7"
     },
     {
       "id": "kitchen-matka.png",
       "path": "output/jaipur-home/renders/kitchen-matka.png",
       "role": "D-044 reference, author check or current actual-model inspection view",
       "authority_rank": 2,
-      "sha256": "2d9452137a9c00a5c093f6f22d3352b0f8690aebc8de2cc198f4b91c6387f7c6"
+      "sha256": "3b72f6075670e1737420991f1bf78ee643573a072672c25a03dfce4f30032876"
     },
     {
       "id": "kitchen-ro-wall.png",
       "path": "output/jaipur-home/renders/kitchen-ro-wall.png",
       "role": "D-044 reference, author check or current actual-model inspection view",
       "authority_rank": 2,
-      "sha256": "6d9d19066f0252f5a5a1ef7585506e1175a4da2eccc24373a8c290eab987e30c"
+      "sha256": "39c6990c522b715f005b225d64c42d29d52bf74c8bfbdae1b6ec4b57beb48c28"
+    },
+    {
+      "id": "fridge-storage-checks.json",
+      "path": "output/jaipur-home/model/fridge-storage-checks.json",
+      "role": "D-046 source/GLB cabinet geometry check or inspection view",
+      "authority_rank": 2,
+      "sha256": "e2baf8c0955d33468ae25e03fbd647850f128c72476ce5cc1a683327776714a4"
+    },
+    {
+      "id": "kitchen-fridge-storage.png",
+      "path": "output/jaipur-home/renders/kitchen-fridge-storage.png",
+      "role": "D-046 source/GLB cabinet geometry check or inspection view",
+      "authority_rank": 2,
+      "sha256": "f2aa3ae91649824be849e70086efc03de85f2ed0f25d674ef9f8d7d53efd8506"
     }
   ],
   "verification_rule": "A hash mismatch triggers targeted source review. User-authorised main-model changes are recorded by Git."

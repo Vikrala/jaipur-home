@@ -1,5 +1,10 @@
 # Jaipur Home — Complete Project Handoff
 
+## Fridge upper storage revision — D-046
+
+D-046, 29 November 2026: extend both fridge upper-storage tiers from the existing kitchen wall to the fridge-side face of the D-044 marble partition. The modelled clear bay is 818.96 mm wide; each tier retains two closed shutters. The lower upper unit keeps its established 1.20 ft carcass depth. The top ceiling loft increases its wall-to-shutter face depth to 685.8 mm, matching the kitchen platform; its carcass is 669.0 mm deep and the handle projects about 22 mm past the shutter/platform plane. Existing fridge and partition positions, RO storage, other kitchen cabinets and ceiling levels remain. The model shows about 166 mm fridge top-to-upper-cabinet clearance. Final wall/partition finish tolerances, fridge vendor ventilation and door envelope, shutter/hinge reach, overhead load/support and ceiling junction remain site/vendor holds. [Current inspection view](../output/jaipur-home/renders/kitchen-fridge-storage.png). The dimensions in earlier fridge-cabinet descriptions are superseded for this bay.
+
+
 ## Matka shelf dimensional correction — D-045
 
 D-045, 29 November 2026: client correction sets the rounded matka shelf top exactly 460 mm below the existing RO cabinet underside (model cabinet datum 1554.48 mm, shelf top 1094.48 mm) and reduces the visible stone thickness from 24 to 12 mm. The shelf remains 327 mm wide by 310 mm projection; bottom is 1082.48 mm, about 180 mm above the 902.21 mm model platform top. The 280 mm diameter x 350 mm pot remains; about 98 mm is left above its lid, and about 196 mm from tap outlet to the existing removable platform tray. Its schematic concealed steel channels are reduced to 6 mm and remain inside the 12 mm stone; actual support/fixings and filled-pot load need design and physical mock-up. All other D-044 geometry remains unchanged. The D-044 shelf dimensions below are historical.

@@ -1,7 +1,7 @@
 {
   "date": "2026-11-29",
-  "glbSha256": "a5b77fba6aa4b2ca9231a0e4ca5728ffb716f0cf78216e6240767de8bfb7b0f3",
-  "sourceSha256": "5c36d6674456edd8e18daf750db95ae9c588081e700fed29f239f9f229cb21a0",
+  "glbSha256": "d467f29807e46dfd514a539e4870b3f61657296e28967054a2483f02f427edd1",
+  "sourceSha256": "11aefd295e6fc4378de51e59a333af6ebcf6bce42c4ac80889fcc49fed096f70",
   "method": "Software geometry inspection; not a photometric or path-traced render",
   "views": [
     {
@@ -87,6 +87,16 @@
     {
       "view": "kitchen-matka",
       "file": "kitchen-matka.png",
+      "state": "closed",
+      "size": [
+        1200,
+        800
+      ],
+      "method": "CPU z-buffer, baked base textures and illustrative surface shading"
+    },
+    {
+      "view": "kitchen-fridge-storage",
+      "file": "kitchen-fridge-storage.png",
       "state": "closed",
       "size": [
         1200,

@@ -490,6 +490,17 @@
         "D-044 maintained model and kitchen-matka checks",
         "output/jaipur-home/model/kitchen-matka-checks.json"
       ]
+    },
+    {
+      "id": "D-046",
+      "status": "implemented-user-authorised",
+      "topic": "Fridge upper storage fills wall-to-partition bay; top loft matches platform depth",
+      "decision": "D-046, 29 November 2026: extend both fridge upper-storage tiers from the existing kitchen wall to the fridge-side face of the D-044 marble partition. The modelled clear bay is 818.96 mm wide; each tier retains two closed shutters. The lower upper unit keeps its established 1.20 ft carcass depth. The top ceiling loft increases its wall-to-shutter face depth to 685.8 mm, matching the kitchen platform; its carcass is 669.0 mm deep and the handle projects about 22 mm past the shutter/platform plane. Existing fridge and partition positions, RO storage, other kitchen cabinets and ceiling levels remain. The model shows about 166 mm fridge top-to-upper-cabinet clearance. Final wall/partition finish tolerances, fridge vendor ventilation and door envelope, shutter/hinge reach, overhead load/support and ceiling junction remain site/vendor holds.",
+      "sources": [
+        "User instruction 29 November 2026",
+        "Current maintained kitchen cabinet and D-044/D-045 marble partition model",
+        "output/jaipur-home/model/fridge-storage-checks.json"
+      ]
     }
   ]
 }

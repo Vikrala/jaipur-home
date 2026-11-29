@@ -1291,9 +1291,9 @@ function drawerBay(name,x,z,w,rotation,finish){
  }
  g.userData.drawerLevels=levels;g.userData.frontCount=3;return g;
 }
-function overhead(name,x,z,w,rotation,bottom=K.wallBottom,top=K.tier,shelves=1,fronts=1){
- const g=kitchenCase(name,x,z,w,K.wallDepth,bottom,top,rotation,kitchenSand,shelves);
- for(let i=0;i<fronts;i++)plainFront(g,w/fronts,top-bottom,K.wallDepth,kitchenSand,-w/2+w/fronts*(i+.5));
+function overhead(name,x,z,w,rotation,bottom=K.wallBottom,top=K.tier,shelves=1,fronts=1,depth=K.wallDepth){
+ const g=kitchenCase(name,x,z,w,depth,bottom,top,rotation,kitchenSand,shelves);
+ for(let i=0;i<fronts;i++)plainFront(g,w/fronts,top-bottom,depth,kitchenSand,-w/2+w/fronts*(i+.5));
  g.userData.frontCount=fronts;return g;
 }
 const kc=px(222.36),windowZ=K.back-K.depth/2,wallZ=K.back-K.wallDepth/2,wallX=.75+K.wallDepth/2;
@@ -1388,8 +1388,12 @@ feature('RO tap behind access cutout','tap',wallX+.55,roZ,.60,.44,K.wallBottom+1
 // Loft gates aligned with the base/upper modules, all the way to the ceiling.
 overhead('RO wall walnut-bay upper cupboard',wallX,(K.sinkEnd+K.westEnd)/2,K.westEnd-K.sinkEnd,Math.PI/2);
 for(const [name,c,w,fronts] of [['RO loft',roZ,roW,1],['Rack loft',K.sinkCentre,K.sinkWidth,2],['Cookware loft',(K.sinkEnd+K.westEnd)/2,K.westEnd-K.sinkEnd,1]])overhead(name,wallX,c,w,Math.PI/2,K.tier,K.ceiling,1,fronts);
-const fridgeZ=pz(686.8);overhead('Fridge upper storage',wallX,fridgeZ,2.30,Math.PI/2,6.88,K.tier,1,2);
-overhead('Fridge ceiling loft',wallX,fridgeZ,2.30,Math.PI/2,K.tier,K.ceiling,1,2);
+// D-046: fill the wall-to-marble-partition fridge bay; only the top loft grows to platform depth.
+const fridgeBayWallZ=37.005,fridgeBayPartitionZ=K.westStart-20/304.8;
+const fridgeBayWidth=fridgeBayPartitionZ-fridgeBayWallZ,fridgeBayZ=(fridgeBayWallZ+fridgeBayPartitionZ)/2;
+const fridgeLoftCarcassDepth=K.depth-.055; // shutter projects .055 ft beyond carcass, finishing flush with platform front
+overhead('Fridge upper storage',wallX,fridgeBayZ,fridgeBayWidth,Math.PI/2,6.88,K.tier,1,2);
+overhead('Fridge ceiling loft',.75+fridgeLoftCarcassDepth/2,fridgeBayZ,fridgeBayWidth,Math.PI/2,K.tier,K.ceiling,1,2,fridgeLoftCarcassDepth);
 overhead('RO corner upper cupboard',wallX,(K.westEnd+48.0525)/2,48.0525-K.westEnd,Math.PI/2);
 overhead('RO corner loft',wallX,(K.westEnd+48.0525)/2,48.0525-K.westEnd,Math.PI/2,K.tier,K.ceiling);
 overhead('Window corner upper storage',2.475,wallZ,1.05,Math.PI);
@@ -1976,6 +1980,7 @@ viewpoints['lobby-shoe-rack']={name:'Lobby shoe rack',pos:[20.9,4.6,23.2],target
 viewpoints['rear-shaft-shelf']={name:'Rear shaft kota shelf',pos:[9.2,5.0,4.3],target:[1.6,2.2,2.5],room:'master',fov:72,detail:'Kota/granite shelf 1 ft 9 in x 4 ft 3 in along the shaft west wall · height assumed · shaft termination not supplied'};
 viewpoints.pooja={name:'Pooja',pos:[poojaX,4.35,poojaZ-7.2],target:[poojaX,3.55,poojaZ],room:'living',fov:55,detail:'Operable pocket-fold doors · full-width fire-safe diya tray · washable liner · daily and bulk storage'};
 viewpoints['window-wall']={name:'Kitchen window wall',pos:[10.8,5.3,43.5],target:[7.4,5.2,49.2],room:'kitchen',fov:72,detail:'Single wide drawer bay · one lift-up chimney shutter · exhaust aligned to right pane'};
+viewpoints['kitchen-fridge-storage']={name:'Kitchen fridge upper storage',pos:[6.25,6.1,40.9],target:[1.75,7.6,38.35],room:'kitchen',fov:61,detail:'Wall-to-partition upper bay · top loft shutter aligns with platform depth'};
 viewpoints['kitchen-matka']={name:'Kitchen marble partition and pot shelf',pos:[6.5,5.8,42.2],target:[1.55,4.5,40.05],room:'kitchen',fov:65,detail:'Full-height marble end panel · compact terracotta pot below existing RO'};
 viewpoints['ro-wall']={name:'Kitchen RO and sink wall',pos:[8.4,5.0,42.6],target:[1.5,5.0,42.7],room:'kitchen',fov:72,detail:'Rack and sink share one width · two sink cupboard doors · geyser below sink'};
 viewpoints['corner-storage']={name:'Kitchen corner shelf',pos:[4.4,3.2,44.6],target:[3.65,1.65,48.1],room:'kitchen',fov:58,detail:'Open kitchen access doors to inspect the single fixed shelf beneath the hob'};
@@ -1999,7 +2004,7 @@ const guide=root.querySelector('.view-detail'),roomName=root.querySelector('.vie
 const walkthroughNav=[
  {id:'overview',name:'Whole floor',detail:'Choose a room to explore.',views:[['overview','Overview']]},
  {id:'living',name:'Living room',detail:'Seating, TV wall and storage table.',views:[['living','Room'],['tv-wall','TV wall'],['living-reverse','TV wall — wide'],['sofa-wall','Sofa'],['living-table','Coffee table'],['living-ceiling','Ceiling']]},
- {id:'kitchen',name:'Kitchen',detail:'Walnut cabinets, granite worktops and concealed utilities.',views:[['kitchen','Room'],['kitchen-detail','Worktop'],['window-wall','Window wall'],['ro-wall','Sink & RO'],['kitchen-matka','Pot shelf'],['corner-storage','Corner storage'],['kitchen-ceiling','Ceiling']]},
+ {id:'kitchen',name:'Kitchen',detail:'Walnut cabinets, granite worktops and concealed utilities.',views:[['kitchen','Room'],['kitchen-detail','Worktop'],['window-wall','Window wall'],['ro-wall','Sink & RO'],['kitchen-matka','Pot shelf'],['kitchen-fridge-storage','Fridge loft'],['corner-storage','Corner storage'],['kitchen-ceiling','Ceiling']]},
  {id:'counter',name:'Counter',detail:'Counter seating and kitchen-facing storage.',views:[['r019-living-face','From living room'],['r019-storage','From kitchen'],['living-counter-storage-detail','Storage'],['living-counter-detail','Rounded end'],['living-counter-ceiling','Canopy & ceiling']]},
  {id:'pooja',name:'Puja',detail:'Folding cabinet doors and pull-out diya tray.',views:[['pooja','Cabinet']]},
  {id:'master',name:'Master bedroom',detail:'Sliding wardrobes, curved dressing unit and corner storage.',views:[['master','Room'],['master-reverse','Wardrobes'],['master-mirror','Dressing'],['master-mirror-open','Mirror opening'],['master-corner-wardrobe','Corner wardrobe'],['master-ceiling','Ceiling'],['master-door','Entrance'],['master-d1','Shaft door'],['rear-shaft-shelf','Shaft shelf']]},
@@ -2312,7 +2317,7 @@ window.JAIPUR={scene,building,renderer,camera,go,viewpoints,fixtures,furniture,c
   // The concealed drawing-room rope wash lives on the scene, not the building: carry it into the static GLB.
   scene.children.filter(o=>o.isPointLight&&o.name==='Drawing room concealed rope-light wash').forEach(l=>{const c=l.clone();c.intensity=1.6;exportRoot.add(c);});
   exportRoot.scale.setScalar(ft);exportRoot.name='Suresh Ji first floor — metres';
-  exportRoot.userData={source:P.source,ceiling_m:10*ft,optional_partition:'omitted',ventilation_shafts:'three confirmed',kitchen:'Approved 14 September: four burners, double bowl sink, equal-width drying rack, hidden RO cutout, sink geyser, single lift-up chimney, fixed corner shelf',pooja:'Operable four-leaf pocket-fold cabinet with full-width fire-safe pull-out diya tray',r019:'D-044: shortened to1066.8mm with one stool and centred pendant; D-038: canopy curve starts at outer top shelf edge; matched kitchen/living ceiling level and rounded exposed counter/shelf/canopy edges;1066.8x600x900mm walnut/ivory counter;500mm nominal full-depth base with three equal large drawers and full-height cupboard;100mm kitchen setback; rounded free tip; west shelf/canopy towards puja; widened white ceiling band retains amber ring; site supports/hardware/services pending',living_counter_layout:livingCounterLayout,kitchen_partition_pot_layout:kitchenPartitionPotLayout,bedroom_2:'Two broad lower sliding shutters; paired hinged upper shutters per bay; 229 mm outer right compartment; export closed',master:'D-039: curved mirror dressing storage by shaft, straight right hinge/pull curved edge, continuous fixed lower arc, floating two drawers, lit tower and wardrobe-aligned loft; existing wardrobes/bed retained; export closed',master_dressing_layout:masterDressingLayout,stairs:lobbyStairs.layout,bedroom_3:'29 Nov 2026 D-034: dusty blue wall-end paired wardrobes and inner single bays; matching loft hands; mirror on north inner single door; complete walnut shelf/table composition with marble-look1220x533mm top; retained610mm loft; central fan and perimeter downlights only; stair rail contained; export joinery closed and mirror stowed',provisional:P.provisional};
+  exportRoot.userData={source:P.source,ceiling_m:10*ft,optional_partition:'omitted',ventilation_shafts:'three confirmed',kitchen:'Approved 14 September: four burners, double bowl sink, equal-width drying rack, hidden RO cutout, sink geyser, single lift-up chimney, fixed corner shelf',pooja:'Operable four-leaf pocket-fold cabinet with full-width fire-safe pull-out diya tray',r019:'D-044: shortened to1066.8mm with one stool and centred pendant; D-038: canopy curve starts at outer top shelf edge; matched kitchen/living ceiling level and rounded exposed counter/shelf/canopy edges;1066.8x600x900mm walnut/ivory counter;500mm nominal full-depth base with three equal large drawers and full-height cupboard;100mm kitchen setback; rounded free tip; west shelf/canopy towards puja; widened white ceiling band retains amber ring; site supports/hardware/services pending',living_counter_layout:livingCounterLayout,kitchen_partition_pot_layout:kitchenPartitionPotLayout,fridge_upper_layout:{wallZ:fridgeBayWallZ,partitionFaceZ:fridgeBayPartitionZ,widthFt:fridgeBayWidth,upperDepthFt:K.wallDepth,loftDepthFt:K.depth,loftCarcassDepthFt:fridgeLoftCarcassDepth},bedroom_2:'Two broad lower sliding shutters; paired hinged upper shutters per bay; 229 mm outer right compartment; export closed',master:'D-039: curved mirror dressing storage by shaft, straight right hinge/pull curved edge, continuous fixed lower arc, floating two drawers, lit tower and wardrobe-aligned loft; existing wardrobes/bed retained; export closed',master_dressing_layout:masterDressingLayout,stairs:lobbyStairs.layout,bedroom_3:'29 Nov 2026 D-034: dusty blue wall-end paired wardrobes and inner single bays; matching loft hands; mirror on north inner single door; complete walnut shelf/table composition with marble-look1220x533mm top; retained610mm loft; central fan and perimeter downlights only; stair rail contained; export joinery closed and mirror stowed',provisional:P.provisional};
   const out=await e.parseAsync(exportRoot,{binary:true,onlyVisible:false,maxTextureSize:512});
   ceilings.visible=saved;render();return Array.from(new Uint8Array(out));
  }
