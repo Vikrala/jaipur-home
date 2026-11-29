@@ -3,12 +3,12 @@
   "scope": "D-034 client correction: wall-end pairs, inner singles/mirror, full reference shelf/table composition and fan replacing centre ceiling lights",
   "passed": true,
   "failures": [],
-  "glbSha256": "b61a7e84239a314e3926088b57d880b94bba7f803980a2c5ea4f650b6bb7ba2e",
-  "glbBytes": 21958076,
+  "glbSha256": "8c6f4375557503f103c8c65dca30748dcace1cb1c154240dfa101f65ee267a5a",
+  "glbBytes": 33799764,
   "sourceExactComparison": {
-    "matrices": 142,
-    "meshes": 111,
-    "indexValuesChecked": 385629,
+    "matrices": 141,
+    "meshes": 110,
+    "indexValuesChecked": 473649,
     "materialsAndUVs": true
   },
   "dimensionsMm": {
@@ -40,7 +40,7 @@
     "centralCeilingLightsRemoved": true,
     "centralFan": true,
     "sourceLowerDoorWalkObstacles": true,
-    "stairRailToStairWallGapMm": 75,
+    "stairRailToStairWallGapMm": 91,
     "tableFrameMinimumBackGapMm": 3.8,
     "fanRotorRadiusMm": 504,
     "fanDoorSweepSamples": 909,

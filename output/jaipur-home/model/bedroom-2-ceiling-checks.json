@@ -42,8 +42,8 @@
   },
   "polygonEdgeChecks": 33120,
   "recessCrossings": 0,
-  "sourceSha256": "87c366afcdde583034fa87fe6ffe2b8c998f30176eb3f9298512717f09dda86a",
-  "glbSha256": "e0ff5d32933798332559af5e234f44cca4b66b4d0f56c8031b0a35c3372a9e27",
+  "sourceSha256": "a3d0b30ffa2f92e786af3c37813b07ea7ee77aa332bf78f0e4a73705f34576a2",
+  "glbSha256": "8c6f4375557503f103c8c65dca30748dcace1cb1c154240dfa101f65ee267a5a",
   "limits": [
     "CPU source/GLB and conservative axis-aligned sampled clearance checks, not continuous hardware/site certification",
     "Very small existing nominal loft-to-ceiling gap remains a fabrication hold; actual hinges/handles/ceiling levels, driver access and fan/slab anchor must be verified under RFI-014/015",

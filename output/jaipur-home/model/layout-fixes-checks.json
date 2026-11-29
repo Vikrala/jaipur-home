@@ -1,0 +1,54 @@
+{
+  "date": "2026-11-29",
+  "decision": "D-050",
+  "glbSha256": "8c6f4375557503f103c8c65dca30748dcace1cb1c154240dfa101f65ee267a5a",
+  "sourceSha256": "a3d0b30ffa2f92e786af3c37813b07ea7ee77aa332bf78f0e4a73705f34576a2",
+  "master": {
+    "bedsideWidthMm": 450,
+    "wallGapMm": 10,
+    "northGapToWardrobeMm": 22,
+    "northGapToBedMm": 22,
+    "southGapToBedMm": 22,
+    "lockerInsideBedside": true
+  },
+  "bedroom2": {
+    "bedsideWallGapMm": 10,
+    "bedsideGapToBedMm": 41,
+    "studyBackGapToWallMm": 10
+  },
+  "bedroom3": {
+    "bedsideWidthMm": 350,
+    "wallGapMm": 10,
+    "northGapToD8JambMm": 19,
+    "northGapToBedMm": 19,
+    "southGapToBedMm": 19,
+    "southGapToD9JambMm": 19
+  },
+  "store": {
+    "shelfWidthMm": 1715,
+    "storeWidthMm": 1715,
+    "endGapsMm": [
+      0,
+      0
+    ]
+  },
+  "livingCounter": {
+    "kitchenEdgeToWallEndMm": 0,
+    "movedMm": 60,
+    "sofaPlankGapToCounterMm": 9
+  },
+  "preservation": [
+    "unchanged root branches 557",
+    "(unnamed) (12)",
+    "Bedside drawer (10)",
+    "Master hidden locker (concealed inside NW bedside) (2)",
+    "Bedroom 2 study unit (2)",
+    "Walnut sofa service band (2)",
+    "Walnut sofa top plank (2)",
+    "Shielded sofa wall-wash LED (2)",
+    "Living-kitchen walnut counter and canopy (2)",
+    "Store shelves at architect alcove (2)"
+  ],
+  "method": "Bounding boxes from the rebuilt GLB against plan-geometry.json wall/jamb faces; root-branch hash comparison against the pre-D-050 GLB",
+  "failures": []
+}

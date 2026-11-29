@@ -1,5 +1,7 @@
 {
-  "date": "2026-11-28",
+  "date": "2026-11-29",
+  "glbSha256": "8c6f4375557503f103c8c65dca30748dcace1cb1c154240dfa101f65ee267a5a",
+  "sourceSha256": "a3d0b30ffa2f92e786af3c37813b07ea7ee77aa332bf78f0e4a73705f34576a2",
   "method": "Software geometry inspection; not a photometric or path-traced render",
   "views": [
     {

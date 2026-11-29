@@ -2,8 +2,8 @@
   "date": "2026-11-29",
   "passed": true,
   "failures": [],
-  "glbSha256": "129e44365c577e0864ffc2edabc8cb8715162af106462b0fcfc0663107f0ca37",
-  "sourceSha256": "0f603212ea9c88f8a7ee6f345a8a6dd57ac977606945ca5bfc2d5d6d3b90c7fc",
+  "glbSha256": "8c6f4375557503f103c8c65dca30748dcace1cb1c154240dfa101f65ee267a5a",
+  "sourceSha256": "a3d0b30ffa2f92e786af3c37813b07ea7ee77aa332bf78f0e4a73705f34576a2",
   "sourceParity": {
     "matrixChecks": 275,
     "meshChecks": 267

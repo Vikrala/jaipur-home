@@ -4396,7 +4396,8 @@ function cutCeilingForJoinery(object,zones){
 }
 // D-037: kitchen and living white perimeter/centre share the 9.62 ft level.
 // Keep the onyx 0.14 ft recessed above the white fields; shift its washes and fittings with it.
-const livingCounterLayout={x0:6.75,x1:6.75+1066.8/304.8,z0:34.84,z1:34.84+600/304.8,top:900/304.8,depthMm:600,baseDepthMm:500,baseFront:34.84+500/304.8,chairSetbackMm:100,freeCornerRadiusMm:60,edgeEaseMm:6,joineryEdgeRadiusMm:6,canopyEdgeRadiusMm:12,shelfDepthMm:250,ceilingY:9.62,amberY:9.76,ropeY:9.68,canopyTop:9.62,canopyBottom:9.14,ceilingSouth:34.2,fanX:13,fanZ:28.65,innerZRadius:4.30,downlightPixels:[[350,476],[468,476],[350,596],[468,646]],ropeWashes:[[13,23.9],[9.0,28.65],[17.2,28.65],[13,33.6]]};
+// D-050 (29 Nov 2026): counter slid 60 mm towards the kitchen so its kitchen-side edge is flush with the wall end (z 37.005 ft).
+const livingCounterLayout={x0:6.75,x1:6.75+1066.8/304.8,z0:37.005-600/304.8,z1:37.005,top:900/304.8,depthMm:600,baseDepthMm:500,baseFront:37.005-100/304.8,chairSetbackMm:100,freeCornerRadiusMm:60,edgeEaseMm:6,joineryEdgeRadiusMm:6,canopyEdgeRadiusMm:12,shelfDepthMm:250,ceilingY:9.62,amberY:9.76,ropeY:9.68,canopyTop:9.62,canopyBottom:9.14,ceilingSouth:34.2,fanX:13,fanZ:28.65,innerZRadius:4.30,downlightPixels:[[350,476],[468,476],[350,596],[468,646]],ropeWashes:[[13,23.9],[9.0,28.65],[17.2,28.65],[13,33.6]]};
 const livingOuter=roundedCeilingPoints(7.75,23.1,18.20,livingCounterLayout.ceilingSouth,1.15);
 const livingInner=[];
 for(let i=0;i<100;i++){
@@ -4583,7 +4584,9 @@ function cabinet(name,x,z,w,d,h,rotation=0,finish=oak,drawers=false,parent=build
  if(parent===building){const sw90=Math.abs(Math.sin(rotation))>.5;let W=sw90?d:w,D=sw90?w:d;collision(name,x-W/2,z-D/2,x+W/2,z+D/2,h,'cabinet');furniture.push({name,type:'cabinet',x,z,w:W,d:D,h});}
  return g;
 }
-function bedside(x,z,rotation=0,finish=oak){return cabinet('Bedside drawer',x,z,1.6,1.3,1.6,rotation,finish,true);}
+function bedside(x,z,rotation=0,finish=oak,w=1.6){return cabinet('Bedside drawer',x,z,w,1.3,1.6,rotation,finish,true);}
+// D-050 (29 Nov 2026): bedsides sit 10 mm off the wall (granite top back edge) and clear of the bed base.
+const bedsideWallGap=10/304.8,bedsideBackToCentre=1.3/2+.045/2,bedsideAtWall=face=>face+bedsideWallGap+bedsideBackToCentre;
 function bed(name,x,z,w,l,rotation=0,accent=blanket){
  const g=new T.Group();g.name=name;g.position.set(x,0,z);g.rotation.y=rotation;building.add(g);
  rb(w+.08,.64,l+.06,0,.48,0,oak,g,.065,'Bed storage base');
@@ -4684,15 +4687,18 @@ function plant(x,z,h=2,parent=building){cylinder(h*.15,h*.26,x,h*.13,z,porcelain
 // wardrobe-end line: bed base south edge at z 16.745 ft. Total shift from the architect position 3.70 ft (1,128 mm).
 const masterShift=3.70;
 bed('Master bed 6 ft × 6 ft 6 in',px(260.34),pz(234.96)+masterShift,6,6.5,Math.PI/2);
-bedside(px(221.0),pz(174.4)+masterShift,Math.PI/2);bedside(px(221),pz(294.6)+masterShift,Math.PI/2);
+// D-050: 450 mm overall bedsides with their backs on the west wall. The north one sits centred between the corner
+// wardrobe gable (z 9.044 ft) and the bed base, about 22 mm clear each side; the south one mirrors the bed gap.
+const masterBedsideW=450/304.8-.045,masterBedsideX=bedsideAtWall(.75),masterBedsideZ=[(9.044+10.665)/2,16.745+22/304.8+450/304.8/2];
+for(const z of masterBedsideZ)bedside(masterBedsideX,z,Math.PI/2,oak,masterBedsideW);
 // R-006: LOCKER HIDDEN in the NW bedside (plan note). Concealed steel locker behind the drawer bank, no visible front.
-{const lk=new T.Group();lk.name='Master hidden locker (concealed inside NW bedside)';lk.position.set(px(221.0),0,pz(174.4)+masterShift);lk.rotation.y=Math.PI/2;building.add(lk);
+{const lk=new T.Group();lk.name='Master hidden locker (concealed inside NW bedside)';lk.position.set(masterBedsideX,0,masterBedsideZ[0]);lk.rotation.y=Math.PI/2;building.add(lk);
  box(1.2,.62,.55,0,.60,-.30,metal,lk,'Concealed steel locker body');box(1.24,.04,.59,0,.93,-.30,granite,lk,'Locker granite lid');
- feature('Master hidden locker','storage',px(221.0),pz(174.4)+masterShift,1.2,.55,.95,'Architect plan: LOCKER HIDDEN, concealed in the north bedside (moved with the bed, 28 Nov 2026); internal size and lock type to be confirmed');}
+ feature('Master hidden locker','storage',masterBedsideX,masterBedsideZ[0],1.2,.55,.95,'Architect plan: LOCKER HIDDEN, concealed in the north bedside (moved with the bed, 28 Nov 2026); internal size and lock type to be confirmed');}
 curtain('Master rear curtains',px(310),pz(159),6.5,9.1,0,.35);
 art(px(207),4.9,pz(235)+masterShift,2.6,3,Math.PI/2);
 sconce(px(207),pz(175)+masterShift,Math.PI/2);sconce(px(207),pz(294)+masterShift,Math.PI/2);
-for(const zz of [174.4,294.6])switchPanel('Master bedside charging',px(206.2),2.05,pz(zz)+masterShift,Math.PI/2,2,true);
+for(const zz of masterBedsideZ)switchPanel('Master bedside charging',.75+.019,2.05,zz,Math.PI/2,2,true);
 ac('Master AC',px(333),pz(397.4),Math.PI);
 // Keep the surface fitting inside the reshaped panel and north of the fan sweep; perimeter downlights retained.
 {const x=5.40,z=10.90,h=9.62;
@@ -4715,7 +4721,7 @@ for(const [x,z] of [[3.65,7.20],[2.62,19.10],[8.75,7.60],[8.85,16.40]])downlight
 // almirah. The left table, charging points, artwork and fan retain alignment with the bed.
 const b2ShiftPdf=28.24,b2BedPdfX=474.36+b2ShiftPdf,b2LeftTablePdfX=410.4+b2ShiftPdf,b2RightTablePdfX=539+b2ShiftPdf;
 bed('Bedroom 2 bed 6 ft × 6 ft 6 in — shifted toward almirah',px(b2BedPdfX),pz(136.92),6,6.5,0);
-bedside(px(b2LeftTablePdfX),pz(102),0);
+bedside(px(b2LeftTablePdfX),bedsideAtWall(.375),0); // D-050: back on the north wall
 // East-wall chain (room 12 ft 3 in, z 0.375-12.63 ft). Client QA 1 Nov 2026: the open niche widens from the
 // north wall to the floating bedside's front line (z 2.345 ft, about 600 mm), absorbing the dead 3 in slot; the
 // wardrobe shortens to 10 ft 3.4 in (3,135 mm). Depth stays 2 ft with the back on the east wall (x 26.25 ft).
@@ -4997,7 +5003,8 @@ const masterDressing=buildMasterDressing();
 // (outline measured from the PDF vectors: x 16.19-21.19 ft, z 10.88-12.37 ft). Its face is 3 ft 9 in from the bed foot (plan dimension
 // 3'-9"; bed foot z 7.13 ft) and it stands about 3 in off the south wall, as drawn. The TV is removed. Desk height (2 ft 6 in), the
 // three-drawer pedestal at the east end and the modesty panel are assumptions - the plan shows only the outline.
-{const sx=18.6865,sz=11.624,sw=5.0,sd=1.5,pw=1.5,h=2.4,pedX=-sw/2+pw/2;
+// D-050 (29 Nov 2026, client): desk back now 10 mm off the south wall (was about 77 mm, as drawn).
+{const sx=18.6865,sz=12.63-10/304.8-.755,sw=5.0,sd=1.5,pw=1.5,h=2.4,pedX=-sw/2+pw/2;
  const su=new T.Group();su.name='Bedroom 2 study unit';su.position.set(sx,0,sz);su.rotation.y=Math.PI;building.add(su);
  box(sw+.04,.10,sd+.04,0,h+.05,.015,oak,su,'Study desk top');
  for(const k of [-1,1])box(.06,h-.2,sd-.05,pedX+k*(pw/2-.03),h/2+.1,0,oak,su,'Study pedestal side');
@@ -5023,7 +5030,7 @@ box(.19,3.45-1.39,.06,22.62,(1.39+3.45)/2,.545,white,building,'Bedroom 2 vertica
 for(const yy of [1.78,2.14,2.50,2.86,3.22])box(.11,.17,.02,22.62,yy,.585,trim,building,'Bedroom 2 bedside switch rocker');
 feature('Bedroom 2 vertical bedside switchboard','switch',22.62,.54,.19,.045,3.45,'Client-approved sketch: vertical control strip between headboard and tall mirror; electrical routing to be checked on site');
 switchPanel('Bedroom 2 entry controls',px(445),3.7,pz(316),-Math.PI/2,4);
-switchPanel('Bedroom 2 left bedside charging',px(b2LeftTablePdfX),2,pz(82.5),0,2,true);
+switchPanel('Bedroom 2 left bedside charging',px(b2LeftTablePdfX),2,.375+.019,0,2,true);
 // D-043: reference centre fan only. No added central disc or perimeter downlights.
 function buildBedroom2CeilingFixtures(){
  const L=bedroom2CeilingLayout,g=new T.Group();g.name='Bedroom 2 ceiling fixtures';building.add(g);
@@ -5047,7 +5054,10 @@ const bedroom2CeilingFixtures=buildBedroom2CeilingFixtures();
 // BEDROOM 3: dusty blue; the smaller bed and two separate wardrobes stay as drawn.
 const clay=mat('Dusty blue cotton throw','#71899b',1,0,{...pbr(TX.linen,1.3),physical:true,sheen:1,sheenRoughness:.5,sheenColor:new T.Color('#a9bfcc')});
 bed('Bedroom 3 bed 5 ft 6 in × 6 ft 3 in',px(498.42),pz(827.94),5.5,6.25,Math.PI/2,clay);
-bedside(px(458),pz(773),Math.PI/2);bedside(px(458),pz(883),Math.PI/2);
+// D-050: only 387 mm of solid wall lies between the bed base and each door jamb (D8 z 43.005, D9 z 51.127), so the
+// bedsides are 350 mm overall, backs on the wall, centred in those gaps and clear of both doorways.
+const bedroom3BedsideW=350/304.8-.045,bedroom3BedsideX=bedsideAtWall(15.75),bedroom3BedsideZ=[(43.005+44.276)/2,(49.856+51.127)/2];
+for(const z of bedroom3BedsideZ)bedside(bedroom3BedsideX,z,Math.PI/2,oak,bedroom3BedsideW);
 // D-034, client correction 29 Nov 2026: wall-end pairs, inner singles, complete shelf/table reference and central fan.
 function buildBedroom3Joinery(){
  const L=bedroom3Layout,upperDoors=[],lowerDoors=[];let mirrorDoor,mirrorSlide,mirrorPivot;
@@ -5153,7 +5163,7 @@ curtain('Bedroom 3 front curtains',b3Curtain.x,b3Curtain.z,b3Curtain.width,b3Cur
 art(px(446),5.0,pz(830),2.6,3,Math.PI/2,['#e8e0d1','#8297a5','#a87658']);
 ac('Bedroom 3 AC',px(536),pz(708.5),0);
 switchPanel('Bedroom 3 entry controls',px(446),3.7,pz(776),Math.PI/2,4);
-for(const zz of [773,883])switchPanel('Bedroom 3 bedside charging',px(446),2.0,pz(zz),Math.PI/2,2,true);
+for(const zz of bedroom3BedsideZ)switchPanel('Bedroom 3 bedside charging',15.75+.019,2.0,zz,Math.PI/2,2,true);
 // Re-coordinate the existing fittings so full-height loft shutters cannot strike their trims.
 for(const fitting of bedroom3Layout.ceilingFittings){
  const before=building.children.length;
@@ -5197,7 +5207,7 @@ soft(1.55,1.35,.42,8.30,2.10,21.78,blanket,building,'Living return accent cushio
 soft(1.55,1.35,.42,10.05,2.10,21.78,linen,building,'Living return loose cushion','z',.24,.62,.05).rotation.x=-.22;
 // RFI-016 (1 Nov 2026): the plank once ran 1.18 ft past the sofa arm; it now stops 9 mm short of the R-019
 // ledge (z 34.84 ft), and the south charging panel moves with its end to sit beside the sofa arm.
-const sofaBoardX=6.84,sofaBoardStart=returnBackZ-.12,sofaBoardEnd=34.84-.03,
+const sofaBoardX=6.84,sofaBoardStart=returnBackZ-.12,sofaBoardEnd=livingCounterLayout.z0-.03, // D-050: follows the moved counter face
  sofaBoardLen=sofaBoardEnd-sofaBoardStart,sofaBoardZ=(sofaBoardStart+sofaBoardEnd)/2,
  returnBoardStart=6.75,returnBoardEnd=12.1275,returnBoardLen=returnBoardEnd-returnBoardStart,returnBoardX=(returnBoardStart+returnBoardEnd)/2;
 box(.18,.76,sofaBoardLen,sofaBoardX,1.70,sofaBoardZ,oak,building,'Walnut sofa service band');
@@ -5692,7 +5702,9 @@ function kitchenQA(){
 const store=new T.Group();building.add(store);store.name='Store shelves at architect alcove';
 // D-049: all five store shelves (with their containers) raised 2 ft; open floor zone below for bulk bins.
 const storeShelfLift=2;store.userData={decision:'D-049',shelfLiftFt:storeShelfLift,shelfLevelsFt:[0,1,2,3,4].map(i=>1.25+storeShelfLift+i*1.32)};
-for(let i=0;i<5;i++){box(5.4,.08,1.0,px(249),1.25+storeShelfLift+i*1.32,pz(630.9),greige,store,'Store shelf');for(let j=0;j<4;j++){const xx=px(217)+j*1.22;rb(.95,.69,.78,xx,1.64+storeShelfLift+i*1.32,pz(632),ivory,store,.04,'Sealed pantry container');box(.96,.06,.79,xx,2.00+storeShelfLift+i*1.32,pz(632),oak,store,'Container lid');box(.32,.15,.008,xx,1.67+storeShelfLift+i*1.32,pz(632)+.397,white,store,'Container label');}}
+// D-050: shelves run wall to wall across the store (x 0.75-6.375 ft, 1,714 mm); containers unchanged.
+const storeX0=.75,storeX1=6.375;store.userData.shelfWidthMm=Math.round((storeX1-storeX0)*304.8);
+for(let i=0;i<5;i++){box(storeX1-storeX0,.08,1.0,(storeX0+storeX1)/2,1.25+storeShelfLift+i*1.32,pz(630.9),greige,store,'Store shelf');for(let j=0;j<4;j++){const xx=px(217)+j*1.22;rb(.95,.69,.78,xx,1.64+storeShelfLift+i*1.32,pz(632),ivory,store,.04,'Sealed pantry container');box(.96,.06,.79,xx,2.00+storeShelfLift+i*1.32,pz(632),oak,store,'Container lid');box(.32,.15,.008,xx,1.67+storeShelfLift+i*1.32,pz(632)+.397,white,store,'Container label');}}
 ceilingLight('store',px(266),pz(645),12);
 // Practical P1/P3 hybrid. Four fluted-glass leaves close the shrine zone; paired
 // leaves fold and park inside side pockets without projecting into circulation.

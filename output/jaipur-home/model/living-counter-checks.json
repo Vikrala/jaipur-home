@@ -3,11 +3,11 @@
   "decision": "D-044",
   "passed": true,
   "failures": [],
-  "sourceSha256": "b704bb44eee2eaab1e9d9769330f5130f8f92a9a0e3f5a16ea04fd20c63e6f25",
-  "glbSha256": "841fdf25d99e7e93f74e255cc050d4ee8c5a3e322357efee34c42bd8350040fb",
-  "glbBytes": 33802092,
+  "sourceSha256": "a3d0b30ffa2f92e786af3c37813b07ea7ee77aa332bf78f0e4a73705f34576a2",
+  "glbSha256": "8c6f4375557503f103c8c65dca30748dcace1cb1c154240dfa101f65ee267a5a",
+  "glbBytes": 33799764,
   "nodes": 3041,
-  "meshes": 1937,
+  "meshes": 1940,
   "sourceExactComparison": {
     "matrices": 111,
     "meshes": 105,
@@ -27,7 +27,7 @@
     "eastApproach": 1562
   },
   "movement": {
-    "nearbySceneMeshObstacles": 26,
+    "nearbySceneMeshObstacles": 22,
     "storageSamples": 101,
     "storageClashes": [],
     "stoolSamples": 101,
@@ -41,12 +41,12 @@
     "insideProbeMm": [
       2297.4,
       2624.3,
-      10919.2
+      10979.1
     ],
     "outsideProbeMm": [
       2317.4,
       2686.1,
-      10919.2
+      10979.1
     ],
     "curveRadiusMm": 154.6,
     "insideEdgeWithin12mmRoundedJoint": true,
