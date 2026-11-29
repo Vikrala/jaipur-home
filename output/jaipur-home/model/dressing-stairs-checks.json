@@ -1,0 +1,46 @@
+{
+  "date": "2026-11-29",
+  "passed": true,
+  "failures": [],
+  "glbSha256": "129e44365c577e0864ffc2edabc8cb8715162af106462b0fcfc0663107f0ca37",
+  "sourceSha256": "0f603212ea9c88f8a7ee6f345a8a6dd57ac977606945ca5bfc2d5d6d3b90c7fc",
+  "sourceParity": {
+    "matrixChecks": 275,
+    "meshChecks": 267
+  },
+  "mirror": {
+    "curve": "Upper and fixed lower cut from same analytic half ellipse",
+    "sweepSamples": 86,
+    "maxAnchorErrorFeet": 0,
+    "clashes": [],
+    "straightRightEdgeFixed": true,
+    "curvedEdgeMovesIntoRoom": true,
+    "upperCounterGapMm": 9.448775336861504
+  },
+  "loft": {
+    "alignedFacesAndHeights": true,
+    "loftSweepSamples": 73,
+    "loftClashes": []
+  },
+  "stairs": {
+    "descendingTreadSurfaceMetres": [
+      -6.767919558114955e-17,
+      -0.1325217347860337,
+      -0.26504346957206737,
+      -0.3975652316093446,
+      -0.5300869391441347,
+      -0.6626086830139161,
+      -0.7951304632186887,
+      -0.927652170753479,
+      -1.060173878288269,
+      -1.1926956584930422,
+      -1.325217366027832
+    ],
+    "section": "Existing provisional rise10/23ft retained; no measured section; no structural certification"
+  },
+  "limits": [
+    "CPU geometry/handler tests, not live WebGL or lighting validation",
+    "Fabricator-rated mirror/loft hardware and substrate/fixings, D1 passage and services remain RFI-017/014",
+    "Stair section, headroom, guards and actual slab opening require architect/structural site check RFI-019"
+  ]
+}

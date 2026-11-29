@@ -1,6 +1,6 @@
 # 1 November 2026 texture QA — main model
 
-**Result: PASS after correction.** Independent reviewer: `site-qa-coordinator`, `gpt-6-sol` at medium reasoning (standard tier; no premium consent required). The reviewer made no file edits.
+**Result: PASS after correction.** Independent reviewer: `site-qa-coordinator`, medium reasoning (standard tier; selected model recorded in the QA run record; no premium consent required). The reviewer made no file edits.
 
 ## Findings and fixes
 

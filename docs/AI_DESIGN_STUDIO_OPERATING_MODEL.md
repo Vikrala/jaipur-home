@@ -1,6 +1,6 @@
 # Jaipur Home AI Design Studio — Operating Model
 
-This project uses a Codex-native, governed interior-design delivery workflow. It supports design and execution coordination; it does not operate the business, send messages, make purchases, or provide certified engineering/approval decisions.
+This project uses a governed interior-design delivery workflow that any agent can follow from the repository files. It supports design and execution coordination; it does not operate the business, send messages, make purchases, or provide certified engineering/approval decisions.
 
 ## Start of a new chat
 
@@ -10,7 +10,7 @@ Read [`../studio-control/project-state.json`](../studio-control/project-state.js
 
 The Design Director owns user interaction, source hierarchy, main-model changes and final Git commits. Specialists may be activated only where useful: layout, interiors/FF&E, kitchen-bath-utility, lighting/services, technical documentation, visualisation, site QA, and state stewardship. The Director reviews specialist findings and checks the combined result before committing.
 
-Every specialist launch is routed through `studio-control/scripts/model_router.py`. The router selects a model and reasoning effort from `model-policy.json`; specialists never inherit the chat model. Premium-tier models and high-or-higher reasoning each require a separate, single-use user consent recorded in `model-consents.json`. A selected model missing from the runtime availability list blocks the launch rather than silently falling back.
+Every specialist launch is routed through `studio-control/scripts/model_router.py`. The router selects a model and reasoning effort from `model-policy.json` using the current environment's available-model list; specialists never inherit the primary agent's model. If the environment cannot launch a specialist with both values explicitly set, the primary agent handles the work. Premium-tier models and high-or-higher reasoning each require separate, single-use user consent recorded in `model-consents.json`. A selected model missing from the runtime availability list blocks the launch rather than silently falling back.
 
 ## Revision lifecycle
 
@@ -37,4 +37,4 @@ The audit must additionally list every activated specialist's model, reasoning e
 - Preserve unrelated working-tree edits. Do not delete or roll back approved work without explicit authorisation.
 - Missing site facts become RFIs, not invented design assumptions.
 
-See the reusable global skill at `~/.codex/skills/jaipur-home-design-delivery` and the project-staged copy at [`../agent-assets/jaipur-home-design-delivery`](../agent-assets/jaipur-home-design-delivery/).
+Follow the project workflow at [`../agent-assets/jaipur-home-design-delivery/SKILL.md`](../agent-assets/jaipur-home-design-delivery/SKILL.md). An agent environment may register it as a skill or read the file directly.

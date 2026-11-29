@@ -1,0 +1,48 @@
+{
+  "schema_version": "1.0",
+  "revision_id": "D-038",
+  "authoring_specialist": "Primary assistant",
+  "independent_qa_specialist": "None;0 specialists activated",
+  "review_scope": [
+    "Inner curve at actual upper shelf edge",
+    "Unchanged scene branches",
+    "Actual GLB wall projection comparison"
+  ],
+  "checks": [
+    {
+      "name": "Source hierarchy respected",
+      "status": "pass",
+      "evidence": "User correction/image, source/GLB ray/pose checks, canopy-only preservation and wall-projection records in this folder. Site fabrication/services remainRFI-014/018. No Git commit: .git metadata is read-only."
+    },
+    {
+      "name": "Architect layout/geometry preserved or authorised",
+      "status": "pass",
+      "evidence": "User correction/image, source/GLB ray/pose checks, canopy-only preservation and wall-projection records in this folder. Site fabrication/services remainRFI-014/018. No Git commit: .git metadata is read-only."
+    },
+    {
+      "name": "Protected decisions checked",
+      "status": "pass",
+      "evidence": "User correction/image, source/GLB ray/pose checks, canopy-only preservation and wall-projection records in this folder. Site fabrication/services remainRFI-014/018. No Git commit: .git metadata is read-only."
+    },
+    {
+      "name": "Safety and professional-signoff boundaries stated",
+      "status": "pass-with-holds",
+      "evidence": "User correction/image, source/GLB ray/pose checks, canopy-only preservation and wall-projection records in this folder. Site fabrication/services remainRFI-014/018. No Git commit: .git metadata is read-only."
+    },
+    {
+      "name": "Direct main-model changes traced and checked before Git commit",
+      "status": "pass",
+      "evidence": "User correction/image, source/GLB ray/pose checks, canopy-only preservation and wall-projection records in this folder. Site fabrication/services remainRFI-014/018. No Git commit: .git metadata is read-only."
+    },
+    {
+      "name": "Artifact completeness and traceability",
+      "status": "pass",
+      "evidence": "User correction/image, source/GLB ray/pose checks, canopy-only preservation and wall-projection records in this folder. Site fabrication/services remainRFI-014/018. No Git commit: .git metadata is read-only."
+    }
+  ],
+  "result": "author-checks-pass-with-site-holds",
+  "open_rfis": [
+    "RFI-014",
+    "RFI-018"
+  ]
+}

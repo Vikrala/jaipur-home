@@ -1,0 +1,19 @@
+{
+  "date": "2026-11-29",
+  "decision": "D-038",
+  "method": "Three.js world bounding boxes of actual GLB scene branches, metres converted to millimetres; common finished west-wall model face atx6.75ft/2057.4mm. Sofa comparison is the adjacent11ft main run; the far-end return is listed separately.",
+  "current_glb_sha256": "32b59a1ad6b55da6f07a6013aa9053d48ca4f364b9998741f58c86e5e6373f40",
+  "older_R019_glb_sha256": "b61a7e84239a314e3926088b57d880b94bba7f803980a2c5ea4f650b6bb7ba2e",
+  "projection_from_common_wall_mm": {
+    "current_counter_top": 1500.0,
+    "adjacent_sofa_main_run": 932.688,
+    "older_R019_counter": 1066.8,
+    "sofa_return_at_far_end": 1639.062
+  },
+  "differences_mm": {
+    "current_counter_beyond_main_sofa": 567.312,
+    "current_counter_beyond_old_counter": 433.2,
+    "old_counter_beyond_main_sofa": 134.112
+  },
+  "limits": "Model coordinates, not measured site conditions. Current countertop600mm front/back depth is perpendicular to the1500mm wall-to-tip projection; avoid conflating them. RetainRFI-014/018."
+}

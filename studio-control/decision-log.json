@@ -1,308 +1,471 @@
 {
- "schema_version": "1.0",
- "decisions": [
-  {
-   "id": "D-001",
-   "status": "approved",
-   "topic": "Architect layout authority",
-   "decision": "OP-1 constructed layout and parsed geometry control all interior work.",
-   "sources": [
-    "architect-layout",
-    "plan-geometry"
-   ]
-  },
-  {
-   "id": "D-002",
-   "status": "approved",
-   "topic": "Maintained baseline",
-   "decision": "output/jaipur-home is the single maintained model; numbered versions are history.",
-   "sources": [
-    "baseline-readme",
-    "baseline-changelog"
-   ]
-  },
-  {
-   "id": "D-003",
-   "status": "approved",
-   "topic": "Kitchen",
-   "decision": "Retain approved kitchen/elevation logic, aligned four-burner hob/chimney, double-bowl sink/rack alignment, fixed corner shelf, and removal of dining/handwash.",
-   "sources": [
-    "kitchen-elevation",
-    "kitchen-reference",
-    "baseline-qa"
-   ]
-  },
-  {
-   "id": "D-004",
-   "status": "approved",
-   "topic": "Living hall",
-   "decision": "Retain 75 in TV, full-height backing clear of W5, continuous L-sofa, no hall dining table/handwash/partition, and TV wall along stair enclosure.",
-   "sources": [
-    "design-handoff",
-    "baseline-changelog",
-    "baseline-qa"
-   ]
-  },
-  {
-   "id": "D-005",
-   "status": "approved",
-   "topic": "Puja",
-   "decision": "Retain 42 in x 13.5 in perpendicular puja envelope, four pocket-fold leaves, seven idols, eight photos, two drawers and a full-width independent diya tray with fire/ventilation safeguards.",
-   "sources": [
-    "design-handoff",
-    "hall-puja-selection",
-    "baseline-qa"
-   ]
-  },
-  {
-   "id": "D-006",
-   "status": "rejected",
-   "topic": "Bedroom 2 privacy screen",
-   "decision": "Do not reintroduce the inner-entry privacy screen by default; retain the 538 mm bed-group shift toward the almirah.",
-   "sources": [
-    "baseline-changelog",
-    "baseline-qa"
-   ]
-  },
-  {
-   "id": "D-007",
-   "status": "approved",
-   "topic": "Model corrections to architect plan",
-   "decision": "R-006 corrections promoted on 13 Oct 2026: Bedroom 2 AC west wall, W2/W9 sills, mirrors, Bedroom 3 east-wall run, Master hidden locker, store brick return, two-way D6/D9. Bedroom 2 bed-group shift unchanged.",
-   "sources": [
-    "architect-layout",
-    "plan-geometry",
-    "baseline-changelog"
-   ]
-  },
-  {
-   "id": "D-008",
-   "status": "approved",
-   "topic": "Bedroom 3 folding iron table",
-   "decision": "Per the revised architect plan for Bedroom 3, the TV unit is replaced by a 5 ft 6 in x 1 ft 9 in folding iron table; Bedroom 3 has no TV. Table height, hinge and stowed form are assumptions pending RFI-009.",
-   "sources": [
-    "design-handoff",
-    "baseline-changelog"
-   ]
-  },
-  {
-   "id": "D-009",
-   "status": "approved",
-   "topic": "Bedroom 2 east-wall almirah overlap",
-   "decision": "R-010 promoted on 15 Oct 2026: the Bedroom 2 oak end store is 1 ft 3 in long (was 2 ft), matching the architect chain 3 in + 1 ft 3 in + 10 ft 9 in = 12 ft 3 in, so it abuts the 10 ft 9 in wardrobe without overlap. Nothing else changed; bed-group shift unchanged.",
-   "sources": [
-    "architect-layout",
-    "plan-geometry",
-    "baseline-changelog"
-   ]
-  },
-  {
-   "id": "D-010",
-   "status": "approved",
-   "topic": "Revised architect layout (14 Oct 2026)",
-   "decision": "R-011 promoted on 15 Oct 2026 on the user's instruction (no draft, straight to baseline): Bedroom 2 study unit 5 ft x 1 ft 6 in replaces the TV unit and the AC moves to the south wall; lobby shoe rack 1 ft x 3 ft; rear-shaft kota shelf 1 ft 9 in x 4 ft 3 in; Bedroom 3 east wall 2 ft 9 in / 2 ft / 5 ft / 1 ft 6 in / 4 ft 3 in with a 5 ft iron table (supersedes the 5 ft 6 in size in D-008). Kitchen/dining AC and the locker label were not modelled. Heights and fittings not on the plan are assumptions (RFI-011, RFI-012).",
-   "sources": [
-    "architect-layout",
-    "baseline-changelog",
-    "design-handoff"
-   ]
-  },
-  {
-   "id": "D-011",
-   "status": "approved",
-   "topic": "Architect layout PDF replaced",
-   "decision": "architect-layout.pdf is now the architect's revised sheet dated 14 Oct 2026; the 10 Sep 2026 original is kept as architect-layout-2026-09-10-superseded.pdf. RFI-010 closed.",
-   "sources": [
-    "architect-layout"
-   ]
-  },
-  {
-   "id": "D-012",
-   "status": "approved",
-   "topic": "Specialist model policy for Claude Code",
-   "decision": "27 Oct 2026, user-approved control-state correction: claude-sonnet-5-5 added as a standard-tier model (low/medium); the standard-design-delivery rule now lists gpt-6-sol then claude-sonnet-5-5 as an explicit ordered preference. Premium rules and consent requirements are unchanged.",
-   "sources": [
-    "model-policy",
-    "user-instruction"
-   ]
-  },
-  {
-   "id": "D-013",
-   "status": "approved",
-   "topic": "Promotion of R-012 and R-008; single-model consolidation",
-   "decision": "27 Oct 2026, user instruction: merge R-012 rev 4.1 (master bathroom, raised washer) and R-008 (realism pass, chosen by the user) into output/jaipur-home; add a viewer control to hide the master-bath glass; retire all other draft and numbered model copies (moved to macOS Trash); R-009 Blender render kit not merged; keep RFIs (RFI-013 added) and logs.",
-   "sources": [
-    "user-instruction",
-    "studio-control/qa/R-012/qa-record-rev4-independent.json"
-   ],
-   "verbatim": "merge the complete draft to the main baseline version, and remove all the draft files after updating the baseline. I want to bring the project to a single 3d model level. Keep the RFIs, but remove all the previous draft 3d models and keep only the final merged model."
-  },
-  {
-   "id": "D-014",
-   "status": "approved",
-   "topic": "R-015 master bath open shower; 1 mm floor joints",
-   "decision": "27 Oct 2026, user instruction: remove both master-bath glass returns (with frames, floor channels and the glass-mounted towel rail), remove the hide/show glass button and the black border strip on the floor; set every floor tile joint in the house to 1 mm.",
-   "sources": [
-    "user-instruction"
-   ],
-   "verbatim": "in the bathroom of master bedroom, remove the glass partitions, and the button also to hide and show the partitions. Also remove the black line on the flooring between the partition. Also there should be only 1mm gap between the flooring tiles, not more than that in the entire house"
-  },
-  {
-   "id": "D-015",
-   "status": "approved",
-   "topic": "R-016 QA fixes 1-5",
-   "decision": "27 Oct 2026, user instruction: apply QA items 1-5 (towel bar/hooks moved, stale text corrected, WC collider, captions and header); keep stills; 1 mm joints unchanged.",
-   "sources": [
-    "user-instruction",
-    "studio-control/qa/BASELINE-2026-10-27/QA-REPORT.md"
-   ],
-   "verbatim": "Yes, apply fixes 1–5: move the towel bar and hooks, correct the stale glass and backsplash text, fix the WC collider, update captions and header date. Leave stills as they are."
-  },
-  {
-   "id": "D-016",
-   "status": "approved",
-   "topic": "R-017 smoother walkthrough movement",
-   "decision": "28 Oct 2026, user instruction: make movement smooth without lowering detail. Shadow caching, one draw per frame and eased motion applied; render quality settings unchanged.",
-   "sources": [
-    "user-instruction"
-   ],
-   "verbatim": "the movement in the app is very jittery, is there anything that can be done to make it smooth, I don't want the detailing to go down then it's currently"
-  },
-  {
-   "id": "D-017",
-   "status": "approved",
-   "topic": "R-018 bathroom wall tile to ceiling",
-   "decision": "28 Oct 2026, user instruction: bathroom wall tiles floor to ceiling in both bathrooms. Common bath north (lobby-side) wall tiled too, confirmed by the user: 'Keep it tiled'.",
-   "sources": [
-    "user-instruction"
-   ],
-   "verbatim": "the bathroom wall tiles must go up to the ceiling all the way up, for both the bathrooms."
-  },
-  {
-   "id": "D-018",
-   "status": "under-consideration",
-   "topic": "R-020 kitchen worktop granite study",
-   "decision": "28 Oct 2026: client is considering the site-photo black-and-copper granite for the kitchen worktops. It is rendered on both runs for review, but the actual slab is not selected.",
-   "sources": [
-    "user-instruction",
-    "output/jaipur-home/kitchen-granite-reference.jpg"
-   ],
-   "verbatim": "This is the image of the granite that we are considering for the kitchen slab, render the kitchen slab as per this granite"
-  },
-  {
-   "id": "D-019",
-   "status": "approved",
-   "topic": "Glossy ivory 2 ft x 4 ft flooring and direct Git workflow",
-   "decision": "31 Oct 2026: show the client showroom glossy ivory tile on all dry interior floors of the single maintained model, at 610 x 1,220 mm with 1 mm joints and the established long-side plan-x laying direction. Retain separate anti-slip concepts in bathrooms and terrace. User directed future authorised changes to be made directly in the main model and committed after checks, with no routine draft or promotion gate.",
-   "sources": [
-    "user-instruction",
-    "output/jaipur-home/model/floor-tile-reference.png"
-   ],
-   "verbatim": "Update the flooring with this tile and show me how the house will look like. tile is 2feet by 4feet; ... work directly on the main/base model directly"
-  },
-  {
-   "id": "D-020",
-   "status": "approved",
-   "topic": "Five first-floor ceiling references",
-   "decision": "26 Nov 2026: apply the PDF ceiling patterns to drawing room, master, Bedroom 2, Bedroom 3 and kitchen. Exclude Bedroom 2 wave wall panel and stairwell skylight. Ceiling execution remains under RFI-014.",
-   "sources": [
-    "user-supplied-ceiling-PDF",
-    "user-clarification"
-   ]
-  },
-  {
-   "id": "D-021",
-   "status": "approved",
-   "topic": "Drawing room and kitchen ceiling correction",
-   "decision": "27 Nov 2026: kitchen false ceiling starts at the upper-cabinet fronts. Drawing room brown field is inside the flowing form; outer boundary and organic central field are the same height. Use a veined amber backlit onyx-effect band from the reference and replace its central lights with a fan. Physical panel, illumination and setting-out remain RFI-014.",
-   "sources": [
-    "user-correction",
-    "Ghar deisgns.pdf, pages 1 and 5"
-   ]
-  },
-  {
-   "id": "D-022",
-   "status": "approved",
-   "topic": "Kitchen ceiling lights clear cabinet door travel",
-   "decision": "27 Nov 2026: move or shorten kitchen ceiling lines and downlights away from upper cabinets so doors can open without their fixtures interfering. Retain seven interrupted line segments, kitchen fan and existing cabinet arrangement; confirm actual door swing and cabinet faces on site under RFI-014.",
-   "sources": [
-    "user-clarification",
-    "current kitchen layout and PDF ceiling reference"
-   ]
-  },
-  {
-   "id": "D-023",
-   "status": "approved",
-   "topic": "Kitchen light non-overlap and drawing room recessed onyx with white fields",
-   "decision": "27 Nov 2026: keep all kitchen linear fixtures physically separated from each other, downlights and fan. Remove the old central light near the fan. Match the drawing room outer and organic centre ceiling fields to the kitchen white, recess the textured amber field above them, and show concealed rope light as a diffuse wash without an exposed yellow outline. Actual lighting and attachment remain under RFI-014.",
-   "sources": [
-    "user-clarification",
-    "Ghar deisgns.pdf p1 and p5",
-    "current maintained 3D model"
-   ]
-  },
-  {
-   "id": "D-024",
-   "status": "approved",
-   "topic": "Master bedroom three-bay wardrobe wall, bed move and dresser",
-   "decision": "28 Nov 2026: replace the master TV wall with three equal wardrobes from the column face to the D2 jamb; Wardrobe 1 only 305 mm deep (sliding, shelves) so D1 stays clear; Wardrobes 2-3 about 610 mm deep with bi-fold lower doors and hinged lofts; no TV in the room; remove the west wardrobe by the bathroom gate; move the bed, bedsides and locker 677 mm towards the gate so the bedside ends on the wardrobe end line; dresser with mirror in the north-west corner by W1. Site holds under RFI-017.",
-   "sources": [
-    "user-clarification",
-    "concepts/master-bedroom-three-wardrobe-sketch-2026-11-28-v2.png",
-    "concepts/master-bedroom-hinged-door-swing-check-2026-11-28.png",
-    "current maintained 3D model"
-   ]
-  },
-  {
-   "id": "D-025",
-   "status": "approved",
-   "topic": "Master bed out of the door line; sliding rear-shaft door",
-   "decision": "28 Nov 2026: move the master bed group a further 450 mm (1,128 mm in total) towards the bathroom so that, looking straight in through the room gate D2, the bathroom-side bedside is in the door line and the bed stays behind the wardrobe-end line (its side remains visible at an angle). The dresser fills the corner to the north bedside (about 1,100 mm). D1 to the rear ventilation shaft is a sliding door (client confirmation): modelled as a two-panel, two-track slider in the wall thickness.",
-   "sources": [
-    "user-clarification",
-    "concepts/master-bedroom-plan-rev3-2026-11-28.png",
-    "current maintained 3D model"
-   ]
-  },
-  {
-   "id": "D-026",
-   "status": "approved",
-   "topic": "Master corner wardrobe, full-length mirror; dresser and Wardrobe 1 removed",
-   "decision": "28 Nov 2026: beside the bed keep only the side tables, wall lamps, art and bedside sockets (dresser, its mirror, stool and socket removed). Add a full-height hinged wardrobe on the west wall by the shaft: 2 ft deep, 3 ft 8 in wide (client choice, because 4 ft does not fit without slimming the bed table or moving the bed), outward-opening doors and lofts. Replace the shallow Wardrobe 1 by a full-length mirror and stool beside the sliding shaft door.",
-   "sources": [
-    "user-clarification",
-    "current maintained 3D model"
-   ]
-  },
-  {
-   "id": "D-027",
-   "status": "approved",
-   "topic": "All wardrobes to the ceiling; master entry switch off the joinery",
-   "decision": "28 Nov 2026 (client): every wardrobe runs to the false ceiling or ceiling drop with only a 5-6 mm shadow gap above the loft/upper shutters (master corner and bi-fold wardrobes, Bedroom 2 uppers, Bedroom 3 wardrobes and mirror store, the last raised from 8 ft 7 in with a loft split). The switchboard is not mounted on joinery: the master entry controls go on the south wall just beyond the open D2 leaf (about 1,145 mm from the corner), accepting that the plate is hidden while the door is part open.",
-   "sources": [
-    "user-clarification",
-    "current maintained 3D model"
-   ]
-  },
-  {
-   "id": "D-028",
-   "status": "approved",
-   "topic": "Master wardrobes in front of the bed: sliding doors instead of bi-folds",
-   "decision": "28 Nov 2026 (client): Wardrobes 2–3 on the east wall facing the bed use sliding doors, not bi-folds. Modelled as two broad sliding shutters, one per 1,156 mm bay, on a two-track system with a 35 mm overlap (as in Bedroom 2); one bay open at a time; 610 mm overall depth kept; hinged lofts unchanged. Supersedes the bi-fold part of D-024.",
-   "sources": [
-    "user-clarification",
-    "current maintained 3D model"
-   ]
-  },
-  {
-   "id": "D-029",
-   "status": "approved",
-   "topic": "Master wardrobes to the shaft end; mirror and stool beside the room door",
-   "decision": "28 Nov 2026 (client): the two sliding-door wardrobes on the master east wall move north to the column face by the rear shaft, and the full-length mirror and stool move to the south end beside the room door D2. Accepted consequence: the wardrobe end stands in front of the east half of the shaft door D1, which opens on its west half only.",
-   "sources": [
-    "user-clarification",
-    "current maintained 3D model"
-   ]
-  }
- ]
+  "schema_version": "1.0",
+  "decisions": [
+    {
+      "id": "D-001",
+      "status": "approved",
+      "topic": "Architect layout authority",
+      "decision": "OP-1 constructed layout and parsed geometry control all interior work.",
+      "sources": [
+        "architect-layout",
+        "plan-geometry"
+      ]
+    },
+    {
+      "id": "D-002",
+      "status": "approved",
+      "topic": "Maintained baseline",
+      "decision": "output/jaipur-home is the single maintained model; numbered versions are history.",
+      "sources": [
+        "baseline-readme",
+        "baseline-changelog"
+      ]
+    },
+    {
+      "id": "D-003",
+      "status": "approved",
+      "topic": "Kitchen",
+      "decision": "Retain approved kitchen/elevation logic, aligned four-burner hob/chimney, double-bowl sink/rack alignment, fixed corner shelf, and removal of dining/handwash.",
+      "sources": [
+        "kitchen-elevation",
+        "kitchen-reference",
+        "baseline-qa"
+      ]
+    },
+    {
+      "id": "D-004",
+      "status": "approved",
+      "topic": "Living hall",
+      "decision": "Retain 75 in TV, full-height backing clear of W5, continuous L-sofa, no hall dining table/handwash/partition, and TV wall along stair enclosure.",
+      "sources": [
+        "design-handoff",
+        "baseline-changelog",
+        "baseline-qa"
+      ]
+    },
+    {
+      "id": "D-005",
+      "status": "approved",
+      "topic": "Puja",
+      "decision": "Retain 42 in x 13.5 in perpendicular puja envelope, four pocket-fold leaves, seven idols, eight photos, two drawers and a full-width independent diya tray with fire/ventilation safeguards.",
+      "sources": [
+        "design-handoff",
+        "hall-puja-selection",
+        "baseline-qa"
+      ]
+    },
+    {
+      "id": "D-006",
+      "status": "rejected",
+      "topic": "Bedroom 2 privacy screen",
+      "decision": "Do not reintroduce the inner-entry privacy screen by default; retain the 538 mm bed-group shift toward the almirah.",
+      "sources": [
+        "baseline-changelog",
+        "baseline-qa"
+      ]
+    },
+    {
+      "id": "D-007",
+      "status": "approved",
+      "topic": "Model corrections to architect plan",
+      "decision": "R-006 corrections promoted on 13 Oct 2026: Bedroom 2 AC west wall, W2/W9 sills, mirrors, Bedroom 3 east-wall run, Master hidden locker, store brick return, two-way D6/D9. Bedroom 2 bed-group shift unchanged.",
+      "sources": [
+        "architect-layout",
+        "plan-geometry",
+        "baseline-changelog"
+      ]
+    },
+    {
+      "id": "D-008",
+      "status": "approved",
+      "topic": "Bedroom 3 folding iron table",
+      "decision": "Per the revised architect plan for Bedroom 3, the TV unit is replaced by a 5 ft 6 in x 1 ft 9 in folding iron table; Bedroom 3 has no TV. Table height, hinge and stowed form are assumptions pending RFI-009.",
+      "sources": [
+        "design-handoff",
+        "baseline-changelog"
+      ]
+    },
+    {
+      "id": "D-009",
+      "status": "approved",
+      "topic": "Bedroom 2 east-wall almirah overlap",
+      "decision": "R-010 promoted on 15 Oct 2026: the Bedroom 2 oak end store is 1 ft 3 in long (was 2 ft), matching the architect chain 3 in + 1 ft 3 in + 10 ft 9 in = 12 ft 3 in, so it abuts the 10 ft 9 in wardrobe without overlap. Nothing else changed; bed-group shift unchanged.",
+      "sources": [
+        "architect-layout",
+        "plan-geometry",
+        "baseline-changelog"
+      ]
+    },
+    {
+      "id": "D-010",
+      "status": "approved",
+      "topic": "Revised architect layout (14 Oct 2026)",
+      "decision": "R-011 promoted on 15 Oct 2026 on the user's instruction (no draft, straight to baseline): Bedroom 2 study unit 5 ft x 1 ft 6 in replaces the TV unit and the AC moves to the south wall; lobby shoe rack 1 ft x 3 ft; rear-shaft kota shelf 1 ft 9 in x 4 ft 3 in; Bedroom 3 east wall 2 ft 9 in / 2 ft / 5 ft / 1 ft 6 in / 4 ft 3 in with a 5 ft iron table (supersedes the 5 ft 6 in size in D-008). Kitchen/dining AC and the locker label were not modelled. Heights and fittings not on the plan are assumptions (RFI-011, RFI-012).",
+      "sources": [
+        "architect-layout",
+        "baseline-changelog",
+        "design-handoff"
+      ]
+    },
+    {
+      "id": "D-011",
+      "status": "approved",
+      "topic": "Architect layout PDF replaced",
+      "decision": "architect-layout.pdf is now the architect's revised sheet dated 14 Oct 2026; the 10 Sep 2026 original is kept as architect-layout-2026-09-10-superseded.pdf. RFI-010 closed.",
+      "sources": [
+        "architect-layout"
+      ]
+    },
+    {
+      "id": "D-012",
+      "status": "approved",
+      "topic": "Specialist model policy for Claude Code",
+      "decision": "27 Oct 2026, user-approved control-state correction: claude-sonnet-5-5 added as a standard-tier model (low/medium); the standard-design-delivery rule now lists gpt-6-sol then claude-sonnet-5-5 as an explicit ordered preference. Premium rules and consent requirements are unchanged.",
+      "sources": [
+        "model-policy",
+        "user-instruction"
+      ]
+    },
+    {
+      "id": "D-013",
+      "status": "approved",
+      "topic": "Promotion of R-012 and R-008; single-model consolidation",
+      "decision": "27 Oct 2026, user instruction: merge R-012 rev 4.1 (master bathroom, raised washer) and R-008 (realism pass, chosen by the user) into output/jaipur-home; add a viewer control to hide the master-bath glass; retire all other draft and numbered model copies (moved to macOS Trash); R-009 Blender render kit not merged; keep RFIs (RFI-013 added) and logs.",
+      "sources": [
+        "user-instruction",
+        "studio-control/qa/R-012/qa-record-rev4-independent.json"
+      ],
+      "verbatim": "merge the complete draft to the main baseline version, and remove all the draft files after updating the baseline. I want to bring the project to a single 3d model level. Keep the RFIs, but remove all the previous draft 3d models and keep only the final merged model."
+    },
+    {
+      "id": "D-014",
+      "status": "approved",
+      "topic": "R-015 master bath open shower; 1 mm floor joints",
+      "decision": "27 Oct 2026, user instruction: remove both master-bath glass returns (with frames, floor channels and the glass-mounted towel rail), remove the hide/show glass button and the black border strip on the floor; set every floor tile joint in the house to 1 mm.",
+      "sources": [
+        "user-instruction"
+      ],
+      "verbatim": "in the bathroom of master bedroom, remove the glass partitions, and the button also to hide and show the partitions. Also remove the black line on the flooring between the partition. Also there should be only 1mm gap between the flooring tiles, not more than that in the entire house"
+    },
+    {
+      "id": "D-015",
+      "status": "approved",
+      "topic": "R-016 QA fixes 1-5",
+      "decision": "27 Oct 2026, user instruction: apply QA items 1-5 (towel bar/hooks moved, stale text corrected, WC collider, captions and header); keep stills; 1 mm joints unchanged.",
+      "sources": [
+        "user-instruction",
+        "studio-control/qa/BASELINE-2026-10-27/QA-REPORT.md"
+      ],
+      "verbatim": "Yes, apply fixes 1–5: move the towel bar and hooks, correct the stale glass and backsplash text, fix the WC collider, update captions and header date. Leave stills as they are."
+    },
+    {
+      "id": "D-016",
+      "status": "approved",
+      "topic": "R-017 smoother walkthrough movement",
+      "decision": "28 Oct 2026, user instruction: make movement smooth without lowering detail. Shadow caching, one draw per frame and eased motion applied; render quality settings unchanged.",
+      "sources": [
+        "user-instruction"
+      ],
+      "verbatim": "the movement in the app is very jittery, is there anything that can be done to make it smooth, I don't want the detailing to go down then it's currently"
+    },
+    {
+      "id": "D-017",
+      "status": "approved",
+      "topic": "R-018 bathroom wall tile to ceiling",
+      "decision": "28 Oct 2026, user instruction: bathroom wall tiles floor to ceiling in both bathrooms. Common bath north (lobby-side) wall tiled too, confirmed by the user: 'Keep it tiled'.",
+      "sources": [
+        "user-instruction"
+      ],
+      "verbatim": "the bathroom wall tiles must go up to the ceiling all the way up, for both the bathrooms."
+    },
+    {
+      "id": "D-018",
+      "status": "under-consideration",
+      "topic": "R-020 kitchen worktop granite study",
+      "decision": "28 Oct 2026: client is considering the site-photo black-and-copper granite for the kitchen worktops. It is rendered on both runs for review, but the actual slab is not selected.",
+      "sources": [
+        "user-instruction",
+        "output/jaipur-home/kitchen-granite-reference.jpg"
+      ],
+      "verbatim": "This is the image of the granite that we are considering for the kitchen slab, render the kitchen slab as per this granite"
+    },
+    {
+      "id": "D-019",
+      "status": "approved",
+      "topic": "Glossy ivory 2 ft x 4 ft flooring and direct Git workflow",
+      "decision": "31 Oct 2026: show the client showroom glossy ivory tile on all dry interior floors of the single maintained model, at 610 x 1,220 mm with 1 mm joints and the established long-side plan-x laying direction. Retain separate anti-slip concepts in bathrooms and terrace. User directed future authorised changes to be made directly in the main model and committed after checks, with no routine draft or promotion gate.",
+      "sources": [
+        "user-instruction",
+        "output/jaipur-home/model/floor-tile-reference.png"
+      ],
+      "verbatim": "Update the flooring with this tile and show me how the house will look like. tile is 2feet by 4feet; ... work directly on the main/base model directly"
+    },
+    {
+      "id": "D-020",
+      "status": "approved",
+      "topic": "Five first-floor ceiling references",
+      "decision": "26 Nov 2026: apply the PDF ceiling patterns to drawing room, master, Bedroom 2, Bedroom 3 and kitchen. Exclude Bedroom 2 wave wall panel and stairwell skylight. Ceiling execution remains under RFI-014.",
+      "sources": [
+        "user-supplied-ceiling-PDF",
+        "user-clarification"
+      ]
+    },
+    {
+      "id": "D-021",
+      "status": "approved",
+      "topic": "Drawing room and kitchen ceiling correction",
+      "decision": "27 Nov 2026: kitchen false ceiling starts at the upper-cabinet fronts. Drawing room brown field is inside the flowing form; outer boundary and organic central field are the same height. Use a veined amber backlit onyx-effect band from the reference and replace its central lights with a fan. Physical panel, illumination and setting-out remain RFI-014.",
+      "sources": [
+        "user-correction",
+        "Ghar deisgns.pdf, pages 1 and 5"
+      ]
+    },
+    {
+      "id": "D-022",
+      "status": "approved",
+      "topic": "Kitchen ceiling lights clear cabinet door travel",
+      "decision": "27 Nov 2026: move or shorten kitchen ceiling lines and downlights away from upper cabinets so doors can open without their fixtures interfering. Retain seven interrupted line segments, kitchen fan and existing cabinet arrangement; confirm actual door swing and cabinet faces on site under RFI-014.",
+      "sources": [
+        "user-clarification",
+        "current kitchen layout and PDF ceiling reference"
+      ]
+    },
+    {
+      "id": "D-023",
+      "status": "approved",
+      "topic": "Kitchen light non-overlap and drawing room recessed onyx with white fields",
+      "decision": "27 Nov 2026: keep all kitchen linear fixtures physically separated from each other, downlights and fan. Remove the old central light near the fan. Match the drawing room outer and organic centre ceiling fields to the kitchen white, recess the textured amber field above them, and show concealed rope light as a diffuse wash without an exposed yellow outline. Actual lighting and attachment remain under RFI-014.",
+      "sources": [
+        "user-clarification",
+        "Ghar deisgns.pdf p1 and p5",
+        "current maintained 3D model"
+      ]
+    },
+    {
+      "id": "D-024",
+      "status": "approved",
+      "topic": "Master bedroom three-bay wardrobe wall, bed move and dresser",
+      "decision": "28 Nov 2026: replace the master TV wall with three equal wardrobes from the column face to the D2 jamb; Wardrobe 1 only 305 mm deep (sliding, shelves) so D1 stays clear; Wardrobes 2-3 about 610 mm deep with bi-fold lower doors and hinged lofts; no TV in the room; remove the west wardrobe by the bathroom gate; move the bed, bedsides and locker 677 mm towards the gate so the bedside ends on the wardrobe end line; dresser with mirror in the north-west corner by W1. Site holds under RFI-017.",
+      "sources": [
+        "user-clarification",
+        "concepts/master-bedroom-three-wardrobe-sketch-2026-11-28-v2.png",
+        "concepts/master-bedroom-hinged-door-swing-check-2026-11-28.png",
+        "current maintained 3D model"
+      ]
+    },
+    {
+      "id": "D-025",
+      "status": "approved",
+      "topic": "Master bed out of the door line; sliding rear-shaft door",
+      "decision": "28 Nov 2026: move the master bed group a further 450 mm (1,128 mm in total) towards the bathroom so that, looking straight in through the room gate D2, the bathroom-side bedside is in the door line and the bed stays behind the wardrobe-end line (its side remains visible at an angle). The dresser fills the corner to the north bedside (about 1,100 mm). D1 to the rear ventilation shaft is a sliding door (client confirmation): modelled as a two-panel, two-track slider in the wall thickness.",
+      "sources": [
+        "user-clarification",
+        "concepts/master-bedroom-plan-rev3-2026-11-28.png",
+        "current maintained 3D model"
+      ]
+    },
+    {
+      "id": "D-026",
+      "status": "approved",
+      "topic": "Master corner wardrobe, full-length mirror; dresser and Wardrobe 1 removed",
+      "decision": "28 Nov 2026: beside the bed keep only the side tables, wall lamps, art and bedside sockets (dresser, its mirror, stool and socket removed). Add a full-height hinged wardrobe on the west wall by the shaft: 2 ft deep, 3 ft 8 in wide (client choice, because 4 ft does not fit without slimming the bed table or moving the bed), outward-opening doors and lofts. Replace the shallow Wardrobe 1 by a full-length mirror and stool beside the sliding shaft door.",
+      "sources": [
+        "user-clarification",
+        "current maintained 3D model"
+      ]
+    },
+    {
+      "id": "D-027",
+      "status": "approved",
+      "topic": "All wardrobes to the ceiling; master entry switch off the joinery",
+      "decision": "28 Nov 2026 (client): every wardrobe runs to the false ceiling or ceiling drop with only a 5-6 mm shadow gap above the loft/upper shutters (master corner and bi-fold wardrobes, Bedroom 2 uppers, Bedroom 3 wardrobes and mirror store, the last raised from 8 ft 7 in with a loft split). The switchboard is not mounted on joinery: the master entry controls go on the south wall just beyond the open D2 leaf (about 1,145 mm from the corner), accepting that the plate is hidden while the door is part open.",
+      "sources": [
+        "user-clarification",
+        "current maintained 3D model"
+      ]
+    },
+    {
+      "id": "D-028",
+      "status": "approved",
+      "topic": "Master wardrobes in front of the bed: sliding doors instead of bi-folds",
+      "decision": "28 Nov 2026 (client): Wardrobes 2–3 on the east wall facing the bed use sliding doors, not bi-folds. Modelled as two broad sliding shutters, one per 1,156 mm bay, on a two-track system with a 35 mm overlap (as in Bedroom 2); one bay open at a time; 610 mm overall depth kept; hinged lofts unchanged. Supersedes the bi-fold part of D-024.",
+      "sources": [
+        "user-clarification",
+        "current maintained 3D model"
+      ]
+    },
+    {
+      "id": "D-029",
+      "status": "approved",
+      "topic": "Master wardrobes to the shaft end; mirror and stool beside the room door",
+      "decision": "28 Nov 2026 (client): the two sliding-door wardrobes on the master east wall move north to the column face by the rear shaft, and the full-length mirror and stool move to the south end beside the room door D2. Accepted consequence: the wardrobe end stands in front of the east half of the shaft door D1, which opens on its west half only.",
+      "sources": [
+        "user-clarification",
+        "current maintained 3D model"
+      ]
+    },
+    {
+      "id": "D-030",
+      "status": "approved",
+      "topic": "Reverse latest master wardrobe/mirror swap",
+      "decision": "28 Nov 2026, explicit user instruction: restore the two sliding-door wardrobes towards room door D2, mirror and stool towards rear shaft D1. Reverses D-029 only; retains D-028 sliders, full-height joinery, bed shift and west corner wardrobe. Model run z9.170–16.755ft; mirror z7.0ft; stool z8.62ft. Removes the wardrobe end from in front of D1.",
+      "sources": [
+        "user-instruction",
+        "current maintained 3D model"
+      ]
+    },
+    {
+      "id": "D-031",
+      "status": "approved",
+      "topic": "Correct QA master and Bedroom 3 ceiling/joinery clashes",
+      "decision": "28 Nov 2026, user authorised identified QA corrections: pull the master cloud/cove east edge clear of full loft sweeps and keep its light inside the revised panel; cut Bedroom 3 bands/coves clear of joinery and conservative nominal loft sweeps. Preserve full-height wardrobe appearance. All actual levels, hardware, supports and services remain site/vendor holds; concept checks do not approve construction.",
+      "sources": [
+        "user-instruction",
+        "studio-control/qa/QA-RESIDENT-LONGEVITY-2026-11-28/QA-REPORT.md",
+        "output/jaipur-home/model/coordination-corrections-checks.json"
+      ]
+    },
+    {
+      "id": "D-032",
+      "status": "approved",
+      "topic": "Bedroom 3 wider corner wardrobes, shorter iron table and continuous bridge loft",
+      "decision": "28 Nov 2026: remove the open shelf and mirrored store. Widen north/south corner wardrobes along east wall to align inner ends with the existing bed storage-base sides; keep full height and existing blue/north and walnut/south finishes. Centre a 1,220 mm-long folding table along wall, retaining 533 mm board depth/upward fold/supports. Add closed 610 mm-deep bridge loft above, fronts/top/underside flush with wardrobe lofts. Client confirmed depth and shortened-along-wall interpretation. Coordinate upper shutter sweeps, ceiling bands and existing fittings; no built architecture change.",
+      "sources": [
+        "user-instruction",
+        "user-confirmation of table length and610mm flush loft depth",
+        "output/jaipur-home/model/bedroom-3-joinery-checks.json"
+      ]
+    },
+    {
+      "id": "D-033",
+      "status": "approved",
+      "topic": "Bedroom 3 coherent paired storage, one finish, folding table and door-mounted swivel mirror",
+      "decision": "D-033, approved 29 November 2026: Bedroom 3 wardrobes/lofts/exposed sides all dusty blue; one paired hanging compartment and one single shelf compartment per corner run. Upper divisions and hinge hands match lower shutters, with 85-degree stops. Remove the 152 mm blank corner strip; terminate the curtain/rod before the joinery and reduce its modelled pleat depth. Retain bed, corner widths and 610 mm flush bridge loft. Replace the iron-board appearance with a rounded 1220 x 533 mm plain worktable, shallow matching wall frame and conceptual locking folding wall brackets at the retained 838 mm top. Add a rounded independent pull-out/45-degree swivel mirror on the north single wardrobe door; stow before opening the door. Correct stair handrail interpolation so it no longer protrudes through the shared wall beside the AC.",
+      "sources": [
+        "User approval: go ahead,29 November2026",
+        "Approved reference interpretation in preceding assistant reply",
+        "https://pin.it/6YTryAHXb",
+        "https://pin.it/4dd7GtvYL",
+        "output/jaipur-home/model/bedroom-3-joinery-checks.json"
+      ]
+    },
+    {
+      "id": "D-034",
+      "status": "approved-by-client-correction",
+      "topic": "Bedroom3 wall-end paired wardrobes, full reference table/shelves and central fan",
+      "decision": "D-034 client correction (29 Nov 2026): in each Bedroom 3 run place the paired hanging bay against the outer wall and the single shelf bay beside the table; move the swivel mirror with the north inner single door. Keep dusty-blue wardrobes, matching lower/upper hinge hands, existing bed and 610 mm flush bridge loft. Restore the full supplied-image table composition: tall rounded walnut surround, pale backing, stepped open display shelves with three small niche lights and a rounded white marble-look folding top. Retain the approved 1220 mm along-wall x533 mm projection x838 mm top rather than enlarge the outward footprint into the bed passage. Replace the central hanging cluster with a fan and remove the central surface ceiling light; retain four perimeter downlights and existing cove lines.",
+      "sources": [
+        "User correction and supplied reference image,29Nov2026",
+        "https://pin.it/6YTryAHXb",
+        "Current maintained model and D-032 approved footprint"
+      ]
+    },
+    {
+      "id": "D-035",
+      "status": "implemented-user-request",
+      "topic": "Bedroom3 explicit wardrobe/loft controls and square-light-patch mitigation",
+      "decision": "Add prominent separate Open/Close buttons for lower wardrobes and lofts, selecting storage view for each action. Round fitting geometry retained. Treat reported square patches as suspected point-shadow artifact; suppress local point-shadow casting on four B3 fill sources only. Actual visible cause and mitigation remain unconfirmed; browser AX read blocked by automatic approval review for unrelated private content.",
+      "sources": [
+        "User request29Nov2026",
+        "Current source/template and round fitting geometry",
+        "output/jaipur-home/model/bedroom-3-controls-checks.json"
+      ]
+    },
+    {
+      "id": "D-036",
+      "status": "implemented-user-approved",
+      "topic": "Living counter, full-depth kitchen storage and coordinated walnut canopy/amber ceiling",
+      "decision": "D-036 implements the approved living/kitchen counter:1500 ×600 mm warm ivory top at900 mm;500 mm nominal base set back100 mm at the kitchen face; three equal large full-depth drawers and one full-height cupboard, all opening towards the kitchen. Walnut fluted living face, rounded60 mm free-end plan corners and6 mm eased top edge, rounded ivory waterfall, two ivory stools, west-wall lit display shelves and walnut canopy projecting east towards the puja. Square outer wall/ceiling junction, curved inner elbow and rounded free canopy tip. Widen the white south ceiling band to855 mm, retain and rebalance the amber ring and white centre, move the existing centre fan with it. Match existing shared walnut/ivory/sand/charcoal materials. The two counter pendants and stools are the explicit exception to the removed original kitchen dining set/pendants. No built layout, approved kitchen cabinetry, sofa, TV, puja or bedroom geometry change.",
+      "sources": [
+        "User-approved counter sketch and subsequent corrections,29 November2026",
+        "User instruction: update the3d model now to match kitchen/living style and tone",
+        "Supplied reference image and https://pin.it/4lmrnQHyV, as previously interpreted and approved",
+        "Current maintained model/materials and traced room geometry",
+        "output/jaipur-home/model/living-counter-checks.json"
+      ]
+    },
+    {
+      "id": "D-037",
+      "status": "implemented-user-correction",
+      "topic": "Common kitchen/living ceiling level and rounded exposed counter/canopy edges",
+      "decision": "D-037,29 November2026: set living-room white perimeter and centre fields to the existing kitchen finished ceiling level9.62ft (2932.2mm model coordinates), lowering the living white fields48.8mm. Carry the amber ring down to9.76ft, preserving the42.7mm recess; lower four concealed washes, centre fan, four downlight trim/LED pairs and canopy accordingly. Canopy top9.62ft meets the common level; underside9.14ft. Round all exposed counter/shelf/joinery arrises, including12mm canopy front/back edges,6mm general joinery/stone edges (smaller on thin members),12mm waterfall return ends and wall-end top plan corners; retain60mm free-end top corners. Outer wall/ceiling fitted profile stays square in section, with exposed arrises rounded. Keep storage depths/layout, chairs, finishes, direction towards puja, plan contours and built/kitchen/bedroom geometry unchanged.",
+      "sources": [
+        "User correction and supplied walkthrough image29Nov2026",
+        "Existing maintained D036 counter and kitchen ceiling level",
+        "output/jaipur-home/model/living-counter-checks.json"
+      ]
+    },
+    {
+      "id": "D-038",
+      "status": "implemented-user-correction",
+      "topic": "Canopy curve begins at top shelf edge; measured wall projections",
+      "decision": "D-038,29Nov2026: start the canopy inner curve at the outer top edge of the upper display shelf,250mm from the west wall, rather than91mm inside the shelf. Use the upper shelf actual top datum2631.3mm; the curve rises outward with a nominal155mm radius to the retained canopy underside. Keep the square fitted wall/ceiling profile, rounded exposed arrises, ceiling levels, counter1500mm wall projection/600mm front-back depth, full-depth storage, chairs and finishes. Actual GLB projections from the same wall: counter1500mm, adjacent main sofa932.7mm, former R019 counter1066.8mm; the far-end sofa return projects1639.1mm.",
+      "sources": [
+        "User supplied image and curve correction29Nov2026",
+        "Current maintained model and prior R019 GLB snapshot",
+        "output/jaipur-home/model/living-counter-checks.json",
+        "studio-control/qa/QA-COUNTER-CURVE-2026-11-29/wall-projections.json"
+      ]
+    },
+    {
+      "id": "D-039",
+      "status": "implemented-user-correction",
+      "topic": "Master curved dressing unit, storage hinge and aligned loft",
+      "decision": "D-039: replace the master shaft-end wall mirror/stool with the primary-reference curved dressing composition: one continuous half-ellipse across upper opening mirror and fixed lower glass, fixed floating two-drawer counter, lit narrow black-framed shelf tower and shallow concealed mirror storage. Pull the curved left edge; the straight right edge remains attached at the shelf-side hinge, nominal85degree stop. Add a closed full-depth loft with the same top/bottom/front datums as the adjoining wardrobe loft. Retain all existing wardrobes, bed group and room openings. Model assumptions: existing1156mm bay,260mm tower,250mm mirror cabinet,300mm tower,450mm counter,800mm counter top,180mm drawer zone. Mirror-to-tower clearance adjusted to pass sampled opening. Actual hardware/fixings/glass/D1/lighting remain RFI-017/014.",
+      "sources": [
+        "User primary/secondary Pinterest references and attached image",
+        "User confirmation/corrections: aligned arc, pull arc, hinge straight side; proceed with model29Nov2026",
+        "Notion Jaipur Home architect/interior persona and delivery snapshots",
+        "Current maintained master geometry"
+      ]
+    },
+    {
+      "id": "D-040",
+      "status": "implemented-concept-section-site-hold",
+      "topic": "Lift lobby arriving stair replaces solid return block",
+      "decision": "D-040: retain the east stair up-flight tread geometry, footprint and levels; replace the solid above-floor west return with a stepped flight arriving at lobby FFL from below. The first west tread is at FFL and further treads descend away from the lobby, with a sloping soffit and separate provisional lower half-landing. Replace the display floor envelope with the same envelope having the architect-traced stairwell opening; this is a model representation, not instruction to cut an actual slab. Separate up/down rails and inner guards, no rail crossing different-level landings. Existing10/23ft assumed rise retained pending measured section, headroom, actual landing/continuation, slab opening and guard/structural sign-off under RFI-019.",
+      "sources": [
+        "User29Nov2026: retain stairs in front of lift, replace cement block with arriving stairs",
+        "Architect-traced stair footprint in model/plan-geometry.json",
+        "Existing provisional stair section; no measured section supplied"
+      ]
+    },
+    {
+      "id": "D-041",
+      "status": "implemented-interface-only",
+      "topic": "Simpler walkthrough controls/navigation and larger view",
+      "decision": "D-041 (29 November2026): simplify the walkthrough interface only. Replace the55-item camera menu with15 room/area options and a dependent View menu (all55 cameras/deep links preserved, at most9 views in one room). Use concise captions, selected-room controls in a hidden overlay panel, single Bedroom3 wardrobe/loft toggles, shorter action labels and collapsed display/files/movement options. Remove the palette/history wall from the viewer. Full-window responsive canvas replaces fixed650px height and1540px page cap; controls no longer reserve a sidebar column. Scene construction and GLB unchanged. Navigation/real handler checks pass; browser preview blocked (file protocol policy; local server bind denied).",
+      "sources": [
+        "User29Nov2026: simplify controls, dropdown options, room descriptions; increase HTML viewspace",
+        "Current maintained walkthrough template and navigation/control handlers",
+        "output/jaipur-home/model/walkthrough-ui-checks.json"
+      ]
+    },
+    {
+      "id": "D-042",
+      "status": "superseded-by-D-043-user-reference-correction",
+      "topic": "Bedroom2 twin curved ceiling with centre fan",
+      "decision": "D-042,29 November2026: implement the user-approved ceiling reference in Bedroom2. Replace the11 flowing ribs and former rectangular cove/drop assembly with a white rectangular cove frame with rounded inner corners, two opposing sweeping PoP bands and a circular fan centre. Retain the bed-aligned fan centre; remove the central surface light and provide fan only at centre. Place four existing downlight pairs on the north/south white border clear of curves and loft sweeps. White paint with concealed warm light washes, no cream paint. Keep wardrobe-side frame underside9.58ft and250mm roomward projection, band underside9.60ft, centre9.595ft and retained recessed deck9.78ft; these are concept levels. Bed, wardrobes, mirror, study, architecture and other rooms are unchanged. Hardware/finished levels/tolerances, frame supports, serviceable LED drivers and independent slab fan anchor remain RFI-014/015.",
+      "sources": [
+        "User reference image29Nov2026",
+        "User approval of interpreted structure and instruction to update3D",
+        "Maintained Bedroom2 geometry, lofts and bed-aligned fan centre",
+        "output/jaipur-home/model/bedroom-2-ceiling-checks.json"
+      ]
+    },
+    {
+      "id": "D-043",
+      "status": "implemented-user-authorised-correction",
+      "topic": "Bedroom 2 photo-traced connected ceiling with fan",
+      "decision": "D-043, 29 November 2026: correct Bedroom 2 to the re-shared photograph and approved corrected sketch. Use one connected white PoP panel within a fitted rectangular cove, with the two swept pointed recesses traced from the photograph: one enclosed recess and one recess joining the outer cove. Perspective-rectify the manually traced contours, then scale them affinely to the existing room field; do not introduce independent spiral bands or a separate circular centre disc. Replace the photographed chandelier with one fan at the transformed reference mount; remove the four added border downlights. Retain concealed warm cove illumination and matte white finish. Frame underside 9.58 ft (2920 mm), panel underside 9.60 ft (2926 mm), panel thickness 0.12 ft (37 mm), recessed deck 9.78 ft (2981 mm) are provisional model levels. Preserve the existing wardrobe-side junction and 250 mm projection, bed, joinery, architecture and other rooms. Photograph-derived outline is a manual visual reconstruction; hidden corner, back, supports, section and lighting build-up are inferred. RFI-014/015 retain measured ceiling/loft levels, tolerances, hinges/handles, PoP support, accessible LED drivers and independent fan-to-slab fixing as site holds. D-042 is superseded.",
+      "sources": [
+        "User re-shared original ceiling photo: image(2).png / libfile_def68af1f7b481919495d2a1866fdf34",
+        "User instruction: design should match exactly, only dimensions change",
+        "Corrected sketch and user instruction: update the 3d model now",
+        "Maintained room/loft geometry",
+        "output/jaipur-home/model/bedroom-2-ceiling-reference-trace.json",
+        "output/jaipur-home/model/bedroom-2-ceiling-checks.json"
+      ]
+    }
+  ]
 }

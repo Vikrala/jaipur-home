@@ -1,0 +1,102 @@
+[
+  {
+    "key": "persona",
+    "id": "42640d32-b7a7-818d-900d-e4eec03c156f",
+    "title": "Jaipur Home: Architect and interior design persona",
+    "url": "https://app.notion.com/p/42640d32b7a7818d900de4eec03c156f?pvs=204",
+    "last_edited": "2026-11-28T13:48:49.955Z",
+    "retrieved_date": "2026-11-28",
+    "content_sha256": "da2bc35ba0591763f1c4405fbe59bf4d845e4c0416545781d34d6bdcf284cd6d",
+    "authority": "Project-file reference snapshot, Needs review, non-canonical"
+  },
+  {
+    "key": "studio",
+    "id": "42640d32-b7a7-81f1-b493-fd3f059d41e3",
+    "title": "Jaipur Home: Design studio operating model",
+    "url": "https://app.notion.com/p/42640d32b7a781f1b493fd3f059d41e3?pvs=204",
+    "last_edited": "2026-11-28T13:48:37.887Z",
+    "retrieved_date": "2026-11-28",
+    "content_sha256": "f22f1d6bda5c0198e1c1b3ab9f2862ad7ef0bb0221067e490e55fd3f26716cc2",
+    "authority": "Project-file reference snapshot, Needs review, non-canonical"
+  },
+  {
+    "key": "workflow",
+    "id": "42640d32-b7a7-8151-9bc0-f9ae3237d616",
+    "title": "Jaipur Home: Change workflow rules",
+    "url": "https://app.notion.com/p/42640d32b7a781519bc0f9ae3237d616?pvs=204",
+    "last_edited": "2026-11-28T13:48:37.887Z",
+    "retrieved_date": "2026-11-28",
+    "content_sha256": "ccbd6acc4385e271ba3ff59580d4929d2fd48680f5a9af88afc5b7c5d9a0de76",
+    "authority": "Project-file reference snapshot, Needs review, non-canonical"
+  },
+  {
+    "key": "delivery",
+    "id": "42640d32-b7a7-818c-898c-c9c0feac3489",
+    "title": "Jaipur Home: Design delivery workflow",
+    "url": "https://app.notion.com/p/42640d32b7a7818c898cc9c0feac3489?pvs=204",
+    "last_edited": "2026-11-28T13:48:37.887Z",
+    "retrieved_date": "2026-11-28",
+    "content_sha256": "7f2f1cd27de2b8af69fe3fbe66880bf47958f40148897d66992587470abdc7ed",
+    "authority": "Project-file reference snapshot, Needs review, non-canonical"
+  },
+  {
+    "key": "routing",
+    "id": "42640d32-b7a7-8145-aacd-cebb0f399cba",
+    "title": "Jaipur Home: Specialist model routing",
+    "url": "https://app.notion.com/p/42640d32b7a78145aacdcebb0f399cba?pvs=204",
+    "last_edited": "2026-11-28T13:48:37.887Z",
+    "retrieved_date": "2026-11-28",
+    "content_sha256": "b3d434660386acc4d53f7d2e5a4e0ac694bb32153a1466d3d2218016feb98bf6",
+    "authority": "Project-file reference snapshot, Needs review, non-canonical"
+  },
+  {
+    "key": "readorder",
+    "id": "42640d32-b7a7-812d-ac9f-d6e323256943",
+    "title": "Jaipur Home: Studio control read order",
+    "url": "https://app.notion.com/p/42640d32b7a7812dac9fd6e323256943?pvs=204",
+    "last_edited": "2026-11-28T13:48:37.887Z",
+    "retrieved_date": "2026-11-28",
+    "content_sha256": "16924c1ed21a8f695cd3d786be5458f78b9b44d0d33c7e1d8eff8f6afd7fface",
+    "authority": "Project-file reference snapshot, Needs review, non-canonical"
+  },
+  {
+    "key": "schemas",
+    "id": "42640d32-b7a7-8189-9401-de41f2eac0d3",
+    "title": "Jaipur Home: Controlled record schemas",
+    "url": "https://app.notion.com/p/42640d32b7a781899401de41f2eac0d3?pvs=204",
+    "last_edited": "2026-11-28T13:48:37.887Z",
+    "retrieved_date": "2026-11-28",
+    "content_sha256": "342c02cde4c35b9c14acb63ff2aad6292da4bcb9743b0199aa358f44fda50c87",
+    "authority": "Project-file reference snapshot, Needs review, non-canonical"
+  },
+  {
+    "key": "master",
+    "id": "42140d32-b7a7-81b7-967d-edfe81fff3fc",
+    "title": "\ud83e\udded Prompt Master",
+    "url": "https://app.notion.com/p/42140d32b7a781b7967dedfe81fff3fc?pvs=204",
+    "last_edited": "2026-11-23T16:37:01.121Z",
+    "retrieved_date": "2026-11-28",
+    "content_sha256": "f9e06a494ac62e135a6f1c1026e7350d9a5e43d56e6934fea03ce983863254df",
+    "authority": "Canonical Active general prompt"
+  },
+  {
+    "key": "guardrails",
+    "id": "42140d32-b7a7-81b0-a4e4-cf79c0ad0540",
+    "title": "\ud83d\udee1\ufe0f Universal guardrails",
+    "url": "https://app.notion.com/p/42140d32b7a781b0a4e4cf79c0ad0540?pvs=204",
+    "last_edited": "2026-11-23T16:36:44.495Z",
+    "retrieved_date": "2026-11-28",
+    "content_sha256": "d362d0cbea7de481f59c4a10c7342d6239bb94ed756d81f92fdb7f64e709a27e",
+    "authority": "Canonical Active general prompt"
+  },
+  {
+    "key": "eval",
+    "id": "42140d32-b7a7-8191-a44c-c3d6fe7fb46f",
+    "title": "\ud83e\uddea Eval standard",
+    "url": "https://app.notion.com/p/42140d32b7a78191a44cc3d6fe7fb46f?pvs=204",
+    "last_edited": "2026-11-23T16:36:44.495Z",
+    "retrieved_date": "2026-11-28",
+    "content_sha256": "d280a6ca08f54d87a8590df2a9988cf26b4ae98881801c23b4ae4a2b34a928cd",
+    "authority": "Canonical Active general prompt"
+  }
+]

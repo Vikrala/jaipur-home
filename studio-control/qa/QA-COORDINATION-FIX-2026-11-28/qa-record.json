@@ -1,0 +1,81 @@
+{
+  "schema_version": "1.0",
+  "revision_id": "QA-COORDINATION-FIX-2026-11-28",
+  "authoring_specialist": "Design Director, maintained-model editor",
+  "independent_qa_specialist": "corrections_regression_qa (gpt-6-sol, medium, standard, consent not required)",
+  "review_scope": [
+    "D-030 master swap reversal retaining sliding doors/full-height storage",
+    "Q01 master cloud/cove and full-height loft sweeps; panel light placement",
+    "Q02 Bedroom3 bands/coves with closed joinery and nominal loft movement",
+    "Source/HTML/GLB consistency, GLB indices/buffers and labelled inspection renders"
+  ],
+  "checks": [
+    {
+      "name": "Source hierarchy respected",
+      "status": "passed",
+      "evidence": "Explicit user correction D-030/D-031 applied; architect PDF/plan geometry and other protected room planning retained."
+    },
+    {
+      "name": "Architect layout/geometry preserved or authorised",
+      "status": "passed",
+      "evidence": "No edits to architect-layout.pdf or plan-geometry.json; maintained furniture placement and ceiling geometry only."
+    },
+    {
+      "name": "Protected decisions checked",
+      "status": "passed",
+      "evidence": "Master sliders, full-height wardrobes, shifted bed, west corner wardrobe retained. B2 bed/privacy-screen decision and other room/material decisions unchanged."
+    },
+    {
+      "name": "Safety and professional-signoff boundaries stated",
+      "status": "passed",
+      "evidence": "Site/vendor/professional checks remain; no construction or engineering certification."
+    },
+    {
+      "name": "Direct main-model changes traced and checked before Git commit",
+      "status": "passed-with-git-hold",
+      "evidence": "Source/HTML/GLB rebuilt in maintained folder; fresh independent checks and new evidence records; Git metadata write restriction remains."
+    },
+    {
+      "name": "Artifact completeness and traceability",
+      "status": "passed-with-render-limits",
+      "evidence": "Six evaluated source meshes match GLB POSITION/NORMAL bytes. HTML embeds source. Ceiling previews/reflected plan and11 room inspection views refreshed; live browser/path tracing unavailable."
+    },
+    {
+      "name": "Master and Bedroom3 loft/ceiling regressions",
+      "status": "passed-sampled",
+      "evidence": "Current and independently rerun GLB checks:6 master lofts clear cloud/cove;5 B3 faces clear both bands/warm edges through nominal90deg both hinge-side assumptions. See current checkJSON for method and limits."
+    },
+    {
+      "name": "GLB validity and placements",
+      "status": "passed",
+      "evidence": "Independent6312 accessor extent/alignment checks;1273 indexed primitives/380937indices valid. Wardrobes centre z12.9625ft, mirrorz7/stoolz8.62; correct panel light and nominal fan clearance."
+    }
+  ],
+  "result": "passed-targeted-concept-checks-with-site-holds",
+  "open_rfis": [
+    "RFI-001",
+    "RFI-002",
+    "RFI-003",
+    "RFI-004",
+    "RFI-005",
+    "RFI-006",
+    "RFI-009",
+    "RFI-011",
+    "RFI-012",
+    "RFI-013",
+    "RFI-014",
+    "RFI-015",
+    "RFI-017"
+  ],
+  "geometry_evidence": "output/jaipur-home/model/coordination-corrections-checks.json",
+  "independent_evidence": "studio-control/qa/QA-COORDINATION-FIX-2026-11-28/independent-geometry-check.json",
+  "model_changed": true,
+  "glbSha256": "143300e9b6396c3ad241dd2dd8bd76f8094608b096a60ece439c1e3e47f128d5",
+  "repeat_rebuild_sha256_identical": true,
+  "source_sha256": "d7f787840527a68052d32f47c4a9303ef56b928a5952beeefbc9fc2376fe9fea",
+  "git_commit_status": {
+    "commit": null,
+    "status": "blocked",
+    "reason": "Cannot create .git/index.lock: Operation not permitted; no unrelated files staged"
+  }
+}

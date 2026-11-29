@@ -181,20 +181,40 @@
         "produce measured shutter and counter shop drawings"
       ],
       "kitchen_living_ledge_R019": {
-        "status": "current working-model concept; not fabrication-issued",
-        "length_mm": 1066.8,
+        "status": "D-038 current canopy curve on retained D036 layout/D037 ceiling and edges; not fabrication-issued",
+        "length_mm": 1500,
         "depth_mm_approx": 600,
-        "top_height_mm": 762,
+        "top_height_mm": 900,
         "placement": "set back near sofa, west side meets living/kitchen wall",
-        "storage": "two kitchen-facing drawer stacks",
+        "storage": "One full-height cupboard at wall end and three equal large kitchen-facing drawers, all use full available base depth; walnut fluted living face",
         "sofa_end_model_gap_mm": 101.346,
-        "east_approach_model_mm_before_finishes": 1562.1,
+        "east_approach_model_mm_before_finishes": 1129,
         "site_holds": [
-          "finished wall/skirting and sofa measure",
-          "door/drawer operation",
-          "stone support and anti-tip fixing",
-          "concealed LED supply if retained"
-        ]
+          "RFI-014 ceiling,fan,pendants,drivers/services",
+          "RFI-018 site measure,materials,edge/joint fabrication,substrate/support,fixing,hardware/load ratings and actual chairs"
+        ],
+        "nominal_base_depth_mm": 500,
+        "kitchen_edge_setback_mm": 100,
+        "drawer_box_outer_depth_mm": 432,
+        "free_top_corner_radius_mm": 60,
+        "top_edge_ease_mm": 6,
+        "shelf_canopy": "West-wall walnut display tower; inner curve begins at its outer top edge250mm from wall/2631mm model height, then curves towards puja with155mm nominal radius. Square fitted ceiling profile and rounded exposed edges retained.",
+        "chairs": "Two ivory/sand stools,100mm nominal partial tuck only; move950mm out before storage use",
+        "edge_rounding": {
+          "canopy_front_back_mm": 12,
+          "general_joinery_arris_mm": 6,
+          "thin_member_limit": "at most45% of smallest thickness",
+          "waterfall_return_end_mm": 12,
+          "top_wall_end_plan_mm": 12,
+          "top_free_end_plan_mm": 60
+        },
+        "canopy_top_model_mm": 2932.2,
+        "wall_projections_mm": {
+          "current_counter_top": 1500.0,
+          "adjacent_sofa_main_run": 932.688,
+          "older_R019_counter": 1066.8,
+          "sofa_return_at_far_end": 1639.062
+        }
       }
     },
     "living_hall": {
@@ -238,6 +258,42 @@
       "ac_and_art": {
         "AC": "centred on solid left wall",
         "art": "two botanical works using anti-glare acrylic"
+      },
+      "counter_D036": {
+        "status": "D-038 current canopy curve on retained D036 layout/D037 ceiling and edges; not fabrication-issued",
+        "length_mm": 1500,
+        "depth_mm_approx": 600,
+        "top_height_mm": 900,
+        "placement": "set back near sofa, west side meets living/kitchen wall",
+        "storage": "One full-height cupboard at wall end and three equal large kitchen-facing drawers, all use full available base depth; walnut fluted living face",
+        "sofa_end_model_gap_mm": 101.346,
+        "east_approach_model_mm_before_finishes": 1129,
+        "site_holds": [
+          "RFI-014 ceiling,fan,pendants,drivers/services",
+          "RFI-018 site measure,materials,edge/joint fabrication,substrate/support,fixing,hardware/load ratings and actual chairs"
+        ],
+        "nominal_base_depth_mm": 500,
+        "kitchen_edge_setback_mm": 100,
+        "drawer_box_outer_depth_mm": 432,
+        "free_top_corner_radius_mm": 60,
+        "top_edge_ease_mm": 6,
+        "shelf_canopy": "West-wall walnut display tower; inner curve begins at its outer top edge250mm from wall/2631mm model height, then curves towards puja with155mm nominal radius. Square fitted ceiling profile and rounded exposed edges retained.",
+        "chairs": "Two ivory/sand stools,100mm nominal partial tuck only; move950mm out before storage use",
+        "edge_rounding": {
+          "canopy_front_back_mm": 12,
+          "general_joinery_arris_mm": 6,
+          "thin_member_limit": "at most45% of smallest thickness",
+          "waterfall_return_end_mm": 12,
+          "top_wall_end_plan_mm": 12,
+          "top_free_end_plan_mm": 60
+        },
+        "canopy_top_model_mm": 2932.2,
+        "wall_projections_mm": {
+          "current_counter_top": 1500.0,
+          "adjacent_sofa_main_run": 932.688,
+          "older_R019_counter": 1066.8,
+          "sofa_return_at_far_end": 1639.062
+        }
       }
     },
     "puja": {
@@ -271,11 +327,11 @@
     },
     "bedrooms": {
       "master": {
-        "modelled_layout": "28 Nov 2026 rev 4: east wall = two 2 ft sliding-door wardrobes with hinged lofts from the shaft-end column (z 5.378-12.963 ft), then the full-length mirror and stool beside the room door D2; west wall = hinged 3 ft 8 in corner wardrobe by the shaft, then bed 6 ft x 6 ft 6 in between side tables, moved 1,128 mm so the bathroom-side table is in the D2 door line; no TV, no dresser",
+        "modelled_layout": "D-039: replace the master shaft-end wall mirror/stool with the primary-reference curved dressing composition: one continuous half-ellipse across upper opening mirror and fixed lower glass, fixed floating two-drawer counter, lit narrow black-framed shelf tower and shallow concealed mirror storage. Pull the curved left edge; the straight right edge remains attached at the shelf-side hinge, nominal85degree stop. Add a closed full-depth loft with the same top/bottom/front datums as the adjoining wardrobe loft. Retain all existing wardrobes, bed group and room openings. Model assumptions: existing1156mm bay,260mm tower,250mm mirror cabinet,300mm tower,450mm counter,800mm counter top,180mm drawer zone. Mirror-to-tower clearance adjusted to pass sampled opening. Actual hardware/fixings/glass/D1/lighting remain RFI-017/014.",
         "wardrobe_wall": {
           "run_mm": 3468,
           "bays_mm": 1156,
-          "wardrobe_1": "removed in rev 4; the full-length mirror (610 x 1,830 mm, bottom at 305 mm) and stool now sit at the south end beside D2 (28 Nov 2026, D-029)",
+          "wardrobe_1": "D-039 curved dressing storage/tower/two drawers/stool with aligned full-depth loft, replacing former flat mirror; existing1156mm bay",
           "wardrobes_2_3": "about 610 mm overall (561 mm carcass + 49 mm two-track sliding zone), hanging rail at about 1,800 mm with shelf above, shelf column, full-width internal drawers, two broad sliding shutters (one per bay, about 1,174 x 2,304 mm, 35 mm overlap; client 28 Nov 2026, replaced the bi-folds), paired hinged loft doors with tops about 6 mm under the 2,981 mm false ceiling",
           "finish": "Bedroom 2 warm matte greige shutters, light grey carcass, walnut pulls; carcass to the 2,981 mm false ceiling, no filler strip"
         },
@@ -284,13 +340,36 @@
           "bed_edge_to_south_wall_in_front_of_bathroom_gate": 1070,
           "bed_foot_to_closed_or_open_sliding_doors": 670
         },
-        "services": "entry switchboard on the south wall just beyond the open D2 leaf (plate centre about 1,145 mm from the south-east corner, 1,128 mm high; door stopper; hidden while the door is part open, client accepted 28 Nov 2026) - not on joinery; downlights by the bathroom gate and washing the wardrobe fronts; surface light on the curved panel; fan moved with the bed",
+        "services": "entry switchboard on the south wall just beyond the open D2 leaf (plate centre about 1,145 mm from the south-east corner, 1,128 mm high; door stopper; hidden while the door is part open, client accepted 28 Nov 2026) - not on joinery; downlights by the bathroom gate and washing the wardrobe fronts; surface light on the curved panel; fan moved with the bed D-031: surface light at (5.40,10.90)ft within reshaped cloud, clear of fan; master east cloud radius2.10ft with west contour retained.",
         "removed": "TV, console, both TV-wall stores, east-wall store mirror, west wardrobe by the bathroom gate",
         "intent": "clear floor, bedside controls, closed storage",
-        "execution_hold": "RFI-017 (D1 slider frame/glazing/lock, measured run, heavy-duty wardrobe sliding hardware, corner wardrobe fit, switch conduit and door stopper) and RFI-014 (ceiling)",
-        "shaft_door_d1": "two-panel, two-track sliding door in the wall thickness (client confirmation 28 Nov 2026); glazing and charcoal frame assumed to match W1; about 490 mm clear with one panel parked; from 28 Nov 2026 (D-029) the wardrobe end stands about 114 mm in front of its east half (about 267 mm overlap), so D1 opens on the west half and the east panel is the parked/fixed panel",
+        "execution_hold": "RFI-017 (D1 slider frame/glazing/lock, measured run, heavy-duty wardrobe sliding hardware, corner wardrobe fit, switch conduit and door stopper) and RFI-014 (ceiling); D-039 mirrored-shutter hardware/weight/clearance, fixings, shaft moisture/termite and lighting access need verification.",
+        "shaft_door_d1": "Two-panel two-track sliding door in wall thickness; about490mm clear with a panel parked. D-030 removes the north wardrobe obstruction; confirm final frame/glazing/lock, access and cleaning on site.",
         "corner_wardrobe": "west wall by the shaft, z 5.3775-9.044 ft: 1,118 mm (3 ft 8 in, client choice) x 610 mm overall, full height to the false ceiling; two outward-opening hinged doors (about 545 mm each, 83 degree stops) and two hinged loft doors; hanging at about 1,800 mm, shelf column, two internal drawers; Bedroom 2 greige finish",
-        "bedside": "only side tables, wall lamps, headboard art and bedside charging sockets"
+        "bedside": "only side tables, wall lamps, headboard art and bedside charging sockets",
+        "dressing_current": {
+          "decision": "D-039",
+          "source_primary": "https://in.pinterest.com/pin/1132373900091815396/",
+          "storage_reference_only": "https://in.pinterest.com/pin/1130966525267592049/",
+          "mirror": "One analytic half ellipse; fixed lower portion, upper storage door pulled from arc with straight-right hinge by shelf tower",
+          "assumed_dimensions_mm": {
+            "tower_width": 260,
+            "tower_depth": 300,
+            "mirror_cabinet_depth": 250,
+            "counter_depth": 450,
+            "counter_top": 800,
+            "drawer_zone_height": 180
+          },
+          "controls": [
+            "mirror storage",
+            "drawers",
+            "dressing loft"
+          ],
+          "site_holds": [
+            "RFI-014",
+            "RFI-017"
+          ]
+        }
       },
       "bedroom_2": {
         "r011_revised_layout": "TV unit replaced by a 5 ft x 1 ft 6 in study unit on the south wall (face 3 ft 9 in from bed foot); TV removed; AC moved from west wall to south wall over the unit; desk height and pedestal are assumptions (RFI-012)",
@@ -319,12 +398,52 @@
           "execution_hold": "RFI-014 and RFI-015: measure site, verify wide-leaf hardware, pull-out access, fixings, LED driver/switching, wiring, ceiling services and the 486-521 mm bed-to-wardrobe lane",
           "internals": "Both bays share a 520 mm shelf column; hanging about 999 mm left and 752 mm right; drawers, pull-out trays and open baskets split at the shelf-column gable (no unit wider than about 1 m)",
           "niche": "Four equal walnut tiers (about 474 mm clear) above the bedside; warm LED profiles in both inner rear corners of each tier"
-        }
+        },
+        "current_ceiling": "D-043, 29 November 2026: correct Bedroom 2 to the re-shared photograph and approved corrected sketch. Use one connected white PoP panel within a fitted rectangular cove, with the two swept pointed recesses traced from the photograph: one enclosed recess and one recess joining the outer cove. Perspective-rectify the manually traced contours, then scale them affinely to the existing room field; do not introduce independent spiral bands or a separate circular centre disc. Replace the photographed chandelier with one fan at the transformed reference mount; remove the four added border downlights. Retain concealed warm cove illumination and matte white finish. Frame underside 9.58 ft (2920 mm), panel underside 9.60 ft (2926 mm), panel thickness 0.12 ft (37 mm), recessed deck 9.78 ft (2981 mm) are provisional model levels. Preserve the existing wardrobe-side junction and 250 mm projection, bed, joinery, architecture and other rooms. Photograph-derived outline is a manual visual reconstruction; hidden corner, back, supports, section and lighting build-up are inferred. RFI-014/015 retain measured ceiling/loft levels, tolerances, hinges/handles, PoP support, accessible LED drivers and independent fan-to-slab fixing as site holds. D-042 is superseded."
       },
       "bedroom_3": {
-        "modelled_layout": "5 ft 6 in x 6 ft 3 in bed, bedside tables, east-wall run 2 ft 9 in wardrobe + 2 ft mirror store + 5 ft x 1 ft 9 in folding iron table + 1 ft 6 in shelf + 4 ft 3 in wardrobe; no TV",
+        "modelled_layout": "D-034 client correction (29 Nov 2026): in each Bedroom 3 run place the paired hanging bay against the outer wall and the single shelf bay beside the table; move the swivel mirror with the north inner single door. Keep dusty-blue wardrobes, matching lower/upper hinge hands, existing bed and 610 mm flush bridge loft. Restore the full supplied-image table composition: tall rounded walnut surround, pale backing, stepped open display shelves with three small niche lights and a rounded white marble-look folding top. Retain the approved 1220 mm along-wall x533 mm projection x838 mm top rather than enlarge the outward footprint into the bed passage. Replace the central hanging cluster with a fan and remove the central surface ceiling light; retain four perimeter downlights and existing cove lines.",
         "constraint": "retain doorway/terrace-window relationship",
-        "revision": "R-011"
+        "revision": "D-034",
+        "ceiling_and_services": "Centre hanging cluster and surface light removed; one fan at20.5/47.3ft and four perimeter downlights. Existing cove bands retained. Full rotating-disc/loft sweep check recorded.",
+        "execution_hold": "RFI-009/014/017: selected65/75/85deg hinges/stops, mirror reinforcement/safety backing/rated mechanisms, actual table hinge/bracket/load/locking/clearances, lightweight marble-look finish and heat-safe ironing mat, shelf lighting/driver/fixings, bridge wall support/safe reach, fan anchor/downrod/sweep/controls and measured services.",
+        "checks": "output/jaipur-home/model/bedroom-3-joinery-checks.json",
+        "coordination_detail": "Outer wall-end paired bays/inner single bays; matching lower/upper hinge hands. North AC-side outer leaf65deg; south curtain-side outer leaf75deg; others85deg. Existing curtain and all built geometry retained. Fan152mm towards bed from previous pendant centre.",
+        "mirror": "On north inner single door beside table: approx378x1719mm frame,165mm independent pull-out travel and45degree swivel. Source stow/closed-door sequence retained; physical hardware unverified.",
+        "table": {
+          "along_wall_mm": 1220,
+          "projection_mm_approx": 533,
+          "top_mm_approx": 838,
+          "surround_width_mm_approx": 1354,
+          "surround_bottom_mm_approx": 152,
+          "surround_top_mm_approx": 2316,
+          "display_shelves": "stepped walnut shelves and returns, pale backing, three small niche downlights",
+          "finish": "rounded white gray/warm-vein marble-look top; illustrative lightweight laminate finish",
+          "support": "concept locking folding wall brackets",
+          "fold": "upward below display shelves"
+        },
+        "finish": "Dusty blue for all wardrobe/loft faces and exposed sides",
+        "controls": [
+          "lower wardrobes",
+          "lofts",
+          "independent mirror pull-out/swivel",
+          "table up/down"
+        ],
+        "preservation_checks": "output/jaipur-home/model/bedroom-3-preservation-checks.json",
+        "walkthrough_controls": {
+          "revision": "D-035",
+          "location": "Bedroom3 doors group immediately below room selector",
+          "actions": [
+            "Open wardrobe doors",
+            "Close wardrobe doors",
+            "Open loft doors",
+            "Close loft doors"
+          ],
+          "behaviour": "Each action selects storage view; independent lower/upper state; mirror stows before lower opening",
+          "light_patch_report": "Round trims retained; square patches suspected point-shadow rendering artifact. Four B3 fill lights have noShadow:true; visual cause/mitigation unconfirmed after automatic browser review rejection.",
+          "checks": "output/jaipur-home/model/bedroom-3-controls-checks.json",
+          "geometry": "D-034 unchanged"
+        }
       }
     },
     "wet_utility_and_external": {
@@ -335,17 +454,21 @@
       "washing_niche": "washer, inlet tap, hose, switched outlet and shaft concept; site-confirm protected electrical circuit and plumbing",
       "store": "shelving retained; do not infer separate handwash from older model labels",
       "lift_stair_terrace": "visual concepts only; lift vendor and built stair govern; terrace requires separate waterproofing, slope, drain, parapet and weatherproof-electrical check",
-      "master_bath_R012": "Shower 900 x 1,220 mm fully open (glass returns removed R-015), no border strip, flush back-wall linear drain over the architect drain point (outlet shift ~75 mm), falls away from walkway; 745 mm route to WC and washer, no longer separated from the shower; 25 L vertical geyser NW corner above vanity, underside 2,256 mm; floating vanity, WC sage upper cupboard, brass fittings (user-confirmed); towel bar and robe hooks on the east wall south of the shower line (R-016); 1 mm floor joints (R-015); grab-bar/seat blocking; washer marble top 610 mm with baskets; holds RFI-004/005/006/013"
+      "master_bath_R012": "Shower 900 x 1,220 mm fully open (glass returns removed R-015), no border strip, flush back-wall linear drain over the architect drain point (outlet shift ~75 mm), falls away from walkway; 745 mm route to WC and washer, no longer separated from the shower; 25 L vertical geyser NW corner above vanity, underside 2,256 mm; floating vanity, WC sage upper cupboard, brass fittings (user-confirmed); towel bar and robe hooks on the east wall south of the shower line (R-016); 1 mm floor joints (R-015); grab-bar/seat blocking; washer marble top 610 mm with baskets; holds RFI-004/005/006/013",
+      "lift_stair_terrace_current": "D-040: retain the east stair up-flight tread geometry, footprint and levels; replace the solid above-floor west return with a stepped flight arriving at lobby FFL from below. The first west tread is at FFL and further treads descend away from the lobby, with a sloping soffit and separate provisional lower half-landing. Replace the display floor envelope with the same envelope having the architect-traced stairwell opening; this is a model representation, not instruction to cut an actual slab. Separate up/down rails and inner guards, no rail crossing different-level landings. Existing10/23ft assumed rise retained pending measured section, headroom, actual landing/continuation, slab opening and guard/structural sign-off under RFI-019."
     }
   },
   "qa_and_model_state": {
     "quality_record": "output/jaipur-home/model/quality-checks.json",
     "glb": {
       "valid": true,
-      "nodes": 2675,
-      "meshes": 1651,
+      "nodes": 2897,
+      "meshes": 1838,
       "access_doors_export_state": "closed",
-      "bedroom_2_joinery_export_state": "lower sliding and upper hinged doors closed"
+      "bedroom_2_joinery_export_state": "lower sliding and upper hinged doors closed",
+      "bedroom_3_joinery_export_state": "Lower and upper doors closed; mirror stowed; table open",
+      "sha256": "32b59a1ad6b55da6f07a6013aa9053d48ca4f364b9998741f58c86e5e6373f40",
+      "living_counter_export_state": "Storage closed, chairs partly tucked"
     },
     "verified_current_conditions": [
       "architect geometry retained",
@@ -357,7 +480,7 @@
       "operable four-leaf puja closure and safe tray sequence",
       "Bedroom 2 retained bed shift, two operable lower sliding leaves, four operable upper hinged doors, 229 mm right compartment and east false-ceiling return",
       "day/night, kitchen access, puja access, Bedroom 2 wardrobe controls and GLB download checked",
-      "R-019 ledge modelled near sofa, flush to west wall, with kitchen-facing drawers; model clearances are conditional on site measure"
+      "D-036 counter/ceiling source and GLB match; actual control handlers and sampled chair/storage movement checked;2746 unaffected nodes preserved."
     ],
     "limitations": [
       "Concept geometry, not fabrication drawing or BIM.",
@@ -365,9 +488,19 @@
       "Vendor appliance dimensions, hood installation height, cabinet fixing and physical shutter clearances are provisional.",
       "Puja runner rating, heat clearance, ventilation free area and door hardware require supplier drawings and site verification.",
       "Wet-area/terrace waterproofing and drainage have not been designed by this model.",
-      "R-019 joinery, support, fixing and electrical feed require site/fabricator checks; GLB joinery is simplified geometry."
+      "D-036 actual counter supports, materials, rounded edges, chair dimensions, hardware, site tolerances and services remain RFI-014/018; no live WebGL or photometric test."
     ],
-    "updated_2026_10_27": "Single maintained model output/jaipur-home; R-008 + R-012 merged; R-012 author checks 33/33 and independent QA pass-with-holds (studio-control/qa/R-012); GLB re-exported; real-GPU load/frame rate not measured"
+    "updated_2026_10_27": "Single maintained model output/jaipur-home; R-008 + R-012 merged; R-012 author checks 33/33 and independent QA pass-with-holds (studio-control/qa/R-012); GLB re-exported; real-GPU load/frame rate not measured",
+    "current_counter_checks": "output/jaipur-home/model/living-counter-checks.json",
+    "current_dressing_stairs_checks": "output/jaipur-home/model/dressing-stairs-checks.json",
+    "current_dressing_stairs_preservation": "output/jaipur-home/model/dressing-stairs-preservation-checks.json",
+    "current_walkthrough_interface": {
+      "decision": "D-041",
+      "description": "D-041 (29 November2026): simplify the walkthrough interface only. Replace the55-item camera menu with15 room/area options and a dependent View menu (all55 cameras/deep links preserved, at most9 views in one room). Use concise captions, selected-room controls in a hidden overlay panel, single Bedroom3 wardrobe/loft toggles, shorter action labels and collapsed display/files/movement options. Remove the palette/history wall from the viewer. Full-window responsive canvas replaces fixed650px height and1540px page cap; controls no longer reserve a sidebar column. Scene construction and GLB unchanged. Navigation/real handler checks pass; browser preview blocked (file protocol policy; local server bind denied).",
+      "checks": "output/jaipur-home/model/walkthrough-ui-checks.json",
+      "static_glb_unchanged": true
+    },
+    "current_bedroom_2_ceiling_checks": "output/jaipur-home/model/bedroom-2-ceiling-checks.json"
   },
   "history": [
     {
@@ -413,6 +546,18 @@
     {
       "stage": "R-020 kitchen granite study (28 Oct 2026)",
       "outcome": "Client-considered black-and-copper granite rendered on both kitchen worktop runs; merged into the same model as the R-019 ledge. Actual stone selection pending."
+    },
+    {
+      "stage": "D-036 approved living counter and canopy29Nov2026",
+      "outcome": "D-036 implements the approved living/kitchen counter:1500 ×600 mm warm ivory top at900 mm;500 mm nominal base set back100 mm at the kitchen face; three equal large full-depth drawers and one full-height cupboard, all opening towards the kitchen. Walnut fluted living face, rounded60 mm free-end plan corners and6 mm eased top edge, rounded ivory waterfall, two ivory stools, west-wall lit display shelves and walnut canopy projecting east towards the puja. Square outer wall/ceiling junction, curved inner elbow and rounded free canopy tip. Widen the white south ceiling band to855 mm, retain and rebalance the amber ring and white centre, move the existing centre fan with it. Match existing shared walnut/ivory/sand/charcoal materials. The two counter pendants and stools are the explicit exception to the removed original kitchen dining set/pendants. No built layout, approved kitchen cabinetry, sofa, TV, puja or bedroom geometry change."
+    },
+    {
+      "stage": "D-037 ceiling/edge correction29Nov2026",
+      "outcome": "D-037,29 November2026: set living-room white perimeter and centre fields to the existing kitchen finished ceiling level9.62ft (2932.2mm model coordinates), lowering the living white fields48.8mm. Carry the amber ring down to9.76ft, preserving the42.7mm recess; lower four concealed washes, centre fan, four downlight trim/LED pairs and canopy accordingly. Canopy top9.62ft meets the common level; underside9.14ft. Round all exposed counter/shelf/joinery arrises, including12mm canopy front/back edges,6mm general joinery/stone edges (smaller on thin members),12mm waterfall return ends and wall-end top plan corners; retain60mm free-end top corners. Outer wall/ceiling fitted profile stays square in section, with exposed arrises rounded. Keep storage depths/layout, chairs, finishes, direction towards puja, plan contours and built/kitchen/bedroom geometry unchanged."
+    },
+    {
+      "stage": "D-038 canopy curve29Nov2026",
+      "outcome": "D-038,29Nov2026: start the canopy inner curve at the outer top edge of the upper display shelf,250mm from the west wall, rather than91mm inside the shelf. Use the upper shelf actual top datum2631.3mm; the curve rises outward with a nominal155mm radius to the retained canopy underside. Keep the square fitted wall/ceiling profile, rounded exposed arrises, ceiling levels, counter1500mm wall projection/600mm front-back depth, full-depth storage, chairs and finishes. Actual GLB projections from the same wall: counter1500mm, adjacent main sofa932.7mm, former R019 counter1066.8mm; the far-end sofa return projects1639.1mm."
     }
   ],
   "continuation_protocol": [
@@ -434,7 +579,7 @@
       "master": 2981,
       "bedroom_2": 2981,
       "bedroom_3": 2981,
-      "living": 2981,
+      "living": 2932,
       "kitchen": 2932,
       "bathrooms_store_lobby_passage": 2993
     },
@@ -447,12 +592,13 @@
     ],
     "previews": "Five ceiling-only concept projections in output/jaipur-home/renders/; walkthrough and GLB carry the full house.",
     "drawing_room_correction": {
-      "outer_and_centre_level_mm_approx": 2981,
+      "outer_and_centre_level_mm_approx": 2932,
       "amber_onyx_lower_by_mm_approx": null,
       "centre_fitting": "Single fan replaces centre globes and two central ceiling fixtures; perimeter downlights retained.",
       "material": "Veined amber translucent onyx/backlit appearance derived conceptually from client PDF photograph; real panel and lighting require mock-up.",
       "amber_onyx_recessed_above_white_by_mm_approx": 43,
-      "lighting": "Hidden warm rope wash; no visible yellow outline around the onyx."
+      "lighting": "Hidden warm rope wash; no visible yellow outline around the onyx.",
+      "current_level_decision": "D-037: white perimeter/centre and kitchen share2932mm; amber ring at2975mm,43mm recess retained"
     },
     "kitchen_light_clearance": {
       "date": "2026-11-27",
@@ -464,6 +610,42 @@
       "nonoverlap": "Seven separated light channels, three downlight trims, fan and former central fixture checked in model plan; former central fixture removed; third downlight moved inward to x 12.85 ft, z 44.95 ft.",
       "closest_downlight_trim_to_conservative_room_edge_mm_approx": 718
     },
-    "master_2026_11_28": "Master curved panel re-centred over the moved bed and narrowed: east edge about 203 mm short of the wardrobe fronts; main light now a surface fitting on the panel underside."
+    "master_2026_11_28": "Master curved panel re-centred over the moved bed and narrowed: east edge about 203 mm short of the wardrobe fronts; main light now a surface fitting on the panel underside.",
+    "bedroom_3_current_revision": "D-03429Nov2026: central fan instead of hanging cluster, no central surface light; four perimeter downlights and existing cove bands retained. Fan shifted152mm towards bed for loft sweep clearance.",
+    "living_counter_D036": {
+      "decision": "D-036",
+      "south_white_band_mm": 855,
+      "amber_outer_south_z_ft": 34.2,
+      "inner_centre_z_ft": 28.65,
+      "inner_z_radius_ft": 4.3,
+      "fan_centre_ft": [
+        13,
+        28.65
+      ],
+      "canopy_top_mm": 2981,
+      "retained": "Amber ring, white perimeter and centre, centre fan",
+      "coordination_hold": "RFI-014/018",
+      "status": "Historical D036 level; current heights superseded byD037"
+    },
+    "living_counter_D037": {
+      "decision": "D-037",
+      "common_kitchen_living_white_level_model_mm": 2932.2,
+      "amber_model_mm": 2974.8,
+      "recess_mm": 42.7,
+      "canopy_top_model_mm": 2932.2,
+      "canopy_underside_model_mm": 2785.9,
+      "plan_contours": "Unchanged fromD036",
+      "site_holds": [
+        "RFI-014",
+        "RFI-018"
+      ]
+    },
+    "bedroom_2_current": {
+      "decision": "D-043",
+      "design": "D-043, 29 November 2026: correct Bedroom 2 to the re-shared photograph and approved corrected sketch. Use one connected white PoP panel within a fitted rectangular cove, with the two swept pointed recesses traced from the photograph: one enclosed recess and one recess joining the outer cove. Perspective-rectify the manually traced contours, then scale them affinely to the existing room field; do not introduce independent spiral bands or a separate circular centre disc. Replace the photographed chandelier with one fan at the transformed reference mount; remove the four added border downlights. Retain concealed warm cove illumination and matte white finish. Frame underside 9.58 ft (2920 mm), panel underside 9.60 ft (2926 mm), panel thickness 0.12 ft (37 mm), recessed deck 9.78 ft (2981 mm) are provisional model levels. Preserve the existing wardrobe-side junction and 250 mm projection, bed, joinery, architecture and other rooms. Photograph-derived outline is a manual visual reconstruction; hidden corner, back, supports, section and lighting build-up are inferred. RFI-014/015 retain measured ceiling/loft levels, tolerances, hinges/handles, PoP support, accessible LED drivers and independent fan-to-slab fixing as site holds. D-042 is superseded.",
+      "trace": "output/jaipur-home/model/bedroom-2-ceiling-reference-trace.json",
+      "checks": "output/jaipur-home/model/bedroom-2-ceiling-checks.json",
+      "supersedes": "D-042 twin bands, circular centre and four added border downlights"
+    }
   }
 }

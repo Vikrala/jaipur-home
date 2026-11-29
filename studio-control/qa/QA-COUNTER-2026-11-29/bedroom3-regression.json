@@ -1,0 +1,61 @@
+{
+  "date": "2026-11-29",
+  "scope": "D-034 client correction: wall-end pairs, inner singles/mirror, full reference shelf/table composition and fan replacing centre ceiling lights",
+  "passed": true,
+  "failures": [],
+  "glbSha256": "bf08cf1be32a65aa1def9c6e84ce696d0d8a8b1886e264b81881f0047f391d39",
+  "glbBytes": 22916552,
+  "sourceExactComparison": {
+    "matrices": 142,
+    "meshes": 111,
+    "indexValuesChecked": 399951,
+    "materialsAndUVs": true
+  },
+  "dimensionsMm": {
+    "northWardrobeWidth": 1456,
+    "southWardrobeWidth": 1568,
+    "bridgeWidth": 1701,
+    "tableLength": 1220,
+    "tableProjection": 533,
+    "wallToShutterFront": 610,
+    "bridgeUnderside": 2391,
+    "highestTableFrame": 2316,
+    "tableFrameToBridgeGap": 75,
+    "foldedTableToShelfGap": 88,
+    "referenceUnitWidth": 1354,
+    "minimumTableSideGapDuringFold": 240,
+    "tableOpenBedFootGap": 660
+  },
+  "movementChecks": {
+    "matchingUpperLowerHands": true,
+    "fixtureSweepChecks": 1515,
+    "fixtureClashes": [],
+    "adjacentDoorPoses": 1275,
+    "adjacentDoorClashes": [],
+    "mirrorPullOutAndSwivelPositions": 201,
+    "mirrorClashes": [],
+    "sourceMirrorWardrobeInterlock": true,
+    "wallEndPairsAndInnerSingles": true,
+    "steppedTableShelves": 3,
+    "centralCeilingLightsRemoved": true,
+    "centralFan": true,
+    "sourceLowerDoorWalkObstacles": true,
+    "stairRailToStairWallGapMm": 75,
+    "tableFrameMinimumBackGapMm": 3.8,
+    "fanRotorRadiusMm": 504,
+    "fanDoorSweepSamples": 909,
+    "fanDoorMinimumGapMm": 119,
+    "fanDoorClashes": [],
+    "tableFoldPositions": 101,
+    "tableToStorageClashes": 0,
+    "sourceTableStowDeploy": true,
+    "sourceLoftOpenClose": true,
+    "loftLeaves": 9
+  },
+  "limits": [
+    "Model dimensions derived from existing geometry, not site survey",
+    "Table brackets, anti-drop lock, loads, removable heat-safe ironing mat, mirror hardware and socket/circuit remain RFI-009",
+    "Bridge wall fixings/substrate/load rating and loft access require vendor/site design; RFI-009/014/017",
+    "No live-browser, photometric or continuous swept-solid verification; conservative oriented-box samples and actual control functions evaluated with DOM stubs"
+  ]
+}

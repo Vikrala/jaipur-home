@@ -1,155 +1,165 @@
 {
- "date": "2026-11-28",
- "scope": "Master bedroom three-bay wardrobe wall, moved bed group, dresser, ceiling/services coordination (client sketch rev 2)",
- "source_sketch": "concepts/master-bedroom-three-wardrobe-sketch-2026-11-28-v2.png",
- "browserErrors": [],
- "audit": {
-  "wardrobeRunMm": 3468,
-  "bayWidthMm": 1156,
-  "wardrobes23OverallDepthMm": {
-   "closedSlidingFace": 612
+  "date": "2026-11-28",
+  "scope": "Current master: two sliding-door wardrobes towards D2; mirror/stool towards rear shaft; retained west corner wardrobe and shifted bed; corrected ceiling/cove and panel surface light",
+  "source_sketch": "concepts/master-bedroom-three-wardrobe-sketch-2026-11-28-v2.png",
+  "browserErrors": [],
+  "audit": {
+    "wardrobeRunMm": 3468,
+    "bayWidthMm": 1156,
+    "wardrobes23OverallDepthMm": {
+      "closedSlidingFace": 612
+    },
+    "carcassTopMm": 2979,
+    "bedFootToClosedDoorsMm": 670,
+    "bedGroupShiftMm": 1128,
+    "bedSouthEdgeToSouthWallMm": 1070,
+    "loftDoorTopMm": 2975,
+    "hangingRailMm": 1798,
+    "entrySwitchCentreMm": 1128,
+    "removed": [
+      "Master west wardrobe",
+      "Master upper TV storage",
+      "Master lower TV storage",
+      "Master TV console",
+      "Master TV",
+      "Master store mirror",
+      "Master TV power/data"
+    ],
+    "viewpointsClearOfColliders": [
+      "master",
+      "master-reverse",
+      "master-d1",
+      "master-ceiling"
+    ],
+    "bedBaseSouthEdgeFt": 16.745,
+    "doorBandZFt": [
+      16.755,
+      20.2575
+    ],
+    "bathroomSideBedsideInDoorBandMm": [
+      0,
+      457
+    ],
+    "d1": "two-track two-panel sliding door in the wall thickness; clear opening about 490 mm with one panel parked; glazing/frame assumed to match W1",
+    "rev4": "28 Nov 2026: Wardrobe 1 replaced by a full-length mirror and stool; dresser group removed; hinged corner wardrobe added",
+    "cornerWardrobeMm": {
+      "width": 1118,
+      "overallDepth": 616,
+      "heightToCeiling": 2979,
+      "zFt": [
+        5.3775,
+        9.0442
+      ]
+    },
+    "cornerWardrobeToBedTableMm": {
+      "granite": 16,
+      "carcass": 24
+    },
+    "cornerDoorsMm": {
+      "leafWidth": 545,
+      "openAngleDeg": 83,
+      "reachFromWallMm": 1124,
+      "northLeafToCurtainMm": 21
+    },
+    "cornerDoorSweepClashes": 0,
+    "fullLengthMirrorMm": {
+      "glass": [
+        610,
+        1830
+      ],
+      "bottom": 305,
+      "centreZFt": 7.0
+    },
+    "mirrorStoolFt": [
+      10.95,
+      8.62
+    ],
+    "entrySwitch": {
+      "wall": "south wall, just beyond the open D2 leaf (not on joinery)",
+      "plateCentreFromSouthEastCornerMm": 1145,
+      "plateCentreHeightMm": 1128,
+      "clearToOpenLeafMm": 76,
+      "openLeafReachFromCornerMm": 1020,
+      "note": "hidden while the door is part open (client accepted 28 Nov 2026); door stopper required"
+    },
+    "slidingDoors": {
+      "date": "2026-11-28",
+      "leaves": 2,
+      "leafMm": [
+        1174,
+        2304
+      ],
+      "overlapMm": 35,
+      "tracks": "two (north leaf inner, south leaf outer)",
+      "carcassDepthMm": 561,
+      "slidingZoneMm": 49,
+      "leafToLeafGapMm": 4,
+      "bayClearWhenOpenMm": 1117,
+      "bedFootToDoorsMm": 670,
+      "oneBayOpenAtATime": true,
+      "buttonsTested": [
+        "Open north sliding door",
+        "Close north sliding door"
+      ]
+    },
+    "wardrobes23Zft": [
+      9.17,
+      16.755
+    ],
+    "d1Overlap": {
+      "wardrobeEndInFrontOfD1EastHalfMm": 0,
+      "note": "D-030 reverses swap; wardrobe no longer masks either half. D1 slider itself still ~490mm clear, subject to actual hardware/site checks."
+    },
+    "masterColliderOverlaps": 0,
+    "panelSurfaceLightFeet": [
+      5.4,
+      10.9
+    ]
   },
-  "carcassTopMm": 2979,
-  "bedFootToClosedDoorsMm": 670,
-  "bedGroupShiftMm": 1128,
-  "bedSouthEdgeToSouthWallMm": 1070,
-  "curvedPanelToWardrobeFrontMm": 203,
-  "loftDoorTopMm": 2975,
-  "hangingRailMm": 1798,
-  "entrySwitchCentreMm": 1128,
-  "removed": [
-   "Master west wardrobe",
-   "Master upper TV storage",
-   "Master lower TV storage",
-   "Master TV console",
-   "Master TV",
-   "Master store mirror",
-   "Master TV power/data"
+  "glb": {
+    "bytes": 21958076,
+    "nodes": 2811,
+    "khrLights": 8,
+    "ropeLightNodes": 4,
+    "staticState": "all master and Bedroom 2 wardrobe doors closed (master sliding leaves closed)",
+    "exportedFrom": "Prior full walkthrough GLB, source-driven targeted coordination rebuild preserving baked materials, compacted mesh/accessor/buffer tables",
+    "meshes": 1726,
+    "sha256": "b61a7e84239a314e3926088b57d880b94bba7f803980a2c5ea4f650b6bb7ba2e",
+    "updated": "2026-11-29"
+  },
+  "views": [
+    "master",
+    "master-reverse",
+    "master-d1",
+    "master-wardrobe-open",
+    "master-ceiling",
+    "master-door",
+    "master-corner-wardrobe",
+    "master-corner-wardrobe-open",
+    "master-mirror",
+    "master-entry-switch",
+    "master-wardrobe-south-open"
   ],
-  "viewpointsClearOfColliders": [
-   "master",
-   "master-reverse",
-   "master-dresser",
-   "master-d1",
-   "master-ceiling"
-  ],
-  "bedBaseSouthEdgeFt": 16.745,
-  "doorBandZFt": [
-   16.755,
-   20.2575
-  ],
-  "bathroomSideBedsideInDoorBandMm": [
-   0,
-   457
-  ],
-  "d1": "two-track two-panel sliding door in the wall thickness; clear opening about 490 mm with one panel parked; glazing/frame assumed to match W1",
-  "rev4": "28 Nov 2026: Wardrobe 1 replaced by a full-length mirror and stool; dresser group removed; hinged corner wardrobe added",
-  "cornerWardrobeMm": {
-   "width": 1118,
-   "overallDepth": 616,
-   "heightToCeiling": 2979,
-   "zFt": [
-    5.3775,
-    9.0442
-   ]
+  "date_rev3": "2026-11-28",
+  "fullHeight_2026_11_28": {
+    "method": "vertical ray from the top of every loft/upper shutter to the ceiling group, ceilings visible",
+    "gapsMm": {
+      "master corner and sliding-wardrobe lofts": 6.1,
+      "Bedroom 3 wardrobes and store lofts": 6.1,
+      "Bedroom 2 uppers to east ceiling drop": 4.6
+    },
+    "previousGapsMm": {
+      "master lofts (recessed filler above)": 107,
+      "Bedroom 2 uppers": 20,
+      "Bedroom 3 (no loft, 8 ft 7 in units)": 360
+    },
+    "browserErrors": []
   },
-  "cornerWardrobeToBedTableMm": {
-   "granite": 16,
-   "carcass": 24
-  },
-  "cornerDoorsMm": {
-   "leafWidth": 545,
-   "openAngleDeg": 83,
-   "reachFromWallMm": 1124,
-   "northLeafToCurtainMm": 21
-  },
-  "cornerDoorSweepClashes": 0,
-  "fullLengthMirrorMm": {
-   "glass": [
-    610,
-    1830
-   ],
-   "bottom": 305,
-   "centreZFt": 15.35,
-   "frameToD2OpeningMm": 108
-  },
-  "mirrorStoolFt": [
-   10.95,
-   13.75
-  ],
-  "entrySwitch": {
-   "wall": "south wall, just beyond the open D2 leaf (not on joinery)",
-   "plateCentreFromSouthEastCornerMm": 1145,
-   "plateCentreHeightMm": 1128,
-   "clearToOpenLeafMm": 76,
-   "openLeafReachFromCornerMm": 1020,
-   "note": "hidden while the door is part open (client accepted 28 Nov 2026); door stopper required"
-  },
-  "slidingDoors": {
-   "date": "2026-11-28",
-   "leaves": 2,
-   "leafMm": [
-    1174,
-    2304
-   ],
-   "overlapMm": 35,
-   "tracks": "two (north leaf inner, south leaf outer)",
-   "carcassDepthMm": 561,
-   "slidingZoneMm": 49,
-   "leafToLeafGapMm": 4,
-   "bayClearWhenOpenMm": 1117,
-   "bedFootToDoorsMm": 670,
-   "oneBayOpenAtATime": true,
-   "buttonsTested": [
-    "Open north sliding door",
-    "Close north sliding door"
-   ]
-  },
-  "wardrobes23Zft": [
-   5.3775,
-   12.9625
-  ],
-  "d1Overlap": {
-   "wardrobeEndInFrontOfD1EastHalfMm": 267,
-   "gapToWallFaceMm": 114,
-   "d1OpensOn": "west half (~490 mm clear)"
-  },
-  "masterColliderOverlaps": 0
- },
- "glb": {
-  "bytes": 21143896,
-  "nodes": 2764,
-  "khrLights": 8,
-  "ropeLightNodes": 4,
-  "staticState": "all master and Bedroom 2 wardrobe doors closed (master sliding leaves closed)",
-  "exportedFrom": "walkthrough JAIPUR.glb() (full export; offline ceiling tool now writes previews only for such files)"
- },
- "views": [
-  "master",
-  "master-reverse",
-  "master-d1",
-  "master-wardrobe-open",
-  "master-ceiling",
-  "master-door",
-  "master-corner-wardrobe",
-  "master-corner-wardrobe-open",
-  "master-mirror",
-  "master-entry-switch",
-  "master-wardrobe-south-open"
- ],
- "date_rev3": "2026-11-28",
- "fullHeight_2026_11_28": {
-  "method": "vertical ray from the top of every loft/upper shutter to the ceiling group, ceilings visible",
-  "gapsMm": {
-   "master corner and sliding-wardrobe lofts": 6.1,
-   "Bedroom 3 wardrobes and store lofts": 6.1,
-   "Bedroom 2 uppers to east ceiling drop": 4.6
-  },
-  "previousGapsMm": {
-   "master lofts (recessed filler above)": 107,
-   "Bedroom 2 uppers": 20,
-   "Bedroom 3 (no loft, 8 ft 7 in units)": 360
-  },
-  "browserErrors": []
- }
+  "current_coordination_qa": {
+    "date": "2026-11-28",
+    "record": "coordination-corrections-checks.json",
+    "independent_record": "../../../studio-control/qa/QA-COORDINATION-FIX-2026-11-28/qa-record.json",
+    "earlier_audit_fields": "Historical measured values retained where applicable; fresh regression is bounded by its recorded sampling and checks. Browser/live interaction not rerun.",
+    "subsequent_regression": "29 Nov2026 D-034: current source/GLB master and B3 ceiling/placement checks rerun; unaffected scene comparison includes master. No new independent reviewer."
+  }
 }

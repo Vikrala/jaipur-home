@@ -1,0 +1,66 @@
+{
+  "schema_version": "1.0",
+  "revision_id": "QA-B3-STORAGE-2026-11-28",
+  "authoring_specialist": "Design Director (maintained-model author)",
+  "independent_qa_specialist": "None; direct author geometry/source verification, no specialist activated",
+  "review_scope": [
+    "Client-approved D-032 two widened corner wardrobes, shelf/mirrored-store removal, shortened folding table,610mm bridge loft",
+    "Exact source/GLB geometry, materials/UVs, hierarchy and control functions",
+    "Sampled table fold, upper shutter swings vs ceiling bands/coves/fittings, AC and curtain",
+    "Current walkthrough, GLB, inspection views and authority/RFI updates"
+  ],
+  "checks": [
+    {
+      "name": "Source hierarchy respected",
+      "status": "passed",
+      "evidence": "Explicit client room revision and depth/table confirmations; D-032 records the authorised interior change. Architect PDF/plan geometry and built openings unchanged."
+    },
+    {
+      "name": "Architect layout/geometry preserved or authorised",
+      "status": "passed",
+      "evidence": "Furniture and ceiling/light coordination changed only. Existing bed, windows, doors, walls, shafts and other rooms retained."
+    },
+    {
+      "name": "Protected decisions checked",
+      "status": "passed",
+      "evidence": "Master arrangement/ceiling correction retained; no change to protected Bedroom2 bed/privacy-screen, kitchen or living decisions."
+    },
+    {
+      "name": "Safety and professional-signoff boundaries stated",
+      "status": "passed-with-site-holds",
+      "evidence": "No load/fixing/MEP certification. RFI-009/014/017 retain actual hardware, wall substrate/fixing/load and loft/AC/curtain/service checks."
+    },
+    {
+      "name": "Direct main-model changes traced and checked before Git commit",
+      "status": "passed-with-git-hold",
+      "evidence": "Single maintained source/HTML/GLB and derived renders updated; relevant handoff/changelog/state and tests present. Git metadata write is restricted."
+    },
+    {
+      "name": "Artifact completeness and traceability",
+      "status": "passed-with-render-limit",
+      "evidence": "87 source transforms and70 meshes match GLB exactly in geometry/material/UV checks. HTML embeds source; five software inspection views and ceiling/RCP previews rebuilt. No live-browser or photometric pass claimed."
+    },
+    {
+      "name": "Table and upper movement",
+      "status": "passed-sampled",
+      "evidence": "101 table-fold positions: no storage clashes; frame-to-loft gap985mm. Nine upper shutters:18 conservative both-hand90degree ceiling/fitting sweeps plus nine configured-hand AC/curtain sweeps pass. Source fold/stow/upper controls evaluated using DOM stubs."
+    }
+  ],
+  "result": "passed-author-model-checks-with-site-holds",
+  "open_rfis": [
+    "RFI-009",
+    "RFI-014",
+    "RFI-017"
+  ],
+  "source_checks": "output/jaipur-home/model/bedroom-3-joinery-checks.json",
+  "ceiling_checks": "output/jaipur-home/model/coordination-corrections-checks.json",
+  "specialists_activated": 0,
+  "glbSha256": "2e4bd8561d513b59a36035369626d0c2c8586448719b40e97933393e36ae3454",
+  "repeat_rebuild_sha256_identical": true,
+  "sourceSha256": "46197822e064c0b233bb617ee71ca3953ea384ee7424ea267d5d826a4c5df9df",
+  "git_commit_status": {
+    "commit": null,
+    "status": "blocked",
+    "reason": "Cannot create .git/index.lock: Operation not permitted; files saved and no unrelated work staged"
+  }
+}

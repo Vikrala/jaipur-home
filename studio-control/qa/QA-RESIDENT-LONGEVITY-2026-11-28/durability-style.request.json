@@ -1,0 +1,23 @@
+{
+  "revision_id": "QA-RESIDENT-LONGEVITY-2026-11-28",
+  "agent_id": "QA-RESIDENT-2026-11-28-durability-style",
+  "role": "interior-ffe-designer",
+  "task_class": "interior-ffe",
+  "risk_level": "medium",
+  "task": "Read-only whole-model interior/FFE QA for Jaipur dust, heat, monsoon and hard-water maintenance, long-term durability, repairability and visual coherence over 10-15 years. Cover all zones and distinguish new changes from inherited risks.",
+  "requested_tools": [
+    "read-only filesystem",
+    "read-only shell",
+    "view_image"
+  ],
+  "artifact_scope": [
+    "output/jaipur-home",
+    "docs/PROJECT_HANDOFF.md",
+    "docs/LATEST_COMPLETE_HOUSE_DESIGN.json",
+    "studio-control",
+    "/tmp/jaipur-resident-qa-2026-11-28/notion-prompts.json"
+  ],
+  "write_scope": "read-only",
+  "output_contract": "Evidence-backed severity-ranked findings with source path/line or measured scene evidence, daily-life consequence, recommendation, known decision/RFI mapping, and explicit checks not performed. No model or repository edits.",
+  "requested_reasoning_effort": null
+}

@@ -1,0 +1,128 @@
+{
+  "date": "2026-11-29",
+  "glbSha256": "129e44365c577e0864ffc2edabc8cb8715162af106462b0fcfc0663107f0ca37",
+  "sourceSha256": "0f603212ea9c88f8a7ee6f345a8a6dd57ac977606945ca5bfc2d5d6d3b90c7fc",
+  "method": "Software geometry inspection; not a photometric or path-traced render",
+  "views": [
+    {
+      "view": "master-mirror",
+      "file": "master-mirror.png",
+      "state": "closed",
+      "size": [
+        1200,
+        800
+      ],
+      "method": "CPU z-buffer, baked base textures and illustrative surface shading"
+    },
+    {
+      "view": "master-mirror-open",
+      "file": "master-mirror-open.png",
+      "state": "dressing-open",
+      "size": [
+        1200,
+        800
+      ],
+      "method": "CPU z-buffer, baked base textures and illustrative surface shading"
+    },
+    {
+      "view": "master-mirror",
+      "file": "master-dressing-loft-open.png",
+      "state": "dressing-loft",
+      "size": [
+        1200,
+        800
+      ],
+      "method": "CPU z-buffer, baked base textures and illustrative surface shading"
+    },
+    {
+      "view": "master-reverse",
+      "file": "master-reverse.png",
+      "state": "closed",
+      "size": [
+        1200,
+        800
+      ],
+      "method": "CPU z-buffer, baked base textures and illustrative surface shading"
+    },
+    {
+      "view": "master-reverse",
+      "file": "master-wardrobe-open.png",
+      "state": "north",
+      "size": [
+        1200,
+        800
+      ],
+      "method": "CPU z-buffer, baked base textures and illustrative surface shading"
+    },
+    {
+      "view": "master-reverse",
+      "file": "master-wardrobe-south-open.png",
+      "state": "south",
+      "size": [
+        1200,
+        800
+      ],
+      "method": "CPU z-buffer, baked base textures and illustrative surface shading"
+    },
+    {
+      "view": "master",
+      "file": "master.png",
+      "state": "closed",
+      "size": [
+        1200,
+        800
+      ],
+      "method": "CPU z-buffer, baked base textures and illustrative surface shading"
+    },
+    {
+      "view": "master-d1",
+      "file": "master-d1.png",
+      "state": "closed",
+      "size": [
+        1200,
+        800
+      ],
+      "method": "CPU z-buffer, baked base textures and illustrative surface shading"
+    },
+    {
+      "view": "master-door",
+      "file": "master-door.png",
+      "state": "closed",
+      "size": [
+        1200,
+        800
+      ],
+      "method": "CPU z-buffer, baked base textures and illustrative surface shading"
+    },
+    {
+      "view": "lobby",
+      "file": "lobby.png",
+      "state": "closed",
+      "size": [
+        1200,
+        800
+      ],
+      "method": "CPU z-buffer, baked base textures and illustrative surface shading"
+    },
+    {
+      "view": "stairs",
+      "file": "stairs.png",
+      "state": "closed",
+      "size": [
+        1200,
+        800
+      ],
+      "method": "CPU z-buffer, baked base textures and illustrative surface shading"
+    },
+    {
+      "view": "stairs-arriving",
+      "file": "stairs-arriving.png",
+      "state": "closed",
+      "size": [
+        1200,
+        800
+      ],
+      "method": "CPU z-buffer, baked base textures and illustrative surface shading"
+    }
+  ]
+}

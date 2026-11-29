@@ -37,4 +37,4 @@ These are ceilings, not launch requirements. Follow the active delegation policy
 
 ## Model routing
 
-Read [model routing](model-routing.md) before every specialist activation. Use `studio-control/scripts/model_router.py`; do not manually choose a child model or allow it to inherit the chat's model. A launch that is not `launch-allowed` is blocked.
+Read [model routing](model-routing.md) before every specialist activation. Use `studio-control/scripts/model_router.py`; do not manually choose a specialist model or allow it to inherit the primary agent's model. A launch that is not `launch-allowed` is blocked.

@@ -1,0 +1,26 @@
+{
+  "status": "launch-allowed",
+  "routing_rule": "standard-design-delivery",
+  "agent_id": "QA-COORDINATION-FIX-2026-11-28-site-qa-01",
+  "role": "site-qa-coordinator",
+  "model": "gpt-6-sol",
+  "reasoning_effort": "medium",
+  "model_tier": "standard",
+  "selection_rationale": "Standard, bounded design-delivery work. Models are an explicit, ordered preference: gpt-6-sol in Codex, claude-sonnet-5-5 in Claude Code; if neither is available the launch is blocked.",
+  "task_fingerprint": "fd278a537cce8fde62f7470c9261d145ad31fe78107bbc1475ed6556bb3911e5",
+  "runtime_available_models": [
+    "gpt-5.5",
+    "gpt-5.6-luna",
+    "gpt-5.6-sol",
+    "gpt-5.6-terra",
+    "gpt-6-astra",
+    "gpt-6-luna",
+    "gpt-6-sol",
+    "gpt-6.1-sol",
+    "gpt-6.1-terra",
+    "gpt-6.2-astra",
+    "gpt-6.2-sol"
+  ],
+  "premium": false,
+  "consent_status": "not-required"
+}

@@ -1,0 +1,91 @@
+// Living counter source/GLB, rounded-edge, common-ceiling and movement checks on CPU.
+const fs=require('fs'),path=require('path'),crypto=require('crypto');
+const root=process.cwd(),T=require(path.join(root,'output/jaipur-home/model/three.min.js'));
+const file=fs.readFileSync(path.join(root,'output/jaipur-home/model/jaipur-first-floor.glb'));
+if(file.toString('ascii',0,4)!=='glTF'||file.readUInt32LE(8)!==file.length)throw Error('Invalid GLB header');
+const len=file.readUInt32LE(12),g=JSON.parse(file.toString('utf8',20,20+len)),binStart=20+len+8;
+const types={5126:Float32Array,5125:Uint32Array,5123:Uint16Array,5121:Uint8Array},sizes={SCALAR:1,VEC2:2,VEC3:3,VEC4:4};
+function attr(i){const a=g.accessors[i],v=g.bufferViews[a.bufferView],C=types[a.componentType],n=sizes[a.type],bytes=a.count*n*C.BYTES_PER_ELEMENT,off=binStart+(v.byteOffset||0)+(a.byteOffset||0);if(v.byteStride&&v.byteStride!==n*C.BYTES_PER_ELEMENT)throw Error('Unsupported strided accessor');return {array:new C(file.buffer.slice(file.byteOffset+off,file.byteOffset+off+bytes)),n};}
+const objects=g.nodes.map(n=>{let o;if(n.mesh!==undefined){o=new T.Group();for(const p of g.meshes[n.mesh].primitives){const a=attr(p.attributes.POSITION),geo=new T.BufferGeometry();geo.setAttribute('position',new T.BufferAttribute(a.array,a.n));if(p.indices!==undefined){const ix=attr(p.indices);geo.setIndex(new T.BufferAttribute(ix.array,1));}o.add(new T.Mesh(geo,new T.MeshBasicMaterial({side:T.DoubleSide})));}}else o=new T.Group();o.name=n.name||'';o.userData=n.extras||{};if(n.matrix)new T.Matrix4().fromArray(n.matrix).decompose(o.position,o.quaternion,o.scale);else{if(n.translation)o.position.fromArray(n.translation);if(n.rotation)o.quaternion.fromArray(n.rotation);if(n.scale)o.scale.fromArray(n.scale);}return o;});
+g.nodes.forEach((n,i)=>(n.children||[]).forEach(k=>objects[i].add(objects[k])));
+const scene=new T.Group();for(const i of g.scenes[g.scene||0].nodes)scene.add(objects[i]);scene.updateMatrixWorld(true);
+
+const fsSource=fs.readFileSync(path.join(root,'output/jaipur-home/model/interior.js'),'utf8'),sourceRoom=require('./evaluate_living_counter.cjs')(T,{controls:true}),L=sourceRoom.layout,C=sourceRoom.counter,failures=[],assert=(v,m)=>{if(!v)failures.push(m)},mm=v=>Math.round(v*1000),near=(a,b,t=.00003)=>Math.abs(a-b)<t;
+function rawAttribute(i){const a=g.accessors[i],v=g.bufferViews[a.bufferView],C=types[a.componentType],off=binStart+(v.byteOffset||0)+(a.byteOffset||0);return file.subarray(off,off+a.count*sizes[a.type]*C.BYTES_PER_ELEMENT);}
+let meshChecks=0,matrixChecks=0;
+function compare(expected,index){const actual=g.nodes[index];expected.updateMatrix();const matrix=actual.matrix||new T.Matrix4().compose(new T.Vector3(...(actual.translation||[0,0,0])),new T.Quaternion(...(actual.rotation||[0,0,0,1])),new T.Vector3(...(actual.scale||[1,1,1]))).toArray();assert(expected.matrix.toArray().every((v,i)=>Math.abs(v-matrix[i])<1e-7),'Source transform differs: '+expected.name);matrixChecks++;
+ if(expected.isMesh){const p=g.meshes[actual.mesh]?.primitives[0];assert(!!p,'Missing GLB mesh '+expected.name);if(p){for(const [key,attr] of [['POSITION',expected.geometry.attributes.position],['NORMAL',expected.geometry.attributes.normal],['TEXCOORD_0',expected.geometry.attributes.uv]])if(attr){const bytes=Buffer.from(attr.array.buffer,attr.array.byteOffset,attr.array.byteLength);assert(p.attributes[key]!==undefined&&rawAttribute(p.attributes[key]).equals(bytes),'Source '+key+' differs: '+expected.name);}assert(g.materials[p.material].name===expected.material.name,'Material differs: '+expected.name);meshChecks++;}}
+ assert(expected.children.length===(actual.children||[]).length,'Child count differs: '+expected.name);expected.children.forEach((child,i)=>{if(actual.children?.[i]!==undefined)compare(child,actual.children[i]);});
+}
+
+const expected=C.group,candidates=g.nodes.map((n,i)=>[n,i]).filter(([n])=>n.name===expected.name);assert(candidates.length===1,'Counter root missing/duplicate');if(candidates.length===1)compare(expected,candidates[0][1]);
+const find=name=>objects.find(o=>o.name===name),bounds=o=>new T.Box3().setFromObject(typeof o==='string'?find(o):o),top=bounds('Counter ivory top — rounded free end'),waterfall=bounds('Counter rounded ivory waterfall'),canopy=bounds('Counter walnut canopy — towards puja'),fan=find('Drawing room centre ceiling fan');
+assert(near(top.max.y,.900),'Top not900mm high');assert(near(top.max.x-top.min.x,1.500),'Top not1500mm wide');assert(near(top.max.z-top.min.z,.600),'Top not600mm deep');
+assert(near((L.z1-L.baseFront)*.3048,.100),'Base setback differs');assert(C.drawers.length===3,'Not three large drawers');assert(C.boxDepth*.3048>.430,'Drawer box loses depth');
+assert(!g.nodes.some(n=>n.name==='Kitchen-living ledge — R-019'||/Counter.*shallow.*drawer/i.test(n.name||'')),'Old ledge/shallow drawers remain');
+const frontNames=[1,2,3].map(n=>'Counter large drawer front '+n),heights=frontNames.map(n=>bounds(n).getSize(new T.Vector3()).y);assert(heights.every(h=>near(h,heights[0]))&&heights[0]>.250,'Drawer tier heights unequal/shallow');
+assert(near(canopy.min.x,L.x0*.3048)&&near(canopy.max.x,L.x1*.3048),'Canopy not west-attached/east-projecting');assert(near(canopy.max.y,L.canopyTop*.3048),'Canopy does not meet ceiling');assert(near(fan.position.z,L.fanZ),'Fan not re-centred');
+// Probe actual top triangles: outside the rounded tip corners, inside the centre and radius tangent.
+const ray=new T.Raycaster(),topObject=find('Counter ivory top — rounded free end');function topHit(x,z){ray.set(new T.Vector3(x,2,z),new T.Vector3(0,-1,0));return ray.intersectObject(topObject,true).length>0;}
+assert(!topHit(top.max.x-.002,top.min.z+.002)&&!topHit(top.max.x-.002,top.max.z-.002),'Free top plan corners still square');assert(topHit(top.max.x-.010,(top.min.z+top.max.z)/2),'Free top middle missing');
+function meshesUnder(o){const out=[];o.traverse(n=>{if(n.isMesh)out.push(n)});return out;}
+function obb(mesh){mesh.geometry.computeBoundingBox();const b=mesh.geometry.boundingBox,centre=b.getCenter(new T.Vector3()).applyMatrix4(mesh.matrixWorld),half=b.getSize(new T.Vector3()).multiplyScalar(.5),e=mesh.matrixWorld.elements,axes=[new T.Vector3(e[0],e[1],e[2]),new T.Vector3(e[4],e[5],e[6]),new T.Vector3(e[8],e[9],e[10])];const extent=[half.x,half.y,half.z].map((x,i)=>x*axes[i].length());axes.forEach(a=>a.normalize());return {centre,extent,axes};}
+function intersects(a,b){const delta=b.centre.clone().sub(a.centre),axes=[...a.axes,...b.axes,...a.axes.flatMap(x=>b.axes.map(y=>x.clone().cross(y)))];for(const axis of axes){if(axis.lengthSq()<1e-12)continue;axis.normalize();const radius=o=>o.axes.reduce((sum,v,i)=>sum+o.extent[i]*Math.abs(axis.dot(v)),0);if(Math.abs(delta.dot(axis))>=radius(a)+radius(b)-.0002)return false;}return true;}
+function collisionNames(moving,targets){const a=moving.map(obb),hits=[];for(const target of targets){const b=obb(target);if(a.some(x=>intersects(x,b)))hits.push(target.parent.name);}return [...new Set(hits)];}
+
+const counterRoot=find(C.group.name),door=find('Counter full-height cupboard hinge'),drawers=[1,2,3].map(i=>find('Counter full-depth drawer '+i)),stools=[1,2].map(i=>find('Counter kitchen stool '+i));
+const storageMoving=meshesUnder(door).concat(drawers.flatMap(meshesUnder));
+const fixedCounter=meshesUnder(counterRoot).filter(m=>!storageMoving.includes(m)&&!stools.some(s=>meshesUnder(s).includes(m)));
+const allCounter=new Set(meshesUnder(counterRoot));
+// Only nearby physical furniture/services; exclude floors/walls intentionally attached to the west tower.
+const influence=new T.Box3(new T.Vector3((L.x0-.8)*.3048,.015,(L.z0-.5)*.3048),new T.Vector3((L.x1+.8)*.3048,3.10,(L.z1+6)*.3048));
+const external=[];scene.traverse(m=>{if(m.isMesh&&!allCounter.has(m)&&!/flooring/i.test(m.parent.name)){const b=bounds(m);if(b.max.y>.015&&b.intersectsBox(influence))external.push(m);}});
+let sweepSamples=0;const clashes=[];for(const stool of stools)stool.position.z=stool.userData.parkedZ;
+for(let i=0;i<=100;i++){
+ const f=i/100;door.rotation.y=door.userData.openAngle*f;for(const d of drawers)d.position.z=d.userData.travel*f;scene.updateMatrixWorld(true);
+ const hits=collisionNames(storageMoving,fixedCounter.concat(stools.flatMap(meshesUnder),external));if(hits.length)clashes.push({fraction:f,hits});sweepSamples++;
+}
+assert(!clashes.length,'Storage sample collisions: '+JSON.stringify(clashes.slice(0,3)));door.rotation.y=0;drawers.forEach(d=>d.position.z=0);stools.forEach(s=>s.position.z=s.userData.tuckedZ);scene.updateMatrixWorld(true);
+let stoolSamples=0;const stoolClashes=[];
+for(let i=0;i<=100;i++){for(const stool of stools)stool.position.z=stool.userData.tuckedZ+(stool.userData.parkedZ-stool.userData.tuckedZ)*i/100;scene.updateMatrixWorld(true);const hits=collisionNames(stools.flatMap(meshesUnder),fixedCounter.concat(storageMoving,external));if(hits.length)stoolClashes.push({fraction:i/100,hits});stoolSamples++;}
+assert(!stoolClashes.length,'Stool movement meets furniture: '+JSON.stringify(stoolClashes.slice(0,3)));
+// Execute actual template-connected handlers and verify interlocks and walk obstacles.
+sourceRoom.nodes.get('[data-action="counter-storage"]').listeners.click();assert(C.drawers.every(d=>near(d.position.z,C.drawerTravel))&&near(C.door.rotation.y,C.door.userData.openAngle),'Open handler failed');assert(C.stools.every(s=>near(s.position.z,s.userData.parkedZ)),'Open handler did not park chairs first');assert(sourceRoom.selected()==='living-counter-storage-detail','Storage camera not selected');
+assert(C.movingColliders.every(p=>p.collider.h>0&&p.collider.x1>p.collider.x0),'Walk obstacles missing');
+sourceRoom.nodes.get('[data-action="counter-stools"]').listeners.click();assert(C.drawers.every(d=>d.position.z===0)&&C.door.rotation.y===0,'Tuck chairs did not close storage');assert(C.stools.every(s=>near(s.position.z,s.userData.tuckedZ)),'Tuck chair handler failed');
+assert(sourceRoom.nodes.get('[data-action="counter-storage"]').attributes['aria-pressed']==='false','Storage accessibility state wrong');
+const ceiling=require('./export_ceilings_offline.cjs'),outer=ceiling.livingOuter,inner=ceiling.livingInner;function inside(p,poly){let c=false;for(let i=0,j=poly.length-1;i<poly.length;j=i++){if((poly[i][1]>p[1])!==(poly[j][1]>p[1])&&p[0]<(poly[j][0]-poly[i][0])*(p[1]-poly[i][1])/(poly[j][1]-poly[i][1])+poly[i][0])c=!c;}return c;}
+for(const expectedCeiling of ceiling.meshes.filter(m=>m.name==='Living false ceiling'||/^Drawing room (recessed|level|outer shadow|inner shadow)/.test(m.name))){const i=g.nodes.findIndex(n=>n.name===expectedCeiling.name);assert(i>=0,'Missing ceiling '+expectedCeiling.name);if(i>=0)compare(expectedCeiling,i);}
+// The visible kitchen/living seam, white fields and canopy contact must share one actual plane.
+const kitchenCeiling=bounds('Kitchen / dining false ceiling'),perimeter=bounds('Living false ceiling'),centre=bounds('Drawing room level white centre field'),amber=bounds('Drawing room recessed veined amber onyx ring');
+assert(near(perimeter.min.y,kitchenCeiling.min.y)&&near(centre.min.y,kitchenCeiling.min.y),'Kitchen/living white ceiling levels differ');
+assert(near(canopy.max.y,kitchenCeiling.min.y),'Canopy top not at common ceiling level');assert(near(amber.min.y-perimeter.min.y,.14*.3048),'Amber recess depth changed');
+assert(near(fan.position.y,L.ceilingY-1.08),'Fan not lowered with ceiling');
+for(let i=1;i<=4;i++)for(const [suffix,dy] of [['trim',.025],['LED',.056]])assert(near(find('Living perimeter downlight '+i+' '+suffix).position.y,L.ceilingY-dy),'Living downlight not attached to common level');
+// Actual front/back cap intersections prove the canopy arrises are round, rather than merely labelled so.
+function probe(object,origin,direction){ray.set(new T.Vector3(...origin),new T.Vector3(...direction));return ray.intersectObject(object,true)[0]?.point;}
+const midX=(L.x0+1+L.x1)/2*.3048,canopyMesh=find('Counter walnut canopy — towards puja');
+const cNorth=probe(canopyMesh,[midX,canopy.max.y-.001,canopy.min.z-.10],[0,0,1]),cSouth=probe(canopyMesh,[midX,canopy.max.y-.001,canopy.max.z+.10],[0,0,-1]);
+const cFlat=probe(canopyMesh,[midX,(L.canopyTop+L.canopyBottom)/2*.3048,canopy.min.z-.10],[0,0,1]);
+const canopyNorthCut=cNorth?cNorth.z-canopy.min.z:0,canopySouthCut=cSouth?canopy.max.z-cSouth.z:0;
+assert(canopyNorthCut>.005&&canopySouthCut>.005&&cFlat&&near(cFlat.z,canopy.min.z),'Canopy exposed top-front/back edges not rounded');
+// The actual underside must leave the shelf at its outer top edge, with no inward scoop.
+const topShelf=objects.filter(o=>o.name==='Counter walnut display shelf').map(o=>bounds(o)).sort((a,b)=>b.max.y-a.max.y)[0],curveX=topShelf.max.x,curveY=topShelf.max.y,curveZ=(L.z0+L.z1)/2*.3048;
+const belowShelfEdge=probe(canopyMesh,[curveX-.010,curveY-.15,curveZ],[0,1,0]),beyondShelfEdge=probe(canopyMesh,[curveX+.010,curveY-.15,curveZ],[0,1,0]);
+const shelfJointAgrees=!!belowShelfEdge&&Math.abs(belowShelfEdge.y-curveY)<=L.canopyEdgeRadiusMm/1000+.0005;assert(shelfJointAgrees,'Canopy scoop starts behind the rounded shelf joint');
+assert(beyondShelfEdge&&beyondShelfEdge.y>curveY+.025,'Canopy does not curve outward from shelf edge');
+const declaredCurve=canopyMesh.userData.curveStart;assert(declaredCurve&&near(declaredCurve[0]*.3048,curveX)&&near(declaredCurve[1]*.3048,curveY),'Curve start not on actual top/front shelf datum');
+const waterMesh=find('Counter rounded ivory waterfall'),waterMidZ=(waterfall.min.z+waterfall.max.z)/2;
+const wTop=probe(waterMesh,[waterfall.max.x+.1,waterfall.max.y-.001,waterMidZ],[-1,0,0]),wBottom=probe(waterMesh,[waterfall.max.x+.1,waterfall.min.y+.001,waterMidZ],[-1,0,0]);
+assert(wTop&&waterfall.max.x-wTop.x>.002&&wBottom&&waterfall.max.x-wBottom.x>.002,'Waterfall top/bottom arrises not rounded');
+const wCapCorner=probe(waterMesh,[waterfall.min.x+.001,waterfall.max.y+.1,waterfall.min.z+.001],[0,-1,0]),wCapMiddle=probe(waterMesh,[waterfall.min.x+.001,waterfall.max.y+.1,waterfall.min.z+.012],[0,-1,0]);
+assert(!wCapCorner&&!!wCapMiddle,'Waterfall return ends not rounded in plan');
+const boxNodes=objects.filter(o=>o.userData.edgeRadiusMm&&o.children.some(c=>c.isMesh)&&!['Counter ivory top — rounded free end','Counter rounded ivory waterfall','Counter walnut canopy — towards puja'].includes(o.name));
+assert(boxNodes.length>90,'Joinery edge rounding missing');
+assert(inner.every(p=>inside(p,outer)),'Amber ring inner boundary escapes outer contour');assert(L.z0>L.ceilingSouth,'Canopy overlaps amber ceiling zone');
+const ropeNodes=objects.filter(o=>o.name==='Drawing room concealed rope-light wash');assert(ropeNodes.every(o=>near(o.position.y,L.ropeY)),'Rope washes not lowered');assert(ropeNodes.length===4&&ropeNodes.every(o=>inside([o.position.x,o.position.z],outer)&&!inside([o.position.x,o.position.z],inner)),'Rope wash outside amber ring');
+const fanBox=bounds(fan),pendantBoxes=[1,2].map(i=>bounds('Counter pendant '+i+' glass'));assert(pendantBoxes.every(b=>!b.intersectsBox(fanBox)),'Pendant/fan bounds overlap');
+assert(g.bufferViews.every(v=>(v.byteOffset||0)+v.byteLength<=g.buffers[0].byteLength),'Buffer outside BIN');
+const template=fs.readFileSync(path.join(root,'output/jaipur-home/walkthrough.template.html'),'utf8'),html=fs.readFileSync(path.join(root,'output/jaipur-home/walkthrough.html'),'utf8');assert(html.includes(fsSource.trim()),'Built walkthrough missing current source');assert(template.includes('data-counter-status')&&html.includes('data-counter-status'),'Counter controls absent');
+const result={date:'2026-11-29',decision:'D-038',passed:!failures.length,failures,sourceSha256:crypto.createHash('sha256').update(fsSource).digest('hex'),glbSha256:crypto.createHash('sha256').update(file).digest('hex'),glbBytes:file.length,nodes:g.nodes.length,meshes:g.meshes.length,sourceExactComparison:{matrices:matrixChecks,meshes:meshChecks,materialNamesAndUVs:true},dimensionsMm:{width:mm(top.max.x-top.min.x),depth:mm(top.max.z-top.min.z),top:mm(top.max.y),nominalBaseDepth:500,kitchenSetback:100,drawerBoxDepth:Math.round(C.boxDepth*3048)/10,equalDrawerHeight:mm(heights[0]),freePlanRadius:60,easedEdge:6,ceilingWhiteBand:Math.round((37.005-L.ceilingSouth)*304.8),eastApproach:Math.round((15.375-L.x1)*304.8)},movement:{nearbySceneMeshObstacles:external.length,storageSamples:sweepSamples,storageClashes:clashes,stoolSamples,stoolClashes,actualHandlersAndInterlocks:true,walkObstacles:true},curveAtShelfEdge:{shelfFrontFromWallMm:Math.round((curveX-L.x0*.3048)*1000),topShelfLevelMm:Math.round(curveY*10000)/10,insideProbeMm:belowShelfEdge?.toArray().map(v=>Math.round(v*10000)/10),outsideProbeMm:beyondShelfEdge?.toArray().map(v=>Math.round(v*10000)/10),curveRadiusMm:Math.round(canopyMesh.userData.curveRadiusMm*10)/10,insideEdgeWithin12mmRoundedJoint:shelfJointAgrees,outwardCurveProbe:!!beyondShelfEdge&&beyondShelfEdge.y>curveY+.025},roundedEdges:{joineryBoxes:boxNodes.length,canopyNominalRadiusMm:12,canopyFrontCutAt1mmBelowTopMm:Math.round(canopyNorthCut*10000)/10,canopyBackCutAt1mmBelowTopMm:Math.round(canopySouthCut*10000)/10,waterfallTopBottomAndReturnRays:true},ceiling:{commonKitchenLivingLevelMm:Math.round(kitchenCeiling.min.y*10000)/10,perimeterKitchenDifferenceMm:Math.round((perimeter.min.y-kitchenCeiling.min.y)*10000)/10,amberRecessMm:Math.round((amber.min.y-perimeter.min.y)*10000)/10,loweredFanAndEightFittingParts:true,amberRetained:true,innerInsideOuter:true,canopyEntirelyInWhiteBand:true,fanAndPendantBoundsSeparate:true,ropeWashesInAmber:true},limits:['Software geometry checks, actual source handler execution with DOM stubs and CPU-rendered views; no live WebGL or photometric test.','Sampled conservative mesh OBBs are not continuous swept-solid or site verification.','100mm setback permits partial chair tuck only; chairs must be moved before storage use.','Supports/substrate, stone build-up and rounded edge fabrication, runners/hinges/load ratings, electrical drivers and pendant/fan services remain RFI-014/RFI-018.']};
+fs.writeFileSync(path.join(root,'output/jaipur-home/model/living-counter-checks.json'),JSON.stringify(result,null,2)+'\n');console.log(JSON.stringify(result,null,2));process.exitCode=failures.length?1:0;

@@ -1,0 +1,40 @@
+{
+  "date": "2026-11-28",
+  "scope": "Approved Bedroom3 wider corner wardrobes, shorter table, continuous 610mm bridge loft",
+  "passed": true,
+  "failures": [],
+  "glbSha256": "2e4bd8561d513b59a36035369626d0c2c8586448719b40e97933393e36ae3454",
+  "glbBytes": 21416196,
+  "sourceExactComparison": {
+    "matrices": 87,
+    "meshes": 70,
+    "indexValuesChecked": 380541,
+    "materialsAndUVs": true
+  },
+  "dimensionsMm": {
+    "northWardrobeWidth": 1456,
+    "southWardrobeWidth": 1568,
+    "bridgeWidth": 1701,
+    "tableLength": 1220,
+    "tableProjection": 533,
+    "wallToShutterFront": 610,
+    "bridgeUnderside": 2391,
+    "highestTableFrame": 1407,
+    "tableFrameToBridgeGap": 985,
+    "minimumTableSideGapDuringFold": 240,
+    "tableOpenBedFootGap": 660
+  },
+  "movementChecks": {
+    "tableFoldPositions": 101,
+    "tableToStorageClashes": 0,
+    "sourceTableStowDeploy": true,
+    "sourceLoftOpenClose": true,
+    "loftLeaves": 9
+  },
+  "limits": [
+    "Model dimensions derived from existing geometry, not site survey",
+    "Table frame/cover/legs are conceptual; selected hinge/support/heat-safe cover and socket/circuit remain RFI-009",
+    "Bridge wall fixings/substrate/load rating and loft access require vendor/site design; RFI-009/014/017",
+    "No live-browser, photometric or continuous swept-solid verification; actual control functions evaluated with DOM stubs"
+  ]
+}

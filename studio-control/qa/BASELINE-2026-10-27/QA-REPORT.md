@@ -8,9 +8,9 @@
 
 | Agent | Perspective | Model | Effort | Tier | Consent |
 |---|---|---|---|---|---|
-| BASELINE-site-qa-01 | Independent QA (code, geometry, records) | claude-sonnet-5-5 | medium | standard | not required |
-| BASELINE-site-qa-02 | Carpenter, painter, electrician, plumber, tiler/waterproofing, mason, fabricator, AC | claude-sonnet-5-5 | medium | standard | not required |
-| BASELINE-ffe-01 | Home owner and interior designer | claude-sonnet-5-5 | medium | standard | not required |
+| BASELINE-site-qa-01 | Independent QA (code, geometry, records) | See run record | medium | standard | not required |
+| BASELINE-site-qa-02 | Carpenter, painter, electrician, plumber, tiler/waterproofing, mason, fabricator, AC | See run record | medium | standard | not required |
+| BASELINE-ffe-01 | Home owner and interior designer | See run record | medium | standard | not required |
 
 - **Routing:** `scripts/model_router.py`, rule `standard-design-delivery`.
 - **Run records:** `agent-runs/RUN-QA-2026-10-27-*.json`.

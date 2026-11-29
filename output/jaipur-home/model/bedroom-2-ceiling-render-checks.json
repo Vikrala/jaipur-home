@@ -1,0 +1,58 @@
+{
+  "date": "2026-11-29",
+  "glbSha256": "e0ff5d32933798332559af5e234f44cca4b66b4d0f56c8031b0a35c3372a9e27",
+  "sourceSha256": "87c366afcdde583034fa87fe6ffe2b8c998f30176eb3f9298512717f09dda86a",
+  "method": "Software geometry inspection; not a photometric or path-traced render",
+  "views": [
+    {
+      "view": "bedroom-2",
+      "file": "bedroom-2.png",
+      "state": "closed",
+      "size": [
+        1200,
+        800
+      ],
+      "method": "CPU z-buffer, baked base textures and illustrative surface shading"
+    },
+    {
+      "view": "bedroom-2-ceiling",
+      "file": "bedroom-2-ceiling.png",
+      "state": "closed",
+      "size": [
+        1200,
+        800
+      ],
+      "method": "CPU z-buffer, baked base textures and illustrative surface shading"
+    },
+    {
+      "view": "bedroom-2-wardrobe-upper",
+      "file": "bedroom-2-ceiling-and-upper-storage.png",
+      "state": "closed",
+      "size": [
+        1200,
+        800
+      ],
+      "method": "CPU z-buffer, baked base textures and illustrative surface shading"
+    },
+    {
+      "view": "bedroom-2-wardrobe",
+      "file": "bedroom-2-wardrobe-closed.png",
+      "state": "closed",
+      "size": [
+        1200,
+        800
+      ],
+      "method": "CPU z-buffer, baked base textures and illustrative surface shading"
+    },
+    {
+      "view": "bedroom-2-wardrobe",
+      "file": "bedroom-2-wardrobe-right-open.png",
+      "state": "bedroom2-open",
+      "size": [
+        1200,
+        800
+      ],
+      "method": "CPU z-buffer, baked base textures and illustrative surface shading"
+    }
+  ]
+}

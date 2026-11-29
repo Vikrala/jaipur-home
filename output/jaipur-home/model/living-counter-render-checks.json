@@ -1,0 +1,58 @@
+{
+  "date": "2026-11-29",
+  "glbSha256": "32b59a1ad6b55da6f07a6013aa9053d48ca4f364b9998741f58c86e5e6373f40",
+  "sourceSha256": "5e7ea53c6c27b4fbb1830a4e26b5a5aadddbdf52956a38a494cce6d2adb2525e",
+  "method": "Software geometry inspection; not a photometric or path-traced render",
+  "views": [
+    {
+      "view": "r019-living-face",
+      "file": "living-counter.png",
+      "state": "closed",
+      "size": [
+        1200,
+        800
+      ],
+      "method": "CPU z-buffer, baked base textures and illustrative surface shading"
+    },
+    {
+      "view": "r019-storage",
+      "file": "living-counter-kitchen.png",
+      "state": "closed",
+      "size": [
+        1200,
+        800
+      ],
+      "method": "CPU z-buffer, baked base textures and illustrative surface shading"
+    },
+    {
+      "view": "living-counter-storage-detail",
+      "file": "living-counter-storage-open.png",
+      "state": "counter-open",
+      "size": [
+        1200,
+        800
+      ],
+      "method": "CPU z-buffer, baked base textures and illustrative surface shading"
+    },
+    {
+      "view": "living-counter-detail",
+      "file": "living-counter-rounded-end.png",
+      "state": "closed",
+      "size": [
+        1200,
+        800
+      ],
+      "method": "CPU z-buffer, baked base textures and illustrative surface shading"
+    },
+    {
+      "view": "living-counter-ceiling",
+      "file": "living-counter-ceiling.png",
+      "state": "closed",
+      "size": [
+        1200,
+        800
+      ],
+      "method": "CPU z-buffer, baked base textures and illustrative surface shading"
+    }
+  ]
+}

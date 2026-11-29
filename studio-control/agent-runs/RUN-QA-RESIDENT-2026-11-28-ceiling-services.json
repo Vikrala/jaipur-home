@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "run_id": "RUN-QA-RESIDENT-2026-11-28-ceiling-services",
+  "revision_id": "QA-RESIDENT-LONGEVITY-2026-11-28",
+  "agent_id": "QA-RESIDENT-2026-11-28-ceiling-services",
+  "role": "site-qa-coordinator",
+  "launch_status": "completed",
+  "model": "gpt-6-sol",
+  "reasoning_effort": "medium",
+  "model_tier": "standard",
+  "consent_id": null,
+  "consent_status": "not-required",
+  "selection_rationale": "Standard, bounded design-delivery work. Models are an explicit, ordered preference: gpt-6-sol in Codex, claude-sonnet-5-5 in Claude Code; if neither is available the launch is blocked.",
+  "runtime_available_models": [
+    "gpt-5.5",
+    "gpt-5.6-luna",
+    "gpt-5.6-sol",
+    "gpt-5.6-terra",
+    "gpt-6-astra",
+    "gpt-6-luna",
+    "gpt-6-sol",
+    "gpt-6.1-sol",
+    "gpt-6.1-terra",
+    "gpt-6.2-astra",
+    "gpt-6.2-sol"
+  ],
+  "task": "Read-only ceiling and service interface QA of all recent changes: full-height joinery, shutter sweeps, fan/light/ceiling coordination, kitchen appliance and cabinet access, wet-area and puja hold completeness. Flag engineering unknowns without certifying them.",
+  "artifact_scope": [
+    "output/jaipur-home",
+    "docs/PROJECT_HANDOFF.md",
+    "docs/LATEST_COMPLETE_HOUSE_DESIGN.json",
+    "studio-control",
+    "/tmp/jaipur-resident-qa-2026-11-28/notion-prompts.json"
+  ],
+  "write_scope": "read-only",
+  "output_contract": "Evidence-backed severity-ranked findings with source path/line or measured scene evidence, daily-life consequence, recommendation, known decision/RFI mapping, and explicit checks not performed. No model or repository edits.",
+  "contribution": "Sampled source polygons and loft opening geometry; identified master Wardrobe 3 south loft/cloud clash and uncut Bedroom 3 bands; checked Bedroom 2 levels and kitchen real-shutter/service verification limits.",
+  "sources_actually_used": [
+    "output/jaipur-home/model/interior.js",
+    "output/jaipur-home/model/master-bedroom-wardrobe-checks.json",
+    "output/jaipur-home/model/false-ceiling-checks.json",
+    "studio-control/artifact-manifest.json",
+    "studio-control/rfis.json",
+    "studio-control/decision-log.json",
+    "studio-control/project-state.json",
+    "Notion persona/process snapshot retrieved 28 Nov 2026"
+  ],
+  "output_artifacts": [
+    "studio-control/qa/QA-RESIDENT-LONGEVITY-2026-11-28/QA-REPORT.md"
+  ],
+  "started_at": "2026-11-28T14:48:13.205899+00:00",
+  "completed_at": "2026-11-28T14:53:14.780813+00:00",
+  "failure_reason": null,
+  "collaboration_task_name": "/root/ceiling_services_qa",
+  "reviewed_commit": "027d178a1a54a7752c56087ac512633d87a27ef6"
+}

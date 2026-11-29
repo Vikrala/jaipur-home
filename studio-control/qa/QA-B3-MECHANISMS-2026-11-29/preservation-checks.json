@@ -1,0 +1,36 @@
+{
+  "date": "2026-11-29",
+  "passed": true,
+  "beforeSha256": "2e4bd8561d513b59a36035369626d0c2c8586448719b40e97933393e36ae3454",
+  "afterSha256": "fcd03b8035aa31f9cbefe4ffe758f2804e41c75b74be503a70860972be222fe2",
+  "unchangedNodesBefore": 2675,
+  "unchangedNodesAfter": 2675,
+  "method": "Canonical unaffected scene tree: exact local transforms, raw position/normal/UV/index bytes and material definitions; ignores scene metadata and buffer offsets.",
+  "excludedBefore": [
+    "Bedroom 3 outer rounded PoP band",
+    "Bedroom 3 outer concealed warm band edge",
+    "Bedroom 3 inner rounded PoP band",
+    "Bedroom 3 inner concealed warm band edge",
+    "Bedroom 3 front curtains",
+    "Walnut laminate",
+    "Bedroom 3 north corner wardrobe",
+    "Bedroom 3 south corner wardrobe",
+    "Bedroom 3 bridge loft above iron table",
+    "Bedroom 3 folding iron table",
+    "Bedroom 3 iron table socket"
+  ],
+  "excludedAfter": [
+    "Bedroom 3 outer rounded PoP band",
+    "Bedroom 3 outer concealed warm band edge",
+    "Bedroom 3 inner rounded PoP band",
+    "Bedroom 3 inner concealed warm band edge",
+    "Bedroom 3 north corner wardrobe",
+    "Bedroom 3 south corner wardrobe",
+    "Bedroom 3 bridge loft above iron table",
+    "Bedroom 3 folding iron table",
+    "Bedroom 3 iron table socket",
+    "Bedroom 3 front curtains",
+    "Stair walnut handrail"
+  ],
+  "limit": "Exclusion set is the authorised Bedroom 3/rail revision; does not verify excluded geometry or construction."
+}

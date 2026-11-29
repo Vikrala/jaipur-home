@@ -1,6 +1,6 @@
 # QA-B2-2026-11-01 — Bedroom 2 wardrobe corner
 
-Independent read-only site QA (claude-sonnet-5-5, medium, standard tier; routed by `studio-control/scripts/model_router.py`, rule `standard-design-delivery`, no consent required) of the Bedroom 2 corner built earlier on 1 Nov 2026, against the client's approved sketches and observations. Measurements were taken from world bounding boxes in the built walkthrough.
+Independent read-only site QA (medium reasoning, standard tier; selected model recorded in `studio-control/agent-runs/`; routed by `studio-control/scripts/model_router.py`, rule `standard-design-delivery`, no consent required) of the Bedroom 2 corner built earlier on 1 Nov 2026, against the client's approved sketches and observations. Measurements were taken from world bounding boxes in the built walkthrough.
 
 ## Findings and disposition
 

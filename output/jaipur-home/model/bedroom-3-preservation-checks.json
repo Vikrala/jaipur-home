@@ -1,0 +1,31 @@
+{
+  "date": "2026-11-29",
+  "passed": true,
+  "beforeSha256": "fcd03b8035aa31f9cbefe4ffe758f2804e41c75b74be503a70860972be222fe2",
+  "afterSha256": "b61a7e84239a314e3926088b57d880b94bba7f803980a2c5ea4f650b6bb7ba2e",
+  "unchangedNodesBefore": 2699,
+  "unchangedNodesAfter": 2699,
+  "method": "Canonical unaffected scene tree: exact local transforms, raw position/normal/UV/index bytes and material definitions; ignores scene metadata and buffer offsets.",
+  "excludedBefore": [
+    "Bedroom 3 table ceiling light trim",
+    "Bedroom 3 table ceiling light LED",
+    "Bedroom 3 hanging cluster cord",
+    "Bedroom 3 hanging cluster globe",
+    "Bedroom 3 hanging cluster cord",
+    "Bedroom 3 hanging cluster globe",
+    "Bedroom 3 hanging cluster cord",
+    "Bedroom 3 hanging cluster globe",
+    "Bedroom 3 hanging cluster cord",
+    "Bedroom 3 hanging cluster globe",
+    "Bedroom 3 north corner wardrobe",
+    "Bedroom 3 south corner wardrobe",
+    "Bedroom 3 folding iron table"
+  ],
+  "excludedAfter": [
+    "Bedroom 3 north corner wardrobe",
+    "Bedroom 3 south corner wardrobe",
+    "Bedroom 3 folding iron table",
+    "Bedroom 3 ceiling fan"
+  ],
+  "limit": "Exclusion set is the authorised D-034 wardrobe/table/fan/centre-fixture revision; does not verify excluded geometry or construction."
+}

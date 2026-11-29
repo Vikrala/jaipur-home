@@ -130,10 +130,12 @@
     "bedroom2WardrobeExportedClosed": true
   },
   "glb": {
-    "bytes": 20170416,
-    "nodes": 2580,
-    "meshes": 1618,
-    "units": "metres"
+    "bytes": 35289176,
+    "nodes": 3073,
+    "meshes": 1961,
+    "units": "metres",
+    "sha256": "e0ff5d32933798332559af5e234f44cca4b66b4d0f56c8031b0a35c3372a9e27",
+    "updated": "2026-11-29"
   },
   "visualReviews": [
     {
@@ -269,5 +271,132 @@
     "Visual lighting, not a measured lux simulation",
     "Live material/lighting detail differs from the approved photorealistic reference",
     "Other room interiors retained; additional traced W8 window retained outside accepted camera framing"
-  ]
+  ],
+  "currentCoordinationCorrections": {
+    "date": "2026-11-28",
+    "scope": "Master placement reversal and master/Bedroom3 ceiling/loft collisions",
+    "checks": "coordination-corrections-checks.json",
+    "renders": "coordination-render-checks.json",
+    "result": "passed-targeted-concept-checks-with-site-holds",
+    "wholeModelCertification": false,
+    "subsequent_regression": "29 Nov2026 D-033: current GLB ceiling/fitting checks rerun; prior independent QA remains historical."
+  },
+  "currentBedroom3Revision": {
+    "decision": "D-034",
+    "date": "2026-11-29",
+    "checks": "model/bedroom-3-joinery-checks.json",
+    "ceiling_checks": "model/coordination-corrections-checks.json",
+    "preservation_checks": "model/bedroom-3-preservation-checks.json",
+    "result": "author-model-sampled-checks-pass-with-site-holds",
+    "specialists": 0,
+    "live_browser": false,
+    "fan_loft_minimum_gap_mm": 119,
+    "limits": [
+      "Concept hardware/finish/supports; no construction certification",
+      "RFI-009/014/017 remain open"
+    ]
+  },
+  "currentBedroom3WalkthroughUpdate": {
+    "decision": "D-035",
+    "checks": "model/bedroom-3-controls-checks.json",
+    "passed_offline": true,
+    "geometry_revision": "D-034",
+    "glb_unchanged": true,
+    "specialists": 0,
+    "live_browser_visual_confirmation": false,
+    "reason": "Automatic review blocked access that could expose unrelated private browser content; offline checks used."
+  },
+  "currentLivingCounterRevision": {
+    "decision": "D-038",
+    "checks": "model/living-counter-checks.json",
+    "preservation": "model/living-counter-preservation-checks.json",
+    "renders": "model/living-counter-render-checks.json",
+    "passed": true,
+    "unaffected_nodes": 2896,
+    "specialists": 0,
+    "limits": [
+      "Software geometry checks, actual source handler execution with DOM stubs and CPU-rendered views; no live WebGL or photometric test.",
+      "Sampled conservative mesh OBBs are not continuous swept-solid or site verification.",
+      "100mm setback permits partial chair tuck only; chairs must be moved before storage use.",
+      "Supports/substrate, stone build-up and rounded edge fabrication, runners/hinges/load ratings, electrical drivers and pendant/fan services remain RFI-014/RFI-018."
+    ],
+    "round_edges": {
+      "joineryBoxes": 105,
+      "canopyNominalRadiusMm": 12,
+      "canopyFrontCutAt1mmBelowTopMm": 7.5,
+      "canopyBackCutAt1mmBelowTopMm": 7.5,
+      "waterfallTopBottomAndReturnRays": true
+    },
+    "common_ceiling": {
+      "commonKitchenLivingLevelMm": 2932.2,
+      "perimeterKitchenDifferenceMm": 0,
+      "amberRecessMm": 42.7,
+      "loweredFanAndEightFittingParts": true,
+      "amberRetained": true,
+      "innerInsideOuter": true,
+      "canopyEntirelyInWhiteBand": true,
+      "fanAndPendantBoundsSeparate": true,
+      "ropeWashesInAmber": true
+    },
+    "curve_at_shelf_edge": {
+      "shelfFrontFromWallMm": 250,
+      "topShelfLevelMm": 2631.3,
+      "insideProbeMm": [
+        2297.4,
+        2624.3,
+        10919.2
+      ],
+      "outsideProbeMm": [
+        2317.4,
+        2686.1,
+        10919.2
+      ],
+      "curveRadiusMm": 154.6,
+      "insideEdgeWithin12mmRoundedJoint": true,
+      "outwardCurveProbe": true
+    },
+    "projection_measurements": "studio-control/qa/QA-COUNTER-CURVE-2026-11-29/wall-projections.json"
+  },
+  "currentDressingStairsRevision": {
+    "decisions": [
+      "D-039",
+      "D-040"
+    ],
+    "checks": "model/dressing-stairs-checks.json",
+    "preservation": "model/dressing-stairs-preservation-checks.json",
+    "renders": "model/dressing-stairs-render-checks.json",
+    "summary": "Source parity275 transforms/267 meshes;86 mirror angles and73 loft angles; real controls;11 descending tread rays;2822 unrelated nodes and all11 original up-flight treads preserved exactly.",
+    "specialists": 0,
+    "limits": "CPU geometry inspection; hardware/D1/services RFI-014/017, measured stair section/actual slab opening/guard/structure RFI-019; no construction certification",
+    "git": "Uncommitted: Git object database write denied"
+  },
+  "currentWalkthroughInterface": {
+    "decision": "D-041",
+    "checks": "model/walkthrough-ui-checks.json",
+    "roomOptions": 15,
+    "preservedViews": 55,
+    "sceneAndGlbUnchanged": true,
+    "browserVisualVerification": "Blocked; no live/responsive measurements claimed",
+    "specialists": 0
+  },
+  "currentBedroom2CeilingRevision": {
+    "decision": "D-043",
+    "checks": "model/bedroom-2-ceiling-checks.json",
+    "preservation": "model/bedroom-2-ceiling-preservation-checks.json",
+    "renders": "model/bedroom-2-ceiling-render-checks.json",
+    "specialists": 0,
+    "siteHolds": [
+      "RFI-014",
+      "RFI-015"
+    ],
+    "limits": "CPU source/GLB, conservative sampled clearance and software visual inspection; no continuous hardware/site/lighting certification",
+    "supersedes": "D-042",
+    "trace": "model/bedroom-2-ceiling-reference-trace.json",
+    "passed": true,
+    "connectedPanel": 1,
+    "curvedRecesses": 2,
+    "separateCentreDisc": false,
+    "borderDownlights": 0,
+    "unaffected_nodes": 3058
+  }
 }

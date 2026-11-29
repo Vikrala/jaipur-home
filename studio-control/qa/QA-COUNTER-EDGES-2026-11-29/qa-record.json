@@ -1,0 +1,49 @@
+{
+  "schema_version": "1.0",
+  "revision_id": "D-037",
+  "authoring_specialist": "Primary assistant",
+  "independent_qa_specialist": "None;0 specialists activated",
+  "review_scope": [
+    "Common kitchen/living finished ceiling level",
+    "Exposed counter/canopy rounding",
+    "Source/GLB and preserved scene",
+    "Storage/chair controls and motion"
+  ],
+  "checks": [
+    {
+      "name": "Source hierarchy respected",
+      "status": "pass",
+      "evidence": "User correction/image, current source, living-counter-checks and preservation/renders in this folder. Site/fabrication held underRFI-014/018. Git commit blocked by read-only .git metadata."
+    },
+    {
+      "name": "Architect layout/geometry preserved or authorised",
+      "status": "pass",
+      "evidence": "User correction/image, current source, living-counter-checks and preservation/renders in this folder. Site/fabrication held underRFI-014/018. Git commit blocked by read-only .git metadata."
+    },
+    {
+      "name": "Protected decisions checked",
+      "status": "pass",
+      "evidence": "User correction/image, current source, living-counter-checks and preservation/renders in this folder. Site/fabrication held underRFI-014/018. Git commit blocked by read-only .git metadata."
+    },
+    {
+      "name": "Safety and professional-signoff boundaries stated",
+      "status": "pass-with-holds",
+      "evidence": "User correction/image, current source, living-counter-checks and preservation/renders in this folder. Site/fabrication held underRFI-014/018. Git commit blocked by read-only .git metadata."
+    },
+    {
+      "name": "Direct main-model changes traced and checked before Git commit",
+      "status": "pass",
+      "evidence": "User correction/image, current source, living-counter-checks and preservation/renders in this folder. Site/fabrication held underRFI-014/018. Git commit blocked by read-only .git metadata."
+    },
+    {
+      "name": "Artifact completeness and traceability",
+      "status": "pass",
+      "evidence": "User correction/image, current source, living-counter-checks and preservation/renders in this folder. Site/fabrication held underRFI-014/018. Git commit blocked by read-only .git metadata."
+    }
+  ],
+  "result": "author-checks-pass-with-site-holds",
+  "open_rfis": [
+    "RFI-014",
+    "RFI-018"
+  ]
+}

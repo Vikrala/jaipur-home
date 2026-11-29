@@ -1,0 +1,125 @@
+{
+  "method": "Current GLB triangles and node transforms loaded with Three.js r160 on CPU. Sampled vertical intersections inside shutter thickness/width against actual two-sided ceiling triangles indexed in a 100 mm grid; rotated master loft hinge in 101 positions over 0..1.25 rad. This checks sampled intersections, not swept-solid completeness or physical hardware.",
+  "glbSha256": "143300e9b6396c3ad241dd2dd8bd76f8094608b096a60ece439c1e3e47f128d5",
+  "glbBytes": 21237136,
+  "nodes": 2764,
+  "bufferViewsInBounds": true,
+  "masterLoftSweep": [
+    {
+      "hinge": "Master corner wardrobe south loft door",
+      "firstIntersection": null,
+      "fullOpenIntersection": null,
+      "maxOverlapAboveMm": 0
+    },
+    {
+      "hinge": "Master corner wardrobe north loft door",
+      "firstIntersection": null,
+      "fullOpenIntersection": null,
+      "maxOverlapAboveMm": 0
+    },
+    {
+      "hinge": "Master wardrobe 2 loft north hinged door",
+      "firstIntersection": null,
+      "fullOpenIntersection": null,
+      "maxOverlapAboveMm": 0
+    },
+    {
+      "hinge": "Master wardrobe 2 loft south hinged door",
+      "firstIntersection": null,
+      "fullOpenIntersection": null,
+      "maxOverlapAboveMm": 0
+    },
+    {
+      "hinge": "Master wardrobe 3 loft north hinged door",
+      "firstIntersection": null,
+      "fullOpenIntersection": null,
+      "maxOverlapAboveMm": 0
+    },
+    {
+      "hinge": "Master wardrobe 3 loft south hinged door",
+      "firstIntersection": null,
+      "fullOpenIntersection": null,
+      "maxOverlapAboveMm": 0
+    }
+  ],
+  "bedroom3ClosedLoftIntersections": [],
+  "bedroom3Nominal90DegreeSweeps": [
+    {
+      "unit": "Bedroom 3 north wardrobe 2 ft 9 in",
+      "hingeSide": "left",
+      "firstIntersection": null
+    },
+    {
+      "unit": "Bedroom 3 north wardrobe 2 ft 9 in",
+      "hingeSide": "right",
+      "firstIntersection": null
+    },
+    {
+      "unit": "Bedroom 3 north wardrobe 2 ft 9 in",
+      "hingeSide": "left",
+      "firstIntersection": null
+    },
+    {
+      "unit": "Bedroom 3 north wardrobe 2 ft 9 in",
+      "hingeSide": "right",
+      "firstIntersection": null
+    },
+    {
+      "unit": "Bedroom 3 store 2 ft (mirror on face)",
+      "hingeSide": "left",
+      "firstIntersection": null
+    },
+    {
+      "unit": "Bedroom 3 store 2 ft (mirror on face)",
+      "hingeSide": "right",
+      "firstIntersection": null
+    },
+    {
+      "unit": "Bedroom 3 south wardrobe 4 ft 3 in",
+      "hingeSide": "left",
+      "firstIntersection": null
+    },
+    {
+      "unit": "Bedroom 3 south wardrobe 4 ft 3 in",
+      "hingeSide": "right",
+      "firstIntersection": null
+    },
+    {
+      "unit": "Bedroom 3 south wardrobe 4 ft 3 in",
+      "hingeSide": "left",
+      "firstIntersection": null
+    },
+    {
+      "unit": "Bedroom 3 south wardrobe 4 ft 3 in",
+      "hingeSide": "right",
+      "firstIntersection": null
+    }
+  ],
+  "placement": {
+    "wardrobeCentreFeet": [
+      10.8325,
+      0,
+      12.962499999999999
+    ],
+    "mirrorCentreFeet": [
+      11.7225,
+      1,
+      7
+    ],
+    "stoolCentreFeet": [
+      10.95,
+      0,
+      8.62
+    ],
+    "wardrobeZFeet": [
+      9.169999999999998,
+      16.755
+    ],
+    "d1PlanBandZFeet": [
+      4.6275,
+      5.0025
+    ]
+  },
+  "browserProbe": "Fresh headless Chrome launch failed (SIGABRT); no live walkthrough execution or visual render claimed.",
+  "passed": true
+}

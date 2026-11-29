@@ -1,0 +1,87 @@
+{
+  "schema_version": "1.0",
+  "revision_id": "QA-RESIDENT-LONGEVITY-2026-11-28",
+  "authoring_specialist": "Prior maintained-model editors (Git history); none of the three QA reviewers authored this model",
+  "independent_qa_specialist": [
+    "resident_use_qa",
+    "durability_style_qa",
+    "ceiling_services_qa"
+  ],
+  "review_scope": [
+    "Whole current first-floor concept and changes since 1 November baseline b4894dc, through 027d178",
+    "Daily-use scenarios for recorded older and younger adult resident groups",
+    "Jaipur maintenance/durability and design/style coherence over 10\u201315 years",
+    "Fresh static GLB ceiling/loft interface checks and artifact traceability"
+  ],
+  "checks": [
+    {
+      "name": "Source hierarchy respected",
+      "status": "passed-with-gap",
+      "evidence": "Notion prompts read; seven Jaipur rows reference local authority. Constructed PDF/parsed geometry unchanged since b4894dc; missing kitchen elevation PPTX prevents complete elevation reconciliation."
+    },
+    {
+      "name": "Architect layout/geometry preserved or authorised",
+      "status": "passed-file-integrity-only",
+      "evidence": "git diff b4894dc..027d178 for architect-layout.pdf and plan-geometry.json is empty; no complete fresh drawing retrace claimed."
+    },
+    {
+      "name": "Protected decisions checked",
+      "status": "passed-with-site-holds",
+      "evidence": "Current D-028 sliders and D-029 northward move govern. Rejected B2 screen, no dining/handwash and constructed geometry preserved; B2 bed shift flagged for user decision rather than changed."
+    },
+    {
+      "name": "Safety and professional-signoff boundaries stated",
+      "status": "passed",
+      "evidence": "No construction, code, structure, electrical-load, fire, drainage or waterproofing certification. Existing RFIs remain open."
+    },
+    {
+      "name": "Direct main-model changes traced and checked before Git commit",
+      "status": "not-applicable",
+      "evidence": "Read-only QA; maintained model, GLB, renders and governing records not edited."
+    },
+    {
+      "name": "Artifact completeness and traceability",
+      "status": "partial",
+      "evidence": "Current source embedded in HTML and model files match manifest. Historical QA scope/counts stale, existing prose hash mismatches and missing PPTX recorded. Fresh live-browser launch failed."
+    },
+    {
+      "name": "Master loft full opening clears curved panel",
+      "status": "failed",
+      "evidence": "Q01: current GLB triangle sampling in 101 opening positions finds Wardrobe 3 south loft intersecting cloud at about58.7deg, 42.7mm of shutter above plane; full-open contact confirmed."
+    },
+    {
+      "name": "Bedroom 3 raised joinery clears PoP bands",
+      "status": "failed",
+      "evidence": "Q02: five closed loft faces intersect actual GLB band triangles. Shutter overlap above outer plane51.8mm; localized inner30.5mm."
+    },
+    {
+      "name": "Resident occupied-use and material performance",
+      "status": "site-hold",
+      "evidence": "Q03-Q12 need full-size use checks, actual hardware/appliance/material data and measured services/levels. No definitive durability lifespan or objective style score assigned."
+    }
+  ],
+  "result": "failed-model-coordination-with-site-holds",
+  "open_rfis": [
+    "RFI-001",
+    "RFI-002",
+    "RFI-003",
+    "RFI-004",
+    "RFI-005",
+    "RFI-006",
+    "RFI-009",
+    "RFI-011",
+    "RFI-012",
+    "RFI-013",
+    "RFI-014",
+    "RFI-015",
+    "RFI-017"
+  ],
+  "reviewed_commit": "027d178a1a54a7752c56087ac512633d87a27ef6",
+  "model_modified": false,
+  "git_commit_status": {
+    "new_commit": null,
+    "status": "blocked",
+    "reason": "git add of isolated QA records failed: cannot create .git/index.lock (Operation not permitted)",
+    "model_commit_reviewed": "027d178a1a54a7752c56087ac512633d87a27ef6"
+  }
+}

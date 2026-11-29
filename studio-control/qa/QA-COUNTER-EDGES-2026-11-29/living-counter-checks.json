@@ -1,0 +1,62 @@
+{
+  "date": "2026-11-29",
+  "decision": "D-037",
+  "passed": true,
+  "failures": [],
+  "sourceSha256": "ab3386e53824716a4f5e6701ce3b22796197320d6f3701f2c57e9cb742252a03",
+  "glbSha256": "2be2023029a4748a9ca6291304a18da63f4ceb0ae935f089fbc78a55ad64a0a5",
+  "glbBytes": 33994764,
+  "nodes": 2897,
+  "meshes": 1838,
+  "sourceExactComparison": {
+    "matrices": 138,
+    "meshes": 131,
+    "materialNamesAndUVs": true
+  },
+  "dimensionsMm": {
+    "width": 1500,
+    "depth": 600,
+    "top": 900,
+    "nominalBaseDepth": 500,
+    "kitchenSetback": 100,
+    "drawerBoxDepth": 432,
+    "equalDrawerHeight": 252,
+    "freePlanRadius": 60,
+    "easedEdge": 6,
+    "ceilingWhiteBand": 855,
+    "eastApproach": 1129
+  },
+  "movement": {
+    "nearbySceneMeshObstacles": 27,
+    "storageSamples": 101,
+    "storageClashes": [],
+    "stoolSamples": 101,
+    "stoolClashes": [],
+    "actualHandlersAndInterlocks": true,
+    "walkObstacles": true
+  },
+  "roundedEdges": {
+    "joineryBoxes": 105,
+    "canopyNominalRadiusMm": 12,
+    "canopyFrontCutAt1mmBelowTopMm": 7.5,
+    "canopyBackCutAt1mmBelowTopMm": 7.5,
+    "waterfallTopBottomAndReturnRays": true
+  },
+  "ceiling": {
+    "commonKitchenLivingLevelMm": 2932.2,
+    "perimeterKitchenDifferenceMm": 0,
+    "amberRecessMm": 42.7,
+    "loweredFanAndEightFittingParts": true,
+    "amberRetained": true,
+    "innerInsideOuter": true,
+    "canopyEntirelyInWhiteBand": true,
+    "fanAndPendantBoundsSeparate": true,
+    "ropeWashesInAmber": true
+  },
+  "limits": [
+    "Software geometry checks, actual source handler execution with DOM stubs and CPU-rendered views; no live WebGL or photometric test.",
+    "Sampled conservative mesh OBBs are not continuous swept-solid or site verification.",
+    "100mm setback permits partial chair tuck only; chairs must be moved before storage use.",
+    "Supports/substrate, stone build-up and rounded edge fabrication, runners/hinges/load ratings, electrical drivers and pendant/fan services remain RFI-014/RFI-018."
+  ]
+}

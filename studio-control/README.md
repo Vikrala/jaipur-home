@@ -1,6 +1,6 @@
 # Jaipur Home Design Studio Control Layer
 
-This folder makes the current house-design package safe to continue across Codex chats without repeatedly loading every artifact.
+This folder lets any agent continue the current house-design package without repeatedly loading every artifact.
 
 ## Read order
 

@@ -1,0 +1,21 @@
+{
+  "revision_id": "QA-COORDINATION-FIX-2026-11-28",
+  "agent_id": "QA-COORDINATION-FIX-2026-11-28-site-qa-01",
+  "role": "site-qa-coordinator",
+  "task_class": "routine-site-qa",
+  "risk_level": "medium",
+  "task": "Read-only regression review of user-authorised master wardrobe/mirror swap reversal and master/Bedroom3 ceiling-loft corrections; assess source/GLB equivalence, nominal shutter sweeps and any introduced room-light/camera/circulation issue; no engineering certification.",
+  "requested_tools": [
+    "read-only filesystem",
+    "read-only shell",
+    "view_image"
+  ],
+  "artifact_scope": [
+    "output/jaipur-home",
+    "studio-control/qa/QA-RESIDENT-LONGEVITY-2026-11-28",
+    "studio-control/qa/QA-COORDINATION-FIX-2026-11-28"
+  ],
+  "write_scope": "read-only",
+  "output_contract": "Report regressions or corroborated correction results, evidence, actual checks and remaining site holds. No edits.",
+  "requested_reasoning_effort": null
+}

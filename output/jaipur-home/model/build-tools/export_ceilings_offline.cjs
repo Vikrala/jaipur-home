@@ -38,11 +38,11 @@ const ropeLights=[];
 const exportScope={
  T, mat: (name, color, _rough, _metal, extra = {}) => material(name, color, extra.emissive || 0, extra.map || null),
  falseCeilingPaint: white, livingCeilingPaint:white, ivory:white, coveGlow: warm, kitchenWallCabinetDepth:1.20,
- P:{rooms:plan.rooms},scene:{add(){}},roomLights:ropeLights,ceilings: {}, mesh, lineTube,
+ P:{rooms:plan.rooms},px:p=>(p-192.36)/16,pz:p=>(p-74.88)/16,scene:{add(){}},roomLights:ropeLights,ceilings: new T.Group(), mesh, lineTube,
  ceilingRing: () => {} // Existing Bedroom 2 wardrobe band is preserved in the base GLB.
 };
-vm.runInNewContext(source.slice(start, end)+';globalThis.ceilingContours={livingOuter,livingInner,kitchenDownlightCentres};', exportScope);
-const {livingOuter,livingInner,kitchenDownlightCentres}=exportScope.ceilingContours;
+vm.runInNewContext(source.slice(start, end)+';globalThis.ceilingContours={livingOuter,livingInner,kitchenDownlightCentres,bedroom3Layout,livingCounterLayout};', exportScope);
+const {livingOuter,livingInner,kitchenDownlightCentres,bedroom3Layout,livingCounterLayout}=exportScope.ceilingContours;
 function roomPlane(name, polygon, y, finish) {
  const shape=new T.Shape();polygon.forEach(([x,z],i)=>i?shape.lineTo(x,-z):shape.moveTo(x,-z));shape.closePath();
  const object=mesh(new T.ShapeGeometry(shape),finish,null,name);object.rotation.x=-Math.PI/2;object.position.y=y;
@@ -68,7 +68,7 @@ function cluster(name, x, z, count, level) {
   globe.scale.set(.38, .38, .38);
  }
 }
-cluster('Bedroom 3 hanging cluster', 21, 47.3, 4, 9.66);
+
 function fan(label,x,z,ceiling) {
  const dark=material(label+' dark finish','#54504b'),y=ceiling-1.08;
  cylinder(label+' downrod',.045,.75,x,y+.63,z,dark);
@@ -78,7 +78,8 @@ function fan(label,x,z,ceiling) {
   blade.position.set(x+.8*Math.cos(i*2*Math.PI/3),y,z+.8*Math.sin(i*2*Math.PI/3));blade.rotation.y=-i*2*Math.PI/3;
  }
 }
-fan('Drawing room centre ceiling fan',13,29.65,9.78);
+fan('Bedroom 3 ceiling fan',bedroom3Layout.fan.x,bedroom3Layout.fan.z,9.78);
+fan('Drawing room centre ceiling fan',livingCounterLayout.fanX,livingCounterLayout.fanZ,livingCounterLayout.ceilingY);
 fan('Kitchen fan',7.6,43.7,9.62);
 const kitchenTrim=material('Ivory skirting and trim','#ded6c9');
 const kitchenLED=material('Warm diffused light','#ffe8c7','#ffe2b9');
@@ -86,6 +87,16 @@ for(const [x,z] of kitchenDownlightCentres){
  cylinder('Kitchen recessed downlight trim',.17,.045,x,9.595,z,kitchenTrim);
  cylinder('Kitchen recessed downlight LED',.13,.018,x,9.564,z,kitchenLED);
 }
+for(const fitting of bedroom3Layout.ceilingFittings){
+ const h=bedroom3Layout.height+.005,surface=fitting.kind==='surface';
+ cylinder(fitting.name+' trim',surface?.40:.17,surface?.08:.045,fitting.x,h-(surface?.04:.025),fitting.z,kitchenTrim);
+ cylinder(fitting.name+' LED',surface?.32:.13,surface?.025:.018,fitting.x,h-(surface?.09:.056),fitting.z,kitchenLED);
+}
+// D-042: fan and border fittings in ceiling-only previews use the maintained source too.
+const b2Preview=require('./evaluate_bedroom2_ceiling.cjs')(T);b2Preview.fixtures.group.updateMatrixWorld(true);
+b2Preview.fixtures.group.traverse(o=>{if(!o.isMesh)return;const m=o.material.clone();m.map=null;if(m.emissive.getHex()===0)m.emissiveIntensity=0;const copy=new T.Mesh(o.geometry.clone().applyMatrix4(o.matrixWorld),m);copy.name=o.name;copy.updateMatrix();meshes.push(copy);});
+// Share evaluated source geometry with offline rebuilds; importing never writes files.
+if(require.main!==module){module.exports={T,meshes,plan,source,livingCounterLayout,livingOuter,livingInner};return;}
 // Subsequent exports trim this tool's previous append before replacing it.
 const raw = fs.readFileSync(glbPath);
 if (raw.toString('ascii', 0, 4) !== 'glTF') throw new Error('Invalid GLB input');
@@ -247,7 +258,7 @@ for (const [filename, title, [x0,z0,x1,z1], match] of views) {
  const cx=(x0+x1)/2,cz=(z0+z1)/2;
  const camera = new T.PerspectiveCamera(63, 1.5, .1, 100);
  camera.position.set(cx-.7, -9.0, cz+1.0);camera.lookAt(cx, 9.65, cz);camera.updateMatrixWorld();camera.updateProjectionMatrix();
- const points = [[x0,z0],[x1,z0],[x1,z1],[x0,z1]].map(([x,z]) => new T.Vector3(x,9.78,z).project(camera));
+ const points = [[x0,z0],[x1,z0],[x1,z1],[x0,z1]].map(([x,z]) => new T.Vector3(x,filename==='drawing-room-ceiling'?livingCounterLayout.ceilingY:9.78,z).project(camera));
  context.beginPath();points.forEach((p,i)=>i?context.lineTo((p.x+1)*750,(1-p.y)*500):context.moveTo((p.x+1)*750,(1-p.y)*500));context.closePath();
  context.fillStyle=filename==='kitchen-ceiling'?'#ad9e89':'#ddd5c9';
  context.fill();context.strokeStyle='#b9ab98';context.lineWidth=8;context.stroke();
@@ -274,7 +285,7 @@ for (const [filename, title, [x0,z0,x1,z1], match] of views) {
   context.strokeStyle=fill;context.lineWidth=1.2;context.stroke();
  }
  if(filename==='drawing-room-ceiling'){
-  const project=(x,z)=>{const p=new T.Vector3(x,9.92,z).project(camera);return [(p.x+1)*750,(1-p.y)*500];};
+  const project=(x,z)=>{const p=new T.Vector3(x,livingCounterLayout.amberY,z).project(camera);return [(p.x+1)*750,(1-p.y)*500];};
   onyxOverlay(context,project);recessedRevealShadow(context,project);
  }
  context.fillStyle='rgba(35,31,27,.83)';context.fillRect(0,0,1500,88);
@@ -288,7 +299,7 @@ for (const [filename, title, [x0,z0,x1,z1], match] of views) {
 const sheet = createCanvas(1460, 1810), pen = sheet.getContext('2d');
 pen.fillStyle = '#f7f4ef'; pen.fillRect(0, 0, 1460, 1810);
 pen.fillStyle = '#34312d'; pen.font = 'bold 39px sans-serif'; pen.fillText('FIRST FLOOR  |  REFLECTED CEILING CONCEPT', 65, 72);
-pen.font = '22px sans-serif'; pen.fillStyle = '#756e66'; pen.fillText('Client PDF ceiling patterns · visual layout · 27 November 2026', 67, 110);
+pen.font = '22px sans-serif'; pen.fillStyle = '#756e66'; pen.fillText('Client PDF ceiling patterns · joinery clearance update · 28 November 2026', 67, 110);
 const sx = x => 82 + x * 25, sz = z => 165 + z * 25;
 for (const room of plan.rooms) {
  pen.beginPath();room.polygon.forEach(([x,z],i)=>i?pen.lineTo(sx(x),sz(z)):pen.moveTo(sx(x),sz(z)));pen.closePath();
@@ -317,7 +328,10 @@ for(const {pts,fill} of planTriangles){
  pen.fillStyle=fill;pen.fill();pen.strokeStyle=fill;pen.lineWidth=.8;pen.stroke();
 }
 onyxOverlay(pen,(x,z)=>[sx(x),sz(z)]);
-const captions=[['master','MASTER · curved PoP'],['bedroom-2','BEDROOM 2 · flowing ribs'],['living','DRAWING · veined ring + fan'],['kitchen','KITCHEN · starts at cabinets'],['bedroom-3','BEDROOM 3 · rounded steps']];
+// D-036 actual canopy footprint in the widened white band, with its two counter pendants.
+{const L=livingCounterLayout;pen.fillStyle='#76513b';pen.fillRect(sx(L.x0),sz(L.z0),sx(L.x1)-sx(L.x0),sz(L.z1)-sz(L.z0));pen.strokeStyle='#d6b78a';pen.lineWidth=2;pen.strokeRect(sx(L.x0),sz(L.z0),sx(L.x1)-sx(L.x0),sz(L.z1)-sz(L.z0));for(const x of [L.x0+650/304.8,L.x0+1210/304.8]){pen.beginPath();pen.arc(sx(x),sz((L.z0+L.z1)/2),4,0,Math.PI*2);pen.fillStyle='#ffe3b1';pen.fill();}}
+
+const captions=[['master','MASTER · curved PoP'],['bedroom-2','BEDROOM 2 · reference panel + fan'],['living','DRAWING · veined ring + fan'],['kitchen','KITCHEN · starts at cabinets'],['bedroom-3','BEDROOM 3 · rounded steps']];
 pen.font='16px sans-serif';
 for(const [id,label] of captions){
  const room=plan.rooms.find(r=>r.id===id),xs=room.polygon.map(p=>p[0]),zs=room.polygon.map(p=>p[1]);
@@ -328,7 +342,7 @@ for(const [id,label] of captions){
 }
 pen.fillStyle='#33302d';pen.font='bold 27px sans-serif';pen.fillText('CEILING KEY',825,230);
 pen.font='20px sans-serif';
-const legend=[['#fffdf9','Drawing · level white fields'],['#b9874f','Drawing · recessed amber onyx'],['#fffdf9','Other white gypsum / PoP'],['#e4ac66','Concealed warm light lines'],['#5b544c','Fan and pendant fittings']];
+const legend=[['#fffdf9','Drawing · level white fields'],['#b9874f','Drawing · recessed amber onyx'],['#fffdf9','Other white gypsum / PoP'],['#e4ac66','Concealed warm light lines'],['#5b544c','Fan and pendant fittings'],['#76513b','Counter canopy · white band']];
 legend.forEach(([color,label],i)=>{const y=285+i*62;pen.fillStyle=color;pen.fillRect(828,y-21,54,22);pen.strokeStyle='#b5a99c';pen.strokeRect(828,y-21,54,22);pen.fillStyle='#45403a';pen.fillText(label,901,y-3);});
 pen.fillStyle='#33302d';pen.font='bold 25px sans-serif';pen.fillText('SITE HOLD',825,625);
 pen.font='19px sans-serif';pen.fillStyle='#68625a';

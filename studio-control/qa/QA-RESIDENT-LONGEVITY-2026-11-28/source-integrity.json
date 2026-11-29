@@ -1,0 +1,538 @@
+{
+  "reviewed_commit": "027d178a1a54a7752c56087ac512633d87a27ef6",
+  "captured_at": "2026-11-28T14:47:52.474409+00:00",
+  "artifacts": [
+    {
+      "id": "project-persona",
+      "path": "AGENTS.md",
+      "exists": true,
+      "sha256": "a95f2d6176d63a1b265941418aa9e6235fea9d47b81b64a190532dd52fd93887",
+      "matches_manifest": false
+    },
+    {
+      "id": "design-handoff",
+      "path": "docs/PROJECT_HANDOFF.md",
+      "exists": true,
+      "sha256": "48c6a20822602d3409d6ee598518a5239faefca9c3fc3b43021f28ef3f5306a9",
+      "matches_manifest": false
+    },
+    {
+      "id": "design-state",
+      "path": "docs/LATEST_COMPLETE_HOUSE_DESIGN.json",
+      "exists": true,
+      "sha256": "36bb35e3fd6559b6a38a0f5700902932d8a2d0c976b2191c5c753d675b541a42",
+      "matches_manifest": true
+    },
+    {
+      "id": "architect-layout",
+      "path": "output/jaipur-home/architect-layout.pdf",
+      "exists": true,
+      "sha256": "b3ee9caf6fca59c4d087539cc309e0b6d975ef80b0f1126912576f889dd0c90f",
+      "matches_manifest": true
+    },
+    {
+      "id": "plan-geometry",
+      "path": "output/jaipur-home/model/plan-geometry.json",
+      "exists": true,
+      "sha256": "e1deccb37655369d086923ddaa645c3c48fc297a98a62a8c9b60609cf81669f3",
+      "matches_manifest": true
+    },
+    {
+      "id": "baseline-readme",
+      "path": "output/jaipur-home/README.md",
+      "exists": true,
+      "sha256": "90742dd53b0b67a6cf35ff69f4d3ff63e86aae07cd52474f4385414f8f4c971b",
+      "matches_manifest": true
+    },
+    {
+      "id": "baseline-changelog",
+      "path": "output/jaipur-home/CHANGELOG.md",
+      "exists": true,
+      "sha256": "896e8cb3db64a04a83825a99fe6bdccde966b2f28f27ba628e12f125070a7e78",
+      "matches_manifest": false
+    },
+    {
+      "id": "baseline-qa",
+      "path": "output/jaipur-home/model/quality-checks.json",
+      "exists": true,
+      "sha256": "99088b5ee12830bddc8ea5012169a34be8e4b89ba1bb1b2628ea0bbe3b517ea7",
+      "matches_manifest": true
+    },
+    {
+      "id": "kitchen-elevation",
+      "path": "Kitchen-editable-layout-vivek.pptx",
+      "exists": false,
+      "sha256": null,
+      "matches_manifest": false
+    },
+    {
+      "id": "kitchen-reference",
+      "path": "output/jaipur-home/renders/approved-kitchen-reference.png",
+      "exists": true,
+      "sha256": "548081a390dd4e0157a5d1f79c36a3032bfa7b76b46e1fd83cb7dbe26b7c910f",
+      "matches_manifest": true
+    },
+    {
+      "id": "hall-puja-selection",
+      "path": "output/hall-concepts/final-selection/final-specification.md",
+      "exists": true,
+      "sha256": "99eb7a9e6915b97cc9fcb388a331c20ef0ee81e7209d1860c1156b36a043fffa",
+      "matches_manifest": true
+    },
+    {
+      "id": "model-routing-policy",
+      "path": "studio-control/model-policy.json",
+      "exists": true,
+      "sha256": "626cca1650872240aece9224812ff10b103357ef03c19ec32813d0f16c32c12c",
+      "matches_manifest": true
+    },
+    {
+      "id": "interior.js",
+      "path": "output/jaipur-home/model/interior.js",
+      "exists": true,
+      "sha256": "6bb0af61be9fad4a7dbaf9a757b5074741299c9602186d1e56768dd998477990",
+      "matches_manifest": true
+    },
+    {
+      "id": "jaipur-first-floor.glb",
+      "path": "output/jaipur-home/model/jaipur-first-floor.glb",
+      "exists": true,
+      "sha256": "87093ed630a98bd6f3ef0d60eee0d4c89c4c3f487045b9d8e8ec6e2ef936ca02",
+      "matches_manifest": true
+    },
+    {
+      "id": "walkthrough.html",
+      "path": "output/jaipur-home/walkthrough.html",
+      "exists": true,
+      "sha256": "fd38f2f495b58e5fb46880f8d3a0c6746159ded005571cd51fc40ebe44213542",
+      "matches_manifest": true
+    },
+    {
+      "id": "rfis.json",
+      "path": "studio-control/rfis.json",
+      "exists": true,
+      "sha256": "f80a0662cc8e96b9b68ec10dcc3736a881c04e0f95d9c32b33ce6f0357176561",
+      "matches_manifest": true
+    },
+    {
+      "id": "floor-tile-image",
+      "path": "output/jaipur-home/model/floor-tile-reference.png",
+      "exists": true,
+      "sha256": "cbfb5b495c8339e1d6147720d81285fac028bf5f2386d596c1261f847a5ca1bd",
+      "matches_manifest": true
+    },
+    {
+      "id": "floor-tile-data",
+      "path": "output/jaipur-home/model/floor-tile-data.js",
+      "exists": true,
+      "sha256": "18aec601846177d58edcb14f9cb6d1dba24f737e2541cf446973eca7fec29c14",
+      "matches_manifest": true
+    },
+    {
+      "id": "floor-tile-render-check",
+      "path": "output/jaipur-home/model/floor-tile-render-check.json",
+      "exists": true,
+      "sha256": "7c090fd10fc27ac66cd7e813c42b1262e9eeb935b54fb4e646ac4f6ea3b6adf3",
+      "matches_manifest": true
+    },
+    {
+      "id": "walkthrough-template",
+      "path": "output/jaipur-home/walkthrough.template.html",
+      "exists": true,
+      "sha256": "60efc6d5b187bad95f12dbc47bb6292fa67afb774c15c6f4d1f490c001d36393",
+      "matches_manifest": true
+    },
+    {
+      "id": "main-index",
+      "path": "output/jaipur-home/index.html",
+      "exists": true,
+      "sha256": "039674ffb9c46388e63ad14b9aeccac53eee6374a9a563325869298c8d7c27f2",
+      "matches_manifest": true
+    },
+    {
+      "id": "floor-tile-source-photo",
+      "path": "output/jaipur-home/floor-tile-showroom-source.HEIC",
+      "exists": true,
+      "sha256": "2e109d42a86ebfa46e10190feb8f97afe0daad659b75079c8c5963f36a029650",
+      "matches_manifest": true
+    },
+    {
+      "id": "texture-recipe",
+      "path": "output/jaipur-home/model/realism.js",
+      "exists": true,
+      "sha256": "911f606c06ca1626f9e1a22f167e43e86112c5a054c2816a02ca1c9989df2858",
+      "matches_manifest": true
+    },
+    {
+      "id": "baked-textures",
+      "path": "output/jaipur-home/model/textures-baked.js",
+      "exists": true,
+      "sha256": "dd5050106de31801b392365af68d33f54ae9b071a3037d3cdfd10a072c5d9225",
+      "matches_manifest": true
+    },
+    {
+      "id": "texture-bake-tool",
+      "path": "output/jaipur-home/model/build-tools/bake.cjs",
+      "exists": true,
+      "sha256": "6cb24a962e666c8b80e3356955fabe1711f05bbb85ca5a5a6d79ce0a6c1a1df1",
+      "matches_manifest": true
+    },
+    {
+      "id": "texture-qa",
+      "path": "studio-control/qa/QA-TEXTURES-2026-11-01/QA-REPORT.md",
+      "exists": true,
+      "sha256": "4cc70d4424e545abeb2b36d61e312283558ca89b5a9e1932991f120e820ab814",
+      "matches_manifest": false
+    },
+    {
+      "id": "false-ceiling-plan",
+      "path": "output/jaipur-home/renders/false-ceiling-reflected-plan.png",
+      "exists": true,
+      "sha256": "b73917adfdc3f57a51b33da3b2e21bdc130b8b62ddd3e98c31ce3c5fccad9f98",
+      "matches_manifest": true
+    },
+    {
+      "id": "false-ceiling-checks",
+      "path": "output/jaipur-home/model/false-ceiling-checks.json",
+      "exists": true,
+      "sha256": "3049e06300eaaae1cfd3b96799ea9eb780fef3ff377d388fc319e09e0ace1258",
+      "matches_manifest": true
+    },
+    {
+      "id": "living-table-reference",
+      "path": "output/jaipur-home/living-table-reference.png",
+      "exists": true,
+      "sha256": "176766f81e5f10622d3550a6a54de2fc3083916bd8836c3678660d93e8f6730f",
+      "matches_manifest": true
+    },
+    {
+      "id": "living-table-detail",
+      "path": "output/jaipur-home/renders/living-table-detail.png",
+      "exists": true,
+      "sha256": "5e350b2128acc2a178e3930754fc52d2acf0c2f3c10f1b64f2a3113b18ba770e",
+      "matches_manifest": true
+    },
+    {
+      "id": "living-table-checks",
+      "path": "output/jaipur-home/model/living-table-checks.json",
+      "exists": true,
+      "sha256": "67521ac8860427123a5b5672fb5d134d8bc830a87ebad3bc016fcffa8b72aaab",
+      "matches_manifest": true
+    },
+    {
+      "id": "render_living_table",
+      "path": "output/jaipur-home/model/build-tools/render_living_table.cjs",
+      "exists": true,
+      "sha256": "fcd395972932b87e31bc1701b3621032637a9ce9d1b8ca0704fb384e838b7928",
+      "matches_manifest": true
+    },
+    {
+      "id": "living-table-underframe",
+      "path": "output/jaipur-home/renders/living-table-underframe.png",
+      "exists": true,
+      "sha256": "d3407916e07870da3a8a8a7a6dfef3627db861a96fb2afbb33b133ed18a6322c",
+      "matches_manifest": true
+    },
+    {
+      "id": "living-without-rug",
+      "path": "output/jaipur-home/renders/living-without-rug.png",
+      "exists": true,
+      "sha256": "95904704f3e6c0f351882e77e0e5df80be8bc339e8daa9cbec5c78ab453362e3",
+      "matches_manifest": true
+    },
+    {
+      "id": "bedroom-2-wardrobe-corner-sketch-2026-11-01",
+      "path": "output/jaipur-home/concepts/bedroom-2-wardrobe-corner-sketch-2026-11-01.png",
+      "exists": true,
+      "sha256": "15a6d5ded71aa3175b3b90721017d256c8a23d21dc0f1e7d22cf69fb395e6c2c",
+      "matches_manifest": true
+    },
+    {
+      "id": "README",
+      "path": "output/jaipur-home/concepts/README.md",
+      "exists": true,
+      "sha256": "0e1494c0073d9d544aaaf7a87a0fdf11dea23d1e619fd89433962a0d7fda1c3a",
+      "matches_manifest": true
+    },
+    {
+      "id": "bedroom-2-wardrobe-corner-sketch-v2",
+      "path": "output/jaipur-home/concepts/bedroom-2-wardrobe-corner-sketch-2026-11-01-v2.png",
+      "exists": true,
+      "sha256": "5d34a3a52c3a9be086ba38011d784ebc323fdb9f71dc593dcdff12afaf133c0a",
+      "matches_manifest": true
+    },
+    {
+      "id": "bedroom-2-sliding-wardrobe-loft-sketch",
+      "path": "output/jaipur-home/concepts/bedroom-2-sliding-wardrobe-loft-sketch-2026-11-01.png",
+      "exists": true,
+      "sha256": "d68aeee58da76b0ed267c7abfda5b0521966f1f5268397be1c2e97771ec37d7a",
+      "matches_manifest": true
+    },
+    {
+      "id": "bedroom-2-sliding-wardrobe-two-bays-sketch",
+      "path": "output/jaipur-home/concepts/bedroom-2-sliding-wardrobe-two-bays-sketch-2026-11-01.png",
+      "exists": true,
+      "sha256": "47f4c2d922ab44887f09841150f01481ac0fc08c86d486be5e304e1f29908cc2",
+      "matches_manifest": true
+    },
+    {
+      "id": "bedroom-2-two-sliding-doors-closed",
+      "path": "output/jaipur-home/concepts/bedroom-2-two-sliding-doors-closed-2026-11-01.png",
+      "exists": true,
+      "sha256": "2451cf9f3ed8d8489f2c6eeebe8ed565973fd09bb7ad033fb9e32cd23f2d3822",
+      "matches_manifest": true
+    },
+    {
+      "id": "bedroom-2-two-sliding-doors-right-open",
+      "path": "output/jaipur-home/concepts/bedroom-2-two-sliding-doors-right-open-2026-11-01.png",
+      "exists": true,
+      "sha256": "5914c06e8ada86103b70dfc8e3e6177c794406cd8644ea2b50c22a25c95136d7",
+      "matches_manifest": true
+    },
+    {
+      "id": "bedroom-2-hinged-loft-closed",
+      "path": "output/jaipur-home/concepts/bedroom-2-hinged-loft-closed-2026-11-01.png",
+      "exists": true,
+      "sha256": "9e3c116a8ce6fa59252be771edf6c3eab6b2db3043a93f73ee0f1e6536e450e0",
+      "matches_manifest": true
+    },
+    {
+      "id": "bedroom-2-hinged-loft-right-open",
+      "path": "output/jaipur-home/concepts/bedroom-2-hinged-loft-right-open-2026-11-01.png",
+      "exists": true,
+      "sha256": "bca42d7b328538a80a0dd742faecb27bca3b96593a9e5f0fe0f401c8d1d63ab2",
+      "matches_manifest": true
+    },
+    {
+      "id": "bedroom-2-wardrobe-qa",
+      "path": "output/jaipur-home/model/bedroom-2-wardrobe-checks.json",
+      "exists": true,
+      "sha256": "049f9e911ef63f9865e407f7a1c2e9d7f84ac08910482f86d39665e6f5a658cf",
+      "matches_manifest": true
+    },
+    {
+      "id": "bedroom-2-render-tool",
+      "path": "output/jaipur-home/model/build-tools/render_bedroom2.cjs",
+      "exists": true,
+      "sha256": "c70a4a0f540808b5eba99808a827bcae59abeda43fb83e5300f54e3d289c04e5",
+      "matches_manifest": true
+    },
+    {
+      "id": "bedroom-2-wardrobe-closed-render",
+      "path": "output/jaipur-home/renders/bedroom-2-wardrobe-closed.png",
+      "exists": true,
+      "sha256": "51bbe4481ee027a57668aca65447a5b18fab8b283f1b0ee428c97156f09247d0",
+      "matches_manifest": true
+    },
+    {
+      "id": "bedroom-2-wardrobe-right-open-render",
+      "path": "output/jaipur-home/renders/bedroom-2-wardrobe-right-open.png",
+      "exists": true,
+      "sha256": "bc38472dde5490c5428d3b2a89f060e6905fec63e8ccdb3252568b86545c31db",
+      "matches_manifest": true
+    },
+    {
+      "id": "bedroom-2-ceiling-render",
+      "path": "output/jaipur-home/renders/bedroom-2-ceiling-and-upper-storage.png",
+      "exists": true,
+      "sha256": "9a6fc1f3eaf8a54e3aa569e39b23b520dceef1240a3858a39f877fe4fc0970b2",
+      "matches_manifest": true
+    },
+    {
+      "id": "current-overview-render",
+      "path": "output/jaipur-home/renders/overview.png",
+      "exists": true,
+      "sha256": "282d17f57c43d68d5bab9b64b9ad1513401e2a3b228c8f274d8406b477ea8a71",
+      "matches_manifest": true
+    },
+    {
+      "id": "current-bedroom-2-render",
+      "path": "output/jaipur-home/renders/bedroom-2.png",
+      "exists": true,
+      "sha256": "cfe22876b80d34b4510a14d29b8eaa8995f15c92965715a2eb912e9cdc5296cd",
+      "matches_manifest": true
+    },
+    {
+      "id": "decision-log",
+      "path": "studio-control/decision-log.json",
+      "exists": true,
+      "sha256": "a97c408e57006d459125b4eafeced8c8adb0a8caddaf12cd5db195ec1f80343a",
+      "matches_manifest": true
+    },
+    {
+      "id": "project-state",
+      "path": "studio-control/project-state.json",
+      "exists": true,
+      "sha256": "61d482e3ff901b2f2b98b9f408dfe34f93a4ef6ba5931198c0fbe49bc0e74c99",
+      "matches_manifest": true
+    },
+    {
+      "id": "drawing-room-ceiling",
+      "path": "output/jaipur-home/renders/drawing-room-ceiling.png",
+      "exists": true,
+      "sha256": "9bf4bfb5cebda442e8e8a0232e544f83fa733fb37b4ddb1ae77b0eb4355e7f1d",
+      "matches_manifest": true
+    },
+    {
+      "id": "master-ceiling",
+      "path": "output/jaipur-home/renders/master-ceiling.png",
+      "exists": true,
+      "sha256": "f9f441222d68b1fecb12fcb4fa7dbbb8a295931f99484f9f23b8799755041dec",
+      "matches_manifest": true
+    },
+    {
+      "id": "bedroom-2-wave-ceiling",
+      "path": "output/jaipur-home/renders/bedroom-2-wave-ceiling.png",
+      "exists": true,
+      "sha256": "6cfc6963413ec997b67d350ad08ef7cc4a3d0dec08328d18f7081a73c1c4f65f",
+      "matches_manifest": true
+    },
+    {
+      "id": "bedroom-3-ceiling",
+      "path": "output/jaipur-home/renders/bedroom-3-ceiling.png",
+      "exists": true,
+      "sha256": "02f69cdb22bc7ddcdaf49080dcbebb6ffeeeda744dcc096f0b349675dfae7f9f",
+      "matches_manifest": true
+    },
+    {
+      "id": "kitchen-ceiling",
+      "path": "output/jaipur-home/renders/kitchen-ceiling.png",
+      "exists": true,
+      "sha256": "9c9eb23f677c961176d3db1c67923227a482b731bbd5082ceb35fa682889c0a9",
+      "matches_manifest": true
+    },
+    {
+      "id": "export_ceilings_offline",
+      "path": "output/jaipur-home/model/build-tools/export_ceilings_offline.cjs",
+      "exists": true,
+      "sha256": "59302b3fa26ecc7cef483c112a8fbe13d9e90196889693d0f4b653f73090713f",
+      "matches_manifest": true
+    },
+    {
+      "id": "qa-record",
+      "path": "studio-control/qa/QA-CEILING-2026-11-27/qa-record.json",
+      "exists": true,
+      "sha256": "33abbce23c7be3379aedc887ade926f3d67eff92a9f3d5ed0955a27374a93fdc",
+      "matches_manifest": true
+    },
+    {
+      "id": "RUN-CEILING-2026-11-27-site-qa-01",
+      "path": "studio-control/agent-runs/RUN-CEILING-2026-11-27-site-qa-01.json",
+      "exists": true,
+      "sha256": "e849bc917dbe9c6dea3f2fc3bfe0c9ae2b4280b4b379ae8d351691ee9962dd57",
+      "matches_manifest": true
+    },
+    {
+      "id": "RUN-CEILING-2026-11-27-site-qa-02",
+      "path": "studio-control/agent-runs/RUN-CEILING-2026-11-27-site-qa-02.json",
+      "exists": true,
+      "sha256": "575d961001797313d479ce668943e8ebbac5d25d59e9ed168ccdfeb98ae5c6d5",
+      "matches_manifest": true
+    },
+    {
+      "id": "RUN-CEILING-2026-11-27-site-qa-03",
+      "path": "studio-control/agent-runs/RUN-CEILING-2026-11-27-site-qa-03.json",
+      "exists": true,
+      "sha256": "36fd6ab31e9880ac4d37b356f378878043c9114961f30cec55cc64167b4843fe",
+      "matches_manifest": true
+    },
+    {
+      "id": "master-bedroom-wardrobe-checks",
+      "path": "output/jaipur-home/model/master-bedroom-wardrobe-checks.json",
+      "exists": true,
+      "sha256": "e45136836c5aedb09f1bcb7ae765e1fa854c3581305cd28c2f5f3f6bc7e82e90",
+      "matches_manifest": true
+    },
+    {
+      "id": "master-render",
+      "path": "output/jaipur-home/renders/master.png",
+      "exists": true,
+      "sha256": "433b2a9a18fb21078fe5b134a81250c66ae6329b785dd43a2421b9fa960c6245",
+      "matches_manifest": true
+    },
+    {
+      "id": "master-reverse-render",
+      "path": "output/jaipur-home/renders/master-reverse.png",
+      "exists": true,
+      "sha256": "9b310c863b37d7a9359ea5401303ba021c1dc48c18eb1b1a409778898e5dc07f",
+      "matches_manifest": true
+    },
+    {
+      "id": "master-d1-render",
+      "path": "output/jaipur-home/renders/master-d1.png",
+      "exists": true,
+      "sha256": "51a00c2a3ecf9fc63d87be2847b6db5d5f56f80758c04b9894e08a2bfe738374",
+      "matches_manifest": true
+    },
+    {
+      "id": "master-wardrobe-open-render",
+      "path": "output/jaipur-home/renders/master-wardrobe-open.png",
+      "exists": true,
+      "sha256": "af9ec70d3bb8de1b5a427efea2cb911b909d47b53bd199ed6c73f72000ae8b1b",
+      "matches_manifest": true
+    },
+    {
+      "id": "master-sketch-v2",
+      "path": "output/jaipur-home/concepts/master-bedroom-three-wardrobe-sketch-2026-11-28-v2.png",
+      "exists": true,
+      "sha256": "9381f9aadf8247dca1f8701421efc96c963f2ab678f713e307f7e009e8dd85ae",
+      "matches_manifest": true
+    },
+    {
+      "id": "master-sketch-v1",
+      "path": "output/jaipur-home/concepts/master-bedroom-three-wardrobe-sketch-2026-11-28.png",
+      "exists": true,
+      "sha256": "e86a631fad9916ef5c779c99dec8145c0811895bccc0a8a8012f2eb9ae38b5ae",
+      "matches_manifest": true
+    },
+    {
+      "id": "master-hinged-swing-check",
+      "path": "output/jaipur-home/concepts/master-bedroom-hinged-door-swing-check-2026-11-28.png",
+      "exists": true,
+      "sha256": "22d2fd744cfed179dd88ad771390c6d028d86fe91334b7322f17731209da33c2",
+      "matches_manifest": true
+    },
+    {
+      "id": "qa-record-master",
+      "path": "studio-control/qa/QA-MASTER-2026-11-28/qa-record.json",
+      "exists": true,
+      "sha256": "c54c1cf3b5661d2e24b36187b182d5d2d063176cb9248ac44ad0da5a11a5c6ed",
+      "matches_manifest": true
+    },
+    {
+      "id": "master-door-render",
+      "path": "output/jaipur-home/renders/master-door.png",
+      "exists": true,
+      "sha256": "f3c387ff5f4b6e75e80143c56a8894cccb50b8eb49894ace6d8938075a48ef5e",
+      "matches_manifest": true
+    },
+    {
+      "id": "master-plan-rev3",
+      "path": "output/jaipur-home/concepts/master-bedroom-plan-rev3-2026-11-28.png",
+      "exists": true,
+      "sha256": "2a1b908803212936392af2fc5127d747adbdb2099726cc8b518a011ffbe330a0",
+      "matches_manifest": true
+    },
+    {
+      "id": "master-corner-wardrobe-render",
+      "path": "output/jaipur-home/renders/master-corner-wardrobe.png",
+      "exists": true,
+      "sha256": "f5ba25753ddb350ad6ce402c249c8414d8a9a1e1cf69b194d6d8b569e829d3b5",
+      "matches_manifest": true
+    },
+    {
+      "id": "master-corner-wardrobe-open-render",
+      "path": "output/jaipur-home/renders/master-corner-wardrobe-open.png",
+      "exists": true,
+      "sha256": "3d2bf25420ebffa38009023a2d2139b84cec0d8a6e3bde6f1976c90254d71843",
+      "matches_manifest": true
+    },
+    {
+      "id": "master-mirror-render",
+      "path": "output/jaipur-home/renders/master-mirror.png",
+      "exists": true,
+      "sha256": "7b8940d1ab5bc9a0a12c1fe09af6675018e3cb643b03d8c4208ba7f21a269ac8",
+      "matches_manifest": true
+    }
+  ]
+}

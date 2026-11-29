@@ -1,0 +1,48 @@
+{
+  "decision": "D-038",
+  "date": "2026-11-29",
+  "work_mode": "User-authorised direct maintained-model correction and measurements",
+  "sources": [
+    "User supplied image/correction",
+    "Current model and formerR019 GLB"
+  ],
+  "specialists_activated": 0,
+  "files_changed": [
+    "docs/LATEST_COMPLETE_HOUSE_DESIGN.json",
+    "docs/PROJECT_HANDOFF.md",
+    "output/jaipur-home/CHANGELOG.md",
+    "output/jaipur-home/README.md",
+    "output/jaipur-home/model/build-tools/check_counter_preserved_scene.py",
+    "output/jaipur-home/model/build-tools/check_living_counter.cjs",
+    "output/jaipur-home/model/build-tools/rebuild_coordination.cjs",
+    "output/jaipur-home/model/interior.js",
+    "output/jaipur-home/model/jaipur-first-floor.glb",
+    "output/jaipur-home/model/living-counter-checks.json",
+    "output/jaipur-home/model/living-counter-preservation-checks.json",
+    "output/jaipur-home/model/living-counter-render-checks.json",
+    "output/jaipur-home/model/quality-checks.json",
+    "output/jaipur-home/renders/living-counter-ceiling.png",
+    "output/jaipur-home/renders/living-counter-kitchen.png",
+    "output/jaipur-home/renders/living-counter-rounded-end.png",
+    "output/jaipur-home/renders/living-counter-storage-open.png",
+    "output/jaipur-home/renders/living-counter.png",
+    "output/jaipur-home/walkthrough.html",
+    "studio-control/artifact-manifest.json",
+    "studio-control/decision-log.json",
+    "studio-control/project-state.json",
+    "studio-control/qa/QA-COUNTER-CURVE-2026-11-29/QA-REPORT.md",
+    "studio-control/qa/QA-COUNTER-CURVE-2026-11-29/delivery-files.json",
+    "studio-control/qa/QA-COUNTER-CURVE-2026-11-29/living-counter-checks.json",
+    "studio-control/qa/QA-COUNTER-CURVE-2026-11-29/living-counter-preservation-checks.json",
+    "studio-control/qa/QA-COUNTER-CURVE-2026-11-29/living-counter-render-checks.json",
+    "studio-control/qa/QA-COUNTER-CURVE-2026-11-29/qa-record.json",
+    "studio-control/qa/QA-COUNTER-CURVE-2026-11-29/wall-projections.json",
+    "studio-control/rfis.json"
+  ],
+  "git_commit": null,
+  "git_status": "Repository metadata is read-only; normal Git staging cannot create index.lock.",
+  "open_rfis": [
+    "RFI-014",
+    "RFI-018"
+  ]
+}

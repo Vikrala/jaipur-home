@@ -1,0 +1,16 @@
+// Evaluate maintained source builders and real dressing handlers without WebGL.
+const fs=require('fs'),path=require('path'),vm=require('vm');
+module.exports=function evaluateDressingStairs(T,{controls=false}={}){
+ const root=path.resolve(__dirname,'../..'),source=fs.readFileSync(path.join(root,'model/interior.js'),'utf8'),window={THREE:T};
+ vm.runInNewContext(fs.readFileSync(path.join(root,'model/three-postfx.js'),'utf8'),{window,console});
+ function material(name,color,bevel=false){const m=new T.MeshStandardMaterial({color});m.name=name;m.userData={bevel};return m;}
+ const context={T,FX:window.JAIPUR_FX,building:new T.Group(),geoCache:new Map(),realismOn:true,console,colliders:[],feature(){},ceilingLevels:{master:9.78},masterWardrobe:{D:1.84},px:p=>(p-192.36)/16,pz:p=>(p-74.88)/16,
+ b2Face:material('Bedroom 2 warm matte greige wardrobe shutters','#c9c5bc',true),b2Inside:material('Bedroom 2 light warm grey wardrobe carcass','#dedbd3'),mirror:material('Mirror silver','#bfcacc'),oak:material('Walnut laminate','#b38b65',true),linen:material('Wipeable sand upholstery','#e9dcc7'),metal:material('Brushed stainless steel','#bac0bd'),charcoal:material('Charcoal powder coat','#383b38'),warmLight:material('Warm diffused light','#ffedd3'),brass:material('Brushed brass','#b08a46'),porcelain:material('Terracotta pottery','#b27659'),trim:material('Ivory skirting and trim','#d8d1c4'),bathStone:material('Anti slip bathroom tile','#ffffff')};
+ context.oak.map=new T.Texture();context.linen.map=new T.Texture();context.bathStone.map=new T.Texture();context.trim.map=new T.Texture();
+ context.collision=(name,x0,z0,x1,z1,h=10,type='wall')=>context.colliders.push({name,x0,z0,x1,z1,h,type});vm.createContext(context);
+ function portion(a,b){const i=source.indexOf(a),j=source.indexOf(b,i);if(i<0||j<0)throw Error('Source boundary changed '+a);return source.slice(i,j);}
+ vm.runInContext(source.split('\n').find(l=>l.startsWith('function uvScale('))+portion('function mesh(','// R-014: soft upholstery')+portion('function cylinder(','function polyPlane(')+portion('function buildFloorEnvelope(){','// The 10 ft plane')+portion('const masterDressingLayout=','// R-011 (revised architect plan')+portion('const sx0=px(506.4)',"ceilingLight('lobby'")+ ';globalThis.dressing=masterDressing;globalThis.layout=masterDressingLayout;globalThis.stairs=lobbyStairs;',context);
+ if(controls){const template=fs.readFileSync(path.join(root,'walkthrough.template.html'),'utf8'),nodes=[];for(const m of template.matchAll(/<button\b[^>]*data-master-dressing="([^"]+)"[^>]*>([^<]+)<\/button>/g))nodes.push({dataset:{masterDressing:m[1]},textContent:m[2],attributes:{},listeners:{},setAttribute(k,v){this.attributes[k]=v;},addEventListener(k,v){this.listeners[k]=v;}});context.nodes=nodes;context.root={querySelector:s=>nodes.find(n=>s.includes('"'+n.dataset.masterDressing+'"')),querySelectorAll:()=>nodes};context.selected='master-mirror';context.go=id=>context.selected=id;context.render=()=>{};
+ vm.runInContext(portion('const masterDressingState=', 'const twoWayBtn=')+';globalThis.state=masterDressingState;',context);}
+ return {building:context.building,dressing:context.dressing,layout:context.layout,stairs:context.stairs,colliders:context.colliders,nodes:context.nodes,state:context.state,setDressing:context.setMasterDressing};
+};

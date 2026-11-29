@@ -1,0 +1,16 @@
+{
+  "date": "2026-11-29",
+  "passed": true,
+  "beforeSha256": "2be2023029a4748a9ca6291304a18da63f4ceb0ae935f089fbc78a55ad64a0a5",
+  "afterSha256": "32b59a1ad6b55da6f07a6013aa9053d48ca4f364b9998741f58c86e5e6373f40",
+  "unchangedNodesBefore": 2896,
+  "unchangedNodesAfter": 2896,
+  "method": "Canonical unaffected scene tree: exact local transforms, raw position/normal/UV/index bytes and material definitions; ignores scene metadata and buffer offsets.",
+  "excludedBefore": [
+    "Counter walnut canopy \u2014 towards puja"
+  ],
+  "excludedAfter": [
+    "Counter walnut canopy \u2014 towards puja"
+  ],
+  "limit": "D-038 excludes only the canopy mesh. All other counter parts, living/kitchen ceilings, fittings, sofa, TV, puja, bedrooms and architectural branches are compared exactly."
+}

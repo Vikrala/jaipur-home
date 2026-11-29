@@ -27,7 +27,7 @@ Create a separate review artifact or controlled revision record when the user re
 
 ## Model routing and consent
 
-Before every specialist launch, use `studio-control/scripts/model_router.py` with the current available-model list. The router must supply the model and reasoning effort; no specialist may inherit a parent/default model. Do not launch a premium-tier or high-and-above reasoning specialist until the user has approved its exact single-use consent packet. Do not silently fall back when the selected model is unavailable.
+Before every specialist launch, use `studio-control/scripts/model_router.py` with the models available in the current agent environment. The router must supply the model and reasoning effort; no specialist may inherit the primary agent's default model. If the environment cannot pass both explicitly, handle the work without a specialist. Do not launch a premium-tier or high-and-above reasoning specialist until the user has approved its exact single-use consent packet. Do not silently fall back when the selected model is unavailable.
 
 ## Non-negotiable boundaries
 

@@ -1,0 +1,51 @@
+{
+  "date": "2026-11-29",
+  "scope": "D-033 approved Bedroom3 paired bays, matching hands and finish, usable corner, folding table, door-mounted swivel mirror and contained stair rail",
+  "passed": true,
+  "failures": [],
+  "glbSha256": "fcd03b8035aa31f9cbefe4ffe758f2804e41c75b74be503a70860972be222fe2",
+  "glbBytes": 21828668,
+  "sourceExactComparison": {
+    "matrices": 121,
+    "meshes": 94,
+    "indexValuesChecked": 390477,
+    "materialsAndUVs": true
+  },
+  "dimensionsMm": {
+    "northWardrobeWidth": 1456,
+    "southWardrobeWidth": 1568,
+    "bridgeWidth": 1701,
+    "tableLength": 1220,
+    "tableProjection": 533,
+    "wallToShutterFront": 610,
+    "bridgeUnderside": 2391,
+    "highestTableFrame": 1396,
+    "tableFrameToBridgeGap": 995,
+    "minimumTableSideGapDuringFold": 240,
+    "tableOpenBedFootGap": 660
+  },
+  "movementChecks": {
+    "matchingUpperLowerHands": true,
+    "fixtureSweepChecks": 1515,
+    "fixtureClashes": [],
+    "adjacentDoorPoses": 1275,
+    "adjacentDoorClashes": [],
+    "mirrorPullOutAndSwivelPositions": 201,
+    "mirrorClashes": [],
+    "sourceMirrorWardrobeInterlock": true,
+    "sourceLowerDoorWalkObstacles": true,
+    "stairRailToStairWallGapMm": 75,
+    "tableFrameMinimumBackGapMm": 2.3,
+    "tableFoldPositions": 101,
+    "tableToStorageClashes": 0,
+    "sourceTableStowDeploy": true,
+    "sourceLoftOpenClose": true,
+    "loftLeaves": 9
+  },
+  "limits": [
+    "Model dimensions derived from existing geometry, not site survey",
+    "Table brackets, anti-drop lock, loads, removable heat-safe ironing mat, mirror hardware and socket/circuit remain RFI-009",
+    "Bridge wall fixings/substrate/load rating and loft access require vendor/site design; RFI-009/014/017",
+    "No live-browser, photometric or continuous swept-solid verification; conservative oriented-box samples and actual control functions evaluated with DOM stubs"
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "schema_version": "1.0",
+  "run_id": "RUN-QA-RESIDENT-2026-11-28-resident-use",
+  "revision_id": "QA-RESIDENT-LONGEVITY-2026-11-28",
+  "agent_id": "QA-RESIDENT-2026-11-28-resident-use",
+  "role": "site-qa-coordinator",
+  "launch_status": "completed",
+  "model": "gpt-6-sol",
+  "reasoning_effort": "medium",
+  "model_tier": "standard",
+  "consent_id": null,
+  "consent_status": "not-required",
+  "selection_rationale": "Standard, bounded design-delivery work. Models are an explicit, ordered preference: gpt-6-sol in Codex, claude-sonnet-5-5 in Claude Code; if neither is available the launch is blocked.",
+  "runtime_available_models": [
+    "gpt-5.5",
+    "gpt-5.6-luna",
+    "gpt-5.6-sol",
+    "gpt-5.6-terra",
+    "gpt-6-astra",
+    "gpt-6-luna",
+    "gpt-6-sol",
+    "gpt-6.1-sol",
+    "gpt-6.1-terra",
+    "gpt-6.2-astra",
+    "gpt-6.2-sol"
+  ],
+  "task": "Read-only resident-use QA of all current bedroom and connected circulation changes, focusing on 60+ and younger adult daily dressing, sleep-to-bathroom route, switches, cleaning and movable furniture; validate current source measurements and classify site holds.",
+  "artifact_scope": [
+    "output/jaipur-home",
+    "docs/PROJECT_HANDOFF.md",
+    "docs/LATEST_COMPLETE_HOUSE_DESIGN.json",
+    "studio-control",
+    "/tmp/jaipur-resident-qa-2026-11-28/notion-prompts.json"
+  ],
+  "write_scope": "read-only",
+  "output_contract": "Evidence-backed severity-ranked findings with source path/line or measured scene evidence, daily-life consequence, recommendation, known decision/RFI mapping, and explicit checks not performed. No model or repository edits.",
+  "contribution": "Inspected latest bedroom circulation and source/decision records; reviewed master mirror render; evaluated dressing, shaft access, switch/night-route, drawer/stool and ironing scenarios; separated known dimensions from untested occupied use.",
+  "sources_actually_used": [
+    "docs/PROJECT_HANDOFF.md",
+    "docs/LATEST_COMPLETE_HOUSE_DESIGN.json",
+    "output/jaipur-home/model/interior.js",
+    "output/jaipur-home/model/plan-geometry.json",
+    "output/jaipur-home/model/master-bedroom-wardrobe-checks.json",
+    "output/jaipur-home/renders/master-mirror.png",
+    "studio-control/decision-log.json",
+    "studio-control/rfis.json",
+    "studio-control/project-state.json",
+    "Notion persona/process snapshot retrieved 28 Nov 2026"
+  ],
+  "output_artifacts": [
+    "studio-control/qa/QA-RESIDENT-LONGEVITY-2026-11-28/QA-REPORT.md"
+  ],
+  "started_at": "2026-11-28T14:48:13.204055+00:00",
+  "completed_at": "2026-11-28T14:53:14.779693+00:00",
+  "failure_reason": null,
+  "collaboration_task_name": "/root/resident_use_qa",
+  "reviewed_commit": "027d178a1a54a7752c56087ac512633d87a27ef6"
+}

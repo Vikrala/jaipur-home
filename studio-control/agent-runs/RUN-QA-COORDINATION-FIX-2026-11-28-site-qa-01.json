@@ -1,0 +1,57 @@
+{
+  "schema_version": "1.0",
+  "run_id": "RUN-QA-COORDINATION-FIX-2026-11-28-site-qa-01",
+  "revision_id": "QA-COORDINATION-FIX-2026-11-28",
+  "agent_id": "QA-COORDINATION-FIX-2026-11-28-site-qa-01",
+  "role": "site-qa-coordinator",
+  "launch_status": "completed",
+  "model": "gpt-6-sol",
+  "reasoning_effort": "medium",
+  "model_tier": "standard",
+  "consent_id": null,
+  "consent_status": "not-required",
+  "selection_rationale": "Standard, bounded design-delivery work. Models are an explicit, ordered preference: gpt-6-sol in Codex, claude-sonnet-5-5 in Claude Code; if neither is available the launch is blocked.",
+  "runtime_available_models": [
+    "gpt-5.5",
+    "gpt-5.6-luna",
+    "gpt-5.6-sol",
+    "gpt-5.6-terra",
+    "gpt-6-astra",
+    "gpt-6-luna",
+    "gpt-6-sol",
+    "gpt-6.1-sol",
+    "gpt-6.1-terra",
+    "gpt-6.2-astra",
+    "gpt-6.2-sol"
+  ],
+  "task": "Read-only regression review of user-authorised master wardrobe/mirror swap reversal and master/Bedroom3 ceiling-loft corrections; assess source/GLB equivalence, nominal shutter sweeps and any introduced room-light/camera/circulation issue; no engineering certification.",
+  "artifact_scope": [
+    "output/jaipur-home",
+    "studio-control/qa/QA-RESIDENT-LONGEVITY-2026-11-28",
+    "studio-control/qa/QA-COORDINATION-FIX-2026-11-28"
+  ],
+  "write_scope": "read-only",
+  "output_contract": "Report regressions or corroborated correction results, evidence, actual checks and remaining site holds. No edits.",
+  "contribution": "Independent source/diff, HTML embedding, GLB accessor/index validation, source/GLB placements and four inspection views; reran nominal loft regression checks using explicit Node runtime; no must-fix regression.",
+  "sources_actually_used": [
+    "output/jaipur-home/model/interior.js",
+    "output/jaipur-home/walkthrough.html",
+    "output/jaipur-home/model/jaipur-first-floor.glb",
+    "output/jaipur-home/model/build-tools/check_coordination.cjs",
+    "output/jaipur-home/renders/master-mirror.png",
+    "output/jaipur-home/renders/master-reverse.png",
+    "output/jaipur-home/renders/master-ceiling.png",
+    "output/jaipur-home/renders/bedroom-3-ceiling.png",
+    "studio-control/qa/QA-RESIDENT-LONGEVITY-2026-11-28/QA-REPORT.md",
+    "studio-control/project-state.json",
+    "agent-assets/jaipur-home-design-delivery/SKILL.md"
+  ],
+  "output_artifacts": [
+    "studio-control/qa/QA-COORDINATION-FIX-2026-11-28/independent-geometry-check.json",
+    "studio-control/qa/QA-COORDINATION-FIX-2026-11-28/qa-record.json"
+  ],
+  "started_at": null,
+  "completed_at": "2026-11-28T15:15:03.321889+00:00",
+  "failure_reason": null,
+  "collaboration_task_name": "/root/corrections_regression_qa"
+}

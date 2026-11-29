@@ -1,0 +1,88 @@
+{
+  "schema_version": "1.0",
+  "revision_id": "QA-B3-REFERENCE-CORRECTION-2026-11-29",
+  "authoring_specialist": "Design Director (maintained-model author)",
+  "independent_qa_specialist": "None; author checks only",
+  "review_scope": [
+    "Client correction and supplied reference image: wall-end paired wardrobes, inner singles/mirror, full table/shelves, fan/no centre lights",
+    "Exact source/GLB geometry/material/UV comparison, actual source controls via DOM stubs",
+    "Sampled OBB movements, full fan rotating disc, table fold vs shelves/frame and unchanged scene comparison"
+  ],
+  "checks": [
+    {
+      "name": "User correction applied",
+      "status": "passed",
+      "evidence": "Explicit bay-order/mirror-location assertions; stepped display elements and marble-look top present; fan exists; former central surface/cluster nodes absent; four corner downlights retained."
+    },
+    {
+      "name": "Source completeness",
+      "status": "passed",
+      "evidence": {
+        "matrices": 142,
+        "meshes": 111,
+        "indexValuesChecked": 385629,
+        "materialsAndUVs": true
+      }
+    },
+    {
+      "name": "Movements and rotor",
+      "status": "passed-sampled",
+      "evidence": {
+        "matchingUpperLowerHands": true,
+        "fixtureSweepChecks": 1515,
+        "fixtureClashes": [],
+        "adjacentDoorPoses": 1275,
+        "adjacentDoorClashes": [],
+        "mirrorPullOutAndSwivelPositions": 201,
+        "mirrorClashes": [],
+        "sourceMirrorWardrobeInterlock": true,
+        "wallEndPairsAndInnerSingles": true,
+        "steppedTableShelves": 3,
+        "centralCeilingLightsRemoved": true,
+        "centralFan": true,
+        "sourceLowerDoorWalkObstacles": true,
+        "stairRailToStairWallGapMm": 75,
+        "tableFrameMinimumBackGapMm": 3.8,
+        "fanRotorRadiusMm": 504,
+        "fanDoorSweepSamples": 909,
+        "fanDoorMinimumGapMm": 119,
+        "fanDoorClashes": [],
+        "tableFoldPositions": 101,
+        "tableToStorageClashes": 0,
+        "sourceTableStowDeploy": true,
+        "sourceLoftOpenClose": true,
+        "loftLeaves": 9
+      }
+    },
+    {
+      "name": "Preservation",
+      "status": "passed",
+      "evidence": "2699 unaffected nodes match exact transforms, geometry attributes/indices and material definitions; includes bed, AC, curtain, loft bridge, PoP bands, stair rail and other rooms."
+    },
+    {
+      "name": "Visual evidence",
+      "status": "passed-software-inspection",
+      "evidence": "Seven labelled software views and ceiling/RCP previews; author inspected storage, table, folded table and open wardrobes. No live-browser or photometric validation."
+    },
+    {
+      "name": "Site/vendor boundary",
+      "status": "passed-with-holds",
+      "evidence": "RFI-009/014/017: actual shutter65/75/85degree stops, AC/curtain service envelopes, mirror reinforcement/mechanisms, table load/locking/clearance/lightweight finish/heat mat, shelf fixings/lighting drivers, loft access/loads and fan support/sweep/controls."
+    }
+  ],
+  "result": "passed-author-model-checks-with-site-holds",
+  "specialists_activated": 0,
+  "open_rfis": [
+    "RFI-009",
+    "RFI-014",
+    "RFI-017"
+  ],
+  "sourceSha256": "f2c16e5c0bd060d1395d886e7f6015ab44ce23eb5bcc8793c7efb8096e1223f0",
+  "glbSha256": "b61a7e84239a314e3926088b57d880b94bba7f803980a2c5ea4f650b6bb7ba2e",
+  "repeat_rebuild_sha256_identical": true,
+  "git_commit_status": {
+    "commit": null,
+    "status": "blocked",
+    "reason": "git add cannot create .git/index.lock: Operation not permitted; files saved, no staging or escalation."
+  }
+}

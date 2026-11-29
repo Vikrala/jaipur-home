@@ -1,0 +1,36 @@
+{
+  "scope": "D-035 runtime regression on the D-036 full GLB; Bedroom3 geometry unchanged. Original D035 diagnosis/limits are retained in the tool output as provenance.",
+  "actual_check_output": {
+    "date": "2026-11-29",
+    "decision": "D-035",
+    "passed": true,
+    "failures": [],
+    "sourceSha256": "f3379d6f889f67d93e7e986816455ff6a0b409ca210faaa1b47ac53fb7d430c6",
+    "walkthroughSha256": "4107022e677e06adcf377d42905c48441842cf2008b937c307ca28147d14362d",
+    "glbSha256": "ea2217c28f5cf09bb8972ac345795f21e29788fd11247fcb1de8659be9771620",
+    "doorActionsTested": [
+      "bedroom3-wardrobes",
+      "bedroom3-lofts",
+      "bedroom3-wardrobes-close",
+      "bedroom3-lofts-close",
+      "bedroom3-wardrobes",
+      "bedroom3-wardrobes-close"
+    ],
+    "lowerDoors": 6,
+    "loftDoors": 9,
+    "independentOpenClose": true,
+    "mirrorStowSequence": true,
+    "viewChangesFromCeilingToStorage": true,
+    "prominentPanelBelowRoomSelector": true,
+    "lightSources": 4,
+    "lightModeChecks": 4,
+    "roundFittingGeometryUnchanged": true,
+    "shadowMitigation": "Four Bedroom3 near-ceiling fill sources have noShadow:true, preserved by actual updateLights() in day/night and overview/walk.",
+    "diagnosis": "Square patches are not intended square fitting geometry. Point-light shadow artefact is an inference; exact visible cause and effectiveness not visually confirmed.",
+    "limits": [
+      "Actual source handlers run against template-derived DOM stubs, not a live browser",
+      "Live browser AX inspection blocked by automatic review to avoid unrelated private browser content",
+      "No visual claim that the reported patches are eliminated; room geometry and GLB unchanged"
+    ]
+  }
+}

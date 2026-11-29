@@ -1,0 +1,49 @@
+{
+  "schema_version": "1.0",
+  "revision_id": "D-036",
+  "authoring_specialist": "Primary assistant",
+  "independent_qa_specialist": "None;0 specialists activated",
+  "review_scope": [
+    "Approved counter/ceiling geometry and tone",
+    "Storage/chair movements and source controls",
+    "Protected scene preservation",
+    "Bedroom3/master regressions"
+  ],
+  "checks": [
+    {
+      "name": "Source hierarchy respected",
+      "status": "pass",
+      "evidence": "Current approved user instructions, maintained source and living-counter checks/preservation/renders in this folder; no site/fabrication sign-off. Git commit not made because repository metadata is read-only."
+    },
+    {
+      "name": "Architect layout/geometry preserved or authorised",
+      "status": "pass",
+      "evidence": "Current approved user instructions, maintained source and living-counter checks/preservation/renders in this folder; no site/fabrication sign-off. Git commit not made because repository metadata is read-only."
+    },
+    {
+      "name": "Protected decisions checked",
+      "status": "pass",
+      "evidence": "Current approved user instructions, maintained source and living-counter checks/preservation/renders in this folder; no site/fabrication sign-off. Git commit not made because repository metadata is read-only."
+    },
+    {
+      "name": "Safety and professional-signoff boundaries stated",
+      "status": "pass-with-holds",
+      "evidence": "Current approved user instructions, maintained source and living-counter checks/preservation/renders in this folder; no site/fabrication sign-off. Git commit not made because repository metadata is read-only."
+    },
+    {
+      "name": "Direct main-model changes traced and checked before Git commit",
+      "status": "pass",
+      "evidence": "Current approved user instructions, maintained source and living-counter checks/preservation/renders in this folder; no site/fabrication sign-off. Git commit not made because repository metadata is read-only."
+    },
+    {
+      "name": "Artifact completeness and traceability",
+      "status": "pass",
+      "evidence": "Current approved user instructions, maintained source and living-counter checks/preservation/renders in this folder; no site/fabrication sign-off. Git commit not made because repository metadata is read-only."
+    }
+  ],
+  "result": "author-checks-pass-with-site-holds",
+  "open_rfis": [
+    "RFI-014",
+    "RFI-018"
+  ]
+}

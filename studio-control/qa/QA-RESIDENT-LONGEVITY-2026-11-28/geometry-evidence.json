@@ -1,0 +1,137 @@
+{
+  "method": "Current GLB triangles and node transforms loaded with Three.js r160 on CPU. Sampled vertical rays inside shutter thickness/width against actual two-sided ceiling triangles; rotated master loft hinge in 101 positions over 0..1.25 rad. This checks sampled intersections, not swept-solid completeness or physical hardware.",
+  "glbSha256": "87093ed630a98bd6f3ef0d60eee0d4c89c4c3f487045b9d8e8ec6e2ef936ca02",
+  "glbBytes": 21143908,
+  "nodes": 2764,
+  "bufferViewsInBounds": true,
+  "masterLoftSweep": [
+    {
+      "hinge": "Master wardrobe 2 loft north hinged door",
+      "firstIntersection": null,
+      "fullOpenIntersection": null,
+      "maxOverlapAboveMm": 0
+    },
+    {
+      "hinge": "Master wardrobe 2 loft south hinged door",
+      "firstIntersection": null,
+      "fullOpenIntersection": null,
+      "maxOverlapAboveMm": 0
+    },
+    {
+      "hinge": "Master wardrobe 3 loft north hinged door",
+      "firstIntersection": null,
+      "fullOpenIntersection": null,
+      "maxOverlapAboveMm": 0
+    },
+    {
+      "hinge": "Master wardrobe 3 loft south hinged door",
+      "firstIntersection": {
+        "openFraction": 0.82,
+        "angleDegrees": 58.72817400090937,
+        "count": 1,
+        "example": {
+          "surface": "Master softly curved PoP centre",
+          "pointMm": [
+            2508.1,
+            2932.2,
+            3653.9
+          ],
+          "overlapAboveMm": 42.7
+        }
+      },
+      "fullOpenIntersection": {
+        "openFraction": 1,
+        "angleDegrees": 71.6197243913529,
+        "count": 51,
+        "example": {
+          "surface": "Master softly curved PoP centre",
+          "pointMm": [
+            2462.4,
+            2932.2,
+            3752.8
+          ],
+          "overlapAboveMm": 42.7
+        }
+      },
+      "maxOverlapAboveMm": 42.7
+    }
+  ],
+  "bedroom3ClosedLoftIntersections": [
+    {
+      "unit": "Bedroom 3 north wardrobe 2 ft 9 in",
+      "shutter": "Laminate loft shutter",
+      "count": 55,
+      "example": {
+        "surface": "Bedroom 3 outer rounded PoP band",
+        "pointMm": [
+          7373.1,
+          2923,
+          12329.3
+        ],
+        "overlapAboveMm": 51.8
+      },
+      "maxOverlapAboveMm": 51.8
+    },
+    {
+      "unit": "Bedroom 3 north wardrobe 2 ft 9 in",
+      "shutter": "Laminate loft shutter",
+      "count": 52,
+      "example": {
+        "surface": "Bedroom 3 outer rounded PoP band",
+        "pointMm": [
+          7389.9,
+          2923,
+          12467.8
+        ],
+        "overlapAboveMm": 51.8
+      },
+      "maxOverlapAboveMm": 51.8
+    },
+    {
+      "unit": "Bedroom 3 store 2 ft (mirror on face)",
+      "shutter": "Laminate loft shutter",
+      "count": 183,
+      "example": {
+        "surface": "Bedroom 3 outer rounded PoP band",
+        "pointMm": [
+          7693.9,
+          2923,
+          12886.9
+        ],
+        "overlapAboveMm": 51.8
+      },
+      "maxOverlapAboveMm": 51.8
+    },
+    {
+      "unit": "Bedroom 3 south wardrobe 4 ft 3 in",
+      "shutter": "Laminate loft shutter",
+      "count": 119,
+      "example": {
+        "surface": "Bedroom 3 inner rounded PoP band",
+        "pointMm": [
+          7389.9,
+          2944.4,
+          15477.7
+        ],
+        "overlapAboveMm": 30.5
+      },
+      "maxOverlapAboveMm": 30.5
+    },
+    {
+      "unit": "Bedroom 3 south wardrobe 4 ft 3 in",
+      "shutter": "Laminate loft shutter",
+      "count": 71,
+      "example": {
+        "surface": "Bedroom 3 outer rounded PoP band",
+        "pointMm": [
+          7389.9,
+          2923,
+          16198.9
+        ],
+        "overlapAboveMm": 51.8
+      },
+      "maxOverlapAboveMm": 51.8
+    }
+  ],
+  "browserProbe": "Fresh headless Chrome launch failed (SIGABRT); no live walkthrough execution or visual render claimed."
+}

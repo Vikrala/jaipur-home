@@ -1,0 +1,37 @@
+{
+  "date": "2026-11-29",
+  "passed": true,
+  "beforeSha256": "b61a7e84239a314e3926088b57d880b94bba7f803980a2c5ea4f650b6bb7ba2e",
+  "afterSha256": "ea2217c28f5cf09bb8972ac345795f21e29788fd11247fcb1de8659be9771620",
+  "unchangedNodesBefore": 2746,
+  "unchangedNodesAfter": 2746,
+  "method": "Canonical unaffected scene tree: exact local transforms, raw position/normal/UV/index bytes and material definitions; ignores scene metadata and buffer offsets.",
+  "excludedBefore": [
+    "Living false ceiling",
+    "Drawing room recessed veined amber onyx ring",
+    "Drawing room level white centre field",
+    "Drawing room outer shadow reveal",
+    "Drawing room inner shadow reveal",
+    null,
+    "Kitchen-living ledge \u2014 R-019",
+    null,
+    "Drawing room concealed rope-light wash",
+    "Drawing room concealed rope-light wash",
+    "Drawing room concealed rope-light wash",
+    "Drawing room concealed rope-light wash"
+  ],
+  "excludedAfter": [
+    "Living false ceiling",
+    "Drawing room recessed veined amber onyx ring",
+    "Drawing room level white centre field",
+    "Drawing room outer shadow reveal",
+    "Drawing room inner shadow reveal",
+    "Drawing room centre ceiling fan",
+    "Drawing room concealed rope-light wash",
+    "Drawing room concealed rope-light wash",
+    "Drawing room concealed rope-light wash",
+    "Drawing room concealed rope-light wash",
+    "Living-kitchen walnut counter and canopy"
+  ],
+  "limit": "Excludes only D-036 counter, living ceiling, living fan transform, rope washes and old ledge contact plane. All bedrooms, kitchen, TV, puja, sofa and architectural branches are compared exactly."
+}

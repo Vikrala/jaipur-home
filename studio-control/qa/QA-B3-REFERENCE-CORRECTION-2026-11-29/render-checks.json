@@ -1,0 +1,78 @@
+{
+  "date": "2026-11-29",
+  "glbSha256": "b61a7e84239a314e3926088b57d880b94bba7f803980a2c5ea4f650b6bb7ba2e",
+  "sourceSha256": "f2c16e5c0bd060d1395d886e7f6015ab44ce23eb5bcc8793c7efb8096e1223f0",
+  "method": "Software geometry inspection; not a photometric or path-traced render",
+  "views": [
+    {
+      "view": "bedroom-3",
+      "file": "bedroom-3.png",
+      "state": "closed",
+      "size": [
+        1200,
+        800
+      ],
+      "method": "CPU z-buffer, baked base textures and illustrative surface shading"
+    },
+    {
+      "view": "bedroom-3-storage",
+      "file": "bedroom-3-storage.png",
+      "state": "closed",
+      "size": [
+        1200,
+        800
+      ],
+      "method": "CPU z-buffer, baked base textures and illustrative surface shading"
+    },
+    {
+      "view": "bedroom-3-storage",
+      "file": "bedroom-3-lofts-open.png",
+      "state": "bedroom3-lofts",
+      "size": [
+        1200,
+        800
+      ],
+      "method": "CPU z-buffer, baked base textures and illustrative surface shading"
+    },
+    {
+      "view": "bedroom-3-iron",
+      "file": "bedroom-3-iron-open.png",
+      "state": "closed",
+      "size": [
+        1200,
+        800
+      ],
+      "method": "CPU z-buffer, baked base textures and illustrative surface shading"
+    },
+    {
+      "view": "bedroom-3-iron",
+      "file": "bedroom-3-iron-folded.png",
+      "state": "iron-folded",
+      "size": [
+        1200,
+        800
+      ],
+      "method": "CPU z-buffer, baked base textures and illustrative surface shading"
+    },
+    {
+      "view": "bedroom-3-storage",
+      "file": "bedroom-3-wardrobes-open.png",
+      "state": "bedroom3-wardrobes",
+      "size": [
+        1200,
+        800
+      ],
+      "method": "CPU z-buffer, baked base textures and illustrative surface shading"
+    },
+    {
+      "view": "bedroom-3-mirror",
+      "file": "bedroom-3-mirror.png",
+      "state": "bedroom3-mirror",
+      "size": [
+        1200,
+        800
+      ],
+      "method": "CPU z-buffer, baked base textures and illustrative surface shading"
+    }
+  ]
+}

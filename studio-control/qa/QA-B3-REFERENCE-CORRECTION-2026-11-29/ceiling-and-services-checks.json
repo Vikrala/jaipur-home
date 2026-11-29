@@ -1,0 +1,210 @@
+{
+  "method": "Current GLB triangles and node transforms loaded with Three.js r160 on CPU. Sampled vertical intersections inside shutter thickness/width against actual two-sided ceiling triangles indexed in a 100 mm grid; rotated master loft hinge in 101 positions over 0..1.25 rad. This checks sampled intersections, not swept-solid completeness or physical hardware.",
+  "glbSha256": "b61a7e84239a314e3926088b57d880b94bba7f803980a2c5ea4f650b6bb7ba2e",
+  "glbBytes": 21958076,
+  "nodes": 2811,
+  "bufferViewsInBounds": true,
+  "indexAccessorsValid": true,
+  "accessorRangesValid": true,
+  "panelLight": {
+    "rimInsidePanel": true,
+    "nominalFanEdgeClearanceMm": 278
+  },
+  "masterLoftSweep": [
+    {
+      "hinge": "Master corner wardrobe south loft door",
+      "firstIntersection": null,
+      "fullOpenIntersection": null,
+      "maxOverlapAboveMm": 0
+    },
+    {
+      "hinge": "Master corner wardrobe north loft door",
+      "firstIntersection": null,
+      "fullOpenIntersection": null,
+      "maxOverlapAboveMm": 0
+    },
+    {
+      "hinge": "Master wardrobe 2 loft north hinged door",
+      "firstIntersection": null,
+      "fullOpenIntersection": null,
+      "maxOverlapAboveMm": 0
+    },
+    {
+      "hinge": "Master wardrobe 2 loft south hinged door",
+      "firstIntersection": null,
+      "fullOpenIntersection": null,
+      "maxOverlapAboveMm": 0
+    },
+    {
+      "hinge": "Master wardrobe 3 loft north hinged door",
+      "firstIntersection": null,
+      "fullOpenIntersection": null,
+      "maxOverlapAboveMm": 0
+    },
+    {
+      "hinge": "Master wardrobe 3 loft south hinged door",
+      "firstIntersection": null,
+      "fullOpenIntersection": null,
+      "maxOverlapAboveMm": 0
+    }
+  ],
+  "bedroom3ClosedLoftIntersections": [],
+  "bedroom3Nominal90DegreeSweeps": [
+    {
+      "unit": "Bedroom 3 north corner wardrobe loft hinge 1",
+      "hingeSide": "left",
+      "firstIntersection": null
+    },
+    {
+      "unit": "Bedroom 3 north corner wardrobe loft hinge 1",
+      "hingeSide": "right",
+      "firstIntersection": null
+    },
+    {
+      "unit": "Bedroom 3 north corner wardrobe loft hinge 2",
+      "hingeSide": "left",
+      "firstIntersection": null
+    },
+    {
+      "unit": "Bedroom 3 north corner wardrobe loft hinge 2",
+      "hingeSide": "right",
+      "firstIntersection": null
+    },
+    {
+      "unit": "Bedroom 3 north corner wardrobe loft hinge 3",
+      "hingeSide": "left",
+      "firstIntersection": null
+    },
+    {
+      "unit": "Bedroom 3 north corner wardrobe loft hinge 3",
+      "hingeSide": "right",
+      "firstIntersection": null
+    },
+    {
+      "unit": "Bedroom 3 south corner wardrobe loft hinge 1",
+      "hingeSide": "left",
+      "firstIntersection": null
+    },
+    {
+      "unit": "Bedroom 3 south corner wardrobe loft hinge 1",
+      "hingeSide": "right",
+      "firstIntersection": null
+    },
+    {
+      "unit": "Bedroom 3 south corner wardrobe loft hinge 2",
+      "hingeSide": "left",
+      "firstIntersection": null
+    },
+    {
+      "unit": "Bedroom 3 south corner wardrobe loft hinge 2",
+      "hingeSide": "right",
+      "firstIntersection": null
+    },
+    {
+      "unit": "Bedroom 3 south corner wardrobe loft hinge 3",
+      "hingeSide": "left",
+      "firstIntersection": null
+    },
+    {
+      "unit": "Bedroom 3 south corner wardrobe loft hinge 3",
+      "hingeSide": "right",
+      "firstIntersection": null
+    },
+    {
+      "unit": "Bedroom 3 bridge loft hinge 1",
+      "hingeSide": "left",
+      "firstIntersection": null
+    },
+    {
+      "unit": "Bedroom 3 bridge loft hinge 1",
+      "hingeSide": "right",
+      "firstIntersection": null
+    },
+    {
+      "unit": "Bedroom 3 bridge loft hinge 2",
+      "hingeSide": "left",
+      "firstIntersection": null
+    },
+    {
+      "unit": "Bedroom 3 bridge loft hinge 2",
+      "hingeSide": "right",
+      "firstIntersection": null
+    },
+    {
+      "unit": "Bedroom 3 bridge loft hinge 3",
+      "hingeSide": "left",
+      "firstIntersection": null
+    },
+    {
+      "unit": "Bedroom 3 bridge loft hinge 3",
+      "hingeSide": "right",
+      "firstIntersection": null
+    }
+  ],
+  "bedroom3CeilingFittingsChecked": 8,
+  "bedroom3ACAndCurtainSweeps": [
+    {
+      "hinge": "Bedroom 3 north corner wardrobe loft hinge 1",
+      "firstIntersection": null
+    },
+    {
+      "hinge": "Bedroom 3 north corner wardrobe loft hinge 2",
+      "firstIntersection": null
+    },
+    {
+      "hinge": "Bedroom 3 north corner wardrobe loft hinge 3",
+      "firstIntersection": null
+    },
+    {
+      "hinge": "Bedroom 3 south corner wardrobe loft hinge 1",
+      "firstIntersection": null
+    },
+    {
+      "hinge": "Bedroom 3 south corner wardrobe loft hinge 2",
+      "firstIntersection": null
+    },
+    {
+      "hinge": "Bedroom 3 south corner wardrobe loft hinge 3",
+      "firstIntersection": null
+    },
+    {
+      "hinge": "Bedroom 3 bridge loft hinge 1",
+      "firstIntersection": null
+    },
+    {
+      "hinge": "Bedroom 3 bridge loft hinge 2",
+      "firstIntersection": null
+    },
+    {
+      "hinge": "Bedroom 3 bridge loft hinge 3",
+      "firstIntersection": null
+    }
+  ],
+  "placement": {
+    "wardrobeCentreFeet": [
+      10.8325,
+      0,
+      12.962499999999999
+    ],
+    "mirrorCentreFeet": [
+      11.7225,
+      1,
+      7
+    ],
+    "stoolCentreFeet": [
+      10.95,
+      0,
+      8.62
+    ],
+    "wardrobeZFeet": [
+      9.169999999999998,
+      16.755
+    ],
+    "d1PlanBandZFeet": [
+      4.6275,
+      5.0025
+    ]
+  },
+  "browserProbe": "No new live browser test for D-034; CPU geometry/source-control checks and labelled software inspection views only.",
+  "passed": true
+}

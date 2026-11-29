@@ -36,5 +36,67 @@
     "Ceiling-only software projections are available; local WebGL/Blender room rendering remains unverified in this sandbox.",
     "Only 24 mm remains between illustrated recessed panel face at 9.92 ft and assumed 10 ft slab soffit; panel thickness, mounting, wiring, drivers, fan support and slab levels require measured site/vendor design under RFI-014.",
     "Kitchen open shutter and actual fan sweep envelopes, finished cabinet faces, light-channel sections and electrical routing remain site coordination under RFI-014."
-  ]
+  ],
+  "subsequent_coordination_check": {
+    "date": "2026-11-29",
+    "decision": "D-034",
+    "record": "coordination-corrections-checks.json",
+    "bedroom3_record": "bedroom-3-joinery-checks.json",
+    "scope": "Configured upper swings, central fan rotating-disc and four perimeter lights checked. Earlier dated fields/hashes remain provenance; source/GLB model checks do not certify hardware/lighting or construction."
+  },
+  "living_counter_D036": {
+    "date": "2026-11-29",
+    "decision": "D-036",
+    "checks": "living-counter-checks.json",
+    "scope": "Five source-defined living ceiling meshes, widened white band, retained amber ring/centre, re-centred fan and four washes. Earlier fields remain dated provenance; actual new canopy ceiling view in renders/living-counter-ceiling.png.",
+    "holds": [
+      "RFI-014",
+      "RFI-018"
+    ]
+  },
+  "living_counter_D037": {
+    "date": "2026-11-29",
+    "decision": "D-037",
+    "checks": "living-counter-checks.json",
+    "common_kitchen_living_white_level_mm": 2932.2,
+    "amber_level_mm": 2974.8,
+    "recess_mm": 42.7,
+    "scope": "Five living ceiling meshes, canopy contact, fan, four washes and eight perimeter fitting parts. Earlier dated heights/hashes remain provenance; D037 replaces the former24mm onyx-to-slab model gap with73mm, still unverified for real build-up/services.",
+    "holds": [
+      "RFI-014",
+      "RFI-018"
+    ]
+  },
+  "bedroom_2_D042": {
+    "date": "2026-11-29",
+    "checks": "model/bedroom-2-ceiling-checks.json",
+    "preservation": "model/bedroom-2-ceiling-preservation-checks.json",
+    "passed": true,
+    "bands": 2,
+    "centre": "Fan only; central surface light removed",
+    "border_downlights": 4,
+    "existing_wardrobe_junction_retained": true,
+    "site_holds": [
+      "RFI-014",
+      "RFI-015"
+    ],
+    "status": "Superseded by D-043; historical checks only"
+  },
+  "bedroom_2_D043": {
+    "date": "2026-11-29",
+    "checks": "model/bedroom-2-ceiling-checks.json",
+    "trace": "model/bedroom-2-ceiling-reference-trace.json",
+    "preservation": "model/bedroom-2-ceiling-preservation-checks.json",
+    "passed": true,
+    "connected_panel": 1,
+    "curved_recesses": 2,
+    "separate_centre_disc": false,
+    "centre": "Fan at transformed reference mount; no central light",
+    "border_downlights": 0,
+    "existing_wardrobe_junction_retained": true,
+    "site_holds": [
+      "RFI-014",
+      "RFI-015"
+    ]
+  }
 }
