@@ -17,7 +17,7 @@ def signature(loaded):
   length=a['count']*sizes[a['type']]*types[a['componentType']]
   return [a['type'],a['componentType'],a['count'],hashlib.sha256(binary[off:off+length]).hexdigest()]
  def excluded_node(n):
-  return n.get('name') in ['Fridge upper storage','Fridge ceiling loft','RO loft','Rack loft','Cookware loft','RO corner loft','Window corner loft','Single chimney loft gate','Right-window-pane exhaust service cupboard','Other window-pane loft','Between-window lofts','W8 ceiling lofts']
+  return n.get('name') in ['Fridge upper storage','Fridge ceiling loft','RO loft','Rack loft','Cookware loft','RO corner loft','Window corner loft','Single chimney loft gate','Right-window-pane exhaust service cupboard','Other window-pane loft','Between-window lofts','W8 ceiling lofts','Store shelves at architect alcove']
  def node(i):
   nonlocal count
   n=d['nodes'][i]
@@ -32,5 +32,5 @@ def signature(loaded):
  return trees,count,excluded
 before=load(sys.argv[1]);after=load(sys.argv[2] if len(sys.argv)>2 else root/'model/jaipur-first-floor.glb')
 a,ca,ea=signature(before);b,cb,eb=signature(after)
-result={'date':'2026-11-29','passed':a==b,'beforeSha256':hashlib.sha256(before[0]).hexdigest(),'afterSha256':hashlib.sha256(after[0]).hexdigest(),'unchangedNodesBefore':ca,'unchangedNodesAfter':cb,'method':'Canonical unaffected scene tree: exact local transforms, raw position/normal/UV/index bytes and material definitions; ignores scene metadata and buffer offsets.','excludedBefore':ea,'excludedAfter':eb,'limit':'D-047 excludes only the two fridge upper units and the ten replaced kitchen loft-level units (two old corner lofts removed). The matka shelf/partition, counter, architecture, appliances, RO, ceilings, lights and other rooms compare exactly.'}
+result={'date':'2026-11-29','passed':a==b,'beforeSha256':hashlib.sha256(before[0]).hexdigest(),'afterSha256':hashlib.sha256(after[0]).hexdigest(),'unchangedNodesBefore':ca,'unchangedNodesAfter':cb,'method':'Canonical unaffected scene tree: exact local transforms, raw position/normal/UV/index bytes and material definitions; ignores scene metadata and buffer offsets.','excludedBefore':ea,'excludedAfter':eb,'limit':'D-049 also excludes the raised store shelf group; D-047 excludes only the two fridge upper units and the ten replaced kitchen loft-level units (two old corner lofts removed). The matka shelf/partition, counter, architecture, appliances, RO, ceilings, lights and other rooms compare exactly.'}
 out=Path(sys.argv[3] if len(sys.argv)>3 else root/'model/bedroom-3-preservation-checks.json');out.write_text(json.dumps(result,indent=2)+'\n');print(json.dumps(result,indent=2));sys.exit(0 if result['passed'] else 1)

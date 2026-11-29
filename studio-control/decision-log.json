@@ -522,6 +522,16 @@
         "User instruction and walkthrough screenshot 29 November 2026",
         "output/jaipur-home/model/kitchen-loft-checks.json"
       ]
+    },
+    {
+      "id": "D-049",
+      "status": "implemented-user-authorised",
+      "topic": "Store shelves beside the kitchen raised 2 ft",
+      "decision": "D-049, 29 November 2026: at the client's instruction, all five open shelves in the store beside the kitchen, with their pantry containers, lids and labels, are raised 2 ft (609.6 mm). Shelf tops are now about 1003, 1405, 1807, 2210 and 2612 mm (previously about 393 to 2002 mm); spacing, 5.4 ft width and 1.0 ft depth are unchanged. The floor zone below about 978 mm is now open for bulk bins or a step stool. The tallest top-shelf containers end about 2838 mm, about 155 mm below the 2993 mm model store ceiling and about 119 mm clear of the ceiling light. The top shelf needs a step stool; keep heavy items low. Shelf brackets, wall fixing, loads and the measured store ceiling height remain site checks under RFI-014.",
+      "sources": [
+        "User instruction 29 November 2026",
+        "output/jaipur-home/model/store-shelf-checks.json"
+      ]
     }
   ]
 }

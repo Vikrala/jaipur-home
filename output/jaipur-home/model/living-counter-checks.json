@@ -3,9 +3,9 @@
   "decision": "D-044",
   "passed": true,
   "failures": [],
-  "sourceSha256": "393d6f084d8b1a0d31e283866a5f65030b340f6bbe13e47b6681ec141e8766a5",
-  "glbSha256": "8e2176ace03e952df94b07d89fa315efc523412e89e686e5adf1b0de236e070d",
-  "glbBytes": 33805364,
+  "sourceSha256": "b704bb44eee2eaab1e9d9769330f5130f8f92a9a0e3f5a16ea04fd20c63e6f25",
+  "glbSha256": "841fdf25d99e7e93f74e255cc050d4ee8c5a3e322357efee34c42bd8350040fb",
+  "glbBytes": 33802092,
   "nodes": 3041,
   "meshes": 1937,
   "sourceExactComparison": {

@@ -5690,7 +5690,9 @@ function kitchenQA(){
 }
 
 const store=new T.Group();building.add(store);store.name='Store shelves at architect alcove';
-for(let i=0;i<5;i++){box(5.4,.08,1.0,px(249),1.25+i*1.32,pz(630.9),greige,store,'Store shelf');for(let j=0;j<4;j++){const xx=px(217)+j*1.22;rb(.95,.69,.78,xx,1.64+i*1.32,pz(632),ivory,store,.04,'Sealed pantry container');box(.96,.06,.79,xx,2.00+i*1.32,pz(632),oak,store,'Container lid');box(.32,.15,.008,xx,1.67+i*1.32,pz(632)+.397,white,store,'Container label');}}
+// D-049: all five store shelves (with their containers) raised 2 ft; open floor zone below for bulk bins.
+const storeShelfLift=2;store.userData={decision:'D-049',shelfLiftFt:storeShelfLift,shelfLevelsFt:[0,1,2,3,4].map(i=>1.25+storeShelfLift+i*1.32)};
+for(let i=0;i<5;i++){box(5.4,.08,1.0,px(249),1.25+storeShelfLift+i*1.32,pz(630.9),greige,store,'Store shelf');for(let j=0;j<4;j++){const xx=px(217)+j*1.22;rb(.95,.69,.78,xx,1.64+storeShelfLift+i*1.32,pz(632),ivory,store,.04,'Sealed pantry container');box(.96,.06,.79,xx,2.00+storeShelfLift+i*1.32,pz(632),oak,store,'Container lid');box(.32,.15,.008,xx,1.67+storeShelfLift+i*1.32,pz(632)+.397,white,store,'Container label');}}
 ceilingLight('store',px(266),pz(645),12);
 // Practical P1/P3 hybrid. Four fluted-glass leaves close the shrine zone; paired
 // leaves fold and park inside side pockets without projecting into circulation.
@@ -6056,7 +6058,7 @@ const viewpoints={
  'bath-master-reverse':{name:'Master bathroom vanity',pos:[px(281),5.1,pz(548)],target:[px(221),4.5,pz(443)],fov:76,room:'bath-master',detail:'Floating white vanity · arched mirror kept within the vanity · 25 L vertical geyser high in the corner above the counter · open shower, no glass'},
  'bath-common':{name:'Common bathroom',pos:[px(456),5.1,pz(296)],target:[px(494),2.7,pz(389)],fov:82,closedDoors:['D5'],detail:'4 ft 6 in width preserved · door closed for the fixture view'},
  washing:{name:'Washing niche — raised washer draft',pos:[px(272),5.1,pz(527)],target:[px(273),3.9,pz(593)],room:'bath-master',fov:75,detail:'Washer base 2 ft / 610 mm · inlet valve and RCD socket on opposite walls above the machine · drain behind · laundry baskets below · cupboard lifted to 6 ft 7 in'},
- store:{name:'Store',pos:[px(366),5.0,pz(697)],target:[px(276),3.7,pz(637)],fov:69,detail:'Store shelves beside the clear living-to-kitchen transition'},
+ store:{name:'Store',pos:[px(366),5.0,pz(697)],target:[px(276),3.7,pz(637)],fov:69,detail:'Five store shelves raised 2 ft (991–2600 mm) · open floor zone below · beside the living-to-kitchen transition'},
  lobby:{name:'Lift lobby / stairs',pos:[px(573),4.3,pz(497)],target:[px(573),3.65,pz(424.5)],fov:90,closedDoors:['D6'],detail:'5 ft × 5 ft lift · lobby door closed for the lift view'},
  stairs:{name:'Staircase',pos:[px(588),5.2,pz(477)],target:[px(551),6,pz(642)],fov:72,detail:'East flight up; west flight arrives from below at lobby FFL · 3 ft 3 in flights · section provisional'},
  terrace:{name:'Front open area',pos:[11.8,5.1,50.8],target:[3.8,2.0,53.8],detail:'Two backed chairs · warm outdoor tile · boundary height provisional'}

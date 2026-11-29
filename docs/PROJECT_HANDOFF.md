@@ -1,5 +1,9 @@
 # Jaipur Home — Complete Project Handoff
 
+## Store shelf revision — D-049
+
+D-049, 29 November 2026: at the client's instruction, all five open shelves in the store beside the kitchen, with their pantry containers, lids and labels, are raised 2 ft (609.6 mm). Shelf tops are now about 1003, 1405, 1807, 2210 and 2612 mm (previously about 393 to 2002 mm); spacing, 5.4 ft width and 1.0 ft depth are unchanged. The floor zone below about 978 mm is now open for bulk bins or a step stool. The tallest top-shelf containers end about 2838 mm, about 155 mm below the 2993 mm model store ceiling and about 119 mm clear of the ceiling light. The top shelf needs a step stool; keep heavy items low. Shelf brackets, wall fixing, loads and the measured store ceiling height remain site checks under RFI-014.
+
 ## W8 loft extension — D-048
 
 D-048, 29 November 2026: client correction from a walkthrough screenshot. The W8 ceiling loft on the window wall now runs past the W8 jamb to the east kitchen wall (Bedroom 3 entry wall face, x 15.375 ft), closing the former 114 mm gap. It grows from 724.6 mm to 838.9 mm long and keeps two shutters (about 419 mm each), the 685.8 mm platform-line face, 2514.6 mm underside and 2932.2 mm top. Nothing else changes. Actual wall plumb and scribe at the wall remain site checks under RFI-022.

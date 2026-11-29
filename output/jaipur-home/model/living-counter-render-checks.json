@@ -1,7 +1,7 @@
 {
   "date": "2026-11-29",
-  "glbSha256": "8e2176ace03e952df94b07d89fa315efc523412e89e686e5adf1b0de236e070d",
-  "sourceSha256": "393d6f084d8b1a0d31e283866a5f65030b340f6bbe13e47b6681ec141e8766a5",
+  "glbSha256": "841fdf25d99e7e93f74e255cc050d4ee8c5a3e322357efee34c42bd8350040fb",
+  "sourceSha256": "b704bb44eee2eaab1e9d9769330f5130f8f92a9a0e3f5a16ea04fd20c63e6f25",
   "method": "Software geometry inspection; not a photometric or path-traced render",
   "views": [
     {
@@ -117,6 +117,16 @@
     {
       "view": "kitchen-lofts",
       "file": "kitchen-lofts.png",
+      "state": "closed",
+      "size": [
+        1200,
+        800
+      ],
+      "method": "CPU z-buffer, baked base textures and illustrative surface shading"
+    },
+    {
+      "view": "store",
+      "file": "store.png",
       "state": "closed",
       "size": [
         1200,

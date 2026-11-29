@@ -1,0 +1,32 @@
+{
+  "date": "2026-11-29",
+  "decision": "D-049",
+  "passed": true,
+  "failures": [],
+  "sourceGlbMeshChecks": 65,
+  "sourceGlbTransformChecks": 66,
+  "shelfTopsFt": [
+    3.29,
+    4.61,
+    5.93,
+    7.25,
+    8.57
+  ],
+  "shelfTopsMm": [
+    1003,
+    1405,
+    1807,
+    2210,
+    2612
+  ],
+  "lowestShelfUndersideMm": 978,
+  "highestContainerTopMm": 2838,
+  "storeCeilingMm": 2993,
+  "clearanceToCeilingMm": 155,
+  "storeLightFittingsChecked": 1,
+  "storeLightFittingGapMm": 119,
+  "limits": [
+    "Model geometry only; shelf brackets/fixings, load and actual store ceiling height need site confirmation",
+    "Top shelf about 2.6 m: step stool needed; keep heavy items low"
+  ]
+}
