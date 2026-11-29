@@ -1192,6 +1192,13 @@
       "role": "D-043 Bedroom 2 reference-contour model, view or control evidence",
       "authority_rank": 2,
       "sha256": "422403c3cbc8a87fd7bc322fe924c6921e665feaf17589aa13e5014433bd3a05"
+    },
+    {
+      "id": "QA-FINDINGS.md-QA-DESIGN-2026-11-29",
+      "path": "studio-control/qa/QA-DESIGN-2026-11-29/QA-FINDINGS.md",
+      "role": "Multi-perspective QA of D-034 to D-043 with resolution; RFI-020/021 source",
+      "authority_rank": 3,
+      "sha256": "4d0c73471d7892c5de32b0097b16d3c6849903938f3ba072ccd1ecac9f5ec3c5"
     }
   ],
   "verification_rule": "A hash mismatch triggers targeted source review. User-authorised main-model changes are recorded by Git."

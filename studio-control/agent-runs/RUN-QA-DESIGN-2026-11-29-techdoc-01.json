@@ -1,0 +1,31 @@
+{
+  "schema_version": "1.0",
+  "run_id": "RUN-QA-DESIGN-2026-11-29-techdoc-01",
+  "revision_id": "QA-DESIGN-2026-11-29",
+  "agent_id": "QA-DESIGN-2026-11-29-qa-techdoc-01",
+  "role": "technical-documentation-specialist",
+  "launch_status": "completed",
+  "model": "claude-sonnet-5-5",
+  "reasoning_effort": "medium",
+  "model_tier": "standard",
+  "consent_id": null,
+  "consent_status": "not-required",
+  "selection_rationale": "Router standard-design-delivery rule; medium-risk read-only QA.",
+  "task_fingerprint": "60987fcd7e19d5d8b954a31849b341e0e4ee44918122fa94bdf2971fee74f30c",
+  "runtime_available_models": [
+    "claude-fable-5-2",
+    "claude-haiku-5-5",
+    "claude-opus-5-5",
+    "claude-sonnet-5-5"
+  ],
+  "task": "Read-only multi-perspective QA of commit 8d848d1 (D-034..D-043).",
+  "write_scope": "read-only",
+  "output_contract": "Structured findings, cited evidence, risks, RFIs, and no baseline edits.",
+  "contribution": "Stale 'Git commit blocked' notes in CHANGELOG, stale ceiling paragraph PROJECT_HANDOFF.md:74, manifest lacks D-039..D-042 IDs, fan box/regulator and Bedroom 3 iron-socket circuit gaps in RFIs, pendant height note; RFI set otherwise consistent.",
+  "output_artifacts": [
+    "studio-control/qa/QA-DESIGN-2026-11-29/QA-FINDINGS.md"
+  ],
+  "started_at": "2026-11-29",
+  "completed_at": "2026-11-29",
+  "failure_reason": null
+}

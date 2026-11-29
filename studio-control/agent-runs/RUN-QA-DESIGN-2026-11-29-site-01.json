@@ -1,0 +1,31 @@
+{
+  "schema_version": "1.0",
+  "run_id": "RUN-QA-DESIGN-2026-11-29-site-01",
+  "revision_id": "QA-DESIGN-2026-11-29",
+  "agent_id": "QA-DESIGN-2026-11-29-qa-site-01",
+  "role": "site-qa-coordinator",
+  "launch_status": "completed",
+  "model": "claude-sonnet-5-5",
+  "reasoning_effort": "medium",
+  "model_tier": "standard",
+  "consent_id": null,
+  "consent_status": "not-required",
+  "selection_rationale": "Router standard-design-delivery rule; medium-risk read-only QA.",
+  "task_fingerprint": "f68bf10cfa53dbccb2ffec20c1c73098e4394c294f9394a41a750b46ffdd7d45",
+  "runtime_available_models": [
+    "claude-fable-5-2",
+    "claude-haiku-5-5",
+    "claude-opus-5-5",
+    "claude-sonnet-5-5"
+  ],
+  "task": "Read-only multi-perspective QA of commit 8d848d1 (D-034..D-043).",
+  "write_scope": "read-only",
+  "output_contract": "Structured findings, cited evidence, risks, RFIs, and no baseline edits.",
+  "contribution": "Tolerance realism (3.8 mm table back gap, 4.57 mm loft-ceiling gap, 37 mm traced PoP), hardware schedule dependency, construction sequence (joinery before PoP closing), walkthrough needs a live browser pass, fabrication-readiness list.",
+  "output_artifacts": [
+    "studio-control/qa/QA-DESIGN-2026-11-29/QA-FINDINGS.md"
+  ],
+  "started_at": "2026-11-29",
+  "completed_at": "2026-11-29",
+  "failure_reason": null
+}

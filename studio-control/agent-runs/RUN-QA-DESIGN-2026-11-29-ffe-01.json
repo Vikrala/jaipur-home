@@ -1,0 +1,31 @@
+{
+  "schema_version": "1.0",
+  "run_id": "RUN-QA-DESIGN-2026-11-29-ffe-01",
+  "revision_id": "QA-DESIGN-2026-11-29",
+  "agent_id": "QA-DESIGN-2026-11-29-qa-ffe-01",
+  "role": "interior-ffe-designer",
+  "launch_status": "completed",
+  "model": "claude-sonnet-5-5",
+  "reasoning_effort": "medium",
+  "model_tier": "standard",
+  "consent_id": null,
+  "consent_status": "not-required",
+  "selection_rationale": "Router standard-design-delivery rule; medium-risk read-only QA.",
+  "task_fingerprint": "29eadda9126d88c62c709c005c778853c19368e26eaec168661055d5154e3f7b",
+  "runtime_available_models": [
+    "claude-fable-5-2",
+    "claude-haiku-5-5",
+    "claude-opus-5-5",
+    "claude-sonnet-5-5"
+  ],
+  "task": "Read-only multi-perspective QA of commit 8d848d1 (D-034..D-043).",
+  "write_scope": "read-only",
+  "output_contract": "Structured findings, cited evidence, risks, RFIs, and no baseline edits.",
+  "contribution": "Counter stool knee room (100 mm overhang), top/waterfall material undecided, carcass/plinth termite-moisture spec, flute dust, canopy shelf dust/glare, Bedroom 3 iron heat and door-mounted mirror load, master curved mirror glass/hinges, Bedroom 2 PoP tip cracking.",
+  "output_artifacts": [
+    "studio-control/qa/QA-DESIGN-2026-11-29/QA-FINDINGS.md"
+  ],
+  "started_at": "2026-11-29",
+  "completed_at": "2026-11-29",
+  "failure_reason": null
+}

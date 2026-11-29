@@ -1,0 +1,28 @@
+{
+ "revision_id": "QA-DESIGN-2026-11-29",
+ "agent_id": "QA-DESIGN-2026-11-29-qa-site-01",
+ "role": "site-qa-coordinator",
+ "task_class": "routine-site-qa",
+ "risk_level": "medium",
+ "task": "Site buildability and execution QA: contractor tolerances, hardware, fixing, sequence, and walkthrough UI usability for D-034..D-043.",
+ "requested_tools": [
+  "Read",
+  "Grep",
+  "Glob",
+  "Bash(read-only)"
+ ],
+ "artifact_scope": [
+  "output/jaipur-home/CHANGELOG.md",
+  "output/jaipur-home/README.md",
+  "output/jaipur-home/model/interior.js",
+  "output/jaipur-home/model/*-checks.json",
+  "output/jaipur-home/renders",
+  "docs/PROJECT_HANDOFF.md",
+  "docs/LATEST_COMPLETE_HOUSE_DESIGN.json",
+  "studio-control/rfis.json",
+  "studio-control/decision-log.json"
+ ],
+ "write_scope": "read-only",
+ "output_contract": "Structured findings, cited evidence, risks, RFIs, and no baseline edits.",
+ "requested_reasoning_effort": "medium"
+}

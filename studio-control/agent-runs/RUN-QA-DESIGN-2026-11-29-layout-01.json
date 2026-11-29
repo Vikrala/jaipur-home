@@ -1,0 +1,31 @@
+{
+  "schema_version": "1.0",
+  "run_id": "RUN-QA-DESIGN-2026-11-29-layout-01",
+  "revision_id": "QA-DESIGN-2026-11-29",
+  "agent_id": "QA-DESIGN-2026-11-29-qa-layout-01",
+  "role": "layout-reviewer",
+  "launch_status": "completed",
+  "model": "claude-sonnet-5-5",
+  "reasoning_effort": "medium",
+  "model_tier": "standard",
+  "consent_id": null,
+  "consent_status": "not-required",
+  "selection_rationale": "Router standard-design-delivery rule; medium-risk read-only QA.",
+  "task_fingerprint": "da03457c5a7ff3123f7041bf2a79808388e13c02c8f021d8ed0afb5f3076e188",
+  "runtime_available_models": [
+    "claude-fable-5-2",
+    "claude-haiku-5-5",
+    "claude-opus-5-5",
+    "claude-sonnet-5-5"
+  ],
+  "task": "Read-only multi-perspective QA of commit 8d848d1 (D-034..D-043).",
+  "write_scope": "read-only",
+  "output_contract": "Structured findings, cited evidence, risks, RFIs, and no baseline edits.",
+  "contribution": "Bedroom 3 bed-foot/door passage (~580 mm inferred), master dressing vs 490 mm D1, living east approach 1129 mm, fan blade-to-ceiling 85 mm (generic fan geometry), stair headroom unverifiable (RFI-019).",
+  "output_artifacts": [
+    "studio-control/qa/QA-DESIGN-2026-11-29/QA-FINDINGS.md"
+  ],
+  "started_at": "2026-11-29",
+  "completed_at": "2026-11-29",
+  "failure_reason": null
+}
