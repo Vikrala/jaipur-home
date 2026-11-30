@@ -1,5 +1,5 @@
-// Per-mesh plan footprints (convex hull, feet) of every root branch of the GLB, for revise_architect_layout.py.
-// Run from anywhere: node extract_plan_footprints.cjs <output/jaipur-home> <footprints.json>
+// Per-mesh plan footprints (convex hull, feet), 3D bounds (b3) and x-y / z-y hulls (hxy, hzy) of every GLB root branch,
+// for revise_architect_layout.py and interior_elevations.py. Run: node extract_plan_footprints.cjs <output/jaipur-home> <out.json>
 const fs=require('fs'),path=require('path');
 const root=process.argv[2],T=require(path.join(root,'model/three.min.js'));
 const raw=fs.readFileSync(path.join(root,'model/jaipur-first-floor.glb')),jl=raw.readUInt32LE(12),g=JSON.parse(raw.toString('utf8',20,20+jl)),binAt=28+jl;
@@ -12,7 +12,7 @@ function hull(pts){pts.sort((p,q)=>p[0]-q[0]||p[1]-q[1]);const cr=(o,a,b)=>(a[0]
 const FT=.3048,top=scene.children[0],out=[];
 let bi=0;
 for(const br of top.children){const bname=br.name||('unnamed#'+bi);bi++;
- br.traverse(o=>{if(!o.isMesh)return;const pos=o.geometry.attributes.position,v=new T.Vector3(),pts=[];let y0=1e9,y1=-1e9;
-  for(let j=0;j<pos.count;j++){v.fromBufferAttribute(pos,j).applyMatrix4(o.matrixWorld);pts.push([+(v.x/FT).toFixed(4),+(v.z/FT).toFixed(4)]);y0=Math.min(y0,v.y);y1=Math.max(y1,v.y);}
-  const m=o.userData.mat||{};out.push({branch:bname,bi:bi-1,mesh:o.name,mat:m.name,col:m.color?[m.color.r,m.color.g,m.color.b].map(x=>+x.toFixed(3)):null,alpha:m.alpha,y0:+(y0/FT).toFixed(3),y1:+(y1/FT).toFixed(3),hull:hull(pts)});});}
+ br.traverse(o=>{if(!o.isMesh)return;const pos=o.geometry.attributes.position,v=new T.Vector3(),pts=[],p3=[];let bx0=1e9,bx1=-1e9,bz0=1e9,bz1=-1e9;let y0=1e9,y1=-1e9;
+  for(let j=0;j<pos.count;j++){v.fromBufferAttribute(pos,j).applyMatrix4(o.matrixWorld);pts.push([+(v.x/FT).toFixed(4),+(v.z/FT).toFixed(4)]);p3.push([+(v.x/FT).toFixed(4),+(v.y/FT).toFixed(4),+(v.z/FT).toFixed(4)]);bx0=Math.min(bx0,v.x/FT);bx1=Math.max(bx1,v.x/FT);bz0=Math.min(bz0,v.z/FT);bz1=Math.max(bz1,v.z/FT);y0=Math.min(y0,v.y);y1=Math.max(y1,v.y);}
+  const m=o.userData.mat||{};out.push({branch:bname,bi:bi-1,mesh:o.name,mat:m.name,col:m.color?[m.color.r,m.color.g,m.color.b].map(x=>+x.toFixed(3)):null,alpha:m.alpha,y0:+(y0/FT).toFixed(3),y1:+(y1/FT).toFixed(3),hull:hull(pts),b3:[bx0,bx1,+(y0/FT).toFixed(4),+(y1/FT).toFixed(4),bz0,bz1].map(v=>+(+v).toFixed(4)),hxy:hull(p3.map(q=>[q[0],q[1]])),hzy:hull(p3.map(q=>[q[2],q[1]]))});});}
 fs.writeFileSync(process.argv[3],JSON.stringify(out));console.log(out.length);

@@ -1,5 +1,13 @@
 # Jaipur Home 3D Model - Change Log
 
+## 30 November 2026 — Interior elevations with ceiling clearances (client R1)
+
+- `interior-elevations-client-R1.pdf` adds 6 A3 sheets at 1:50 (E-01 to E-06) in the same drawing style as the layout sheet. They cover the master bedroom, Bedroom 2 and Bedroom 3 (four walls each), living (four), kitchen (three), and the store, both bathrooms and the lobby shoe rack (six). That is 25 elevations in total. Each sheet has a key plan taken from the R1 layout sheet with lettered elevation markers.
+- Every elevation is a vector projection of the model's meshes. Each shows FFL, the false-ceiling line and the 10'-0" slab soffit, plus a vertical dimension chain for every item that rises above 7'-6". Each chain runs floor, wall-hung bottom, loft deck, top, then the gap to the false ceiling.
+- Ceiling levels from the model: bedrooms 2,981 mm (Bedroom 2 perimeter cove border 2,920 mm); bathrooms, store and lobby 2,993 mm; living and kitchen 2,932 mm. Full-height wardrobes, the dressing and the bridge loft stop 2 mm under the ceiling. Kitchen lofts, the marble partition and the counter canopy meet it.
+- The living TV stone/fluted panel rises to 3,033 mm, 101 mm above the living false ceiling. It needs a detail: either run it into the ceiling void or cut it at the ceiling.
+- Record: `model/interior-elevations-checks.json`. Scripts: `model/build-tools/interior_elevations.py`, and `extract_plan_footprints.cjs`, which now also writes 3D bounds and elevation hulls (plan output unchanged). No model geometry changed. Not for construction.
+
 ## 30 November 2026 — Architect layout sheet updated to the 3D model (client revision R1)
 
 - `architect-layout-client-R1.pdf` is the architect's 14-10-2026 "Revised Interior Layout OP-1" sheet (DWG 1) redrawn to the current model (D-050). The sheet border, title block, outer dimensions, walls, columns, windows, door swings, lintel/sill tags, stair, lift, shaft crosses, tile grid and room titles stay as the architect drew them; four room titles were moved clear of furniture. Old furniture, fixtures, curtains and their dimension strings were removed. Furniture, joinery, sanitary fixtures and appliances were redrawn from the GLB footprints in the architect's colours: solid below the 1,200 mm cut, dashed for lofts, upper cabinets, AC and geyser. D1 is shown as the model's twin sliding door. A boxed revision note lists the changes room by room and marks the sheet NOT FOR CONSTRUCTION.

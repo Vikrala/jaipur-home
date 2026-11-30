@@ -1507,6 +1507,55 @@
       "role": "Preview of client revision R1 layout sheet; not construction authority",
       "authority_rank": 4,
       "sha256": "08142debeda2e6a7d75b644ad06c1499a8b0790e61924d1ce20a1ef2b6f3f6e1"
+    },
+    {
+      "id": "interior-elevations-client-R1-pdf",
+      "path": "output/jaipur-home/interior-elevations-client-R1.pdf",
+      "role": "Client interior elevations (R1) projected from the 3D concept model (D-050); concept coordination only, not architect-issued, not construction authority",
+      "authority_rank": 4,
+      "sha256": "5483d083fc45963524caf65457d428b91f0ad63fc8fd8cc34497aec11e697557"
+    },
+    {
+      "id": "interior-elevations-E01-png",
+      "path": "output/jaipur-home/renders/interior-elevations-E01.png",
+      "role": "Client interior elevations (R1) projected from the 3D concept model (D-050); concept coordination only, not architect-issued, not construction authority",
+      "authority_rank": 4,
+      "sha256": "79701fbcb0eed3eef05d74488a1e7acaa72c1999a45a76decb8597240064ffe1"
+    },
+    {
+      "id": "interior-elevations-E02-png",
+      "path": "output/jaipur-home/renders/interior-elevations-E02.png",
+      "role": "Client interior elevations (R1) projected from the 3D concept model (D-050); concept coordination only, not architect-issued, not construction authority",
+      "authority_rank": 4,
+      "sha256": "390d9a5fbfadd76d7d2560787e3ab1bfd800db2ea259705fef6963316a37755f"
+    },
+    {
+      "id": "interior-elevations-E03-png",
+      "path": "output/jaipur-home/renders/interior-elevations-E03.png",
+      "role": "Client interior elevations (R1) projected from the 3D concept model (D-050); concept coordination only, not architect-issued, not construction authority",
+      "authority_rank": 4,
+      "sha256": "6b4e49d0039b88e5ab894b7297633ba3a79208c116a556ed6a85feae88e611b9"
+    },
+    {
+      "id": "interior-elevations-E04-png",
+      "path": "output/jaipur-home/renders/interior-elevations-E04.png",
+      "role": "Client interior elevations (R1) projected from the 3D concept model (D-050); concept coordination only, not architect-issued, not construction authority",
+      "authority_rank": 4,
+      "sha256": "7eca879e624c70a3b092b6e15cba6e35144828afe67d9475e6a791f4408bdd27"
+    },
+    {
+      "id": "interior-elevations-E05-png",
+      "path": "output/jaipur-home/renders/interior-elevations-E05.png",
+      "role": "Client interior elevations (R1) projected from the 3D concept model (D-050); concept coordination only, not architect-issued, not construction authority",
+      "authority_rank": 4,
+      "sha256": "5bf9bf02a0fcbebe51d48bc1712ecc02d86ffd75a2818080cc7add125c804052"
+    },
+    {
+      "id": "interior-elevations-E06-png",
+      "path": "output/jaipur-home/renders/interior-elevations-E06.png",
+      "role": "Client interior elevations (R1) projected from the 3D concept model (D-050); concept coordination only, not architect-issued, not construction authority",
+      "authority_rank": 4,
+      "sha256": "fe44fedefbe0421d3c97cd0d07838476aa09110fa946dabb1488acb3a0a3a12a"
     }
   ],
   "verification_rule": "A hash mismatch triggers targeted source review. User-authorised main-model changes are recorded by Git."
