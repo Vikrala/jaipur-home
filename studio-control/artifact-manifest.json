@@ -1493,6 +1493,20 @@
       "role": "Current derived Blender visualisation or reproducibility evidence; not geometry or construction authority",
       "authority_rank": 4,
       "sha256": "59c41e37d45e3109392a95f9b364d162d7f51c65fdaebfcce6a0d17686b6ba3c"
+    },
+    {
+      "id": "architect-layout-client-R1-pdf",
+      "path": "output/jaipur-home/architect-layout-client-R1.pdf",
+      "role": "Client revision R1 of the architect interior layout sheet redrawn to the 3D concept model (D-050); concept coordination only, not architect-issued, not construction authority",
+      "authority_rank": 4,
+      "sha256": "7286213efd3f7a1bffb2a2b12da07bef57f2f623fb5c70ea23d9b88eafa7bc18"
+    },
+    {
+      "id": "architect-layout-client-R1-png",
+      "path": "output/jaipur-home/renders/architect-layout-client-R1.png",
+      "role": "Preview of client revision R1 layout sheet; not construction authority",
+      "authority_rank": 4,
+      "sha256": "15c468fac0429be77cdaf79d42db41f59f22ce9e1810fd87022e06ffa5002a85"
     }
   ],
   "verification_rule": "A hash mismatch triggers targeted source review. User-authorised main-model changes are recorded by Git."

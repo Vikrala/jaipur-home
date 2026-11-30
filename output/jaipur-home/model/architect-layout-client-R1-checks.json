@@ -1,0 +1,29 @@
+{
+  "date": "2026-11-30",
+  "file": "architect-layout-client-R1.pdf",
+  "preview": "renders/architect-layout-client-R1.png",
+  "source_pdf": "architect-layout.pdf",
+  "source_pdf_sha256": "b3ee9caf6fca59c4d087539cc309e0b6d975ef80b0f1126912576f889dd0c90f",
+  "output_sha256": "7286213efd3f7a1bffb2a2b12da07bef57f2f623fb5c70ea23d9b88eafa7bc18",
+  "glb_sha256": "8c6f4375557503f103c8c65dca30748dcace1cb1c154240dfa101f65ee267a5a",
+  "model_state": "D-050",
+  "transform": "page pt = (267.12, 97.12) + 22.9244 pt/ft x (plan x, plan z); verified by overlaying plan-geometry walls on the 14-10-2026 sheet",
+  "method": "Architect sheet kept; inside the building only architect walls, columns, hatch, windows, door swings/leaves, lintel/sill tags, sunken wet-area lines, shaft crosses, tile grid, stair, lift and room titles are redrawn from the original vectors. Old furniture, fixtures, curtains and furniture dimensions removed. Model furniture/joinery/fixtures drawn from GLB mesh footprints: solid = below 1,200 mm cut, dashed = wholly above. D1 shown as twin sliding door per model.",
+  "checks": {
+    "outside_plan_pixels_changed": 0,
+    "lntl_tags_kept": "18/18",
+    "sill_tags_kept": "9/9",
+    "architect_paths_kept": 1438,
+    "architect_paths_removed": 3350,
+    "text_spans_removed": 154,
+    "model_shapes_drawn": 158,
+    "labels": 40
+  },
+  "titles_moved": [
+    "M.BED ROOM",
+    "common TOILET",
+    "master TOILET",
+    "STORE"
+  ],
+  "limits": "Not a construction drawing. No new dimension strings; furniture sizes given in labels. Architect sunken-floor and trap marks retained as drawn and may not match model fixture positions."
+}

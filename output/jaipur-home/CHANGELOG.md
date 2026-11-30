@@ -1,5 +1,10 @@
 # Jaipur Home 3D Model - Change Log
 
+## 30 November 2026 — Architect layout sheet updated to the 3D model (client revision R1)
+
+- `architect-layout-client-R1.pdf` is the architect's 14-10-2026 "Revised Interior Layout OP-1" sheet (DWG 1) redrawn to the current model (D-050). The sheet border, title block, outer dimensions, walls, columns, windows, door swings, lintel/sill tags, stair, lift, shaft crosses, tile grid and room titles stay as the architect drew them; four room titles were moved clear of furniture. Old furniture, fixtures, curtains and their dimension strings were removed. Furniture, joinery, sanitary fixtures and appliances were redrawn from the GLB footprints in the architect's colours: solid below the 1,200 mm cut, dashed for lofts, upper cabinets, AC and geyser. D1 is shown as the model's twin sliding door. A boxed revision note lists the changes room by room and marks the sheet NOT FOR CONSTRUCTION.
+- Checks: `model/architect-layout-client-R1-checks.json`. The plan-to-page transform was verified by overlaying the traced walls. Areas outside the plan are pixel-identical to the architect PDF. All 18 LNTL and 9 SILL tags are kept. Preview: `renders/architect-layout-client-R1.png`. Scripts: `model/build-tools/extract_plan_footprints.cjs` and `revise_architect_layout.py`. No model geometry changed. No new dimension strings were added; sizes are given in the labels. This is not an architect-issued revision.
+
 ## 30 November 2026 — Blender realism and persistent native model
 
 - Read the seven Jaipur Home persona/workflow prompts from Notion. They identify the local project files as authoritative; source links are in `model/blender-notion-sources.json`.
