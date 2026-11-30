@@ -283,7 +283,7 @@ def put(text, cx, cy, size, rot=0, color=LABEL):
 def ftin(v):
     inch = round(v * 12 * 2) / 2; f = int(inch // 12); i = inch - f * 12
     s = ('%d' % i) if i == int(i) else ('%d½' % int(i)) if int(i) else '½'
-    return "%d'-%s\"" % (f, s)
+    return ("%s\"" % s) if f == 0 else "%d'-%s\"" % (f, s)
 LABEL_AT = {'SHOWER': (17.0, 13.75), 'DRESSING': (10.55, 7.6), 'VANITY': (1.75, 22.3)}
 for text, foot, layer in labels:
     x0, z0, x1, z1 = foot.bounds; w, d = x1 - x0, z1 - z0
@@ -307,6 +307,49 @@ for text, foot, layer in labels:
     put(text, X(cx), Y(cz), size, rot)
 
 
+# ---------- key furniture dimension chains (model values, ft) ----------
+# (axis, fixed, points): 'x' = horizontal chain at plan z=fixed; 'z' = vertical chain at plan x=fixed
+CHAINS = [
+ ('z', 8.35, [5.0025, 10.665, 16.745, 20.2575]),            # master: bed position
+ ('x', 12.0, [0.75, 7.529, 9.745]),                         # master: bed, passage to sliding wardrobe
+ ('x', 7.3, [2.737, 9.416]),                                # master: corner wardrobe to dressing
+ ('x', 7.45, [12.1275, 16.35, 22.43, 23.962]),              # bedroom 2: bed position, passage to wardrobe
+ ('z', 20.8, [0.375, 7.157, 11.015]),                       # bedroom 2: bed, clear to study
+ ('x', 53.6, [15.75, 22.284, 24.198]),                      # bedroom 3: bed, passage to wardrobe
+ ('z', 22.9, [39.5025, 44.276, 49.856, 55.005]),           # bedroom 3: bed position
+ ('x', 32.2, [6.75, 9.81, 12.816, 14.983, 17.889]),         # living: sofa, table, TV console
+ ('z', 16.4, [21.0075, 24.07, 27.55, 30.55, 37.849]),       # living: sofa return, table, pooja
+ ('z', 3.5, [37.005, 39.37, 40.895, 44.195, 49.2525]),      # kitchen RO wall: fridge, matka, sink, corner
+ ('x', 44.7, [0.75, 3.127, 15.375]),                        # kitchen: platform depth, clear width
+ ('z', 8.0, [38.16, 46.875, 49.2525]),                      # kitchen: counter to platform, platform depth
+ ('z', 3.15, [21.0075, 22.843, 26.82, 29.4, 30.0075]),      # master toilet: vanity, shower, WC
+]
+MAGENTA = (1, 0, 1); DTXT = (0x76 / 255,) * 3
+sh = pg.new_shape(); dtexts = []
+for axis, f, pts in CHAINS:
+    if axis == 'x':
+        sh.draw_line((X(pts[0]), Y(f)), (X(pts[-1]), Y(f)))
+        for p in pts: sh.draw_line((X(p) - 2.2, Y(f) + 2.2), (X(p) + 2.2, Y(f) - 2.2))
+    else:
+        sh.draw_line((X(f), Y(pts[0])), (X(f), Y(pts[-1])))
+        for p in pts: sh.draw_line((X(f) - 2.2, Y(p) + 2.2), (X(f) + 2.2, Y(p) - 2.2))
+    for a, b in zip(pts, pts[1:]):
+        if b - a < .3: continue
+        dtexts.append((axis, f, (a + b) / 2, ftin(b - a)))
+sh.finish(color=MAGENTA, width=.45); sh.commit()
+for axis, f, m, t in dtexts:
+    sz = 6.8; w = fitz.get_text_length(t, fontname='tiro', fontsize=sz)
+    if axis == 'x':
+        x0, y0 = X(m) - w / 2, Y(f) - 1.6
+        bg = fitz.Rect(x0 - .8, y0 - sz * .78, x0 + w + .8, y0 + .9)
+        sh = pg.new_shape(); sh.draw_rect(bg); sh.finish(color=None, fill=(1, 1, 1), fill_opacity=.85); sh.commit()
+        pg.insert_text((x0, y0), t, fontname='tiro', fontsize=sz, color=DTXT)
+    else:
+        x0, y0 = X(f) - 1.6, Y(m) + w / 2
+        bg = fitz.Rect(x0 - sz * .78, y0 - w - .8, x0 + .9, y0 + .8)
+        sh = pg.new_shape(); sh.draw_rect(bg); sh.finish(color=None, fill=(1, 1, 1), fill_opacity=.85); sh.commit()
+        pg.insert_text((x0, y0), t, fontname='tiro', fontsize=sz, color=DTXT, rotate=90)
+
 # ---------- revision note + legend (free strip right of the 60' dimension) ----------
 BX = fitz.Rect(942, 100, 1112, 0)
 lines = [
@@ -322,9 +365,10 @@ lines = [
  ('p', 'STORE: shelves full width 1,714 mm.'),
  ('p', 'TOILETS: master - floating vanity, open shower, WC with concealed cistern, washing machine on raised platform with cupboard over; common - vanity, WC, shower with screen.'),
  ('h', 'LEGEND'),
+ ('p', 'Magenta chains: key furniture dimensions from the model, wall face to item face; architect furniture dimensions removed.'),
  ('p', 'Solid line: item below 1,200 mm plan cut.   Dashed: overhead (lofts, upper cabinets, AC, geyser).   B.S. = bedside.'),
  ('h', 'NOTE'),
- ('p', 'Concept coordination drawing - NOT FOR CONSTRUCTION. Furniture sizes are model sizes; verify all dimensions on site. Joinery, plumbing and electrical points to be confirmed and re-issued by the architect / interior designer.'),
+ ('p', 'Concept coordination drawing - NOT FOR CONSTRUCTION. Furniture sizes and dimensions are model values; verify all dimensions on site. Joinery, plumbing and electrical points to be confirmed and re-issued by the architect / interior designer.'),
 ]
 y = BX.y0
 for kind, text in lines:
