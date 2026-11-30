@@ -1,0 +1,149 @@
+{
+  "source_glb_sha256": "8c6f4375557503f103c8c65dca30748dcace1cb1c154240dfa101f65ee267a5a",
+  "images": [
+    {
+      "file": "renders/blender-living-day.png",
+      "size": [
+        1440,
+        960
+      ],
+      "sha256": "ab58f650b98e8c2b06663555f90dee0adf15c833d3ae99dd2dfc482c7c634f09",
+      "mean_luma": 179.2
+    },
+    {
+      "file": "renders/blender-living-reverse-day.png",
+      "size": [
+        1440,
+        960
+      ],
+      "sha256": "1c547a6db3e8d60b4aac709be25a84e235367f183d71d23c1eafb959fed71066",
+      "mean_luma": 159.6
+    },
+    {
+      "file": "renders/blender-living-evening.png",
+      "size": [
+        1440,
+        960
+      ],
+      "sha256": "1dd689cd039bfbf479a3d7862cbf0f5dc099817727ebf3c58c1205ca0f1c4e40",
+      "mean_luma": 139.4
+    },
+    {
+      "file": "renders/blender-kitchen-day.png",
+      "size": [
+        1440,
+        960
+      ],
+      "sha256": "82c7bf54b537e7aa0c190bcf6f137eb6a8273a403a78ae1833d709834c0bbe28",
+      "mean_luma": 144.1
+    },
+    {
+      "file": "renders/blender-kitchen-evening.png",
+      "size": [
+        1440,
+        960
+      ],
+      "sha256": "b44b62756cd3706ab679793e2e7d7d4a2f6acfbb56594a578b98537e092dd153",
+      "mean_luma": 94.6
+    },
+    {
+      "file": "renders/blender-living-counter-day.png",
+      "size": [
+        1440,
+        960
+      ],
+      "sha256": "e02252d6ab2f8f239127cfb7f7e408f3520e734e3015b9efd39e5e8b9c49dd5b",
+      "mean_luma": 150.6
+    },
+    {
+      "file": "renders/blender-master-day.png",
+      "size": [
+        1440,
+        960
+      ],
+      "sha256": "45654bbbe0a2d8c57f86255bdb5479933f05a3ff924df884405866e3c49381a3",
+      "mean_luma": 161.1
+    },
+    {
+      "file": "renders/blender-master-reverse-day.png",
+      "size": [
+        1440,
+        960
+      ],
+      "sha256": "ee4d5b299d9ce126c3586cc96e25d24bcb48d3a98050a5170f189b3feeab3c93",
+      "mean_luma": 148.8
+    },
+    {
+      "file": "renders/blender-bedroom-2-day.png",
+      "size": [
+        1440,
+        960
+      ],
+      "sha256": "304a0481d5bca4682a98fc3c56eb4ef3a191bc1249313e1f5b953c34c8dfc408",
+      "mean_luma": 178.3
+    },
+    {
+      "file": "renders/blender-bedroom-3-day.png",
+      "size": [
+        1440,
+        960
+      ],
+      "sha256": "6dda668c57fe37ffaf01007288aa38429501b35b4876ab468627ca7413159ff8",
+      "mean_luma": 187.8
+    },
+    {
+      "file": "renders/blender-bedroom-3-storage-evening.png",
+      "size": [
+        1440,
+        960
+      ],
+      "sha256": "4b5559e4620b6ab89a5357021dcc7dd43fdc2eaff7fcbb4fc67e43b7a6611f7d",
+      "mean_luma": 133.8
+    },
+    {
+      "file": "renders/blender-bath-master-day.png",
+      "size": [
+        1440,
+        960
+      ],
+      "sha256": "787f09b9585eab2c8742f02011f8d0f86dcb8d232ca4535c6c7194a0f6e84d65",
+      "mean_luma": 110.5
+    },
+    {
+      "file": "renders/blender-bath-common-day.png",
+      "size": [
+        1440,
+        960
+      ],
+      "sha256": "780fd8ac0b93d415a009e77f13769247e7728f19fdf88530655311cdd34c129b",
+      "mean_luma": 104.8
+    },
+    {
+      "file": "renders/blender-store-day.png",
+      "size": [
+        1440,
+        960
+      ],
+      "sha256": "b5317f713a41720763014864c02c4028e89e2ac315c90b1b9bee614f1ec97bdb",
+      "mean_luma": 121.3
+    },
+    {
+      "file": "renders/blender-lobby-day.png",
+      "size": [
+        1440,
+        960
+      ],
+      "sha256": "c6605aba3af849748fdebf51f5359cdd7d6f8ab7c55af93ac227827d1b3b099e",
+      "mean_luma": 129.1
+    },
+    {
+      "file": "renders/blender-terrace-day.png",
+      "size": [
+        1440,
+        960
+      ],
+      "sha256": "59c41e37d45e3109392a95f9b364d162d7f51c65fdaebfcce6a0d17686b6ba3c",
+      "mean_luma": 166.4
+    }
+  ]
+}

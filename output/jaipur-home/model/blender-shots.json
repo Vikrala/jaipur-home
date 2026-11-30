@@ -1,0 +1,18 @@
+[
+  {"view": "living", "mode": "day"},
+  {"view": "living-reverse", "mode": "day"},
+  {"view": "living", "mode": "evening"},
+  {"view": "kitchen", "mode": "day"},
+  {"view": "kitchen", "mode": "evening"},
+  {"view": "living-counter", "mode": "day"},
+  {"view": "master", "mode": "day"},
+  {"view": "master-reverse", "mode": "day"},
+  {"view": "bedroom-2", "mode": "day"},
+  {"view": "bedroom-3", "mode": "day"},
+  {"view": "bedroom-3-storage", "mode": "evening"},
+  {"view": "bath-master", "mode": "day"},
+  {"view": "bath-common", "mode": "day"},
+  {"view": "store", "mode": "day"},
+  {"view": "lobby", "mode": "day"},
+  {"view": "terrace", "mode": "day"}
+]

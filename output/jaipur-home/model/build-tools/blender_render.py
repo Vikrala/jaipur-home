@@ -1,15 +1,15 @@
 """Path-traced room stills from the maintained GLB (Blender 5.2 LTS, Cycles).
 
 The GLB exported by walkthrough.html stays the single source of geometry.
-This script only re-dresses materials, lighting and camera for a still image;
-it never writes back to the model.
+This script dresses materials, lighting and cameras for still images and saves
+an editable, packed Blender render scene. It never writes back to the GLB.
 
 Usage (headless):
   Blender -b --factory-startup --python-exit-code 1 \
     --python model/build-tools/blender_render.py -- \
     --view kitchen --mode day --samples 256 --width 1800 --height 1200 --out renders/blender-kitchen-day.png
 """
-import argparse, math, os, sys, json, time
+import argparse, math, os, sys, json, time, hashlib
 import bpy
 from mathutils import Vector
 
@@ -26,8 +26,12 @@ ap.add_argument('--height', type=int, default=1200)
 ap.add_argument('--out', default=None)
 ap.add_argument('--cpu', action='store_true')
 ap.add_argument('--exposure', type=float, default=None)
-ap.add_argument('--view-transform', dest='view_transform', default='Khronos PBR Neutral')
-ap.add_argument('--wb', type=float, default=7200.0, help='scene white-balance temperature (K); higher warms a cool skylit room')
+ap.add_argument('--view-transform', dest='view_transform', default='AgX')
+ap.add_argument('--wb', type=float, default=5500.0, help='scene white-balance temperature (K)')
+ap.add_argument('--blend', default=os.path.join(ROOT, 'model', 'jaipur-home.blend'))
+ap.add_argument('--batch', help='JSON list of {view, mode} shots; imports and saves one maintained scene')
+ap.add_argument('--prepare-only', action='store_true')
+ap.add_argument('--resume', action='store_true', help='Open the saved scene and skip existing matching shot records')
 args = ap.parse_args(sys.argv[sys.argv.index('--') + 1:] if '--' in sys.argv else [])
 
 # Viewpoints copied from model/interior.js (three.js feet, y up).
@@ -37,16 +41,37 @@ VIEWS = {
     'kitchen': dict(pos=(px(429), 5.15, pz(698)), target=(px(247), 4.85, pz(827)), fov=62),
     'window-wall': dict(pos=(10.8, 5.3, 43.5), target=(7.4, 5.2, 49.2), fov=72),
     'ro-wall': dict(pos=(8.4, 5.0, 42.6), target=(1.5, 5.0, 42.7), fov=72),
-    'living': dict(pos=(px(459), 5.2, pz(653)), target=(px(323), 3.2, pz(490)), fov=62, exposure=2.4),
+    'living': dict(pos=(px(459), 5.2, pz(653)), target=(px(323), 3.8, pz(490)), fov=62, exposure=0.8),
     # tvPanelZ = livingWindowEnd 28.1325 + 0.20 + tvPanelWidth 7.55 / 2
-    'living-reverse': dict(pos=(px(360), 5.1, pz(463)), target=(18.0, 3.8, 32.1075), fov=62, exposure=2.0),
+    'living-reverse': dict(pos=(px(360), 5.1, pz(463)), target=(18.0, 4.3, 32.1075), fov=62, exposure=0.8),
     'tv-wall': dict(pos=(10.8, 4.8, 31.0), target=(18.2, 4.7, 32.1075), fov=60),
     'sofa-wall': dict(pos=(14.6, 4.1, 30.0), target=(7.0, 1.9, 30.0), fov=58),
     'living-table': dict(pos=(11.25, 4.55, 33.8), target=(13.90, 1.12, 29.75), fov=60),
+    'master': dict(pos=(8.4,5.1,19.5), target=(3.3,4.1,11.6), fov=65, exposure=1.2),
+    'master-reverse': dict(pos=(3.2,5.0,18.9), target=(10.6,4.9,11.0), fov=68, exposure=1.2),
+    'bedroom-2': dict(pos=(px(415),5.15,pz(266)), target=(px(520),4.5,pz(120)), fov=68, exposure=1.2),
+    'bedroom-3': dict(pos=(px(552),5.0,pz(939)), target=(px(473),4.3,pz(795)), fov=68, exposure=1.2),
+    'bedroom-3-storage': dict(pos=(17.2,5.6,52.8), target=(25.25,5.3,47.2), fov=72, exposure=1.2),
+    'bath-master': dict(pos=(5.35,5.2,21.55), target=(2.3,4.0,27.6), fov=76, render_exposure=1.5),
+    'bath-common': dict(pos=(px(456),5.1,pz(296)), target=(px(494),3.7,pz(389)), fov=76, render_exposure=1.8, closed_doors=['D5'], material_revision='two-sided-shower-glass-v1'),
+    'store': dict(pos=(5.2,5.4,39.0), target=(3.8,5.2,34.6), fov=72, exposure=1.1),
+    'lobby': dict(pos=(px(573),4.3,pz(497)), target=(px(573),4.0,pz(424.5)), fov=80, exposure=1.1, closed_doors=['D6']),
+    'terrace': dict(pos=(11.8,5.1,50.8), target=(3.8,3.0,53.8), fov=62, exposure=0.0),
+    'living-counter': dict(pos=(13.3,5.5,40.2), target=(8.2,5.3,35.7), fov=70, exposure=1.4),
 }
 
 def to_blender(p):  # three.js (x, y-up, z) in feet -> Blender (x, -z, z-up) in metres
     return Vector((p[0] * FT, -p[2] * FT, p[1] * FT))
+
+# Resume renders the packed native file, without reapplying material nodes.
+if args.resume:
+    bpy.ops.wm.open_mainfile(filepath=args.blend)
+    scene = bpy.context.scene
+    source_hash = hashlib.sha256(open(args.glb, 'rb').read()).hexdigest()
+    if scene.get('source_glb_sha256') != source_hash:
+        raise RuntimeError('Saved Blender source differs from the current GLB; rebuild without --resume')
+    exec(compile(open(os.path.join(os.path.dirname(__file__), 'blender_shots.py')).read(), 'blender_shots.py', 'exec'))
+    sys.exit(0)
 
 # ---------------------------------------------------------------- scene
 bpy.ops.wm.read_factory_settings(use_empty=True)
@@ -95,7 +120,7 @@ def add_bevel_and_bump(mat, bsdf, radius=0.002, bump=0.0, bump_src=None):
     nt = mat.node_tree
     normal_in = bsdf.inputs['Normal']
     prev = normal_in.links[0].from_socket if normal_in.links else None
-    bev = nt.nodes.new('ShaderNodeBevel'); bev.samples = 6
+    bev = nt.nodes.new('ShaderNodeBevel'); bev.samples = 2
     bev.inputs['Radius'].default_value = radius
     if prev: nt.links.new(prev, bev.inputs['Normal'])
     out = bev.outputs['Normal']
@@ -178,11 +203,11 @@ for mat in bpy.data.materials:
         nt.links.new(fr.outputs[0], mix.inputs[0])
         nt.links.new(tr.outputs[0], mix.inputs[1]); nt.links.new(gl.outputs[0], mix.inputs[2])
         nt.links.new(mix.outputs[0], outp.inputs['Surface'])
-        mat.blend_method = 'BLEND' if hasattr(mat, 'blend_method') else None
+        if hasattr(mat, 'blend_method'): mat.blend_method = 'BLEND'
         tag(mat.name, 'thin glass')
     elif 'warm diffused light' in n:
         bsdf.inputs['Emission Color'].default_value = (1.0, 0.82, 0.62, 1)
-        bsdf.inputs['Emission Strength'].default_value = 10.0 if args.mode == 'evening' else 3.0
+        bsdf.inputs['Emission Strength'].default_value = 18.0
         tag(mat.name, 'LED emitter')
     elif 'upholster' in n or 'rug' in n or 'cotton' in n or 'bedding' in n:
         set_rough(bsdf, 0.92 if 'rug' in n else 0.85)
@@ -205,9 +230,9 @@ for mat in bpy.data.materials:
     elif 'fluted toughened glass' in n:
         set_rough(bsdf, 0.25); bsdf.inputs['Transmission Weight'].default_value = 1.0
         bsdf.inputs['IOR'].default_value = 1.5; tag(mat.name, 'frosted glass')
-    elif 'ceiling cove' in n:
+    elif 'ceiling cove' in n or 'ceiling edge' in n or 'reference cove wash' in n:
         bsdf.inputs['Emission Color'].default_value = (1.0, 0.80, 0.56, 1)
-        bsdf.inputs['Emission Strength'].default_value = 8.0 if args.mode == 'evening' else 0.0
+        bsdf.inputs['Emission Strength'].default_value = 5.0
         tag(mat.name, 'cove LED')
     elif 'foliage' in n:
         bsdf.inputs['Subsurface Weight'].default_value = 0.2; set_rough(bsdf, 0.45); tag(mat.name, 'leaf')
@@ -253,23 +278,47 @@ if args.mode == 'day':
 else:
     bg.inputs['Color'].default_value = (0.012, 0.018, 0.04, 1); bg.inputs['Strength'].default_value = 1.0
 
-# ---------------------------------------------------------------- camera
-v = VIEWS[args.view]
-cam_d = bpy.data.cameras.new('Cam'); cam = bpy.data.objects.new('Cam', cam_d)
-scene.collection.objects.link(cam); scene.camera = cam
-cam.location = to_blender(v['pos'])
-cam.rotation_euler = (to_blender(v['target']) - cam.location).to_track_quat('-Z', 'Y').to_euler()
-cam_d.sensor_fit = 'VERTICAL'; cam_d.angle_y = math.radians(v['fov'])
-cam_d.clip_start = 0.05
+# ---------------------------------------------------------------- practical fixture lighting
+# Place render lights at existing light meshes. These wattages are an artistic
+# visualisation setting, not measured illuminance or a fixture specification.
+bpy.context.view_layer.update()
+for o in list(scene.objects):
+    if o.type != 'MESH': continue
+    name = o.name.lower()
+    if not any(s.material and s.material.name.startswith('Warm diffused light') for s in o.material_slots): continue
+    if not any(k in name for k in ('downlight', 'surface light led', 'under-cabinet led', 'prep led', 'pendant diffuser')): continue
+    coords = [o.matrix_world @ Vector(c) for c in o.bound_box]
+    lo = Vector([min(c[i] for c in coords) for i in range(3)])
+    hi = Vector([max(c[i] for c in coords) for i in range(3)])
+    ld = bpy.data.lights.new('Practical | ' + o.name, 'AREA')
+    ld.energy = 24.0 if 'downlight' in name else 18.0
+    ld.color = (1.0, 0.83, 0.64)
+    ld.shape = 'DISK'; ld.size = max(0.06, min(0.30, max(hi.x-lo.x, hi.y-lo.y)))
+    lamp = bpy.data.objects.new(ld.name, ld); scene.collection.objects.link(lamp)
+    lamp.location = (lo + hi) / 2; lamp.location.z = lo.z - 0.008
+    tag(o.name, 'practical render light')
+
+# All camera positions are retained in the editable scene.
+for key, v in VIEWS.items():
+    cam_d = bpy.data.cameras.new('Camera | ' + key)
+    cam = bpy.data.objects.new(cam_d.name, cam_d); scene.collection.objects.link(cam)
+    cam.location = to_blender(v['pos'])
+    cam.rotation_euler = (to_blender(v['target']) - cam.location).to_track_quat('-Z', 'Y').to_euler()
+    cam_d.sensor_fit = 'VERTICAL'; cam_d.angle = math.radians(v['fov'])
+    cam_d.clip_start = 0.025; cam_d.clip_end = 250
 
 # ---------------------------------------------------------------- render
 scene.render.engine = 'CYCLES'
+scene.render.use_persistent_data = True
 cy = scene.cycles
 if not args.cpu:
     prefs = bpy.context.preferences.addons['cycles'].preferences
-    prefs.compute_device_type = 'METAL'; prefs.get_devices()
-    for d in prefs.devices: d.use = True
-    cy.device = 'GPU'
+    try:
+        prefs.compute_device_type = 'METAL'; prefs.get_devices()
+        for d in prefs.devices: d.use = d.type == 'METAL'
+        cy.device = 'GPU' if any(d.use for d in prefs.devices) else 'CPU'
+    except TypeError:
+        cy.device = 'CPU'
 cy.samples = args.samples
 cy.use_adaptive_sampling = True; cy.adaptive_threshold = 0.015
 cy.use_denoising = True
@@ -282,20 +331,16 @@ cy.use_light_tree = True
 scene.render.resolution_x = args.width; scene.render.resolution_y = args.height
 scene.render.resolution_percentage = 100
 vs = scene.view_settings
-# Khronos PBR Neutral keeps laminate/stone hues close to their specified
-# colours (AgX desaturated the #d0b48d sand towards khaki).
+# AgX preserves highlight detail for photographic stills; render settings
+# and colour transform are recorded with each image.
 views = [i.identifier for i in vs.bl_rna.properties['view_transform'].enum_items]
 vs.view_transform = args.view_transform if args.view_transform in views else 'AgX'
-vs.exposure = args.exposure if args.exposure is not None else v.get('exposure', 1.7)
+vs.exposure = args.exposure if args.exposure is not None else 1.2
 if hasattr(vs, 'use_white_balance') and args.mode == 'day':
     vs.use_white_balance = True; vs.white_balance_temperature = args.wb
-out = args.out or os.path.join(ROOT, 'renders', f'blender-{args.view}-{args.mode}.png')
-if not os.path.isabs(out): out = os.path.join(ROOT, out)
-scene.render.filepath = out
-scene.render.image_settings.file_format = 'PNG'
-t1 = time.time()
-bpy.ops.render.render(write_still=True)
-print('BLENDER_RENDER', json.dumps({'out': os.path.relpath(out, ROOT), 'view': args.view, 'mode': args.mode,
-    'samples': args.samples, 'size': [args.width, args.height], 'sky': sky.sky_type,
-    'import_s': round(t1 - t0, 1), 'render_s': round(time.time() - t1, 1),
-    'blender': bpy.app.version_string, 'materials': {k: len(v) for k, v in report.items()}}))
+scene['source_glb_sha256'] = hashlib.sha256(open(args.glb, 'rb').read()).hexdigest()
+scene['source_glb'] = os.path.relpath(args.glb, ROOT)
+scene['visualisation_holds'] = 'Illustrative daylight direction/fixture power; material samples, site dimensions and engineering remain unverified.'
+scene['material_pass'] = json.dumps({k: len(v) for k, v in report.items()})
+bpy.ops.file.pack_all()
+exec(compile(open(os.path.join(os.path.dirname(__file__), 'blender_shots.py')).read(), 'blender_shots.py', 'exec'))

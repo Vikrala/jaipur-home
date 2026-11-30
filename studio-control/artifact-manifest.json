@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "generated_for": "STORE-SHELVES-D049-2026-11-29",
+  "generated_for": "BLENDER-REALISM-2026-11-30",
   "hash_algorithm": "sha256",
   "artifacts": [
     {
@@ -15,14 +15,14 @@
       "path": "docs/PROJECT_HANDOFF.md",
       "role": "Human-readable approved design continuity",
       "authority_rank": 2,
-      "sha256": "3feec4918d35967363f52a61b0a2ee42a0b54cd91ef596ff8ca182efff2fffa3"
+      "sha256": "37d116545d5005582918b96b21b22eb2f25f98839af82c7422a04291fa3614cc"
     },
     {
       "id": "design-state",
       "path": "docs/LATEST_COMPLETE_HOUSE_DESIGN.json",
       "role": "Structured approved design context",
       "authority_rank": 2,
-      "sha256": "4119fc3a30d037457d45a3692f543bc12dbda60fca57d66855e378fcbc4d9e0f"
+      "sha256": "93f728494993a7b98d77318a43859850cb0f61b05160a7865988c579e1c1d148"
     },
     {
       "id": "architect-layout",
@@ -43,14 +43,14 @@
       "path": "output/jaipur-home/README.md",
       "role": "Current maintained-model summary",
       "authority_rank": 2,
-      "sha256": "6b5c491f1bfb225a9aed255ca6acf7c64e60c819f1bf0bec9bd110344d86d164"
+      "sha256": "9ce0b465141d6d1e09d14ed5f4e5f7a7048d8f687a3ec7cd7dda0399f06adaec"
     },
     {
       "id": "baseline-changelog",
       "path": "output/jaipur-home/CHANGELOG.md",
       "role": "Dated approved revision history",
       "authority_rank": 2,
-      "sha256": "e8c33a60b2cd7132edd89f2d40e47624877b3acf668bc2b4b8fcafbccf9ff93e"
+      "sha256": "05a6f6483942bffd0b2275d738a2b22abe4753a34a0acacc209e1a43c9767991"
     },
     {
       "id": "baseline-qa",
@@ -365,7 +365,7 @@
       "path": "studio-control/project-state.json",
       "role": "Current ceiling design source, documentation or preview",
       "authority_rank": 2,
-      "sha256": "e51f48258a030635793c1497358146f5d769bae50abba8e90be2abdb66ca985e"
+      "sha256": "4e01415676777fa7c659ebdfe0a733042b309d778d57c798b5491d58f6522f35"
     },
     {
       "id": "drawing-room-ceiling",
@@ -1290,6 +1290,209 @@
       "role": "D-049 store shelf check or actual-GLB inspection view",
       "authority_rank": 2,
       "sha256": "d2a675c003ce3254cfe5b92a1a1465c084cf9de6569344f44bb0415373091666"
+    },
+    {
+      "id": "blender-model-jaipur-home-blend",
+      "path": "output/jaipur-home/model/jaipur-home.blend",
+      "role": "Current derived Blender visualisation or reproducibility evidence; not geometry or construction authority",
+      "authority_rank": 4,
+      "sha256": "745380194004a9f2e928120c30fdeca931c4dd465c66701e98135bace9a69925"
+    },
+    {
+      "id": "blender-model-blender-workflow-md",
+      "path": "output/jaipur-home/model/BLENDER-WORKFLOW.md",
+      "role": "Current derived Blender visualisation or reproducibility evidence; not geometry or construction authority",
+      "authority_rank": 4,
+      "sha256": "6b7e58c0a5d80ad98554abf16e97b0262e2fcb59bc82b2d94ec75f6fa08e8aa2"
+    },
+    {
+      "id": "blender-model-blender-shots-json",
+      "path": "output/jaipur-home/model/blender-shots.json",
+      "role": "Current derived Blender visualisation or reproducibility evidence; not geometry or construction authority",
+      "authority_rank": 4,
+      "sha256": "c7afd01e7c20d61f78eff399fbecf0f9d6ee3f9e4f39350b78bfa57f3cf86471"
+    },
+    {
+      "id": "blender-model-blender-render-checks-json",
+      "path": "output/jaipur-home/model/blender-render-checks.json",
+      "role": "Current derived Blender visualisation or reproducibility evidence; not geometry or construction authority",
+      "authority_rank": 4,
+      "sha256": "efa766120713094f92781fe3664077b3712822e73edecba8163e9e664a20f8f5"
+    },
+    {
+      "id": "blender-model-blender-scene-checks-json",
+      "path": "output/jaipur-home/model/blender-scene-checks.json",
+      "role": "Current derived Blender visualisation or reproducibility evidence; not geometry or construction authority",
+      "authority_rank": 4,
+      "sha256": "17b6188ca5f02f6b8d986509cbc6c5391a518c763a20fd68d664432d37745e6f"
+    },
+    {
+      "id": "blender-model-blender-image-checks-json",
+      "path": "output/jaipur-home/model/blender-image-checks.json",
+      "role": "Current derived Blender visualisation or reproducibility evidence; not geometry or construction authority",
+      "authority_rank": 4,
+      "sha256": "5eee5fd166f619226f09dec4161947bc65024025ab78c094b1bb228dde7cd564"
+    },
+    {
+      "id": "blender-model-blender-notion-sources-json",
+      "path": "output/jaipur-home/model/blender-notion-sources.json",
+      "role": "Current derived Blender visualisation or reproducibility evidence; not geometry or construction authority",
+      "authority_rank": 4,
+      "sha256": "c14104095b9dc0265180c4ae83366b6a4eb5ee2ad2dc7505daa84dfc3d3b3bd9"
+    },
+    {
+      "id": "blender-model-build-tools-blender-render-py",
+      "path": "output/jaipur-home/model/build-tools/blender_render.py",
+      "role": "Current derived Blender visualisation or reproducibility evidence; not geometry or construction authority",
+      "authority_rank": 4,
+      "sha256": "52db3f2a9de2d7a27fc550f067d85b8142325a24ac0f7f4b3a845e5855e4bc9d"
+    },
+    {
+      "id": "blender-model-build-tools-blender-shots-py",
+      "path": "output/jaipur-home/model/build-tools/blender_shots.py",
+      "role": "Current derived Blender visualisation or reproducibility evidence; not geometry or construction authority",
+      "authority_rank": 4,
+      "sha256": "86362f6f4a848a4ee3dff6237dd02c04fd60fe736e3e59f8b2723f168e598a3a"
+    },
+    {
+      "id": "blender-model-build-tools-blender-gallery-py",
+      "path": "output/jaipur-home/model/build-tools/blender_gallery.py",
+      "role": "Current derived Blender visualisation or reproducibility evidence; not geometry or construction authority",
+      "authority_rank": 4,
+      "sha256": "e12b1b320adaf67eea417d2306fd34177b469afe2818435f730b63ad3a7afb77"
+    },
+    {
+      "id": "blender-model-build-tools-verify-blender-py",
+      "path": "output/jaipur-home/model/build-tools/verify_blender.py",
+      "role": "Current derived Blender visualisation or reproducibility evidence; not geometry or construction authority",
+      "authority_rank": 4,
+      "sha256": "eedeae803ce086e22b634004c5525c7ec2bb8a3fcc9eb055ee8751086a96ae3c"
+    },
+    {
+      "id": "blender-renders-blender-images-md",
+      "path": "output/jaipur-home/renders/BLENDER-IMAGES.md",
+      "role": "Current derived Blender visualisation or reproducibility evidence; not geometry or construction authority",
+      "authority_rank": 4,
+      "sha256": "e2f7f19c2c8736f69afda25e5c9093936d4831005cd92a4f441a15f216724861"
+    },
+    {
+      "id": "blender-renders-blender-contact-sheet-jpg",
+      "path": "output/jaipur-home/renders/blender-contact-sheet.jpg",
+      "role": "Current derived Blender visualisation or reproducibility evidence; not geometry or construction authority",
+      "authority_rank": 4,
+      "sha256": "84a232cc3e5288c37e1b59707b501557156892522cd657f475c20b142aa2d0b4"
+    },
+    {
+      "id": "blender-renders-blender-living-day-png",
+      "path": "output/jaipur-home/renders/blender-living-day.png",
+      "role": "Current derived Blender visualisation or reproducibility evidence; not geometry or construction authority",
+      "authority_rank": 4,
+      "sha256": "ab58f650b98e8c2b06663555f90dee0adf15c833d3ae99dd2dfc482c7c634f09"
+    },
+    {
+      "id": "blender-renders-blender-living-reverse-day-png",
+      "path": "output/jaipur-home/renders/blender-living-reverse-day.png",
+      "role": "Current derived Blender visualisation or reproducibility evidence; not geometry or construction authority",
+      "authority_rank": 4,
+      "sha256": "1c547a6db3e8d60b4aac709be25a84e235367f183d71d23c1eafb959fed71066"
+    },
+    {
+      "id": "blender-renders-blender-living-evening-png",
+      "path": "output/jaipur-home/renders/blender-living-evening.png",
+      "role": "Current derived Blender visualisation or reproducibility evidence; not geometry or construction authority",
+      "authority_rank": 4,
+      "sha256": "1dd689cd039bfbf479a3d7862cbf0f5dc099817727ebf3c58c1205ca0f1c4e40"
+    },
+    {
+      "id": "blender-renders-blender-kitchen-day-png",
+      "path": "output/jaipur-home/renders/blender-kitchen-day.png",
+      "role": "Current derived Blender visualisation or reproducibility evidence; not geometry or construction authority",
+      "authority_rank": 4,
+      "sha256": "82c7bf54b537e7aa0c190bcf6f137eb6a8273a403a78ae1833d709834c0bbe28"
+    },
+    {
+      "id": "blender-renders-blender-kitchen-evening-png",
+      "path": "output/jaipur-home/renders/blender-kitchen-evening.png",
+      "role": "Current derived Blender visualisation or reproducibility evidence; not geometry or construction authority",
+      "authority_rank": 4,
+      "sha256": "b44b62756cd3706ab679793e2e7d7d4a2f6acfbb56594a578b98537e092dd153"
+    },
+    {
+      "id": "blender-renders-blender-living-counter-day-png",
+      "path": "output/jaipur-home/renders/blender-living-counter-day.png",
+      "role": "Current derived Blender visualisation or reproducibility evidence; not geometry or construction authority",
+      "authority_rank": 4,
+      "sha256": "e02252d6ab2f8f239127cfb7f7e408f3520e734e3015b9efd39e5e8b9c49dd5b"
+    },
+    {
+      "id": "blender-renders-blender-master-day-png",
+      "path": "output/jaipur-home/renders/blender-master-day.png",
+      "role": "Current derived Blender visualisation or reproducibility evidence; not geometry or construction authority",
+      "authority_rank": 4,
+      "sha256": "45654bbbe0a2d8c57f86255bdb5479933f05a3ff924df884405866e3c49381a3"
+    },
+    {
+      "id": "blender-renders-blender-master-reverse-day-png",
+      "path": "output/jaipur-home/renders/blender-master-reverse-day.png",
+      "role": "Current derived Blender visualisation or reproducibility evidence; not geometry or construction authority",
+      "authority_rank": 4,
+      "sha256": "ee4d5b299d9ce126c3586cc96e25d24bcb48d3a98050a5170f189b3feeab3c93"
+    },
+    {
+      "id": "blender-renders-blender-bedroom-2-day-png",
+      "path": "output/jaipur-home/renders/blender-bedroom-2-day.png",
+      "role": "Current derived Blender visualisation or reproducibility evidence; not geometry or construction authority",
+      "authority_rank": 4,
+      "sha256": "304a0481d5bca4682a98fc3c56eb4ef3a191bc1249313e1f5b953c34c8dfc408"
+    },
+    {
+      "id": "blender-renders-blender-bedroom-3-day-png",
+      "path": "output/jaipur-home/renders/blender-bedroom-3-day.png",
+      "role": "Current derived Blender visualisation or reproducibility evidence; not geometry or construction authority",
+      "authority_rank": 4,
+      "sha256": "6dda668c57fe37ffaf01007288aa38429501b35b4876ab468627ca7413159ff8"
+    },
+    {
+      "id": "blender-renders-blender-bedroom-3-storage-evening-png",
+      "path": "output/jaipur-home/renders/blender-bedroom-3-storage-evening.png",
+      "role": "Current derived Blender visualisation or reproducibility evidence; not geometry or construction authority",
+      "authority_rank": 4,
+      "sha256": "4b5559e4620b6ab89a5357021dcc7dd43fdc2eaff7fcbb4fc67e43b7a6611f7d"
+    },
+    {
+      "id": "blender-renders-blender-bath-master-day-png",
+      "path": "output/jaipur-home/renders/blender-bath-master-day.png",
+      "role": "Current derived Blender visualisation or reproducibility evidence; not geometry or construction authority",
+      "authority_rank": 4,
+      "sha256": "787f09b9585eab2c8742f02011f8d0f86dcb8d232ca4535c6c7194a0f6e84d65"
+    },
+    {
+      "id": "blender-renders-blender-bath-common-day-png",
+      "path": "output/jaipur-home/renders/blender-bath-common-day.png",
+      "role": "Current derived Blender visualisation or reproducibility evidence; not geometry or construction authority",
+      "authority_rank": 4,
+      "sha256": "780fd8ac0b93d415a009e77f13769247e7728f19fdf88530655311cdd34c129b"
+    },
+    {
+      "id": "blender-renders-blender-store-day-png",
+      "path": "output/jaipur-home/renders/blender-store-day.png",
+      "role": "Current derived Blender visualisation or reproducibility evidence; not geometry or construction authority",
+      "authority_rank": 4,
+      "sha256": "b5317f713a41720763014864c02c4028e89e2ac315c90b1b9bee614f1ec97bdb"
+    },
+    {
+      "id": "blender-renders-blender-lobby-day-png",
+      "path": "output/jaipur-home/renders/blender-lobby-day.png",
+      "role": "Current derived Blender visualisation or reproducibility evidence; not geometry or construction authority",
+      "authority_rank": 4,
+      "sha256": "c6605aba3af849748fdebf51f5359cdd7d6f8ab7c55af93ac227827d1b3b099e"
+    },
+    {
+      "id": "blender-renders-blender-terrace-day-png",
+      "path": "output/jaipur-home/renders/blender-terrace-day.png",
+      "role": "Current derived Blender visualisation or reproducibility evidence; not geometry or construction authority",
+      "authority_rank": 4,
+      "sha256": "59c41e37d45e3109392a95f9b364d162d7f51c65fdaebfcce6a0d17686b6ba3c"
     }
   ],
   "verification_rule": "A hash mismatch triggers targeted source review. User-authorised main-model changes are recorded by Git."

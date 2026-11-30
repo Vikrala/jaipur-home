@@ -78,7 +78,7 @@
     "RFI-022"
   ],
   "unresolved_conflicts": [],
-  "updated_at": "2026-11-29",
+  "updated_at": "2026-11-30",
   "update_rule": "Update with a completed, user-authorised direct Git change or a user-approved control-state correction.",
   "latest_room_update": {
     "date": "2026-11-29",
@@ -103,5 +103,41 @@
     "geometry_changed": false,
     "specialists_activated": 0,
     "git_status": "Committed in current Git revision"
+  },
+  "latest_visualisation_update": {
+    "date": "2026-11-30",
+    "status": "complete",
+    "mode": "Blender visualisation; house design geometry unchanged",
+    "source_design": "D-050",
+    "geometry_changed": false,
+    "source_glb_sha256": "8c6f4375557503f103c8c65dca30748dcace1cb1c154240dfa101f65ee267a5a",
+    "blender_model": "output/jaipur-home/model/jaipur-home.blend",
+    "image_index": "output/jaipur-home/renders/BLENDER-IMAGES.md",
+    "contact_sheet": "output/jaipur-home/renders/blender-contact-sheet.jpg",
+    "image_count": 16,
+    "image_size_px": [
+      1440,
+      960
+    ],
+    "camera_count": 19,
+    "packed_images": 64,
+    "rendering": "Blender 5.2.4 LTS / Cycles CPU / AgX / adaptive 32–64 maximum samples",
+    "save_policy": "Saved after setup, before and after every render, and on completion; local .blend1 rolling backup",
+    "checks": [
+      "output/jaipur-home/model/blender-scene-checks.json",
+      "output/jaipur-home/model/blender-render-checks.json",
+      "output/jaipur-home/model/blender-image-checks.json"
+    ],
+    "notion_sources": "output/jaipur-home/model/blender-notion-sources.json",
+    "specialists_activated": 0,
+    "site_holds": [
+      "RFI-014",
+      "RFI-015",
+      "RFI-017",
+      "RFI-018",
+      "RFI-019",
+      "RFI-022"
+    ],
+    "limitations": "Illustrative daylight direction, fixture output and material appearance; embedded source textures limit close-ups. No construction or photometric approval."
   }
 }

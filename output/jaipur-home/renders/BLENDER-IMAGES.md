@@ -1,0 +1,26 @@
+# Jaipur Home — Blender images
+
+30 November 2026. Current maintained house geometry through D-050, rendered with Cycles.
+
+[Editable Blender model](../model/jaipur-home.blend) · [Contact sheet](blender-contact-sheet.jpg)
+
+The packed Blender scene saves before and after each render. Its local `.blend1` is a rolling safety copy. Daylight direction, fixture power and material appearance are illustrative; site dimensions, finishes and engineering remain subject to existing RFIs.
+
+| View | Image |
+| --- | --- |
+| Living room — day | [Open image](blender-living-day.png) |
+| TV and puja wall — day | [Open image](blender-living-reverse-day.png) |
+| Living room — evening | [Open image](blender-living-evening.png) |
+| Kitchen — day | [Open image](blender-kitchen-day.png) |
+| Kitchen — evening | [Open image](blender-kitchen-evening.png) |
+| Counter and kitchen transition — day | [Open image](blender-living-counter-day.png) |
+| Master bedroom — day | [Open image](blender-master-day.png) |
+| Master wardrobes and dressing — day | [Open image](blender-master-reverse-day.png) |
+| Bedroom 2 — day | [Open image](blender-bedroom-2-day.png) |
+| Bedroom 3 — day | [Open image](blender-bedroom-3-day.png) |
+| Bedroom 3 storage — evening | [Open image](blender-bedroom-3-storage-evening.png) |
+| Master bathroom — day | [Open image](blender-bath-master-day.png) |
+| Common bathroom — day | [Open image](blender-bath-common-day.png) |
+| Store — day | [Open image](blender-store-day.png) |
+| Lift lobby — day | [Open image](blender-lobby-day.png) |
+| Open terrace — day | [Open image](blender-terrace-day.png) |

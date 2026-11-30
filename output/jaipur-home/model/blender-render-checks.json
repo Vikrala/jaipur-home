@@ -1,0 +1,542 @@
+{
+  "shots": [
+    {
+      "view": "living",
+      "mode": "day",
+      "samples": 24,
+      "size": [
+        1000,
+        700
+      ],
+      "exposure": 0.800000011920929,
+      "view_transform": "AgX",
+      "white_balance": 5500.0,
+      "source_glb_sha256": "8c6f4375557503f103c8c65dca30748dcace1cb1c154240dfa101f65ee267a5a",
+      "out": "renders/blender-preview-living.png",
+      "render_s": 43.9,
+      "image_sha256": "c5f81d98969c6e292a7a06671bea935879510c2ee4273c3aa9d3a65f1541c2c0",
+      "camera": {
+        "pos": [
+          16.665,
+          5.2,
+          36.1325
+        ],
+        "target": [
+          8.165,
+          3.8,
+          25.945
+        ],
+        "fov": 62
+      },
+      "adaptive_threshold": 0.015,
+      "bevel_probe_samples": 6
+    },
+    {
+      "view": "living",
+      "mode": "day",
+      "samples": 64,
+      "size": [
+        1440,
+        960
+      ],
+      "exposure": 0.800000011920929,
+      "view_transform": "AgX",
+      "white_balance": 5500.0,
+      "source_glb_sha256": "8c6f4375557503f103c8c65dca30748dcace1cb1c154240dfa101f65ee267a5a",
+      "out": "renders/blender-living-day.png",
+      "render_s": 247.8,
+      "image_sha256": "ab58f650b98e8c2b06663555f90dee0adf15c833d3ae99dd2dfc482c7c634f09",
+      "camera": {
+        "pos": [
+          16.665,
+          5.2,
+          36.1325
+        ],
+        "target": [
+          8.165,
+          3.8,
+          25.945
+        ],
+        "fov": 62
+      },
+      "adaptive_threshold": 0.015,
+      "bevel_probe_samples": 6
+    },
+    {
+      "view": "living-reverse",
+      "mode": "day",
+      "samples": 64,
+      "size": [
+        1440,
+        960
+      ],
+      "exposure": 0.800000011920929,
+      "view_transform": "AgX",
+      "white_balance": 5500.0,
+      "source_glb_sha256": "8c6f4375557503f103c8c65dca30748dcace1cb1c154240dfa101f65ee267a5a",
+      "out": "renders/blender-living-reverse-day.png",
+      "render_s": 187.8,
+      "image_sha256": "1c547a6db3e8d60b4aac709be25a84e235367f183d71d23c1eafb959fed71066",
+      "camera": {
+        "pos": [
+          10.4775,
+          5.1,
+          24.2575
+        ],
+        "target": [
+          18.0,
+          4.3,
+          32.1075
+        ],
+        "fov": 62
+      },
+      "adaptive_threshold": 0.015,
+      "bevel_probe_samples": 2
+    },
+    {
+      "view": "living",
+      "mode": "evening",
+      "samples": 32,
+      "size": [
+        1440,
+        960
+      ],
+      "exposure": -0.44999998807907104,
+      "view_transform": "AgX",
+      "white_balance": 5500.0,
+      "source_glb_sha256": "8c6f4375557503f103c8c65dca30748dcace1cb1c154240dfa101f65ee267a5a",
+      "out": "renders/blender-living-evening.png",
+      "render_s": 135.5,
+      "image_sha256": "1dd689cd039bfbf479a3d7862cbf0f5dc099817727ebf3c58c1205ca0f1c4e40",
+      "camera": {
+        "pos": [
+          16.665,
+          5.2,
+          36.1325
+        ],
+        "target": [
+          8.165,
+          3.8,
+          25.945
+        ],
+        "fov": 62
+      },
+      "adaptive_threshold": 0.04,
+      "bevel_probe_samples": 2
+    },
+    {
+      "view": "kitchen",
+      "mode": "day",
+      "samples": 32,
+      "size": [
+        1440,
+        960
+      ],
+      "exposure": 0.800000011920929,
+      "view_transform": "AgX",
+      "white_balance": 5500.0,
+      "source_glb_sha256": "8c6f4375557503f103c8c65dca30748dcace1cb1c154240dfa101f65ee267a5a",
+      "out": "renders/blender-kitchen-day.png",
+      "render_s": 102.0,
+      "image_sha256": "82c7bf54b537e7aa0c190bcf6f137eb6a8273a403a78ae1833d709834c0bbe28",
+      "camera": {
+        "pos": [
+          14.79,
+          5.15,
+          38.945
+        ],
+        "target": [
+          3.414999999999999,
+          4.85,
+          47.0075
+        ],
+        "fov": 62
+      },
+      "adaptive_threshold": 0.04,
+      "bevel_probe_samples": 2
+    },
+    {
+      "view": "kitchen",
+      "mode": "evening",
+      "samples": 32,
+      "size": [
+        1440,
+        960
+      ],
+      "exposure": -0.44999998807907104,
+      "view_transform": "AgX",
+      "white_balance": 5500.0,
+      "source_glb_sha256": "8c6f4375557503f103c8c65dca30748dcace1cb1c154240dfa101f65ee267a5a",
+      "out": "renders/blender-kitchen-evening.png",
+      "render_s": 115.1,
+      "image_sha256": "b44b62756cd3706ab679793e2e7d7d4a2f6acfbb56594a578b98537e092dd153",
+      "camera": {
+        "pos": [
+          14.79,
+          5.15,
+          38.945
+        ],
+        "target": [
+          3.414999999999999,
+          4.85,
+          47.0075
+        ],
+        "fov": 62
+      },
+      "adaptive_threshold": 0.04,
+      "bevel_probe_samples": 2
+    },
+    {
+      "view": "living-counter",
+      "mode": "day",
+      "samples": 32,
+      "size": [
+        1440,
+        960
+      ],
+      "exposure": 0.800000011920929,
+      "view_transform": "AgX",
+      "white_balance": 5500.0,
+      "source_glb_sha256": "8c6f4375557503f103c8c65dca30748dcace1cb1c154240dfa101f65ee267a5a",
+      "out": "renders/blender-living-counter-day.png",
+      "render_s": 115.7,
+      "image_sha256": "e02252d6ab2f8f239127cfb7f7e408f3520e734e3015b9efd39e5e8b9c49dd5b",
+      "camera": {
+        "pos": [
+          13.3,
+          5.5,
+          40.2
+        ],
+        "target": [
+          8.2,
+          5.3,
+          35.7
+        ],
+        "fov": 70
+      },
+      "adaptive_threshold": 0.04,
+      "bevel_probe_samples": 2
+    },
+    {
+      "view": "master",
+      "mode": "day",
+      "samples": 32,
+      "size": [
+        1440,
+        960
+      ],
+      "exposure": 0.800000011920929,
+      "view_transform": "AgX",
+      "white_balance": 5500.0,
+      "source_glb_sha256": "8c6f4375557503f103c8c65dca30748dcace1cb1c154240dfa101f65ee267a5a",
+      "out": "renders/blender-master-day.png",
+      "render_s": 115.3,
+      "image_sha256": "45654bbbe0a2d8c57f86255bdb5479933f05a3ff924df884405866e3c49381a3",
+      "camera": {
+        "pos": [
+          8.4,
+          5.1,
+          19.5
+        ],
+        "target": [
+          3.3,
+          4.1,
+          11.6
+        ],
+        "fov": 65
+      },
+      "adaptive_threshold": 0.04,
+      "bevel_probe_samples": 2
+    },
+    {
+      "view": "master-reverse",
+      "mode": "day",
+      "samples": 32,
+      "size": [
+        1440,
+        960
+      ],
+      "exposure": 0.800000011920929,
+      "view_transform": "AgX",
+      "white_balance": 5500.0,
+      "source_glb_sha256": "8c6f4375557503f103c8c65dca30748dcace1cb1c154240dfa101f65ee267a5a",
+      "out": "renders/blender-master-reverse-day.png",
+      "render_s": 109.7,
+      "image_sha256": "ee4d5b299d9ce126c3586cc96e25d24bcb48d3a98050a5170f189b3feeab3c93",
+      "camera": {
+        "pos": [
+          3.2,
+          5.0,
+          18.9
+        ],
+        "target": [
+          10.6,
+          4.9,
+          11.0
+        ],
+        "fov": 68
+      },
+      "adaptive_threshold": 0.04,
+      "bevel_probe_samples": 2
+    },
+    {
+      "view": "bedroom-2",
+      "mode": "day",
+      "samples": 32,
+      "size": [
+        1440,
+        960
+      ],
+      "exposure": 0.800000011920929,
+      "view_transform": "AgX",
+      "white_balance": 5500.0,
+      "source_glb_sha256": "8c6f4375557503f103c8c65dca30748dcace1cb1c154240dfa101f65ee267a5a",
+      "out": "renders/blender-bedroom-2-day.png",
+      "render_s": 114.0,
+      "image_sha256": "304a0481d5bca4682a98fc3c56eb4ef3a191bc1249313e1f5b953c34c8dfc408",
+      "camera": {
+        "pos": [
+          13.915,
+          5.15,
+          11.945
+        ],
+        "target": [
+          20.4775,
+          4.5,
+          2.8200000000000003
+        ],
+        "fov": 68
+      },
+      "adaptive_threshold": 0.04,
+      "bevel_probe_samples": 2
+    },
+    {
+      "view": "bedroom-3",
+      "mode": "day",
+      "samples": 32,
+      "size": [
+        1440,
+        960
+      ],
+      "exposure": 0.800000011920929,
+      "view_transform": "AgX",
+      "white_balance": 5500.0,
+      "source_glb_sha256": "8c6f4375557503f103c8c65dca30748dcace1cb1c154240dfa101f65ee267a5a",
+      "out": "renders/blender-bedroom-3-day.png",
+      "render_s": 105.3,
+      "image_sha256": "6dda668c57fe37ffaf01007288aa38429501b35b4876ab468627ca7413159ff8",
+      "camera": {
+        "pos": [
+          22.4775,
+          5.0,
+          54.0075
+        ],
+        "target": [
+          17.54,
+          4.3,
+          45.0075
+        ],
+        "fov": 68
+      },
+      "adaptive_threshold": 0.04,
+      "bevel_probe_samples": 2
+    },
+    {
+      "view": "bedroom-3-storage",
+      "mode": "evening",
+      "samples": 32,
+      "size": [
+        1440,
+        960
+      ],
+      "exposure": -0.44999998807907104,
+      "view_transform": "AgX",
+      "white_balance": 5500.0,
+      "source_glb_sha256": "8c6f4375557503f103c8c65dca30748dcace1cb1c154240dfa101f65ee267a5a",
+      "out": "renders/blender-bedroom-3-storage-evening.png",
+      "render_s": 115.3,
+      "image_sha256": "4b5559e4620b6ab89a5357021dcc7dd43fdc2eaff7fcbb4fc67e43b7a6611f7d",
+      "camera": {
+        "pos": [
+          17.2,
+          5.6,
+          52.8
+        ],
+        "target": [
+          25.25,
+          5.3,
+          47.2
+        ],
+        "fov": 72
+      },
+      "adaptive_threshold": 0.04,
+      "bevel_probe_samples": 2
+    },
+    {
+      "view": "lobby",
+      "mode": "day",
+      "samples": 32,
+      "size": [
+        1440,
+        960
+      ],
+      "exposure": 0.800000011920929,
+      "view_transform": "AgX",
+      "white_balance": 5500.0,
+      "source_glb_sha256": "8c6f4375557503f103c8c65dca30748dcace1cb1c154240dfa101f65ee267a5a",
+      "closed_doors": [
+        "D6"
+      ],
+      "out": "renders/blender-lobby-day.png",
+      "render_s": 97.0,
+      "adaptive_threshold": 0.03999999910593033,
+      "bevel_probe_samples": 2,
+      "image_sha256": "c6605aba3af849748fdebf51f5359cdd7d6f8ab7c55af93ac227827d1b3b099e",
+      "camera": {
+        "pos": [
+          23.79,
+          4.3,
+          26.3825
+        ],
+        "target": [
+          23.79,
+          4.0,
+          21.85125
+        ],
+        "fov": 80
+      }
+    },
+    {
+      "view": "terrace",
+      "mode": "day",
+      "samples": 32,
+      "size": [
+        1440,
+        960
+      ],
+      "exposure": 0.0,
+      "view_transform": "AgX",
+      "white_balance": 5500.0,
+      "source_glb_sha256": "8c6f4375557503f103c8c65dca30748dcace1cb1c154240dfa101f65ee267a5a",
+      "out": "renders/blender-terrace-day.png",
+      "render_s": 60.6,
+      "adaptive_threshold": 0.03999999910593033,
+      "bevel_probe_samples": 2,
+      "image_sha256": "59c41e37d45e3109392a95f9b364d162d7f51c65fdaebfcce6a0d17686b6ba3c",
+      "camera": {
+        "pos": [
+          11.8,
+          5.1,
+          50.8
+        ],
+        "target": [
+          3.8,
+          3.0,
+          53.8
+        ],
+        "fov": 62
+      }
+    },
+    {
+      "view": "bath-master",
+      "mode": "day",
+      "samples": 32,
+      "size": [
+        1440,
+        960
+      ],
+      "exposure": 1.5,
+      "view_transform": "AgX",
+      "white_balance": 5500.0,
+      "camera": {
+        "pos": [
+          5.35,
+          5.2,
+          21.55
+        ],
+        "target": [
+          2.3,
+          4.0,
+          27.6
+        ],
+        "fov": 76
+      },
+      "source_glb_sha256": "8c6f4375557503f103c8c65dca30748dcace1cb1c154240dfa101f65ee267a5a",
+      "out": "renders/blender-bath-master-day.png",
+      "render_s": 85.2,
+      "adaptive_threshold": 0.03999999910593033,
+      "bevel_probe_samples": 2,
+      "image_sha256": "787f09b9585eab2c8742f02011f8d0f86dcb8d232ca4535c6c7194a0f6e84d65"
+    },
+    {
+      "view": "store",
+      "mode": "day",
+      "samples": 32,
+      "size": [
+        1440,
+        960
+      ],
+      "exposure": 0.800000011920929,
+      "view_transform": "AgX",
+      "white_balance": 5500.0,
+      "camera": {
+        "pos": [
+          5.2,
+          5.4,
+          39.0
+        ],
+        "target": [
+          3.8,
+          5.2,
+          34.6
+        ],
+        "fov": 72
+      },
+      "source_glb_sha256": "8c6f4375557503f103c8c65dca30748dcace1cb1c154240dfa101f65ee267a5a",
+      "out": "renders/blender-store-day.png",
+      "render_s": 120.0,
+      "adaptive_threshold": 0.03999999910593033,
+      "bevel_probe_samples": 2,
+      "image_sha256": "b5317f713a41720763014864c02c4028e89e2ac315c90b1b9bee614f1ec97bdb"
+    },
+    {
+      "view": "bath-common",
+      "mode": "day",
+      "samples": 32,
+      "size": [
+        1440,
+        960
+      ],
+      "exposure": 1.7999999523162842,
+      "view_transform": "AgX",
+      "white_balance": 5500.0,
+      "camera": {
+        "pos": [
+          16.4775,
+          5.1,
+          13.82
+        ],
+        "target": [
+          18.8525,
+          3.7,
+          19.6325
+        ],
+        "fov": 76
+      },
+      "source_glb_sha256": "8c6f4375557503f103c8c65dca30748dcace1cb1c154240dfa101f65ee267a5a",
+      "closed_doors": [
+        "D5"
+      ],
+      "material_revision": "two-sided-shower-glass-v1",
+      "out": "renders/blender-bath-common-day.png",
+      "render_s": 92.4,
+      "adaptive_threshold": 0.03999999910593033,
+      "bevel_probe_samples": 2,
+      "image_sha256": "780fd8ac0b93d415a009e77f13769247e7728f19fdf88530655311cdd34c129b"
+    }
+  ],
+  "source_glb_sha256": "8c6f4375557503f103c8c65dca30748dcace1cb1c154240dfa101f65ee267a5a",
+  "blender": "5.2.4 LTS",
+  "blend": "model/jaipur-home.blend",
+  "limitations": "Illustrative daylight direction/fixture power; material samples, site dimensions and engineering remain unverified."
+}

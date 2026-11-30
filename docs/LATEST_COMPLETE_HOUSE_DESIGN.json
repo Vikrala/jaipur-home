@@ -471,12 +471,12 @@
     "quality_record": "output/jaipur-home/model/quality-checks.json",
     "glb": {
       "valid": true,
-      "nodes": 2897,
-      "meshes": 1838,
+      "nodes": 3041,
+      "meshes": 1940,
       "access_doors_export_state": "closed",
       "bedroom_2_joinery_export_state": "lower sliding and upper hinged doors closed",
       "bedroom_3_joinery_export_state": "Lower and upper doors closed; mirror stowed; table open",
-      "sha256": "32b59a1ad6b55da6f07a6013aa9053d48ca4f364b9998741f58c86e5e6373f40",
+      "sha256": "8c6f4375557503f103c8c65dca30748dcace1cb1c154240dfa101f65ee267a5a",
       "living_counter_export_state": "Storage closed, chairs partly tucked"
     },
     "verified_current_conditions": [
@@ -549,6 +549,42 @@
       "site_holds": [
         "RFI-014"
       ]
+    },
+    "blender_visualisation": {
+      "date": "2026-11-30",
+      "status": "complete",
+      "mode": "Blender visualisation; house design geometry unchanged",
+      "source_design": "D-050",
+      "geometry_changed": false,
+      "source_glb_sha256": "8c6f4375557503f103c8c65dca30748dcace1cb1c154240dfa101f65ee267a5a",
+      "blender_model": "output/jaipur-home/model/jaipur-home.blend",
+      "image_index": "output/jaipur-home/renders/BLENDER-IMAGES.md",
+      "contact_sheet": "output/jaipur-home/renders/blender-contact-sheet.jpg",
+      "image_count": 16,
+      "image_size_px": [
+        1440,
+        960
+      ],
+      "camera_count": 19,
+      "packed_images": 64,
+      "rendering": "Blender 5.2.4 LTS / Cycles CPU / AgX / adaptive 32–64 maximum samples",
+      "save_policy": "Saved after setup, before and after every render, and on completion; local .blend1 rolling backup",
+      "checks": [
+        "output/jaipur-home/model/blender-scene-checks.json",
+        "output/jaipur-home/model/blender-render-checks.json",
+        "output/jaipur-home/model/blender-image-checks.json"
+      ],
+      "notion_sources": "output/jaipur-home/model/blender-notion-sources.json",
+      "specialists_activated": 0,
+      "site_holds": [
+        "RFI-014",
+        "RFI-015",
+        "RFI-017",
+        "RFI-018",
+        "RFI-019",
+        "RFI-022"
+      ],
+      "limitations": "Illustrative daylight direction, fixture output and material appearance; embedded source textures limit close-ups. No construction or photometric approval."
     }
   },
   "history": [
