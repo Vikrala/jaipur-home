@@ -1,5 +1,9 @@
 # Jaipur Home — Complete Project Handoff
 
+## Common bathroom open shower and Set 8 options — 10 December 2026
+
+The client removed the common bathroom's glass shower partition. The maintained model, walkthrough and GLB now show the shower fully open, with the existing mixer, square drain, exhaust, vanity, WC and room enclosure retained. [Direct model view](../output/jaipur-home/renders/bath-common-open-shower.png). The older saved Blender common-bathroom still is stale for this change. The [Set 8 comparison](../output/jaipur-home/concepts/common-bathroom-set-8-three-distinct-open-shower-options-2026-12-10.png) shows three separate focus-tile placements, but no tile placement has yet been selected for the maintained model. With no screen, check water migration across the entire common-bathroom floor, falls toward the existing drain, waterproofing and the actual beige floor tile's wet slip resistance under RFI-004 before execution.
+
 ## Current kitchen Blender views — 9 December 2026
 
 The saved Blender scene has been rebuilt from the D-051/D-052 GLB. Open the [ten kitchen stills](../output/jaipur-home/renders/BLENDER-KITCHEN-IMAGES.md) or [day/night contact sheet](../output/jaipur-home/renders/blender-kitchen-contact-sheet.jpg): complete window wall, wide kitchen, W7 cooktop detail, RO/sink wall, and matka/fridge/room context. The new straight-on pair includes W8 and W7, the full loft run, base cabinets, floor and wall returns. Cycles renders are 1440 × 960 with current model stone, walnut, tile and appliance materials. Scene reopen checks match all 2,698 GLB mesh instances, with 21 cameras and 64 packed textures; all ten image hashes and dimensions pass. Other room stills remain from D-050. The kitchen elevation E-05, R1 layout and furnished plan remain outdated; do not issue them for this kitchen. Sun direction, fixture output and actual products are unverified visualisation settings. RFI-014 and RFI-022–024 remain open.
@@ -367,7 +371,7 @@ Source: architect's "Revised Interior Layout OP-1", dated 14 October 2026, now `
   - **Washer:** raised so its marble top is at 610 mm, with baskets underneath.
   - **Floor joints:** 1 mm on every floor tile in the house (R-015).
   - **Open RFIs:** RFI-013, RFI-004, RFI-005 and RFI-006.
-- Common bath: retain 4 ft 6 in width, vanity/mirror light, WC, shower, high ventilation/exhaust; external switch is modelled.
+- Common bath: retain 4 ft 6 in width, vanity/mirror light, WC, shower, high ventilation/exhaust; external switch is modelled. At the client's 10 December 2026 correction, its shower glass and support are removed; the shower is open and the entire floor needs wet-area coordination under RFI-004.
 - Washing niche: modelled washer, inlet tap, hose, switched outlet and ventilation shaft. Electrical point must be a suitable protected circuit and final plumbing/shaft details must be checked on site.
 - Store: interior shelving concept retained; older model wording references a separate handwash because it was originally shown in the drawing, but the approved kitchen/living decision removes a separate living-to-kitchen handwash. Do not re-add one by assumption.
 

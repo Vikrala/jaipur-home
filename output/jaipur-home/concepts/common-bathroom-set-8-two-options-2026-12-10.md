@@ -1,5 +1,7 @@
 # Common bathroom — Set 8 comparison
 
+**Superseded on 10 December 2026.** These first views show a glass screen that the client rejected, and the 4 ft band is too similar to the full 4 ft 6 in wall. Use the [corrected three-option open-shower comparison](common-bathroom-set-8-three-distinct-open-shower-options-2026-12-10.png) for the current design review.
+
 Two **concept views** transfer the Set 8 palette from the master bathroom study to the common bathroom. They use the same camera and show the existing compact vanity, mirror light, shower screen, square floor drain, high exhaust and silver fittings. This is a comparison study; the maintained 3D model, walkthrough and GLB have not been changed.
 
 - [Option A — complete shower end wall](common-bathroom-set-8-full-shower-wall-2026-12-10.png): blue-green stone-look focus tile covers the full short shower wall, about 4 ft 6 in wide.

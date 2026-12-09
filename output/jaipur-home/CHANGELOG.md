@@ -1,5 +1,10 @@
 # Jaipur Home 3D Model - Change Log
 
+## 10 December 2026 — Common bathroom open shower and Set 8 concept comparison
+
+- Removed only the common shower's clear screen and metal support from `model/interior.js`; rebuilt `walkthrough.html` and the whole GLB. Browser scene check found the shower and square drain but no screen/support, with no page errors. GLB node/mesh comparison against the prior file found precisely the screen and support removed; other named nodes were preserved. [Model view](renders/bath-common-open-shower.png) confirms the open shower visually. The older saved Blender common-bathroom still is stale for this room until that scene is rebuilt.
+- Corrected the Set 8 common-bathroom comparison to show three visibly distinct focus-tile placements with no glass: full shower end wall, one 610 mm wide strip behind the shower, or the long vanity/WC wall. The [comparison sheet](concepts/common-bathroom-set-8-three-distinct-open-shower-options-2026-12-10.png) is illustrative; the maintained model's tile finish is unchanged until one placement is selected. Site execution remains held under RFI-004 for the fully wet floor, drain/falls, waterproofing and wet grip of the beige tile.
+
 ## 9 December 2026 — Kitchen Blender day and night views
 
 - Rebuilt `model/jaipur-home.blend` from the current D-051/D-052 GLB and rendered five kitchen angles in daylight and at night, 1440 × 960, 32 Cycles samples. The added straight-on view frames the complete window wall from W8 through W7, including lofts, base cabinets, floor and returns. The window-wall loft LEDs have matching render lights; no source geometry changed. [Kitchen index](renders/BLENDER-KITCHEN-IMAGES.md) and contact sheet list all ten stills. Reopen audit: source hash matches, 2,698/2,698 mesh instances, 21 cameras, 64 packed textures; ten image dimensions and hashes verified. Other room stills remain at D-050. Site/product/lighting holds remain RFI-014 and RFI-022–024; E-05, R1 layout and furnished plan are still stale for the kitchen.

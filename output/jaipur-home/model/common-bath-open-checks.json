@@ -1,0 +1,28 @@
+{
+  "date": "2026-12-10",
+  "zone": "common bathroom",
+  "decision": "Remove glass shower partition and support; leave tile placement unselected",
+  "source": "model/interior.js",
+  "source_sha256": "46fcc4f6401965b13c0211cc9a361012861dcac96acec88f62eac30e5c3a1a83",
+  "walkthrough_sha256": "5410902db85ea33372c75d3f4fb84d9947dcd7cd750f62caa2a7accbc431f8ea",
+  "prior_glb_sha256": "8e2b805cbb9de9d6df02dfebcbed49698f2bec85514f6c2b945837058eb1906f",
+  "current_glb_sha256": "0a1bae103e2721e4518e60111f22e8f7c5ec319ecea057caf2f8f954fff05794",
+  "prior_nodes": 2982,
+  "current_nodes": 2980,
+  "prior_meshes": 1907,
+  "current_meshes": 1905,
+  "removed_named_nodes": [
+    "Open-entry shower screen",
+    "Shower screen support"
+  ],
+  "added_named_nodes": [],
+  "browser_check": {
+    "common_shower_present": true,
+    "screen_absent": true,
+    "support_absent": true,
+    "square_floor_drain_present": true,
+    "page_errors": 0
+  },
+  "visual_check": "renders/bath-common-open-shower.png inspected: mixer and shower floor visible, no glass panel",
+  "execution_hold": "RFI-004: full wet floor, falls/drain, waterproofing, beige tile wet grip and threshold"
+}

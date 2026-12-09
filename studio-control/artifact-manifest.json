@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "generated_for": "KITCHEN-BLENDER-2026-12-09",
+  "generated_for": "COMMON-BATH-OPEN-2026-12-10",
   "hash_algorithm": "sha256",
   "artifacts": [
     {
@@ -15,14 +15,14 @@
       "path": "docs/PROJECT_HANDOFF.md",
       "role": "Human-readable approved design continuity",
       "authority_rank": 2,
-      "sha256": "0836e796c29a4c11043a16009c6778a8957415dbd37b58700e60604ccbe7f5f6"
+      "sha256": "8d831972ff9a5ddc236068bdda8dde1ddbc2f142e2cb96a2a734299744acc3a9"
     },
     {
       "id": "design-state",
       "path": "docs/LATEST_COMPLETE_HOUSE_DESIGN.json",
       "role": "Structured approved design context",
       "authority_rank": 2,
-      "sha256": "c505b6281a8a68dec0d97c50bc7e694565a0ecf5ba5700548fadbc81b85d0a72"
+      "sha256": "71c7a68f877e119647cb060715f3785617c927ed06bdf3bdb526ccae2e56eaa1"
     },
     {
       "id": "architect-layout",
@@ -43,14 +43,14 @@
       "path": "output/jaipur-home/README.md",
       "role": "Current maintained-model summary",
       "authority_rank": 2,
-      "sha256": "0f5a3034da9abdcfcba4b571296e718944d92ea7966223501a41e4beac6d4014"
+      "sha256": "563356b515bae503643271c651e718225f4c34bccdb8a631bdc4fb8a8a07375d"
     },
     {
       "id": "baseline-changelog",
       "path": "output/jaipur-home/CHANGELOG.md",
       "role": "Dated approved revision history",
       "authority_rank": 2,
-      "sha256": "3ff3f08712e3308257baed120d850fbc28065aee53fbb3b32cd7ab35ec86e92c"
+      "sha256": "72b086e78a45f6e5b1e360878d565f43c7ae703c1c8025a0726dc6f5dd3388b3"
     },
     {
       "id": "baseline-qa",
@@ -92,28 +92,28 @@
       "path": "output/jaipur-home/model/interior.js",
       "role": "Single maintained 3D model scene logic",
       "authority_rank": 2,
-      "sha256": "101ea4632e35db16da5be4c4a688a2d842c7c3258276f0c1f7163a9adcb54c75"
+      "sha256": "46fcc4f6401965b13c0211cc9a361012861dcac96acec88f62eac30e5c3a1a83"
     },
     {
       "id": "jaipur-first-floor.glb",
       "path": "output/jaipur-home/model/jaipur-first-floor.glb",
       "role": "Single maintained 3D model (GLB, metres)",
       "authority_rank": 2,
-      "sha256": "8e2b805cbb9de9d6df02dfebcbed49698f2bec85514f6c2b945837058eb1906f"
+      "sha256": "0a1bae103e2721e4518e60111f22e8f7c5ec319ecea057caf2f8f954fff05794"
     },
     {
       "id": "walkthrough.html",
       "path": "output/jaipur-home/walkthrough.html",
       "role": "Standalone walkthrough of the single model",
       "authority_rank": 2,
-      "sha256": "aa3aa098bb30427f8e7384031c066303eeefe6c4102685cde333a778c37233e1"
+      "sha256": "5410902db85ea33372c75d3f4fb84d9947dcd7cd750f62caa2a7accbc431f8ea"
     },
     {
       "id": "rfis.json",
       "path": "studio-control/rfis.json",
       "role": "RFI register",
       "authority_rank": 2,
-      "sha256": "b3b1af00857c22821d5ce211f3ca89207e864b696a63a2be63b6090d76260b45"
+      "sha256": "af1be1887b4308a45baf836bd098d86b33522b97f248bde84589deac1806aadd"
     },
     {
       "id": "floor-tile-image",
@@ -365,7 +365,7 @@
       "path": "studio-control/project-state.json",
       "role": "Current ceiling design source, documentation or preview",
       "authority_rank": 2,
-      "sha256": "6c9c496cbda1c16da6b4adbdb186e10c3ecc7b553e7b455ae6a8e7847ea82b9c"
+      "sha256": "5dbd42c88997f977f46052727cc0645f8e7d133fa3e5efdaea279835d4846f13"
     },
     {
       "id": "drawing-room-ceiling",
@@ -1654,6 +1654,34 @@
       "role": "Complete window-wall kitchen Blender still; derived visualisation, not construction authority",
       "authority_rank": 4,
       "sha256": "f0659c172b80530fcbf5b59f985f1f435a54aebb5069eb7e6d57fc6c6811c806"
+    },
+    {
+      "id": "common-bath-open-checks",
+      "path": "output/jaipur-home/model/common-bath-open-checks.json",
+      "role": "Browser and GLB verification for the open common shower",
+      "authority_rank": 3,
+      "sha256": "9fb44336563b266c5c9b94f3bc1b32ac08c17218abc910c2d015909c3ec53cff"
+    },
+    {
+      "id": "common-bath-open-model-view",
+      "path": "output/jaipur-home/renders/bath-common-open-shower.png",
+      "role": "Direct maintained-model verification view; not construction authority",
+      "authority_rank": 4,
+      "sha256": "8706a03470e6cd2bc598985798b8ba8fc9e792efef936b10657c3564006d4756"
+    },
+    {
+      "id": "common-bath-set8-open-options",
+      "path": "output/jaipur-home/concepts/common-bathroom-set-8-three-distinct-open-shower-options-2026-12-10.png",
+      "role": "Client comparison of three illustrative Set 8 tile placements",
+      "authority_rank": 4,
+      "sha256": "5ca25b38d6f4c08c48ff675f6a5fc21022bc5b9478072b6ad6808295ff96e1a0"
+    },
+    {
+      "id": "common-bath-set8-open-options-note",
+      "path": "output/jaipur-home/concepts/common-bathroom-set-8-three-distinct-open-shower-options-2026-12-10.md",
+      "role": "Placement options, provenance and execution holds; no selected tile for main model",
+      "authority_rank": 4,
+      "sha256": "78cbe8a60fd51f099bd73d4a9ff7f3e3918a52c406b4f32417c60e55790baca6"
     }
   ],
   "verification_rule": "A hash mismatch triggers targeted source review. User-authorised main-model changes are recorded by Git."

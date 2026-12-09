@@ -5291,6 +5291,7 @@ ac('Living AC — centred on left wall',9.44,21.10,0);
 switchPanel('Living entry controls — below W5',19.06,2.15,(livingWindowStart+livingWindowEnd)/2,-Math.PI/2,5);
 switchPanel('Living TV power/data',px(498.7),1.1,tvPanelZ,-Math.PI/2,4,true);
 for(const [x,z] of livingCounterLayout.downlightPixels)downlight('living',px(x),pz(z));fan('Drawing room centre ceiling fan',livingCounterLayout.fanX,livingCounterLayout.fanZ);
+building.children[building.children.length-1].name='Drawing room centre ceiling fan'; // Retain the existing GLB node name on re-export.
 
 function tap(x,y,z,rotation=0,parent=building,finish=metal){const g=new T.Group();g.position.set(x,y,z);g.rotation.y=rotation;parent.add(g);cylinder(.065,.055,0,.028,0,finish,g);lineTube([[0,.04,0],[0,.43,0],[0,.59,.16],[0,.48,.35]],.04,finish,g);box(.18,.035,.08,.12,.12,.03,finish,g,'Lever tap handle');g.updateWorldMatrix(true,false);const v=g.getWorldPosition(new T.Vector3());feature('Single lever mixer tap','tap',v.x,v.z,.4,.4,v.y+.59);return g;}
 function basin(name,x,z,w,d,y=3,rotation=0,kitchen=false,parent=building,tapFinish=metal){
@@ -5847,11 +5848,8 @@ function shower(name,x,z,rotation=0,width=4.0){
  lineTube([[.25,3.5,.07],[.45,2.3,.20],[.30,4.72,.06]],.017,metal,g);box(.12,.65,.08,.30,4.88,.08,metal,g,'Handheld shower');
  box(.67,.09,.25,-.72,3.55,.10,metal,g,'Shower soap shelf');cylinder(.10,.30,-.74,3.74,.14,porcelain,g);
  rb(.33,.02,.33,0,.032,1.55,metal,g,.025,'Floor drain');for(let i=-3;i<=3;i++)box(.025,.002,.23,i*.035,.048,1.55,charcoal,g);
- // Open-entry screen and a clear wet area, with no new masonry or floor step.
- const screen=box(width*.38,6.25,.02,-width*.31,3.15,2.85,glass,g,'Open-entry shower screen');
- g.updateWorldMatrix(true,true);const screenBounds=new T.Box3().setFromObject(screen);collision(name+' glass screen',screenBounds.min.x,screenBounds.min.z,screenBounds.max.x,screenBounds.max.z,6.25,'glass');
- box(.04,6.2,.04,-width*.5+.04,3.13,2.85,metal,g,'Shower screen support');
- feature(name,'shower',x,z,width,3,7.03,'Architect plan: wet-area position; mixer and open screen proposed');
+ // 10 Dec 2026 client correction: the common shower is fully open, with no glass screen or floor step.
+ feature(name,'shower',x,z,width,3,7.03,'Architect plan: wet-area position; mixer retained; no glass partition');
 }
 function vanity(name,x,z,rotation=0){const g0=cabinet(name,x,z,1.6,1.6,2.85,rotation,oak);sinkCutout(g0,1.6,1.6);basin(name+' ceramic sink',x,z,1.5,1.1,2.95,rotation);
  const g=new T.Group();g.position.set(x,4.8,z);g.rotation.y=rotation;building.add(g);box(1.55,2.3,.055,0,0,-.71,mirror,g,'Vanity mirror');box(1.62,.10,.11,0,1.25,-.65,warmLight,g,'Mirror light');feature(name+' mirror light','light',x,z,1.62,.11,6.05);
