@@ -1,0 +1,31 @@
+{
+  "schema_version": "1.0",
+  "revision_id": "QA-KITCHEN-2026-12-09",
+  "launch_status": "completed",
+  "model": "claude-sonnet-5-5",
+  "reasoning_effort": "medium",
+  "model_tier": "standard",
+  "consent_id": null,
+  "consent_status": "not-required",
+  "selection_rationale": "Router standard-design-delivery rule; medium-risk read-only QA.",
+  "runtime_available_models": [
+    "claude-fable-5-2",
+    "claude-haiku-5-5",
+    "claude-opus-5-5",
+    "claude-sonnet-5-5"
+  ],
+  "write_scope": "read-only",
+  "output_contract": "Structured findings, cited evidence, risks, RFIs, and no baseline edits.",
+  "started_at": "2026-12-09",
+  "completed_at": "2026-12-09",
+  "failure_reason": null,
+  "run_id": "RUN-QA-KITCHEN-2026-12-09-resident-01",
+  "agent_id": "QA-KITCHEN-2026-12-09-resident-01",
+  "role": "interior-ffe-designer",
+  "task_fingerprint": "dcf88ece15dd4dca055da3b9ebd6c40caaf93da02d2521a59ae1d5f9a18ca349",
+  "task": "Read-only resident-use, ergonomics, durability and visual QA of D-051/D-052.",
+  "contribution": "Smoke/grease capture without a chimney in an open kitchen, flame by an openable window, latch reach over burners, cleaning load, estimated storage lost (~0.55 m3 usable) vs gained (~0.13 m3), matka load, grease-holding anti-slip tile, LED as wall-washer and missing task light, deleted plant; confirmed a workable triangle and landing space.",
+  "output_artifacts": [
+    "studio-control/qa/QA-KITCHEN-2026-12-09/resident-01-FINDINGS.md"
+  ]
+}

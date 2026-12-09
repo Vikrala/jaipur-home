@@ -135,10 +135,6 @@
       "exposure": 0.800000011920929,
       "view_transform": "AgX",
       "white_balance": 5500.0,
-      "source_glb_sha256": "8c6f4375557503f103c8c65dca30748dcace1cb1c154240dfa101f65ee267a5a",
-      "out": "renders/blender-kitchen-day.png",
-      "render_s": 102.0,
-      "image_sha256": "82c7bf54b537e7aa0c190bcf6f137eb6a8273a403a78ae1833d709834c0bbe28",
       "camera": {
         "pos": [
           14.79,
@@ -152,8 +148,12 @@
         ],
         "fov": 62
       },
-      "adaptive_threshold": 0.04,
-      "bevel_probe_samples": 2
+      "source_glb_sha256": "8e2b805cbb9de9d6df02dfebcbed49698f2bec85514f6c2b945837058eb1906f",
+      "out": "renders/blender-kitchen-day.png",
+      "render_s": 93.7,
+      "adaptive_threshold": 0.03999999910593033,
+      "bevel_probe_samples": 2,
+      "image_sha256": "0fdabb80269af91e59d4926b85158e8afa58edecaad00a79636ec3211f425fa9"
     },
     {
       "view": "kitchen",
@@ -166,10 +166,6 @@
       "exposure": -0.44999998807907104,
       "view_transform": "AgX",
       "white_balance": 5500.0,
-      "source_glb_sha256": "8c6f4375557503f103c8c65dca30748dcace1cb1c154240dfa101f65ee267a5a",
-      "out": "renders/blender-kitchen-evening.png",
-      "render_s": 115.1,
-      "image_sha256": "b44b62756cd3706ab679793e2e7d7d4a2f6acfbb56594a578b98537e092dd153",
       "camera": {
         "pos": [
           14.79,
@@ -183,8 +179,12 @@
         ],
         "fov": 62
       },
-      "adaptive_threshold": 0.04,
-      "bevel_probe_samples": 2
+      "source_glb_sha256": "8e2b805cbb9de9d6df02dfebcbed49698f2bec85514f6c2b945837058eb1906f",
+      "out": "renders/blender-kitchen-evening.png",
+      "render_s": 112.1,
+      "adaptive_threshold": 0.03999999910593033,
+      "bevel_probe_samples": 2,
+      "image_sha256": "3935d6b5b7a322a992a5418ac42caf5bd79464be0e8fab9800d24ade1e047723"
     },
     {
       "view": "living-counter",
@@ -533,10 +533,197 @@
       "adaptive_threshold": 0.03999999910593033,
       "bevel_probe_samples": 2,
       "image_sha256": "780fd8ac0b93d415a009e77f13769247e7728f19fdf88530655311cdd34c129b"
+    },
+    {
+      "view": "window-wall",
+      "mode": "day",
+      "samples": 32,
+      "size": [
+        1440,
+        960
+      ],
+      "exposure": 0.800000011920929,
+      "view_transform": "AgX",
+      "white_balance": 5500.0,
+      "camera": {
+        "pos": [
+          10.8,
+          5.3,
+          43.5
+        ],
+        "target": [
+          7.4,
+          5.2,
+          49.2
+        ],
+        "fov": 72
+      },
+      "source_glb_sha256": "8e2b805cbb9de9d6df02dfebcbed49698f2bec85514f6c2b945837058eb1906f",
+      "out": "renders/blender-window-wall-day.png",
+      "render_s": 90.0,
+      "adaptive_threshold": 0.03999999910593033,
+      "bevel_probe_samples": 2,
+      "image_sha256": "1c18252150a33eb9fb2e69cd8b674e8e2112bc1d8b301f842528b1845cdbc964"
+    },
+    {
+      "view": "window-wall",
+      "mode": "evening",
+      "samples": 32,
+      "size": [
+        1440,
+        960
+      ],
+      "exposure": -0.44999998807907104,
+      "view_transform": "AgX",
+      "white_balance": 5500.0,
+      "camera": {
+        "pos": [
+          10.8,
+          5.3,
+          43.5
+        ],
+        "target": [
+          7.4,
+          5.2,
+          49.2
+        ],
+        "fov": 72
+      },
+      "source_glb_sha256": "8e2b805cbb9de9d6df02dfebcbed49698f2bec85514f6c2b945837058eb1906f",
+      "out": "renders/blender-window-wall-evening.png",
+      "render_s": 99.8,
+      "adaptive_threshold": 0.03999999910593033,
+      "bevel_probe_samples": 2,
+      "image_sha256": "bb26a6b57f58e606d53ba878343265193d362ed06843fa2b463f6d6d98bf26da"
+    },
+    {
+      "view": "ro-wall",
+      "mode": "day",
+      "samples": 32,
+      "size": [
+        1440,
+        960
+      ],
+      "exposure": 0.800000011920929,
+      "view_transform": "AgX",
+      "white_balance": 5500.0,
+      "camera": {
+        "pos": [
+          8.4,
+          5.0,
+          42.6
+        ],
+        "target": [
+          1.5,
+          5.0,
+          42.7
+        ],
+        "fov": 72
+      },
+      "source_glb_sha256": "8e2b805cbb9de9d6df02dfebcbed49698f2bec85514f6c2b945837058eb1906f",
+      "out": "renders/blender-ro-wall-day.png",
+      "render_s": 106.6,
+      "adaptive_threshold": 0.03999999910593033,
+      "bevel_probe_samples": 2,
+      "image_sha256": "df48ce49f676a820618053a74153901bfca24f56587a81a9d3bd0da9a218abbb"
+    },
+    {
+      "view": "ro-wall",
+      "mode": "evening",
+      "samples": 32,
+      "size": [
+        1440,
+        960
+      ],
+      "exposure": -0.44999998807907104,
+      "view_transform": "AgX",
+      "white_balance": 5500.0,
+      "camera": {
+        "pos": [
+          8.4,
+          5.0,
+          42.6
+        ],
+        "target": [
+          1.5,
+          5.0,
+          42.7
+        ],
+        "fov": 72
+      },
+      "source_glb_sha256": "8e2b805cbb9de9d6df02dfebcbed49698f2bec85514f6c2b945837058eb1906f",
+      "out": "renders/blender-ro-wall-evening.png",
+      "render_s": 119.1,
+      "adaptive_threshold": 0.03999999910593033,
+      "bevel_probe_samples": 2,
+      "image_sha256": "4786bd06da4d38da9e6a56cb7ce2e56655d49e532d8adb4d76a484ce3da1c167"
+    },
+    {
+      "view": "matka-fridge",
+      "mode": "day",
+      "samples": 32,
+      "size": [
+        1440,
+        960
+      ],
+      "exposure": 0.800000011920929,
+      "view_transform": "AgX",
+      "white_balance": 5500.0,
+      "camera": {
+        "pos": [
+          9.8,
+          4.8,
+          46.7
+        ],
+        "target": [
+          1.2,
+          4.4,
+          39.8
+        ],
+        "fov": 70
+      },
+      "source_glb_sha256": "8e2b805cbb9de9d6df02dfebcbed49698f2bec85514f6c2b945837058eb1906f",
+      "out": "renders/blender-matka-fridge-day.png",
+      "render_s": 115.2,
+      "adaptive_threshold": 0.03999999910593033,
+      "bevel_probe_samples": 2,
+      "image_sha256": "b28c65256ad856a0790ac08c2b81dcbfbce24c518da3aaec73f7d37157a4539f"
+    },
+    {
+      "view": "matka-fridge",
+      "mode": "evening",
+      "samples": 32,
+      "size": [
+        1440,
+        960
+      ],
+      "exposure": -0.44999998807907104,
+      "view_transform": "AgX",
+      "white_balance": 5500.0,
+      "camera": {
+        "pos": [
+          9.8,
+          4.8,
+          46.7
+        ],
+        "target": [
+          1.2,
+          4.4,
+          39.8
+        ],
+        "fov": 70
+      },
+      "source_glb_sha256": "8e2b805cbb9de9d6df02dfebcbed49698f2bec85514f6c2b945837058eb1906f",
+      "out": "renders/blender-matka-fridge-evening.png",
+      "render_s": 124.7,
+      "adaptive_threshold": 0.03999999910593033,
+      "bevel_probe_samples": 2,
+      "image_sha256": "f4531581abb2b274495cef05a45ff5592454f747c60d5abed51c795c619d6d63"
     }
   ],
-  "source_glb_sha256": "8c6f4375557503f103c8c65dca30748dcace1cb1c154240dfa101f65ee267a5a",
+  "source_glb_sha256": "8e2b805cbb9de9d6df02dfebcbed49698f2bec85514f6c2b945837058eb1906f",
   "blender": "5.2.4 LTS",
   "blend": "model/jaipur-home.blend",
-  "limitations": "Illustrative daylight direction/fixture power; material samples, site dimensions and engineering remain unverified."
+  "limitations": "Illustrative daylight direction/fixture power; material samples, site dimensions and engineering remain unverified.",
+  "historical_shots_retained_from_git": true
 }

@@ -542,6 +542,30 @@
         "User instruction 29 November 2026 (review of furnished layout plan; 'Apply all five')",
         "output/jaipur-home/model/layout-fixes-checks.json"
       ]
+    },
+    {
+      "id": "D-051",
+      "status": "implemented-user-authorised",
+      "topic": "Kitchen: cooktop below W7 on the platform, chimney and between-window uppers removed, fridge top loft only, granite partition to matka-shelf height, flat corner shutter",
+      "decision": "D-051, 9 December 2026: six kitchen changes at the client's instruction. (1) The platform-end partition between the platform and the fridge is now the same black-and-copper granite as the platform and stops level with the matka-shelf top, 1,094 mm above floor (was full-height 20 mm pale marble to the 2,932 mm ceiling); 20 mm thick, 686 mm deep. (2) Above the fridge only the top ceiling loft remains; the thinner upper unit directly above the fridge is removed. The loft now runs on to the platform end (839 mm wide, was 819 mm) so no 20 mm slot opens over the cut-down partition; fridge top to loft underside is about 584 mm (QA-measured). (3) The four-burner cooktop is now a freestanding glass-top unit standing on the platform (no cut-out), centred below window W7 (762 x 472 mm concept; standing on the 923.5 mm worktop surface, pan supports about 1,072 mm above floor, about 5 mm ABOVE the 1,067 mm sill (corrected by QA-KITCHEN-2026-12-09); rear edge about 107 mm from the window wall). (4) The concealed chimney and its lift-up (dummy) cabinet are removed; the loft shutter above that bay stays, and the wall below it is open. The hood task lamps, the chimney isolator and the hob fill light go with it. (5) The two thin upper shutters between W7 and W8 are removed; the between-window loft stays. Its under-cabinet prep LED is removed. (6) The thin 320 mm corner upper unit on the window wall keeps its width but now has a flat, handle-less (push-to-open) shutter scribed into the corner; its east side is exposed now that the chimney cabinet has gone. [Superseded the same day by D-052 item 1.] A countertop plant moved off the new cooktop position. Window wall drawers, sink wall, RO, matka shelf/pot, other lofts, exhaust service shutter and ceiling are unchanged.",
+      "sources": [
+        "User instruction 9 December 2026 (six kitchen changes)",
+        "User clarification 9 December 2026: corner unit keeps 320 mm width with a flat shutter; 'dummy shutter' is the chimney cabinet's lift-up front",
+        "output/jaipur-home/model/kitchen-d051-checks.json",
+        "studio-control/qa/QA-KITCHEN-2026-12-09/QA-FINDINGS.md"
+      ],
+      "superseded_in_part_by": "D-052 item 1 replaces D-051 item 6 (flat 320 mm window-wall corner unit)"
+    },
+    {
+      "id": "D-052",
+      "status": "implemented-user-authorised",
+      "topic": "Kitchen: RO-wall corner cupboard to the window wall, granite matka shelf, round-edged partition, all visible kitchen wall tiled except the Bedroom 3 wall, loft-underside LED over window-wall wall only",
+      "decision": "D-052, 9 December 2026: five kitchen refinements at the client's instruction, from two annotated walkthrough screenshots. (1) Corner: the separate 320 mm window-wall corner upper unit is removed and the RO-wall corner cupboard runs on to the window wall, so the corner is closed by one flat 686 mm shutter along the RO wall (standard handle, like the other RO-wall uppers). (2) The matka shelf is now the same black-and-copper granite as the platform (327 x 310 mm, 1,094 mm top unchanged; modelled as a 20 mm slab after QA, was 12 mm). (3) The granite partition between platform and fridge has every exposed edge bullnosed (about 9 mm round on each face of the 20 mm slab) and a 50 mm radius on the outer top-front corner, so there is no sharp arris or corner. (4) All visible kitchen wall is tiled with the existing backsplash tile: the window wall from worktop to loft underside wherever there is wall (and worktop to sill below W7 and W8); the RO wall from worktop to the upper cabinets from the partition to the corner; the fridge bay back wall and the column face beside the fridge from floor to loft (and the strip beside the fridge loft to the ceiling). The east wall shared with Bedroom 3 is left plain; window reveals, sills and wall ends are not tiled. (5) A continuous warm LED strip is recessed in the loft underside close to the window wall (about 30 mm off the tile face), only over wall: corner to W7 (about 1,255 mm), between W7 and W8 (about 668 mm) and W8 jamb to the east wall (about 96 mm); none over the windows.",
+      "sources": [
+        "User instruction 9 December 2026 with two annotated walkthrough screenshots (kitchen corner; window-wall lofts)",
+        "output/jaipur-home/model/kitchen-d052-checks.json",
+        "studio-control/qa/QA-KITCHEN-2026-12-09/QA-FINDINGS.md"
+      ]
     }
   ]
 }

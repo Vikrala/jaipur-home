@@ -1,0 +1,31 @@
+{
+  "schema_version": "1.0",
+  "revision_id": "QA-KITCHEN-2026-12-09",
+  "launch_status": "completed",
+  "model": "claude-sonnet-5-5",
+  "reasoning_effort": "medium",
+  "model_tier": "standard",
+  "consent_id": null,
+  "consent_status": "not-required",
+  "selection_rationale": "Router standard-design-delivery rule; medium-risk read-only QA.",
+  "runtime_available_models": [
+    "claude-fable-5-2",
+    "claude-haiku-5-5",
+    "claude-opus-5-5",
+    "claude-sonnet-5-5"
+  ],
+  "write_scope": "read-only",
+  "output_contract": "Structured findings, cited evidence, risks, RFIs, and no baseline edits.",
+  "started_at": "2026-12-09",
+  "completed_at": "2026-12-09",
+  "failure_reason": null,
+  "run_id": "RUN-QA-KITCHEN-2026-12-09-site-01",
+  "agent_id": "QA-KITCHEN-2026-12-09-site-01",
+  "role": "site-qa-coordinator",
+  "task_fingerprint": "bdafb01c9bb10f2187af322caa65e6607a58cd6bec2b8aef7a262a697e84d85d",
+  "task": "Read-only site-execution and safety QA of D-051/D-052.",
+  "contribution": "Found the cooktop modelled 21 mm inside the granite (pan supports 5 mm above the W7 sill, not below), gas route and exhaust gaps, the sliding pane behind the burners, the fridge isolator inside a cabinet, the W8 switch on the jamb, matka shelf thickness and load, unfixed granite fin, fridge-in-tile clash, tile junction, the deleted plant. File write was refused in its environment; findings were returned as text and saved by the Design Director.",
+  "output_artifacts": [
+    "studio-control/qa/QA-KITCHEN-2026-12-09/site-01-FINDINGS.md"
+  ]
+}

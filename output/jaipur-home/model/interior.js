@@ -1307,12 +1307,12 @@ function overhead(name,x,z,w,rotation,bottom=K.wallBottom,top=K.tier,shelves=1,f
  g.userData.frontCount=fronts;return g;
 }
 const kc=px(222.36),windowZ=K.back-K.depth/2,wallZ=K.back-K.wallDepth/2,wallX=.75+K.wallDepth/2;
-// Window wall: two light bays, one wide unsplit walnut bay, hob bay, corner door.
+// Window wall: two light bays, one wide unsplit walnut bay (D-051: cooktop sits on it, below W7), narrow bay, corner door.
 const lightW=(K.counterEnd-K.windowEnd)/2;
 for(let i=0;i<2;i++)drawerBay('Window wall light drawer bay '+(i+1),K.windowEnd+lightW*(i+.5),windowZ,lightW,Math.PI,kitchenSand);
 drawerBay('Window wall single wide walnut drawer bay',(K.windowStart+K.windowEnd)/2,windowZ,K.windowEnd-K.windowStart,Math.PI,oak);
-drawerBay('Window wall narrow hob drawer bay',(K.cornerEnd+K.windowStart)/2,windowZ,K.windowStart-K.cornerEnd,Math.PI,oak);
-// One fixed shelf inside the blind L corner, accessed only under the hob.
+drawerBay('Window wall narrow drawer bay (former hob bay)',(K.cornerEnd+K.windowStart)/2,windowZ,K.windowStart-K.cornerEnd,Math.PI,oak);
+// One fixed shelf inside the blind L corner, accessed through the narrow corner door.
 const corner=new T.Group();corner.name='Window wall blind corner storage';building.add(corner);
 box(K.cornerEnd-.75,.055,K.depth,(K.cornerEnd+.75)/2,.24,windowZ,ivory,corner,'Corner cabinet base');
 box(K.cornerEnd-.75,.055,K.depth-.10,(K.cornerEnd+.75)/2,1.50,windowZ,ivory,corner,'Single fixed corner shelf');
@@ -1320,10 +1320,10 @@ for(const x of [.75,K.cornerEnd])box(.055,2.71,K.depth,x,1.55,windowZ,oak,corner
 box(K.cornerEnd-.75,2.71,.05,(K.cornerEnd+.75)/2,1.55,K.back-.025,oak,corner,'Corner cabinet back');
 box(K.cornerEnd-.75,.20,K.depth-.14,(K.cornerEnd+.75)/2,.10,windowZ+.06,charcoal,corner,'Corner recessed plinth');
 // The hidden end panel meets the RO drawer carcass. No internal panel blocks
-// reaching sideways into the blind corner from the door beneath the hob.
+// reaching sideways into the blind corner from the narrow corner door.
 box(2.25,2.71,.05,1.875,1.55,K.front+.025,oak,corner,'Fixed end behind RO drawers');
 const cornerGate=new T.Group();cornerGate.name='Corner access front on window wall';cornerGate.position.set((3+K.cornerEnd)/2,0,windowZ);cornerGate.rotation.y=Math.PI;building.add(cornerGate);
-sideFront(cornerGate,K.cornerEnd-3,2.71,K.depth,oak,0,-1,'Corner access door beneath hob',true).position.y=.20;
+sideFront(cornerGate,K.cornerEnd-3,2.71,K.depth,oak,0,-1,'Corner access door',true).position.y=.20;
 corner.userData={kitchen:true,shelves:1,accessWall:'window',mechanism:'fixed shelf',bounds:[.75,K.front,K.cornerEnd,K.back]};kitchenModules.push(corner);
 collision('Blind corner cabinet',.75,K.front,K.cornerEnd,K.back,2.91,'cabinet');
 // RO wall: light drawers, double sink cupboard, walnut drawers. No drawer under a bowl.
@@ -1362,11 +1362,27 @@ for(const [xx,m] of [[-.18,mat('Geyser hot marker','#b34839')],[.18,mat('Geyser 
  lineTube([[xx,-.44,.10],[xx,-.65,.10],[xx,-.72,-.25],[xx,-.72,-.60]],.026,metal,geyser).name='Geyser service hose';
  box(.10,.065,.06,xx,-.72,-.60,metal,geyser,'Isolation valve');}
 feature('Hidden kitchen mini geyser','appliance',kc+.15,K.sinkCentre-K.sinkWidth/4,.45,.66,1.65,'Right sink base service cupboard');
-fridge(px(220.6),pz(686.8));
-// Continuous backsplash on RO wall; source window openings stay open.
-box(.04,K.wallBottom-3.03,K.westEnd-K.westStart,.77,(K.wallBottom+3.03)/2,(K.westEnd+K.westStart)/2,bathStone);
-box(K.counterEnd-.75,.40,.04,(K.counterEnd+.75)/2,3.25,K.back-.025,bathStone);
-box(K.hoodEnd-K.hoodStart,K.wallBottom-3.5,.04,K.hobCentre,(K.wallBottom+3.5)/2,K.back-.025,bathStone);
+fridge(px(220.6)+.15,pz(686.8)); // QA 9 Dec 2026: 46 mm forward so the body clears the D-052 wall tile (~30 mm rear gap); vendor ventilation RFI-024
+// D-052: all visible kitchen wall is tiled with the backsplash tile.
+// The east wall shared with Bedroom 3 (x 15.375 ft) is left plain. Window openings, reveals and wall ends stay untiled.
+{const kt=new T.Group();kt.name='Kitchen wall tiles (D-052)';building.add(kt);
+ const T0=.04,base=K.counterTop+.07,top=K.tier,op=id=>P.walls.flatMap(w=>w.openings).find(o=>o.id===id),w7=op('W7'),w8=op('W8');
+ const tx=(x0,x1,y0,y1,label)=>box(x1-x0,y1-y0,T0,(x0+x1)/2,(y0+y1)/2,K.back-T0/2,bathStone,kt,'Kitchen window-wall tile — '+label);
+ const tz=(z0,z1,y0,y1,label)=>box(T0,y1-y0,z1-z0,.75+T0/2,(y0+y1)/2,(z0+z1)/2,bathStone,kt,'Kitchen RO-wall tile — '+label);
+ const tn=(x0,x1,y0,y1,label)=>box(x1-x0,y1-y0,T0,(x0+x1)/2,(y0+y1)/2,37.005+T0/2,bathStone,kt,'Kitchen fridge-bay side tile — '+label);
+ // Window wall (z 49.2525 ft): counter to loft underside wherever there is wall.
+ tx(.75+T0,1.95,base,K.wallBottom,'corner below RO corner cupboard');
+ tx(1.95,w7.start,base,top,'corner to W7');
+ tx(w7.start,w7.end,base,w7.sill,'below W7 sill');
+ tx(w7.end,w8.start,base,top,'between W7 and W8');
+ tx(w8.start,w8.end,base,w8.sill,'below W8 sill');
+ tx(w8.end,K.counterEnd,base,top,'W8 jamb to east wall');
+ // RO wall (x 0.75 ft): platform backsplash to the corner, and the whole fridge bay floor to loft.
+ tz(K.westStart,K.back-T0,base,K.wallBottom,'platform backsplash to corner');
+ tz(37.005+T0,K.westStart,0,top,'fridge bay floor to loft');
+ // Column / brick-return face beside the fridge (z 37.005 ft).
+ tn(.75,3.375,0,top,'floor to loft');tn(3.0,3.375,top,K.ceiling,'beside fridge loft to ceiling');
+ kt.userData={decision:'D-052',tile:'same tile as the existing kitchen backsplash',eastWallShared:'untiled'};}
 // Rack and full sink share exactly ONE model width and the same centreline.
 const rack=kitchenCase('Sink-width concealed drying rack',wallX,K.sinkCentre,K.sinkWidth,K.wallDepth,K.wallBottom,K.tier,Math.PI/2,kitchenSand);
 liftFront(rack,K.sinkWidth,K.tier-K.wallBottom,K.wallDepth,kitchenSand,'Single full-width drying rack shutter');
@@ -1397,27 +1413,21 @@ ro.userData.cutout={width:.60,height:1.04};ro.userData.directTap=true;
 feature('RO tap behind access cutout','tap',wallX+.55,roZ,.60,.44,K.wallBottom+1.16);
 // Loft gates aligned with the base/upper modules, all the way to the ceiling.
 overhead('RO wall walnut-bay upper cupboard',wallX,(K.sinkEnd+K.westEnd)/2,K.westEnd-K.sinkEnd,Math.PI/2);
-// D-046: fill the wall-to-marble-partition fridge bay; only the top loft grows to platform depth.
-const fridgeBayWallZ=37.005,fridgeBayPartitionZ=K.westStart-20/304.8;
+// D-046: fill the wall-to-partition fridge bay; only the top loft grows to platform depth.
+// D-051: the thinner upper unit directly above the fridge is removed; only the top loft remains. With the partition
+// now stopping at matka-shelf height, the loft runs on to the platform end (K.westStart) so no 20 mm slot opens above it.
+const fridgeBayWallZ=37.005,fridgeBayPartitionZ=K.westStart-20/304.8,fridgeLoftEndZ=K.westStart;
 const fridgeBayWidth=fridgeBayPartitionZ-fridgeBayWallZ,fridgeBayZ=(fridgeBayWallZ+fridgeBayPartitionZ)/2;
 const fridgeLoftCarcassDepth=K.depth-.055; // shutter projects .055 ft beyond carcass, finishing flush with platform front
-overhead('Fridge upper storage',wallX,fridgeBayZ,fridgeBayWidth,Math.PI/2,6.88,K.tier,1,2);
-overhead('Fridge ceiling loft',.75+fridgeLoftCarcassDepth/2,fridgeBayZ,fridgeBayWidth,Math.PI/2,K.tier,K.ceiling,1,2,fridgeLoftCarcassDepth);
-overhead('RO corner upper cupboard',wallX,(K.westEnd+48.0525)/2,48.0525-K.westEnd,Math.PI/2);
-overhead('Window corner upper storage',2.475,wallZ,1.05,Math.PI);
-// Chimney front: one lower lift-up gate and one upper loft gate.
-const hoodW=K.hoodEnd-K.hoodStart;
-const hood=kitchenCase('Concealed chimney single-lift cabinet',K.hobCentre,wallZ,hoodW,K.wallDepth,K.wallBottom,K.tier,Math.PI,kitchenSand);
-hood.remove(hood.children.find(o=>o.name==='Carcass horizontal'&&o.position.y<.1));
-worktop(hoodW-.11,K.wallDepth,.02,hood,[[0,0,hoodW-.25,1.0]],0,0,'Open extractor intake surround',metal,.03);
-liftFront(hood,hoodW,K.tier-K.wallBottom,K.wallDepth,kitchenSand,'Single chimney lift-up shutter');
-box(hoodW-.18,.20,1.05,0,.12,0,metal,hood,'Concealed extractor body');
-box(hoodW-.25,.03,1.0,0,-.035,0,charcoal,hood,'Chimney grease grille');
-for(let i=0;i<16;i++)box(.025,.02,.86,-hoodW/2+.20+i*(hoodW-.40)/15,-.055,0,metal,hood,'Chimney filter baffle');
-for(const xx of [-hoodW/2+.22,hoodW/2-.22])cylinder(.065,.02,xx,-.06,.32,warmLight,hood).name='Hood task lamp';
-lineTube([[0,.22,-.30],[0,2.2,-.36],[0,3.9,-.36]],.18,metal,hood).name='Concealed chimney duct';
+overhead('Fridge ceiling loft',.75+fridgeLoftCarcassDepth/2,(fridgeBayWallZ+fridgeLoftEndZ)/2,fridgeLoftEndZ-fridgeBayWallZ,Math.PI/2,K.tier,K.ceiling,1,2,fridgeLoftCarcassDepth);
+// D-052: the RO-wall corner cupboard now runs on to the window wall, so its shutter is one flat 686 mm front
+// along the RO wall and the corner is closed. The separate 320 mm window-wall corner unit is removed.
+overhead('RO corner upper cupboard',wallX,(K.westEnd+K.back)/2,K.back-K.westEnd,Math.PI/2);
+// D-052: no separate window-wall corner upper unit; the RO-wall corner cupboard closes the corner.
+// D-051: the concealed chimney and its lift-up (dummy) cabinet below the loft are removed. Only the loft
+// shutter above that bay remains (built with the D-047 lofts below); the wall below it is open.
 // W8 is retained: only lofts above its head, no cabinet may cover its glazing.
-overhead('Between-window upper cabinets',11.4975,wallZ,2.25,Math.PI,K.wallBottom,K.tier,1,2);
+// D-051: the two thin upper shutters between W7 and W8 are removed; the between-window loft stays.
 // D-047: every kitchen ceiling loft, and the loft-level exhaust cupboard, at platform depth like the D-046
 // fridge loft: carcass K.depth-.055 ft from the wall, shutter face flush with the platform front.
 // Lower upper cabinets keep the 1.20 ft depth. Concept dimensions; hardware, fixings and services stay under RFIs.
@@ -1430,7 +1440,7 @@ const cookwareLoft=kitchenCase('Cookware loft',loftWallX,cookwareLoftZ,cookwareL
 plainFront(cookwareLoft,cookwareOpenW,K.ceiling-K.tier,loftCarcassDepth,kitchenSand,cookwareLoftZ-(K.sinkEnd+K.westEnd)/2);
 box(K.back-K.westEnd,K.ceiling-K.tier,.055,cookwareLoftZ-(K.westEnd+K.back)/2,(K.ceiling-K.tier)/2,(.75+K.depth-.0275)-loftWallX,kitchenSand,cookwareLoft,'Blind-corner loft scribe filler');
 cookwareLoft.userData.frontCount=1;cookwareLoft.userData.blindCorner={fromZ:K.westEnd,toZ:K.back,reachMm:(K.back-K.westEnd)*304.8};
-overhead('Single chimney loft gate',K.hobCentre,loftWallZ,K.hoodEnd-K.hoodStart,Math.PI,K.tier,K.ceiling,0,1,loftCarcassDepth);
+overhead('Window-wall loft over former chimney bay',K.hobCentre,loftWallZ,K.hoodEnd-K.hoodStart,Math.PI,K.tier,K.ceiling,0,1,loftCarcassDepth);
 // Exhaust service shutter occupies ONLY the right window pane in the kitchen view.
 const exhaustWidth=K.windowMullion-K.windowStart,exhaustX=(K.windowMullion+K.windowStart)/2;
 const exhaustGate=kitchenCase('Right-window-pane exhaust service cupboard',exhaustX,loftWallZ,exhaustWidth,loftCarcassDepth,K.tier,K.ceiling,Math.PI,kitchenSand);
@@ -1445,19 +1455,25 @@ overhead('Between-window lofts',11.4975,loftWallZ,2.25,Math.PI,K.tier,K.ceiling,
 const w8LoftStart=12.6225,w8LoftEnd=K.counterEnd;
 overhead('W8 ceiling lofts',(w8LoftStart+w8LoftEnd)/2,loftWallZ,w8LoftEnd-w8LoftStart,Math.PI,K.tier,K.ceiling,0,2,loftCarcassDepth);
 // End D-047 loft block.
-// Standard four-burner 2x2 hob, aligned exactly beneath the chimney.
-const gas=new T.Group();gas.name='Four burner modular hob';gas.position.set(K.hobCentre,3.055,windowZ);gas.rotation.y=Math.PI;building.add(gas);
-rb(2.50,.09,1.55,0,0,0,black,gas,.045,'Four burner black-glass hob');
-for(const [xx,zz] of [[-.68,-.39],[.68,-.39],[-.68,.32],[.68,.32]]){
- const burner=new T.Group();burner.name='Gas burner';burner.position.set(xx,.06,zz);gas.add(burner);
+// D-051: freestanding four-burner glass-top cooktop standing ON the platform (no cut-out), centred below W7.
+// Concept size 762 x 472 mm, about 100 mm to the glass and 149 mm to the pan supports, standing on the 923.5 mm worktop
+// surface: pan supports about 1,072 mm, about 5 mm ABOVE the 1,067 mm W7 sill (QA 9 Dec 2026; RFI-023).
+const cooktopX=(K.windowStart+K.windowEnd)/2;
+const gas=new T.Group();gas.name='Four burner glass-top cooktop on platform';gas.position.set(cooktopX,K.counterTop+.07,windowZ);gas.rotation.y=Math.PI;building.add(gas);
+for(const xx of [-1.08,1.08])for(const zz of [-.60,.60])cylinder(.05,.04,xx,.02,zz,black,gas).name='Cooktop anti-skid foot';
+rb(2.50,.25,1.55,0,.165,0,metal,gas,.035,'Cooktop stainless steel body');
+rb(2.50,.03,1.55,0,.305,0,black,gas,.02,'Cooktop toughened black-glass top');
+for(const [xx,zz] of [[-.68,-.30],[.68,-.30],[-.68,.22],[.68,.22]]){
+ const burner=new T.Group();burner.name='Gas burner';burner.position.set(xx,.32,zz);gas.add(burner);
  cylinder(.22,.035,0,0,0,metal,burner);cylinder(.16,.06,0,.06,0,charcoal,burner);
  for(const a of [0,Math.PI/2])box(.045,.055,.58,0,.14,0,charcoal,burner).rotation.y=a;
 }
-for(const xx of [-.48,-.16,.16,.48])cylinder(.055,.04,xx,.07,.64,metal,gas).name='Hob control knob';
-gas.userData={kitchen:true,burners:4,centre:K.hobCentre};feature('Four burner gas hob','appliance',K.hobCentre,windowZ,2.5,1.55,3.2);
+for(const xx of [-.72,-.24,.24,.72]){const k=cylinder(.075,.07,xx,.165,.81,metal,gas);k.rotation.x=Math.PI/2;k.name='Cooktop front control knob';}
+gas.userData={kitchen:true,burners:4,centre:cooktopX,mounting:'freestanding on platform',panSupportTopFt:K.counterTop+.07+.4875};
+feature('Four burner glass-top cooktop','appliance',cooktopX,windowZ,2.5,1.55,K.counterTop+.07+.4875,'D-051: freestanding on the platform, centred below W7; no chimney. Gas point, hose route, cylinder location, window/flame clearance and ventilation need site and vendor checks (RFI-023)');
 // A few countertop accessories reflect the accepted render, leaving the prep run clear.
 const kitchenDecor=new T.Group();kitchenDecor.name='Kitchen countertop accessories';kitchenDecor.position.y=3.0;building.add(kitchenDecor);
-plant(8.8,48.85,.85,kitchenDecor);plant(1.50,46.4,.75,kitchenDecor);
+plant(4.55,48.85,.85,kitchenDecor);plant(1.50,46.4,.75,kitchenDecor); // D-051: first plant moved off the cooktop position (QA 9 Dec: second plant restored)
 for(const [x,z,h] of [[11.2,48.85,.6],[11.8,48.85,.45],[2.6,45.6,.45]]){
  cylinder(.15,h,x,h/2,z,white,kitchenDecor).name='Kitchen sealed canister';
  cylinder(.16,.04,x,h+.02,z,oak,kitchenDecor).name='Canister lid';}
@@ -1467,28 +1483,40 @@ for(let i=0;i<4;i++){lineTube([[10.9+i*.055,.30,48.9],[10.9+i*.055,.84,48.9]],.0
 cylinder(.20,.46,1.25,.23,45.60,porcelain,kitchenDecor).name='Kitchen lidded pot';
 // Warm task lighting with sources under the cabinets; no sun at night.
 box(.055,.025,K.westEnd-K.westStart,1.95,K.wallBottom-.04,(K.westEnd+K.westStart)/2,warmLight,building,'RO-wall continuous under-cabinet LED');
-box(2.25,.025,.055,11.4975,K.wallBottom-.04,48.045,warmLight,building,'Window-wall prep LED');
 for(const [z,power] of [[roZ,6],[K.sinkCentre,9],[(K.sinkEnd+K.westEnd)/2,7]]){
  const l=new T.PointLight('#ffe2b9',power,4.5,2);l.position.set(2.03,5.0,z);building.add(l);roomLights.push({room:'kitchen',light:l,power});}
-const hl=new T.PointLight('#ffe2b9',7,4.4,2);hl.position.set(K.hobCentre,5.0,47.95);building.add(hl);roomLights.push({room:'kitchen',light:hl,power:7});
+// D-051: the hood task lamps and their fill light went with the chimney; cooktop task lighting is an RFI-023 item.
+// D-052: continuous warm LED profile recessed in the loft underside, close to the tiled window wall, washing down
+// the tiles. Only over solid wall: none over W7/W8 and none where the RO corner cupboard meets the loft.
+{const op=id=>P.walls.flatMap(w=>w.openings).find(o=>o.id===id),w7=op('W7'),w8=op('W8'),ledZ=K.back-.04-.10;
+ for(const [x0,x1,label] of [[1.95,w7.start,'corner to W7'],[w7.end,w8.start,'between W7 and W8'],[w8.end,K.counterEnd,'W8 jamb to east wall']]){
+  const a=x0+.03,b=x1-.03;box(b-a,.025,.055,(a+b)/2,K.tier-.0125,ledZ,warmLight,building,'Window-wall loft-underside LED strip — '+label);
+  if(b-a>1){const l=new T.PointLight('#ffe2b9',Math.min(7,2.2*(b-a)),4.2,2);l.position.set((a+b)/2,K.tier-.25,ledZ-.15);building.add(l);roomLights.push({room:'kitchen',light:l,power:l.intensity});}}
+ feature('Window-wall loft-underside LED strip','lighting',(1.95+K.counterEnd)/2,ledZ,K.counterEnd-1.95,.06,K.tier,'D-052: three runs, only over wall between/beside W7 and W8; profile, driver, switching and wet-area rating to be confirmed by the electrician (RFI-014)');}
 for(const zz of [733,787])switchPanel('Kitchen switched worktop socket',px(205.4),4.3,pz(zz),Math.PI/2,2,true);
 switchPanel('Fridge isolator',px(205.4),6.7,pz(712),Math.PI/2,2,true);
-switchPanel('Chimney service isolator',K.hobCentre,7.1,49.10,Math.PI,1,true);
 switchPanel('Kitchen entry controls',px(431),3.7,pz(861.1),Math.PI,4);
 for(const [x,z] of kitchenDownlightCentres)downlight('kitchen',x,z);
 fan('Kitchen ceiling fan concept',7.6,43.7);
 // Dining table/chairs/pendants and the living-to-kitchen handwash removed as approved.
 // D-044 partition and compact matka shelf; D-045 sets 460 mm RO gap and 12 mm stone.
 // All dimensions below are concept assumptions, pending actual pot/appliance and support details.
-const kitchenPartitionPotLayout={decision:'D-045',wallX:.75,endZ:K.westStart,depth:K.depth,ceiling:K.ceiling,partitionMm:20,shelfWidthMm:327,shelfProjectionMm:310,shelfThicknessMm:12,shelfTopMm:K.wallBottom*304.8-460,potDiameterMm:280,potHeightMm:350,roBayWidthMm:roW*304.8,roBottomMm:K.wallBottom*304.8};
+const kitchenPartitionPotLayout={decision:'D-052',partitionMaterial:'granite, as platform',partitionEdgeRadiusMm:9,partitionCornerRadiusMm:50,shelfMaterial:'granite, as platform',partitionTopMm:K.wallBottom*304.8-460,wallX:.75,endZ:K.westStart,depth:K.depth,ceiling:K.ceiling,partitionMm:20,shelfWidthMm:327,shelfProjectionMm:310,shelfThicknessMm:20,shelfTopMm:K.wallBottom*304.8-460,potDiameterMm:280,potHeightMm:350,roBayWidthMm:roW*304.8,roBottomMm:K.wallBottom*304.8};
 function buildKitchenPartitionPot(){
- const L=kitchenPartitionPotLayout,mm=v=>v/304.8,g=new T.Group();g.name='Kitchen marble partition and matka shelf';g.userData={decision:L.decision,layout:L,support:'Concealed frame/restraints and shelf anchors require fabricator/professional design; no gypsum fixing assumed'};building.add(g);
+ const L=kitchenPartitionPotLayout,mm=v=>v/304.8,g=new T.Group();g.name='Kitchen granite partition and matka shelf';g.userData={decision:L.decision,layout:L,support:'Concealed frame/restraints and shelf anchors require fabricator/professional design; no gypsum fixing assumed'};building.add(g);
  function eased(w,h,d,x,y,z,m,name,r=3){const o=mesh(new FX.RoundedBoxGeometry(w,h,d,3,Math.min(mm(r),Math.min(w,h,d)*.2)),m,g,name);o.position.set(x,y,z);if(m.map)planarUV(o.geometry,x,y,z,false,w,h,d);return o;}
  const t=mm(L.partitionMm),x=L.wallX,z=L.endZ,sw=mm(L.shelfWidthMm),sd=mm(L.shelfProjectionMm),st=mm(L.shelfThicknessMm),sy=mm(L.shelfTopMm);
  // Platform-side broad face aligns exactly with the existing slab end. Fridge remains in place.
- eased(L.depth,L.ceiling,t,x+L.depth/2,L.ceiling/2,z-t/2,masterBathMarble,'Floor-to-ceiling pale marble platform end partition');
+ // D-051: same granite as the platform, and it now stops level with the matka-shelf top (no longer full height).
+ // D-052: every exposed edge is bullnosed (9 mm round each face of the 20 mm slab) and the outer top-front corner
+ // is rounded to 50 mm radius, so there is no sharp arris or corner at hip height.
+ const ph=mm(L.partitionTopMm),pb=mm(9),pr=mm(50)-pb,px0=x+pb,px1=x+L.depth-pb,py1=ph-pb,ps=new T.Shape();
+ ps.moveTo(px0,0);ps.lineTo(px1,0);ps.lineTo(px1,py1-pr);ps.absarc(px1-pr,py1-pr,pr,0,Math.PI/2,false);ps.lineTo(px0,py1);ps.closePath();
+ const pgeo=new T.ExtrudeGeometry(ps,{depth:t-2*pb,bevelEnabled:true,bevelSize:pb,bevelThickness:pb,bevelSegments:5,curveSegments:16});pgeo.translate(0,0,z-t+pb);
+ planarUV(pgeo,0,0,0,false,L.depth,ph,t);
+ const partition=mesh(pgeo,kitchenGranite,g,'Granite platform end partition — bullnosed edges, R50 top corner');partition.userData={edgeRadiusMm:9,cornerRadiusMm:50};
  const r=mm(55),outline=new T.Shape();outline.moveTo(x,-z);outline.lineTo(x+sd-r,-z);outline.quadraticCurveTo(x+sd,-z,x+sd,-z-r);outline.lineTo(x+sd,-z-sw+r);outline.quadraticCurveTo(x+sd,-z-sw,x+sd-r,-z-sw);outline.lineTo(x,-z-sw);outline.closePath();
- const sg=new T.ExtrudeGeometry(outline,{depth:st-mm(4),bevelEnabled:true,bevelSize:mm(2),bevelThickness:mm(2),bevelSegments:3,curveSegments:20});sg.translate(0,0,mm(2));sg.rotateX(-Math.PI/2);planarUV(sg,0,sy-st,0,false,sd,st,sw);const shelf=mesh(sg,masterBathMarble,g,'Matka rounded pale stone corner shelf');shelf.position.y=sy-st;
+ const sg=new T.ExtrudeGeometry(outline,{depth:st-mm(4),bevelEnabled:true,bevelSize:mm(2),bevelThickness:mm(2),bevelSegments:3,curveSegments:20});sg.translate(0,0,mm(2));sg.rotateX(-Math.PI/2);planarUV(sg,0,sy-st,0,false,sd,st,sw);const shelf=mesh(sg,kitchenGranite,g,'Matka rounded granite corner shelf');shelf.position.y=sy-st;
  // Schematic steel channels are recessed into the shelf thickness; fixings and safe load are site holds.
  for(const zz of [z+mm(55),z+sw-mm(55)])eased(sd-mm(35),mm(6),mm(18),x+(sd-mm(35))/2,sy-st/2,zz,metal,'Matka concealed shelf support (schematic)',1);
  const cx=x+mm(155),cz=z+sw/2,rr=mm(L.potDiameterMm/2),h=mm(L.potHeightMm);
@@ -1502,8 +1530,8 @@ function buildKitchenPartitionPot(){
  eased(mm(24),mm(5),mm(10),cx+rr+mm(43),sy+ty+mm(19),cz,metal,'Matka tap lever',1);
  // Tap points into the kitchen (+x), with an accessible removable tray on the existing worktop.
  eased(mm(100),mm(8),mm(140),cx+rr+mm(60),K.counterTop+.09,cz,metal,'Matka removable drip tray',3);
- collision('Kitchen marble platform end partition',x,z-t,x+L.depth,z,L.ceiling,'cabinet');
- feature(g.name,'furniture',x+sd/2,z+sw/2,sd,sw,sy+h,'D-044: compact pot under unchanged RO; filled load, anchors, lid/tap access and fridge clearances require site verification');
+ collision('Kitchen granite platform end partition',x,z-t,x+L.depth,z,ph,'cabinet');
+ feature(g.name,'furniture',x+sd/2,z+sw/2,sd,sw,sy+h,'D-044/D-051/D-052: compact pot on a granite shelf under unchanged RO; granite end partition to shelf-top height with rounded edges; filled load, anchors, partition fixing, lid/tap access and fridge clearances require site verification');
  return {group:g,layout:L};
 }
 const kitchenPartitionPot=buildKitchenPartitionPot();
@@ -1608,10 +1636,15 @@ function kitchenQA(){
  const cornerRay=new T.Raycaster(new T.Vector3(4,1.8,48),new T.Vector3(-1,0,0)).intersectObjects(corner.children,true);
  const w7=P.walls.flatMap(w=>w.openings).find(o=>o.id==='W7');
  const near=(a,b)=>Math.abs(a-b)<.000001;
- return {version:'approved kitchen 2026-09-14',dimensions:'feet, provisional cabinet dimensions',checks:{
+ return {version:'approved kitchen 2026-09-14, D-051/D-052 9 Dec 2026',
+  measured:{panSupportTopMm:Math.round(gas.userData.panSupportTopFt*304.8*10)/10,w7SillMm:Math.round(w7.sill*304.8*10)/10},dimensions:'feet, provisional cabinet dimensions',checks:{
   windowAndExhaustBoundary:near(K.windowStart,w7.start)&&near(K.windowEnd,w7.end)&&near(exhaustGate.userData.serviceSpan[0],w7.start)&&near(exhaustGate.userData.serviceSpan[1],(w7.start+w7.end)/2),
-  hoodClearsWindow:near(K.hoodEnd,w7.start),singleLiftUpHood:hood.userData.frontCount===1&&hood.userData.opening==='lift-up',
-  hobUnderHood:near(gas.position.x,hood.position.x),fourBurners:gas.children.filter(o=>o.name==='Gas burner').length===4,
+  noChimneyCabinet:!kitchenModules.some(g=>/chimney single-lift|between-window upper|fridge upper storage/i.test(g.name)),
+  cooktopCentredBelowW7:near(gas.position.x,(w7.start+w7.end)/2),cooktopOnWorktopSurface:near(gas.position.y,K.counterTop+.07),
+  cornerCupboardRunsToWindowWall:kitchenModules.some(g=>g.name==='RO corner upper cupboard'&&near(g.userData.width,K.back-K.westEnd))&&!kitchenModules.some(g=>g.name==='Window corner upper storage'),
+  bedroom3WallUntiled:building.getObjectByName('Kitchen wall tiles (D-052)').children.every(o=>new T.Box3().setFromObject(o).max.x<=15.375+1e-6),
+  noLedOverWindows:building.children.filter(o=>/loft-underside LED strip/.test(o.name)).every(o=>{const b=new T.Box3().setFromObject(o);return [w7,P.walls.flatMap(w=>w.openings).find(q=>q.id==='W8')].every(w=>b.max.x<=w.start+1e-6||b.min.x>=w.end-1e-6);}),
+  fourBurners:gas.children.filter(o=>o.name==='Gas burner').length===4,
   twoSinkBowls:doubleSink.userData.bowls===2,rackExactlySinkWidth:near(rack.userData.width,doubleSink.userData.width),
   rackCentredOverSink:near(rack.position.z,doubleSink.position.z),noDrawersUnderSink:sinkBase.userData.drawers===0&&sinkBase.userData.frontCount===2,
   sinkBaysHaveNoOverlap:near(K.westStart+(K.sinkStart-K.westStart),K.sinkStart)&&near(K.sinkEnd+(K.westEnd-K.sinkEnd),K.westEnd),
@@ -1975,13 +2008,13 @@ const viewpoints={
  'living-reverse':{name:'Living reverse view',pos:[px(360),5.1,pz(463)],target:[18.0,3.8,tvPanelZ],room:'living',detail:'Full-height TV backing clears the window; low console extends to the window centreline'},
  'tv-wall':{name:'Living TV wall',pos:[10.8,4.8,31.0],target:[18.2,4.7,tvPanelZ],room:'living',fov:60,detail:'Ceiling-height backing shifted right of W5 · console extends beneath half the window'},
  'sofa-wall':{name:'Living sofa service plank',pos:[14.6,4.1,30.0],target:[7.0,1.9,30.0],room:'living',fov:58,detail:'Walnut plank extends beyond both sofa arms · integrated switches, 6A socket, USB-A and USB-C'},
- kitchen:{name:'Approved kitchen',pos:[px(429),5.15,pz(698)],target:[px(247),4.85,pz(827)],detail:'Approved sand and walnut kitchen · double sink · four burners · hidden RO and geyser'},
+ kitchen:{name:'Approved kitchen',pos:[px(429),5.15,pz(698)],target:[px(247),4.85,pz(827)],detail:'Sand and walnut kitchen · double sink · four-burner cooktop below the window · hidden RO and geyser'},
  'r019-living-face':{name:'Living counter and display canopy',pos:[10.3,6.7,29.5],target:[11.4,5.2,36.4],room:'living',fov:90,detail:'Walnut and warm ivory · canopy towards puja · 1067 ×600 mm top at900 mm · amber ceiling retained'},
  'r019-storage':{name:'Counter — kitchen storage',pos:[13.3,5.5,40.2],target:[8.2,5.3,35.7],room:'kitchen',fov:78,detail:'Full-height cupboard and three equal deep drawers · 500 mm nominal base ·100 mm partial chair tuck · move stools before opening'},
  'living-counter-storage-detail':{name:'Counter — deep drawers and cupboard',pos:[12.6,4.7,40.2],target:[9.1,2.25,36.4],room:'kitchen',fov:70,detail:'Full available box depth in all three equal drawers · use counter storage controls'},
  'living-counter-ceiling':{name:'Counter canopy and amber ceiling',pos:[11.3,5.2,38.7],target:[12.8,9.49,29.9],room:'living',fov:86,detail:'Kitchen and living perimeter at one level · rounded canopy edges · retained amber ring and centre fan'},
  'living-counter-detail':{name:'Counter — rounded free end',pos:[13.1,4.3,35.7],target:[10.5,2.5,35.7],room:'living',fov:70,detail:'60 mm plan corners and6 mm eased top edge · rounded ivory waterfall'},
- 'kitchen-detail':{name:'Kitchen worktop',pos:[px(397),4.95,pz(783)],target:[px(247),4.8,pz(814)],room:'kitchen',detail:'One lift-up hood gate · sink-width rack · direct RO tap · accessible fixed corner shelf'},
+ 'kitchen-detail':{name:'Kitchen worktop',pos:[px(397),4.95,pz(783)],target:[px(247),4.8,pz(814)],room:'kitchen',detail:'No chimney · sink-width rack · direct RO tap · accessible fixed corner shelf'},
  master:{name:'Master bedroom',pos:[8.4,5.1,19.5],target:[3.3,3.0,11.6],detail:'Bed out of the door line · hinged corner wardrobe by the shaft · two sliding-door wardrobes and curved mirror dressing storage · no TV'},
  'master-reverse':{name:'Master wardrobe wall',pos:[3.2,5.0,18.9],target:[10.6,4.4,11.0],room:'master',fov:78,detail:'Curved dressing and stool by the shaft door · two sliding-door wardrobes with hinged lofts · use the master wardrobe controls'},
  'bedroom-2':{name:'Bedroom 2',pos:[px(415),5.15,pz(266)],target:[px(520),3.2,pz(120)],detail:'Mattress-height floating bedside · tall mirror · two-bay sliding wardrobe with paired upper shutters'},
@@ -2005,12 +2038,12 @@ const viewpoints={
 viewpoints['lobby-shoe-rack']={name:'Lobby shoe rack',pos:[20.9,4.6,23.2],target:[26.0,2.0,23.6],room:'lobby',fov:70,detail:'Shoe rack 1 ft x 3 ft against the east wall, starting at the lift-entry wall'};
 viewpoints['rear-shaft-shelf']={name:'Rear shaft kota shelf',pos:[9.2,5.0,4.3],target:[1.6,2.2,2.5],room:'master',fov:72,detail:'Kota/granite shelf 1 ft 9 in x 4 ft 3 in along the shaft west wall · height assumed · shaft termination not supplied'};
 viewpoints.pooja={name:'Pooja',pos:[poojaX,4.35,poojaZ-7.2],target:[poojaX,3.55,poojaZ],room:'living',fov:55,detail:'Operable pocket-fold doors · full-width fire-safe diya tray · washable liner · daily and bulk storage'};
-viewpoints['window-wall']={name:'Kitchen window wall',pos:[10.8,5.3,43.5],target:[7.4,5.2,49.2],room:'kitchen',fov:72,detail:'Single wide drawer bay · one lift-up chimney shutter · exhaust aligned to right pane'};
-viewpoints['kitchen-fridge-storage']={name:'Kitchen fridge upper storage',pos:[6.25,6.1,40.9],target:[1.75,7.6,38.35],room:'kitchen',fov:61,detail:'Wall-to-partition upper bay · top loft shutter aligns with platform depth'};
-viewpoints['kitchen-lofts']={name:'Kitchen platform-depth lofts',pos:[9.6,5.3,41.4],target:[2.6,8.7,47.4],room:'kitchen',fov:74,detail:'All ceiling lofts 686 mm deep, flush with the platform front · blind corner behind the cookware loft · upper cabinets unchanged'};
-viewpoints['kitchen-matka']={name:'Kitchen marble partition and pot shelf',pos:[6.5,5.8,42.2],target:[1.55,4.5,40.05],room:'kitchen',fov:65,detail:'Full-height marble end panel · compact terracotta pot below existing RO'};
+viewpoints['window-wall']={name:'Kitchen window wall',pos:[10.8,5.3,43.5],target:[7.4,5.2,49.2],room:'kitchen',fov:72,detail:'Cooktop on the platform below W7 · tiled wall to the lofts · LED strip under the lofts over the wall only · exhaust over right pane'};
+viewpoints['kitchen-fridge-storage']={name:'Kitchen fridge loft',pos:[6.25,6.1,40.9],target:[1.75,7.6,38.35],room:'kitchen',fov:61,detail:'Only the top loft above the fridge · shutters flush with the platform front'};
+viewpoints['kitchen-lofts']={name:'Kitchen platform-depth lofts',pos:[9.6,5.3,41.4],target:[2.6,8.7,47.4],room:'kitchen',fov:74,detail:'All ceiling lofts 686 mm deep, flush with the platform front · blind corner behind the cookware loft · window wall has lofts only (D-051/D-052)'};
+viewpoints['kitchen-matka']={name:'Kitchen granite partition and pot shelf',pos:[6.5,5.8,42.2],target:[1.55,4.5,40.05],room:'kitchen',fov:65,detail:'Round-edged granite end panel and granite pot shelf · compact terracotta pot below existing RO'};
 viewpoints['ro-wall']={name:'Kitchen RO and sink wall',pos:[8.4,5.0,42.6],target:[1.5,5.0,42.7],room:'kitchen',fov:72,detail:'Rack and sink share one width · two sink cupboard doors · geyser below sink'};
-viewpoints['corner-storage']={name:'Kitchen corner shelf',pos:[4.4,3.2,44.6],target:[3.65,1.65,48.1],room:'kitchen',fov:58,detail:'Open kitchen access doors to inspect the single fixed shelf beneath the hob'};
+viewpoints['corner-storage']={name:'Kitchen corner shelf',pos:[4.4,3.2,44.6],target:[3.65,1.65,48.1],room:'kitchen',fov:58,detail:'Open kitchen access doors to inspect the single fixed shelf in the blind corner'};
 viewpoints['living-ceiling']={name:'Drawing room flowing ceiling',pos:[13.0,5.25,31.8],target:[13.0,9.62,29.5],room:'living',fov:76,detail:'White outer and centre fields match the kitchen level and finish · veined amber ring recessed behind white reveals · diffuse concealed rope wash · centre fan'};
 viewpoints['master-ceiling']={name:'Master bedroom curved ceiling',pos:[8.6,5.2,16.2],target:[5.4,9.55,12.4],room:'master',fov:76,detail:'Softly curved white central panel over the moved bed, kept clear of the wardrobe fronts; warm cove and fan'};
 viewpoints['master-corner-wardrobe']={name:'Master shaft-side corner wardrobe',pos:[7.0,5.0,8.2],target:[1.4,4.6,7.2],room:'master',fov:72,detail:'3 ft 8 in x 2 ft full-height wardrobe with outward-opening hinged doors and lofts, between the column and the bed table'};
@@ -2344,7 +2377,7 @@ window.JAIPUR={scene,building,renderer,camera,go,viewpoints,fixtures,furniture,c
   // The concealed drawing-room rope wash lives on the scene, not the building: carry it into the static GLB.
   scene.children.filter(o=>o.isPointLight&&o.name==='Drawing room concealed rope-light wash').forEach(l=>{const c=l.clone();c.intensity=1.6;exportRoot.add(c);});
   exportRoot.scale.setScalar(ft);exportRoot.name='Suresh Ji first floor — metres';
-  exportRoot.userData={source:P.source,ceiling_m:10*ft,optional_partition:'omitted',ventilation_shafts:'three confirmed',kitchen:'Approved 14 September: four burners, double bowl sink, equal-width drying rack, hidden RO cutout, sink geyser, single lift-up chimney, fixed corner shelf',pooja:'Operable four-leaf pocket-fold cabinet with full-width fire-safe pull-out diya tray',r019:'D-044: shortened to1066.8mm with one stool and centred pendant; D-038: canopy curve starts at outer top shelf edge; matched kitchen/living ceiling level and rounded exposed counter/shelf/canopy edges;1066.8x600x900mm walnut/ivory counter;500mm nominal full-depth base with three equal large drawers and full-height cupboard;100mm kitchen setback; rounded free tip; west shelf/canopy towards puja; widened white ceiling band retains amber ring; site supports/hardware/services pending',living_counter_layout:livingCounterLayout,kitchen_partition_pot_layout:kitchenPartitionPotLayout,fridge_upper_layout:{wallZ:fridgeBayWallZ,partitionFaceZ:fridgeBayPartitionZ,widthFt:fridgeBayWidth,upperDepthFt:K.wallDepth,loftDepthFt:K.depth,loftCarcassDepthFt:fridgeLoftCarcassDepth},bedroom_2:'Two broad lower sliding shutters; paired hinged upper shutters per bay; 229 mm outer right compartment; export closed',master:'D-039: curved mirror dressing storage by shaft, straight right hinge/pull curved edge, continuous fixed lower arc, floating two drawers, lit tower and wardrobe-aligned loft; existing wardrobes/bed retained; export closed',master_dressing_layout:masterDressingLayout,stairs:lobbyStairs.layout,bedroom_3:'29 Nov 2026 D-034: dusty blue wall-end paired wardrobes and inner single bays; matching loft hands; mirror on north inner single door; complete walnut shelf/table composition with marble-look1220x533mm top; retained610mm loft; central fan and perimeter downlights only; stair rail contained; export joinery closed and mirror stowed',provisional:P.provisional};
+  exportRoot.userData={source:P.source,ceiling_m:10*ft,optional_partition:'omitted',ventilation_shafts:'three confirmed',kitchen:'Approved 14 September, revised D-051 (9 Dec 2026): freestanding four-burner cooktop on the platform below W7, no chimney, double bowl sink, equal-width drying rack, hidden RO cutout, sink geyser, fixed corner shelf, granite end partition (rounded edges) and granite matka shelf, fridge top loft only; D-052: RO-wall corner cupboard runs flat to the window wall, all visible kitchen wall tiled except the Bedroom 3 wall, loft-underside LED over window-wall wall sections',pooja:'Operable four-leaf pocket-fold cabinet with full-width fire-safe pull-out diya tray',r019:'D-044: shortened to1066.8mm with one stool and centred pendant; D-038: canopy curve starts at outer top shelf edge; matched kitchen/living ceiling level and rounded exposed counter/shelf/canopy edges;1066.8x600x900mm walnut/ivory counter;500mm nominal full-depth base with three equal large drawers and full-height cupboard;100mm kitchen setback; rounded free tip; west shelf/canopy towards puja; widened white ceiling band retains amber ring; site supports/hardware/services pending',living_counter_layout:livingCounterLayout,kitchen_partition_pot_layout:kitchenPartitionPotLayout,fridge_upper_layout:{wallZ:fridgeBayWallZ,partitionFaceZ:fridgeBayPartitionZ,loftEndZ:fridgeLoftEndZ,upperUnit:'removed (D-051)',loftDepthFt:K.depth,loftCarcassDepthFt:fridgeLoftCarcassDepth},bedroom_2:'Two broad lower sliding shutters; paired hinged upper shutters per bay; 229 mm outer right compartment; export closed',master:'D-039: curved mirror dressing storage by shaft, straight right hinge/pull curved edge, continuous fixed lower arc, floating two drawers, lit tower and wardrobe-aligned loft; existing wardrobes/bed retained; export closed',master_dressing_layout:masterDressingLayout,stairs:lobbyStairs.layout,bedroom_3:'29 Nov 2026 D-034: dusty blue wall-end paired wardrobes and inner single bays; matching loft hands; mirror on north inner single door; complete walnut shelf/table composition with marble-look1220x533mm top; retained610mm loft; central fan and perimeter downlights only; stair rail contained; export joinery closed and mirror stowed',provisional:P.provisional};
   const out=await e.parseAsync(exportRoot,{binary:true,onlyVisible:false,maxTextureSize:512});
   ceilings.visible=saved;render();return Array.from(new Uint8Array(out));
  }

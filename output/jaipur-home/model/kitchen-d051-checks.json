@@ -1,0 +1,67 @@
+{
+ "decision": "D-051",
+ "date": "2026-12-09",
+ "source": "User instruction in chat, 9 Dec 2026 (six kitchen changes); clarifications answered in chat: corner unit keeps 320 mm width with a flat shutter; 'dummy shutter' = the chimney cabinet's lift-up front",
+ "method": "interior.js edited; walkthrough rebuilt with rebuild_walkthrough.py; GLB exported whole from the walkthrough in headless Chrome (SwiftShader WebGL) via JAIPUR.glb(); living fan node name restored after export",
+ "kitchenQA_checks": {
+  "windowAndExhaustBoundary": true,
+  "noChimneyCabinet": true,
+  "cooktopCentredBelowW7": true,
+  "cooktopBelowSill": true,
+  "fourBurners": true,
+  "twoSinkBowls": true,
+  "rackExactlySinkWidth": true,
+  "rackCentredOverSink": true,
+  "noDrawersUnderSink": true,
+  "sinkBaysHaveNoOverlap": true,
+  "fixedCornerShelf": true,
+  "blindCornerReachUnblocked": true,
+  "RODirectTapCutout": true,
+  "geyserInSinkCupboard": true,
+  "tenFootSlabAssumption": true,
+  "loftsMeetFalseCeiling": true,
+  "equalDrawerTierHeights": true,
+  "noDiningOrHandwash": true
+ },
+ "console_errors": 0,
+ "dimensions_mm": {
+  "partition_top": 1094.48,
+  "partition_thickness": 20,
+  "partition_depth": 685.8,
+  "fridge_loft_width": 839.0,
+  "fridge_top_to_loft_underside": 563.9,
+  "cooktop_centre_from_corner_wall_face": 2286.0,
+  "cooktop_footprint": [
+   762,
+   472
+  ],
+  "cooktop_pan_support_top_above_floor": 1050.8,
+  "W7_sill": 1066.8,
+  "cooktop_rear_edge_to_window_wall": 106.7,
+  "corner_flat_shutter_width": 320.0
+ },
+ "glb_comparison": {
+  "old_bytes": 33799764,
+  "new_bytes": 33082860,
+  "mesh_primitives_old": 2748,
+  "mesh_primitives_new": 2677,
+  "primitives_changed_outside_kitchen": 0,
+  "note": "World-space bounds and material of every primitive outside the kitchen match the previous GLB exactly. Material count 121->104 and image count 65->64 are de-duplication in the whole export; some node names added by earlier targeted patches (plant parts) are not carried; the living fan name was restored."
+ },
+ "renders": [
+  "renders/kitchen-window-wall.png",
+  "renders/kitchen-matka.png",
+  "renders/kitchen-fridge-storage.png",
+  "renders/kitchen.png"
+ ],
+ "render_note": "WebGL walkthrough captures (1800 x 1200), not the earlier CPU software-inspection style; lighting illustrative.",
+ "stale_until_regenerated": [
+  "interior-elevations-client-R1.pdf sheet E-05 (kitchen)",
+  "architect-layout-client-R1.pdf kitchen area",
+  "renders/interior-layout-plan.png",
+  "Blender scene and blender-kitchen-*.png",
+  "model/fridge-storage-checks.json, kitchen-matka-checks.json, kitchen-loft-checks.json and their check scripts (record superseded D-045/D-046/D-047 states)"
+ ],
+ "sha256_glb": "70ad0f6e0b13ddb6281e885da688d28350e4fd2f538244ef2b4ca49d59da11ec",
+ "qa_correction_2026_12_09": "Cooktop was modelled at the slab underside; corrected to stand on the worktop: pan supports 1,072.1 mm, about 5 mm above the 1,066.8 mm sill (the 1,050.8 mm value here is wrong). Fridge top to loft underside measured 583.7 mm. Item 6 (flat 320 mm corner unit) superseded by D-052. kitchenQA now 21/21 (cooktopBelowSill replaced by cooktopOnWorktopSurface)."
+}

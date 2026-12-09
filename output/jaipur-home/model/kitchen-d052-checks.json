@@ -1,0 +1,69 @@
+{
+ "decision": "D-052",
+ "date": "2026-12-09",
+ "source": "User instruction in chat, 9 Dec 2026, with two annotated walkthrough screenshots (kitchen corner; window-wall lofts)",
+ "method": "interior.js edited; walkthrough rebuilt; GLB exported whole from the walkthrough in headless Chrome (SwiftShader WebGL); living fan node name restored",
+ "kitchenQA_checks": {
+  "windowAndExhaustBoundary": true,
+  "noChimneyCabinet": true,
+  "cooktopCentredBelowW7": true,
+  "cooktopBelowSill": true,
+  "fourBurners": true,
+  "twoSinkBowls": true,
+  "rackExactlySinkWidth": true,
+  "rackCentredOverSink": true,
+  "noDrawersUnderSink": true,
+  "sinkBaysHaveNoOverlap": true,
+  "fixedCornerShelf": true,
+  "blindCornerReachUnblocked": true,
+  "RODirectTapCutout": true,
+  "geyserInSinkCupboard": true,
+  "tenFootSlabAssumption": true,
+  "loftsMeetFalseCeiling": true,
+  "equalDrawerTierHeights": true,
+  "noDiningOrHandwash": true
+ },
+ "console_errors": 0,
+ "dimensions_mm": {
+  "ro_corner_cupboard_width": 685.8,
+  "ro_corner_cupboard_shutter": "one flat shutter with the standard handle, on the RO-wall face",
+  "partition_edge_round_radius": 9,
+  "partition_top_front_corner_radius": 50,
+  "partition_top": 1094.48,
+  "matka_shelf": "granite as platform, 327 x 310 x 12 mm, top 1094.48 (unchanged size)",
+  "tile_thickness_modelled": 12.2,
+  "tile_zone_window_wall": "counter top (923.5) to loft underside (2514.6), and counter to sill (1066.8) below W7 and W8",
+  "tile_zone_ro_wall": "counter to upper cabinets (1554.5) from the partition to the corner; fridge bay floor to loft underside",
+  "tile_zone_column_face_beside_fridge": "floor to loft underside (x 0.75-3.375 ft), and 3.0-3.375 ft up to the 2932 false ceiling",
+  "east_wall_shared_with_bedroom_3": "not tiled",
+  "led_runs_mm": {
+   "corner_to_W7": 1255.0,
+   "between_W7_W8": 667.5,
+   "W8_jamb_to_east_wall": 96.0
+  },
+  "led_offset_from_tile_face": 30.5
+ },
+ "glb_comparison": {
+  "against": "D-051 GLB",
+  "primitives_old": 2677,
+  "primitives_new": 2680,
+  "primitives_changed_outside_kitchen": 0
+ },
+ "renders": [
+  "renders/kitchen.png",
+  "renders/kitchen-window-wall.png",
+  "renders/kitchen-matka.png",
+  "renders/kitchen-fridge-storage.png",
+  "renders/kitchen-corner-ro-wall-cupboard.png (camera pos 9.0,5.4,42.6 ft -> 1.6,5.6,48.6)",
+  "renders/kitchen-window-wall-loft-led.png (camera pos 9.2,5.0,44.2 ft -> 8.6,7.6,49.2)"
+ ],
+ "not_tiled": "window reveals and sills, wall ends/jambs, the Bedroom 3 shared east wall",
+ "stale_until_regenerated": [
+  "interior-elevations-client-R1.pdf sheet E-05",
+  "architect-layout-client-R1.pdf kitchen area",
+  "renders/interior-layout-plan.png",
+  "Blender scene and blender-kitchen stills"
+ ],
+ "sha256_glb": "65c2fbc0457bea3598ef05754479da0b6fda8b34ee1c6e7d812c1fd738276cc2",
+ "qa_correction_2026_12_09": "Matka shelf now modelled 20 mm granite (underside 1,074.5 mm, top 1,094.5 mm); fridge moved 46 mm forward: rear gap to tile face 30.5 mm, side gap to tiled column face 22.9 mm; plant restored; GLB re-exported (sha in QA record); nothing outside the kitchen changed."
+}

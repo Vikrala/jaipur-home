@@ -1,8 +1,8 @@
 # Jaipur Home — Blender images
 
-30 November 2026. Current maintained house geometry through D-050, rendered with Cycles.
+The two kitchen images below were refreshed from D-051/D-052 on 9 December 2026. [All eight current kitchen views](BLENDER-KITCHEN-IMAGES.md) show four angles in daylight and at night. Other room images and the whole-house contact sheet are from 30 November 2026, through D-050.
 
-[Editable Blender model](../model/jaipur-home.blend) · [Contact sheet](blender-contact-sheet.jpg)
+[Editable Blender model](../model/jaipur-home.blend) · [Earlier whole-house contact sheet](blender-contact-sheet.jpg) · [Current kitchen contact sheet](blender-kitchen-contact-sheet.jpg)
 
 The packed Blender scene saves before and after each render. Its local `.blend1` is a rolling safety copy. Daylight direction, fixture power and material appearance are illustrative; site dimensions, finishes and engineering remain subject to existing RFIs.
 

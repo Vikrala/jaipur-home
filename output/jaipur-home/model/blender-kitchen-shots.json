@@ -1,0 +1,10 @@
+[
+  {"view": "kitchen", "mode": "day"},
+  {"view": "kitchen", "mode": "evening"},
+  {"view": "window-wall", "mode": "day"},
+  {"view": "window-wall", "mode": "evening"},
+  {"view": "ro-wall", "mode": "day"},
+  {"view": "ro-wall", "mode": "evening"},
+  {"view": "matka-fridge", "mode": "day"},
+  {"view": "matka-fridge", "mode": "evening"}
+]

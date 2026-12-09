@@ -41,6 +41,7 @@ VIEWS = {
     'kitchen': dict(pos=(px(429), 5.15, pz(698)), target=(px(247), 4.85, pz(827)), fov=62),
     'window-wall': dict(pos=(10.8, 5.3, 43.5), target=(7.4, 5.2, 49.2), fov=72),
     'ro-wall': dict(pos=(8.4, 5.0, 42.6), target=(1.5, 5.0, 42.7), fov=72),
+    'matka-fridge': dict(pos=(9.8, 4.8, 46.7), target=(1.2, 4.4, 39.8), fov=70),
     'living': dict(pos=(px(459), 5.2, pz(653)), target=(px(323), 3.8, pz(490)), fov=62, exposure=0.8),
     # tvPanelZ = livingWindowEnd 28.1325 + 0.20 + tvPanelWidth 7.55 / 2
     'living-reverse': dict(pos=(px(360), 5.1, pz(463)), target=(18.0, 4.3, 32.1075), fov=62, exposure=0.8),
@@ -286,14 +287,18 @@ for o in list(scene.objects):
     if o.type != 'MESH': continue
     name = o.name.lower()
     if not any(s.material and s.material.name.startswith('Warm diffused light') for s in o.material_slots): continue
-    if not any(k in name for k in ('downlight', 'surface light led', 'under-cabinet led', 'prep led', 'pendant diffuser')): continue
+    if not any(k in name for k in ('downlight', 'surface light led', 'under-cabinet led', 'prep led', 'pendant diffuser', 'loft-underside led strip')): continue
     coords = [o.matrix_world @ Vector(c) for c in o.bound_box]
     lo = Vector([min(c[i] for c in coords) for i in range(3)])
     hi = Vector([max(c[i] for c in coords) for i in range(3)])
     ld = bpy.data.lights.new('Practical | ' + o.name, 'AREA')
-    ld.energy = 24.0 if 'downlight' in name else 18.0
+    is_loft_strip = 'loft-underside led strip' in name
+    ld.energy = 24.0 if 'downlight' in name else (18.0 * max(0.25, hi.x-lo.x) if is_loft_strip else 18.0)
     ld.color = (1.0, 0.83, 0.64)
-    ld.shape = 'DISK'; ld.size = max(0.06, min(0.30, max(hi.x-lo.x, hi.y-lo.y)))
+    if is_loft_strip:
+        ld.shape = 'RECTANGLE'; ld.size = max(0.05, hi.x-lo.x); ld.size_y = max(0.02, hi.y-lo.y)
+    else:
+        ld.shape = 'DISK'; ld.size = max(0.06, min(0.30, max(hi.x-lo.x, hi.y-lo.y)))
     lamp = bpy.data.objects.new(ld.name, ld); scene.collection.objects.link(lamp)
     lamp.location = (lo + hi) / 2; lamp.location.z = lo.z - 0.008
     tag(o.name, 'practical render light')
