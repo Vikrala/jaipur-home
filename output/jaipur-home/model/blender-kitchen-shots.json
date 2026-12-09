@@ -6,5 +6,7 @@
   {"view": "ro-wall", "mode": "day"},
   {"view": "ro-wall", "mode": "evening"},
   {"view": "matka-fridge", "mode": "day"},
-  {"view": "matka-fridge", "mode": "evening"}
+  {"view": "matka-fridge", "mode": "evening"},
+  {"view": "window-wall-full", "mode": "day"},
+  {"view": "window-wall-full", "mode": "evening"}
 ]

@@ -40,6 +40,7 @@ def pz(p): return (p - 74.88) / 16
 VIEWS = {
     'kitchen': dict(pos=(px(429), 5.15, pz(698)), target=(px(247), 4.85, pz(827)), fov=62),
     'window-wall': dict(pos=(10.8, 5.3, 43.5), target=(7.4, 5.2, 49.2), fov=72),
+    'window-wall-full': dict(pos=(8.0, 5.3, 37.6), target=(8.0, 4.5, 49.0), fov=62),
     'ro-wall': dict(pos=(8.4, 5.0, 42.6), target=(1.5, 5.0, 42.7), fov=72),
     'matka-fridge': dict(pos=(9.8, 4.8, 46.7), target=(1.2, 4.4, 39.8), fov=70),
     'living': dict(pos=(px(459), 5.2, pz(653)), target=(px(323), 3.8, pz(490)), fov=62, exposure=0.8),

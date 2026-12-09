@@ -6,7 +6,7 @@
   "source_matches_current_glb": true,
   "mesh_count": 2698,
   "source_mesh_instance_count": 2698,
-  "camera_count": 20,
+  "camera_count": 21,
   "camera_names": [
     "Camera | bath-common",
     "Camera | bath-master",
@@ -27,7 +27,8 @@
     "Camera | store",
     "Camera | terrace",
     "Camera | tv-wall",
-    "Camera | window-wall"
+    "Camera | window-wall",
+    "Camera | window-wall-full"
   ],
   "light_count": 17,
   "packed_image_count": 64,
@@ -41,7 +42,9 @@
     "renders/blender-ro-wall-day.png",
     "renders/blender-ro-wall-evening.png",
     "renders/blender-matka-fridge-day.png",
-    "renders/blender-matka-fridge-evening.png"
+    "renders/blender-matka-fridge-evening.png",
+    "renders/blender-window-wall-full-day.png",
+    "renders/blender-window-wall-full-evening.png"
   ],
   "material_pass": {
     "cove LED": 2,

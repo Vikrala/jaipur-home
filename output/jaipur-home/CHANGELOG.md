@@ -2,7 +2,7 @@
 
 ## 9 December 2026 — Kitchen Blender day and night views
 
-- Rebuilt `model/jaipur-home.blend` from the current D-051/D-052 GLB and rendered four kitchen angles in daylight and at night, 1440 × 960, 32 Cycles samples. The window-wall loft LEDs have matching render lights; no source geometry changed. [Kitchen index](renders/BLENDER-KITCHEN-IMAGES.md) and contact sheet list all eight stills. Reopen audit: source hash matches, 2,698/2,698 mesh instances, 20 cameras, 64 packed textures; eight image dimensions and hashes verified. Other room stills remain at D-050. Site/product/lighting holds remain RFI-014 and RFI-022–024; E-05, R1 layout and furnished plan are still stale for the kitchen.
+- Rebuilt `model/jaipur-home.blend` from the current D-051/D-052 GLB and rendered five kitchen angles in daylight and at night, 1440 × 960, 32 Cycles samples. The added straight-on view frames the complete window wall from W8 through W7, including lofts, base cabinets, floor and returns. The window-wall loft LEDs have matching render lights; no source geometry changed. [Kitchen index](renders/BLENDER-KITCHEN-IMAGES.md) and contact sheet list all ten stills. Reopen audit: source hash matches, 2,698/2,698 mesh instances, 21 cameras, 64 packed textures; ten image dimensions and hashes verified. Other room stills remain at D-050. Site/product/lighting holds remain RFI-014 and RFI-022–024; E-05, R1 layout and furnished plan are still stale for the kitchen.
 
 ## 9 December 2026 — Kitchen QA and fixes (QA-KITCHEN-2026-12-09)
 

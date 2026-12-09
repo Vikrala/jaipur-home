@@ -34,6 +34,9 @@ assert result['source_matches_current_glb']
 assert result['mesh_count'] == result['source_mesh_instance_count']
 shots = json.load(open(os.path.join(root, 'model', 'blender-shots.json')))
 assert all(bpy.data.objects.get('Camera | ' + shot['view']) is not None for shot in shots)
+kitchen_shots = json.load(open(os.path.join(root, 'model', 'blender-kitchen-shots.json')))
+assert all(bpy.data.objects.get('Camera | ' + shot['view']) is not None for shot in kitchen_shots)
+assert all('renders/blender-' + shot['view'] + '-' + shot['mode'] + '.png' in result['completed_shots'] for shot in kitchen_shots)
 assert not result['unpacked_images']
 assert result['shower_glass_two_sided']
 if '--set-camera-view' in sys.argv:

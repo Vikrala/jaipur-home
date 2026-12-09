@@ -719,6 +719,68 @@
       "adaptive_threshold": 0.03999999910593033,
       "bevel_probe_samples": 2,
       "image_sha256": "f4531581abb2b274495cef05a45ff5592454f747c60d5abed51c795c619d6d63"
+    },
+    {
+      "view": "window-wall-full",
+      "mode": "day",
+      "samples": 32,
+      "size": [
+        1440,
+        960
+      ],
+      "exposure": 0.800000011920929,
+      "view_transform": "AgX",
+      "white_balance": 5500.0,
+      "camera": {
+        "pos": [
+          8.0,
+          5.3,
+          37.6
+        ],
+        "target": [
+          8.0,
+          4.5,
+          49.0
+        ],
+        "fov": 62
+      },
+      "source_glb_sha256": "8e2b805cbb9de9d6df02dfebcbed49698f2bec85514f6c2b945837058eb1906f",
+      "out": "renders/blender-window-wall-full-day.png",
+      "render_s": 100.5,
+      "adaptive_threshold": 0.03999999910593033,
+      "bevel_probe_samples": 2,
+      "image_sha256": "de96fc627ad654dc2d988383fdeeeca07d88b7e295bbc484bacbca51e3626196"
+    },
+    {
+      "view": "window-wall-full",
+      "mode": "evening",
+      "samples": 32,
+      "size": [
+        1440,
+        960
+      ],
+      "exposure": -0.44999998807907104,
+      "view_transform": "AgX",
+      "white_balance": 5500.0,
+      "camera": {
+        "pos": [
+          8.0,
+          5.3,
+          37.6
+        ],
+        "target": [
+          8.0,
+          4.5,
+          49.0
+        ],
+        "fov": 62
+      },
+      "source_glb_sha256": "8e2b805cbb9de9d6df02dfebcbed49698f2bec85514f6c2b945837058eb1906f",
+      "out": "renders/blender-window-wall-full-evening.png",
+      "render_s": 112.7,
+      "adaptive_threshold": 0.03999999910593033,
+      "bevel_probe_samples": 2,
+      "image_sha256": "f0659c172b80530fcbf5b59f985f1f435a54aebb5069eb7e6d57fc6c6811c806"
     }
   ],
   "source_glb_sha256": "8e2b805cbb9de9d6df02dfebcbed49698f2bec85514f6c2b945837058eb1906f",

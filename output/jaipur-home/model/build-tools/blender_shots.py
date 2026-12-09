@@ -131,4 +131,10 @@ if not args.prepare_only:
         save_stage('finished_' + scene['active_shot'])
         print('BLENDER_RENDER', json.dumps(record), flush=True)
     configure_shot(shots[0])
+    requested = set()
+    for s in shots:
+        path = s.get('out') or os.path.join(ROOT, 'renders', 'blender-' + s['view'] + '-' + s.get('mode', 'day') + '.png')
+        if not os.path.isabs(path): path = os.path.join(ROOT, path)
+        requested.add(os.path.relpath(path, ROOT))
+    scene['completed_shots'] = json.dumps([r['out'] for r in ledger['shots'] if r['out'] in requested])
     save_stage('batch_complete')

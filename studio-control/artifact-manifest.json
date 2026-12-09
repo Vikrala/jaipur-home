@@ -15,14 +15,14 @@
       "path": "docs/PROJECT_HANDOFF.md",
       "role": "Human-readable approved design continuity",
       "authority_rank": 2,
-      "sha256": "ebc0a81d136dacb2bd91b5c82cf8ad9bff48d110d482f5e302d82096f7f7ca91"
+      "sha256": "0836e796c29a4c11043a16009c6778a8957415dbd37b58700e60604ccbe7f5f6"
     },
     {
       "id": "design-state",
       "path": "docs/LATEST_COMPLETE_HOUSE_DESIGN.json",
       "role": "Structured approved design context",
       "authority_rank": 2,
-      "sha256": "f2e7f85da8e8ea5a0fede9a0739d19fb4c7b51769060860fc35987fcb71728de"
+      "sha256": "c505b6281a8a68dec0d97c50bc7e694565a0ecf5ba5700548fadbc81b85d0a72"
     },
     {
       "id": "architect-layout",
@@ -43,14 +43,14 @@
       "path": "output/jaipur-home/README.md",
       "role": "Current maintained-model summary",
       "authority_rank": 2,
-      "sha256": "e75314e7d41fc473fc8e1902882014b2bdff0f36b5c5139fda0b82ca5b6237f5"
+      "sha256": "0f5a3034da9abdcfcba4b571296e718944d92ea7966223501a41e4beac6d4014"
     },
     {
       "id": "baseline-changelog",
       "path": "output/jaipur-home/CHANGELOG.md",
       "role": "Dated approved revision history",
       "authority_rank": 2,
-      "sha256": "f50f2c7f17e728910b05916aa81d244e13c5f6cda97a43cb86a642cfd76c5b22"
+      "sha256": "3ff3f08712e3308257baed120d850fbc28065aee53fbb3b32cd7ab35ec86e92c"
     },
     {
       "id": "baseline-qa",
@@ -365,7 +365,7 @@
       "path": "studio-control/project-state.json",
       "role": "Current ceiling design source, documentation or preview",
       "authority_rank": 2,
-      "sha256": "7eb63704b4a97e4162227957397867e06116c8a7331bcc34de6149793738b4c8"
+      "sha256": "6c9c496cbda1c16da6b4adbdb186e10c3ecc7b553e7b455ae6a8e7847ea82b9c"
     },
     {
       "id": "drawing-room-ceiling",
@@ -1296,14 +1296,14 @@
       "path": "output/jaipur-home/model/jaipur-home.blend",
       "role": "Current derived Blender visualisation or reproducibility evidence; not geometry or construction authority",
       "authority_rank": 4,
-      "sha256": "559b7417fcf460f0dc82bfa07455801de1587bb71fe0568093af508b319b074c"
+      "sha256": "c4afa777f0ab570624ec9c5f6ad5dc2dd01dafcd83885cba4edda5573f7f05f9"
     },
     {
       "id": "blender-model-blender-workflow-md",
       "path": "output/jaipur-home/model/BLENDER-WORKFLOW.md",
       "role": "Current derived Blender visualisation or reproducibility evidence; not geometry or construction authority",
       "authority_rank": 4,
-      "sha256": "059ecb39efdee27b4f39568acb120e9bc2a5d2ba43da9ddb2ab499503a8b7581"
+      "sha256": "981297df773a3e272deb3d0e58e343840e78d7c8a8f8ecb9588ac47a81224e98"
     },
     {
       "id": "blender-model-blender-shots-json",
@@ -1317,14 +1317,14 @@
       "path": "output/jaipur-home/model/blender-render-checks.json",
       "role": "Current derived Blender visualisation or reproducibility evidence; not geometry or construction authority",
       "authority_rank": 4,
-      "sha256": "d421eec0dd5ed876a710cb56959e8bb724052140886bc82ba14cf74388456986"
+      "sha256": "1517293ad543ece332d2a30d0991d26a948526d8914f929abc6232f9919294ec"
     },
     {
       "id": "blender-model-blender-scene-checks-json",
       "path": "output/jaipur-home/model/blender-scene-checks.json",
       "role": "Current derived Blender visualisation or reproducibility evidence; not geometry or construction authority",
       "authority_rank": 4,
-      "sha256": "7b507b11d798fa091c7552f0b20b08b3328765af7e7eb79c14e799cb7830a4d1"
+      "sha256": "7f5b392ac21c5ecfdf68cbd121a1324f6fad298ebd7648c0125a6d33f09b8577"
     },
     {
       "id": "blender-model-blender-image-checks-json",
@@ -1345,14 +1345,14 @@
       "path": "output/jaipur-home/model/build-tools/blender_render.py",
       "role": "Current derived Blender visualisation or reproducibility evidence; not geometry or construction authority",
       "authority_rank": 4,
-      "sha256": "35a2c5b76521bd66c3ce1efe21e2e30f272a99eb44317484e7c1650147a2dde6"
+      "sha256": "f4c10e890e4d352ee38f8e23a59aa1ee3b2a3de88e859d67747d1ff66f29fae4"
     },
     {
       "id": "blender-model-build-tools-blender-shots-py",
       "path": "output/jaipur-home/model/build-tools/blender_shots.py",
       "role": "Current derived Blender visualisation or reproducibility evidence; not geometry or construction authority",
       "authority_rank": 4,
-      "sha256": "86362f6f4a848a4ee3dff6237dd02c04fd60fe736e3e59f8b2723f168e598a3a"
+      "sha256": "b15cffa5fa3de58b2eb4d6dd6df8adf3e9366c554322d976c4599aa13f96d021"
     },
     {
       "id": "blender-model-build-tools-blender-gallery-py",
@@ -1366,14 +1366,14 @@
       "path": "output/jaipur-home/model/build-tools/verify_blender.py",
       "role": "Current derived Blender visualisation or reproducibility evidence; not geometry or construction authority",
       "authority_rank": 4,
-      "sha256": "eedeae803ce086e22b634004c5525c7ec2bb8a3fcc9eb055ee8751086a96ae3c"
+      "sha256": "80f214eab0611ace672e7691efa50d9ede21099fca0e819973bb84ade0185e55"
     },
     {
       "id": "blender-renders-blender-images-md",
       "path": "output/jaipur-home/renders/BLENDER-IMAGES.md",
       "role": "Current derived Blender visualisation or reproducibility evidence; not geometry or construction authority",
       "authority_rank": 4,
-      "sha256": "180fa88178ddb6b7179a93cce557270e790b2ca8255defeede6d14f05dd505cd"
+      "sha256": "67c246eca24add455a16265c9978c9eb9d6816f8bde74a71b60146fe8d449cfb"
     },
     {
       "id": "blender-renders-blender-contact-sheet-jpg",
@@ -1562,14 +1562,14 @@
       "path": "output/jaipur-home/model/blender-kitchen-shots.json",
       "role": "Current derived kitchen visualisation or QA evidence; not geometry or construction authority",
       "authority_rank": 4,
-      "sha256": "74b646913a226529602e7b23074abf673ed13b04dc98f15f0fc4d51a67e622c0"
+      "sha256": "e7ef7db3c7823d046b07536d2e0c6fe633445829eed6124141cb1d68bf20421e"
     },
     {
       "id": "kitchen-2026-12-09-blender-kitchen-image-checks",
       "path": "output/jaipur-home/model/blender-kitchen-image-checks.json",
       "role": "Current derived kitchen visualisation or QA evidence; not geometry or construction authority",
       "authority_rank": 4,
-      "sha256": "65fa8a99cfa1b397fcb0d58ab38b7f44e0a1873e39ea327790eb7583067c7df1"
+      "sha256": "9126f22c6dc4a391d43ca217f4e23ad9395e95d3c56269b0a4f936beacb0edf7"
     },
     {
       "id": "kitchen-2026-12-09-kitchen-d051-checks",
@@ -1590,14 +1590,14 @@
       "path": "output/jaipur-home/renders/BLENDER-KITCHEN-IMAGES.md",
       "role": "Current derived kitchen visualisation or QA evidence; not geometry or construction authority",
       "authority_rank": 4,
-      "sha256": "cedd614dfbdaa1d7889d61153bffae77781c2b484fbe7777ed24035bc24a23b3"
+      "sha256": "0269aff69b85f8e6a4948049b76288bd5de5ca2e7fbcf7a1db4356187f43261b"
     },
     {
       "id": "kitchen-2026-12-09-blender-kitchen-contact-sheet",
       "path": "output/jaipur-home/renders/blender-kitchen-contact-sheet.jpg",
       "role": "Current derived kitchen visualisation or QA evidence; not geometry or construction authority",
       "authority_rank": 4,
-      "sha256": "2d6700e6897f1cc559e44e69dfeda1b7edcfc081a6d0c93c91e6a6ee38709f16"
+      "sha256": "a0ae6723dc8cfc4008913f430bb42083bc0e6192d32adca7ec99aef439787780"
     },
     {
       "id": "kitchen-2026-12-09-blender-window-wall-day",
@@ -1640,6 +1640,20 @@
       "role": "Current derived kitchen visualisation or QA evidence; not geometry or construction authority",
       "authority_rank": 4,
       "sha256": "f4531581abb2b274495cef05a45ff5592454f747c60d5abed51c795c619d6d63"
+    },
+    {
+      "id": "kitchen-2026-12-09-blender-window-wall-full-day",
+      "path": "output/jaipur-home/renders/blender-window-wall-full-day.png",
+      "role": "Complete window-wall kitchen Blender still; derived visualisation, not construction authority",
+      "authority_rank": 4,
+      "sha256": "de96fc627ad654dc2d988383fdeeeca07d88b7e295bbc484bacbca51e3626196"
+    },
+    {
+      "id": "kitchen-2026-12-09-blender-window-wall-full-evening",
+      "path": "output/jaipur-home/renders/blender-window-wall-full-evening.png",
+      "role": "Complete window-wall kitchen Blender still; derived visualisation, not construction authority",
+      "authority_rank": 4,
+      "sha256": "f0659c172b80530fcbf5b59f985f1f435a54aebb5069eb7e6d57fc6c6811c806"
     }
   ],
   "verification_rule": "A hash mismatch triggers targeted source review. User-authorised main-model changes are recorded by Git."

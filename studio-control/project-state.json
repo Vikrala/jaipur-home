@@ -116,13 +116,13 @@
     "blender_model": "output/jaipur-home/model/jaipur-home.blend",
     "image_index": "output/jaipur-home/renders/BLENDER-KITCHEN-IMAGES.md",
     "contact_sheet": "output/jaipur-home/renders/blender-kitchen-contact-sheet.jpg",
-    "image_count": 8,
+    "image_count": 10,
     "image_size_px": [
       1440,
       960
     ],
-    "angle_count": 4,
-    "camera_count": 20,
+    "angle_count": 5,
+    "camera_count": 21,
     "packed_images": 64,
     "rendering": "Blender 5.2.4 LTS / Cycles CPU / AgX / 32 samples",
     "checks": [
