@@ -1,8 +1,8 @@
 # Jaipur Home — Complete Project Handoff
 
-## Common bathroom open shower and Set 8 options — 10 December 2026
+## Common bathroom open shower and Sets 1–8 options — 10 December 2026
 
-The client removed the common bathroom's glass shower partition. The maintained model, walkthrough and GLB now show the shower fully open, with the existing mixer, square drain, exhaust, vanity, WC and room enclosure retained. [Direct model view](../output/jaipur-home/renders/bath-common-open-shower.png). The older saved Blender common-bathroom still is stale for this change. The [Set 8 comparison](../output/jaipur-home/concepts/common-bathroom-set-8-three-distinct-open-shower-options-2026-12-10.png) shows three separate focus-tile placements, but no tile placement has yet been selected for the maintained model. With no screen, check water migration across the entire common-bathroom floor, falls toward the existing drain, waterproofing and the actual beige floor tile's wet slip resistance under RFI-004 before execution.
+The client removed the common bathroom's glass shower partition. The maintained model, walkthrough and GLB now show the shower fully open, with the existing mixer, square drain, exhaust, vanity, WC and room enclosure retained. [Direct model view](../output/jaipur-home/renders/bath-common-open-shower.png). The older saved Blender common-bathroom still is stale for this change. The [Sets 1–8 comparison index](../output/jaipur-home/concepts/common-bathroom-all-8-sets-2026-12-10.md) and [all-set overview](../output/jaipur-home/concepts/common-bathroom-all-8-sets-three-options-overview-2026-12-10.png) show three separate focus-tile placements per set: full short shower wall, one 610 mm shower strip, or long vanity/WC wall. No tile placement has yet been selected for the maintained model. With no screen, check water migration across the entire common-bathroom floor, falls toward the existing drain, waterproofing and the selected floor tile's wet slip resistance under RFI-004 before execution.
 
 ## Current kitchen Blender views — 9 December 2026
 

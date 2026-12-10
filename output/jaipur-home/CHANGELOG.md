@@ -1,5 +1,9 @@
 # Jaipur Home 3D Model - Change Log
 
+## 10 December 2026 — Common bathroom tile study, Sets 1–8
+
+- Added three open-shower placement views for each of tile Sets 1–7 to match the approved Set 8 comparison: full short shower wall, one 610 mm strip behind the shower, or full long vanity/WC wall. Created seven 3,192 × 1,810 px set sheets and a combined eight-set overview. [Index and material map](concepts/common-bathroom-all-8-sets-2026-12-10.md). Corrected Set 1's printed focus motif to run vertically; kept Set 3's small rectangles horizontal and Set 5's relief squares at the corrected small scale. Silver fittings, set-specific floors and no glass are consistent across the views. Concept images only: maintained model tile finishes are unchanged until a set/placement is selected. RFI-004 remains open for wet floor performance and drainage.
+
 ## 10 December 2026 — Common bathroom open shower and Set 8 concept comparison
 
 - Removed only the common shower's clear screen and metal support from `model/interior.js`; rebuilt `walkthrough.html` and the whole GLB. Browser scene check found the shower and square drain but no screen/support, with no page errors. GLB node/mesh comparison against the prior file found precisely the screen and support removed; other named nodes were preserved. [Model view](renders/bath-common-open-shower.png) confirms the open shower visually. The older saved Blender common-bathroom still is stale for this room until that scene is rebuilt.
