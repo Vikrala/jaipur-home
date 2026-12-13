@@ -1,0 +1,40 @@
+{
+  "date": "2026-12-13",
+  "passed": true,
+  "old_nodes": 2976,
+  "new_nodes": 2851,
+  "old_meshes": 1901,
+  "new_meshes": 1879,
+  "removed_names": {
+    "Ivory skirting and trim": 8,
+    "Brushed brass": 19,
+    "Master west pale stone wall": 1,
+    "Master east pale stone wall": 1,
+    "Master WC-side pale stone wall": 2,
+    "Master WC-side pale stone wall below W9": 1,
+    "Master WC-side pale stone wall above W9": 1,
+    "Master shower vertical green tile": 117,
+    "Master shower brass shelf": 1,
+    "Master vanity discreet brass pull": 1,
+    "Master vanity arched brass mirror rim": 1
+  },
+  "added_names": {
+    "Brushed stainless steel": 19,
+    "Master Set 6 full focus wall behind shower and vanity": 1,
+    "Master Set 6 east overall wall": 1,
+    "Master Set 6 WC-side overall wall": 2,
+    "Master Set 6 WC-side overall wall below W9": 1,
+    "Master Set 6 WC-side overall wall above W9": 1,
+    "Master shower silver shelf": 1,
+    "Master vanity discreet silver pull": 1,
+    "Master vanity arched silver mirror rim": 1
+  },
+  "expected_master_finish_changes": true,
+  "preserved_other_node_geometry_and_transforms": true,
+  "preserved_other_node_signatures": 2679,
+  "mismatched_other_names": [],
+  "mismatch_before_sample": [],
+  "mismatch_after_sample": [],
+  "method": "Compare named-node multisets and exact transform/raw mesh-attribute hashes outside the listed master-bath finish, fitting and old grout-overlay nodes. Materials are checked separately by browser audit.",
+  "limit": "Tile colour and wet performance still require physical sample and site tests under RFI-004."
+}

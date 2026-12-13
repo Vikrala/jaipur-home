@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "generated_for": "COMMON-BATH-SET4-LAYOUT-CORRECTION-2026-12-13",
+  "generated_for": "MASTER-BATH-SET6-OPTION1-2026-12-13",
   "hash_algorithm": "sha256",
   "artifacts": [
     {
@@ -15,14 +15,14 @@
       "path": "docs/PROJECT_HANDOFF.md",
       "role": "Human-readable approved design continuity",
       "authority_rank": 2,
-      "sha256": "998f8e31a923d40bd5e83633b91afa21e8955579e079970eb7ea42af76b561c2"
+      "sha256": "835932aa7a3f0549df3a11d8e8f839d284d4bec0ca1bf40bf625cecedbd46db9"
     },
     {
       "id": "design-state",
       "path": "docs/LATEST_COMPLETE_HOUSE_DESIGN.json",
       "role": "Structured approved design context",
       "authority_rank": 2,
-      "sha256": "18858e4f4c848785c4f4aba909ae5f865be23c51582003abab72bc7dc90cf897"
+      "sha256": "610918d3305df6a1de8b22170debc08c7f4d011e13b509280ff1f8fb0d269bd1"
     },
     {
       "id": "architect-layout",
@@ -43,14 +43,14 @@
       "path": "output/jaipur-home/README.md",
       "role": "Current maintained-model summary",
       "authority_rank": 2,
-      "sha256": "741f5406d239b7b97669c5c7b3c4c66a6016c495e2ed872b94dd2bac07ddc6d4"
+      "sha256": "a0b183e2f9b587c7cf218bbbc421f6c1c671b4e0b76c30ebccd614fe3ce018b5"
     },
     {
       "id": "baseline-changelog",
       "path": "output/jaipur-home/CHANGELOG.md",
       "role": "Dated approved revision history",
       "authority_rank": 2,
-      "sha256": "e20c7958fd59bbc9d4d4f9201cc01112c706e588a978b8478e913b829fb655bd"
+      "sha256": "4af883e178629b5cff94fe57def7bd0fc8f674321c59c902abdf36823c5d997c"
     },
     {
       "id": "baseline-qa",
@@ -92,28 +92,28 @@
       "path": "output/jaipur-home/model/interior.js",
       "role": "Single maintained 3D model scene logic",
       "authority_rank": 2,
-      "sha256": "4864decbe6b4fb68becafb30aa0b645ae3f3cad7855a1d752956b620b3e3dd3a"
+      "sha256": "6b06529ad3c119d607bf5d9bec2f37c84a1f0a91e69eda88190fac58b9775a48"
     },
     {
       "id": "jaipur-first-floor.glb",
       "path": "output/jaipur-home/model/jaipur-first-floor.glb",
       "role": "Single maintained 3D model (GLB, metres)",
       "authority_rank": 2,
-      "sha256": "fc22fe08b5270502a4d4ea8b2ec6264cac282e6240113f4d35a9f9b272879552"
+      "sha256": "0e808a13deeafe58af987011226144bfa15a0c64263a6d8b17edf53d73f41649"
     },
     {
       "id": "walkthrough.html",
       "path": "output/jaipur-home/walkthrough.html",
       "role": "Standalone walkthrough of the single model",
       "authority_rank": 2,
-      "sha256": "71d3405e91eabe44d57fda033bf69fc61b8bc2faeed7c94d54f627a8ca1cbd2c"
+      "sha256": "b548dd569370821b88b86ee4acdee699717d6d53bf17222d2920a297d5b83352"
     },
     {
       "id": "rfis.json",
       "path": "studio-control/rfis.json",
       "role": "RFI register",
       "authority_rank": 2,
-      "sha256": "5f7b06a8779cdf65d25d6214ea1f0a8f0e668681c9c61ac8d35b75c0bf562b8f"
+      "sha256": "a1606b12b773ff8cc55fced02aae62561d4adf72c6e37ae764acc62f9a71f73b"
     },
     {
       "id": "floor-tile-image",
@@ -148,7 +148,7 @@
       "path": "output/jaipur-home/index.html",
       "role": "Current maintained model landing page",
       "authority_rank": 2,
-      "sha256": "63b51c417d913cd5727a316f672b6a203330e108aad0c5b34ad9affcb433ae88"
+      "sha256": "b81f19ba59412313d23b0e8ef1357d683782e08d33ed2bf515639ebab42e0bdb"
     },
     {
       "id": "floor-tile-source-photo",
@@ -358,14 +358,14 @@
       "path": "studio-control/decision-log.json",
       "role": "Current client decisions and approvals",
       "authority_rank": 2,
-      "sha256": "ff39f9134af6a1a5a7b04037543c704e4056e3e2bd77c2ca1ea02719bc8502d6"
+      "sha256": "f8661c34518a5787b41ea8ee524799a0fece37f20acb5a3b7a74089129dce8e9"
     },
     {
       "id": "project-state",
       "path": "studio-control/project-state.json",
       "role": "Compact current project state and source pointers",
       "authority_rank": 2,
-      "sha256": "6ddffbd4a4532ee51dfbac8ce74e03b06f6b2e41bb925d6204048024ebcb94d2"
+      "sha256": "8e653096d1ac04dadc48cc17140bae39053b5f79f5f07573fc67cb30853cd4fa"
     },
     {
       "id": "drawing-room-ceiling",
@@ -1758,7 +1758,7 @@
       "path": "output/jaipur-home/rebuild_walkthrough.py",
       "role": "Offline standalone walkthrough rebuild script",
       "authority_rank": 4,
-      "sha256": "b472b88b1e2a34f5468954a770541c595939a5f37a8fa45844d7811c68f5763e"
+      "sha256": "aa96ac009d2d008395cf578600cc6b5bd7b93e2a70fe15e2746711635490adb6"
     },
     {
       "id": "common-bath-set4-preservation-tool",
@@ -1815,6 +1815,90 @@
       "role": "Actual-model view of opposite blue end wall",
       "authority_rank": 4,
       "sha256": "891261f1bc59b8581edcbf69f5a39049bd5bf9a6c1e3801bd29895251eba02d6"
+    },
+    {
+      "id": "master-bath-set6-approved-option",
+      "path": "output/jaipur-home/concepts/master-bathroom-set-6-option-1-2026-12-10.png",
+      "role": "Client-approved visual placement reference; conceptual image",
+      "authority_rank": 4,
+      "sha256": "a48d88ca55bb177d64dca40ca781f3c2eef924b9e7f83e52d910c5f28a2fcdb0"
+    },
+    {
+      "id": "master-bath-set6-focus-image",
+      "path": "output/jaipur-home/model/master-bath-set6-focus-tile.png",
+      "role": "Derived dark brown amber focus tile swatch; sample confirmation pending",
+      "authority_rank": 4,
+      "sha256": "40fee0a205e55ceb1edb426d20f0d9e95e6fe9c02937cdcb49b7e4bec9fce49a"
+    },
+    {
+      "id": "master-bath-set6-overall-image",
+      "path": "output/jaipur-home/model/master-bath-set6-overall-tile.png",
+      "role": "Derived pale beige wall and floor tile swatch; wet grip unverified",
+      "authority_rank": 4,
+      "sha256": "184085cb97354924ebaf14c37ffcc21b0ece0fb58a2ea3a456a80aca797c0dde"
+    },
+    {
+      "id": "master-bath-set6-data",
+      "path": "output/jaipur-home/model/master-bath-set6-data.js",
+      "role": "Offline embedded tile swatches for maintained walkthrough",
+      "authority_rank": 3,
+      "sha256": "179005a06953ffbb988df519491a5e56356d85f89c4e474ade0cd49f2f6857bf"
+    },
+    {
+      "id": "master-bath-set6-embed-tool",
+      "path": "output/jaipur-home/model/build-tools/embed_master_bath_set6.py",
+      "role": "Reproducible offline texture embedding tool",
+      "authority_rank": 4,
+      "sha256": "64091494ffc417363bbb2b2f8a942293bbe7b779e9e7c8160bce5ed4c6e970d9"
+    },
+    {
+      "id": "master-bath-set6-render-tool",
+      "path": "output/jaipur-home/model/build-tools/render_master_bath_set6.cjs",
+      "role": "Browser material check, direct capture and GLB export tool",
+      "authority_rank": 4,
+      "sha256": "6a355fe9f0fce924b5720df045b524d4c8256bc744f8e4b025a64a0538081383"
+    },
+    {
+      "id": "master-bath-set6-preservation-tool",
+      "path": "output/jaipur-home/model/build-tools/check_master_bath_set6_preserved.py",
+      "role": "Prior/current GLB geometry and transform comparison tool",
+      "authority_rank": 4,
+      "sha256": "fd80b113914ab62d173e7c1478471317972dc48e83aace6a8a1396d95cd2501a"
+    },
+    {
+      "id": "master-bath-set6-checks",
+      "path": "output/jaipur-home/model/master-bath-set6-checks.json",
+      "role": "Browser finish and common-bath preservation audit",
+      "authority_rank": 3,
+      "sha256": "2a9ceb7eabff30cf69e55b0bc2f4d6b77cf2e6f9453634ac3c615dc0bb9464db"
+    },
+    {
+      "id": "master-bath-set6-preservation-checks",
+      "path": "output/jaipur-home/model/master-bath-set6-preservation-checks.json",
+      "role": "GLB evidence that other geometry and transforms were preserved",
+      "authority_rank": 3,
+      "sha256": "01f2f30513cb8ac752a07ed2f50f9b12847f42f136b9514ee619ff4d77457653"
+    },
+    {
+      "id": "master-bath-set6-entry-view",
+      "path": "output/jaipur-home/renders/bath-master-set6-entry.png",
+      "role": "Actual-model entry view of selected master bath finish",
+      "authority_rank": 4,
+      "sha256": "9cfdab95ce7c9eff1eec9656f1920b4bb18f5a8712ad66fa301c26413aa7018e"
+    },
+    {
+      "id": "master-bath-set6-vanity-view",
+      "path": "output/jaipur-home/renders/bath-master-set6-vanity.png",
+      "role": "Actual-model vanity view of selected master bath finish",
+      "authority_rank": 4,
+      "sha256": "e516f2952b75167ea453c08d473e4d429b7425b7a0ff5c80e8ffb6dc0de351d9"
+    },
+    {
+      "id": "master-bath-set6-washing-view",
+      "path": "output/jaipur-home/renders/bath-master-set6-washing-niche.png",
+      "role": "Actual-model washing niche view of selected master bath finish",
+      "authority_rank": 4,
+      "sha256": "c1188d7d277c60cd0227bceb020779545c9359e5ea06fecb1e759315c538f930"
     }
   ],
   "verification_rule": "A hash mismatch triggers targeted source review. User-authorised main-model changes are recorded by Git."

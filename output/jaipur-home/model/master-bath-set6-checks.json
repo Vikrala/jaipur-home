@@ -1,0 +1,64 @@
+{
+  "date": "2026-12-13",
+  "zone": "master bathroom",
+  "decision": "Set 6 Option 1",
+  "source": "model/interior.js",
+  "sourceSha256": "6b06529ad3c119d607bf5d9bec2f37c84a1f0a91e69eda88190fac58b9775a48",
+  "walkthroughSha256": "b548dd569370821b88b86ee4acdee699717d6d53bf17222d2920a297d5b83352",
+  "glbSha256": "0e808a13deeafe58af987011226144bfa15a0c64263a6d8b17edf53d73f41649",
+  "glbBytes": 36030888,
+  "errors": [],
+  "audit": {
+    "textureError": null,
+    "floor": "Master bath Set 6 pale beige floor tile, wet grip unverified",
+    "focus": "Master bath Set 6 dark amber focus tile",
+    "focusRepeat": [
+      0.5,
+      0.25
+    ],
+    "overallCount": 8,
+    "overallMaterials": [
+      "Master bath Set 6 pale beige overall-wall tile"
+    ],
+    "cistern": "Master bath Set 6 dark amber focus tile",
+    "shower": true,
+    "vanity": true,
+    "fixtureMaterials": [
+      "White ceramic",
+      "Charcoal powder coat",
+      "Master bath Set 6 dark amber focus tile",
+      "Brushed stainless steel",
+      "Master bath moisture-resistant sage cabinet",
+      "Terracotta pottery",
+      "Master washer sealed light marble slab"
+    ],
+    "greenTiles": 0,
+    "showerGlass": [],
+    "commonFloor": "Common bath Set 4 pale blue floor tile, wet grip unverified",
+    "commonFocusWalls": [
+      "Common bath Set 4 deep blue focus tile",
+      "Common bath Set 4 deep blue focus tile"
+    ]
+  },
+  "images": [
+    {
+      "id": "bath-master-entry",
+      "file": "bath-master-set6-entry.png",
+      "size": 3497110,
+      "sha256": "9cfdab95ce7c9eff1eec9656f1920b4bb18f5a8712ad66fa301c26413aa7018e"
+    },
+    {
+      "id": "bath-master-reverse",
+      "file": "bath-master-set6-vanity.png",
+      "size": 3874901,
+      "sha256": "e516f2952b75167ea453c08d473e4d429b7425b7a0ff5c80e8ffb6dc0de351d9"
+    },
+    {
+      "id": "washing",
+      "file": "bath-master-set6-washing-niche.png",
+      "size": 2739324,
+      "sha256": "c1188d7d277c60cd0227bceb020779545c9359e5ea06fecb1e759315c538f930"
+    }
+  ],
+  "executionHold": "RFI-004/005/013: supplied tile sample, wet grip, waterproofing, falls, drain, wet-area electrical and geyser clearance"
+}

@@ -589,6 +589,18 @@
         "output/jaipur-home/model/common-bath-set4-layout-correction-checks.json",
         "output/jaipur-home/model/common-bath-set4-layout-correction-preservation-checks.json"
       ]
+    },
+    {
+      "id": "D-055",
+      "status": "implemented-user-authorised",
+      "topic": "Master bathroom Set 6 Option 1 selected",
+      "decision": "13 December 2026: client finalised Option 1 of tile Set 6 for the master bathroom. Use the dark brown/amber focus tile across the full long wall behind shower and vanity, including the concealed cistern enclosure; use the pale beige tile on all other walls, washing niche and floor. Nominal 610 x 1,220 mm tile modules run portrait on walls. Silver fittings follow the user washroom-hardware direction. Retain the open shower, linear drain, mirror, WC, raised washer, window, geyser, utility storage and room geometry. Texture swatches are concept-derived visual approximations. Delivered shade/print, wet grip, waterproofing, falls, drains and wet electrical/geyser details remain RFI-004/005/013.",
+      "sources": [
+        "User finalisation 13 December 2026: 'for master bathroom we've finalised option 1 of set 6'",
+        "output/jaipur-home/concepts/master-bathroom-set-6-option-1-2026-12-10.png",
+        "output/jaipur-home/model/master-bath-set6-checks.json",
+        "output/jaipur-home/model/master-bath-set6-preservation-checks.json"
+      ]
     }
   ]
 }

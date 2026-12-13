@@ -64,19 +64,25 @@ const commonSet4FocusTex=commonSet4Texture('focus','rgba(20,48,62,.75)'),
  commonSet4WallTex=commonSet4Texture('wall','rgba(144,157,159,.65)'),
  commonSet4FloorTex=commonSet4Texture('floor','rgba(124,149,169,.70)');
 const commonSet4Ready=Promise.all([commonSet4FocusTex.ready,commonSet4WallTex.ready,commonSet4FloorTex.ready]);
-// R-012: master-bath octagon floor keeps its own canvas texture (R-008 replaced the other canvas textures with PBR sets).
-function masterBathFloorTexture(){
- const c=document.createElement('canvas');c.width=c.height=512;const a=c.getContext('2d');
- a.fillStyle='#d6d5cf';a.fillRect(0,0,512,512);
- for(let cy=0;cy<4;cy++)for(let cx=0;cx<4;cx++){
-  const x=cx*128,y=cy*128,k=15;
-  const e=.42,f=128-e; // R-015: 1 mm joints (512 px = 2 ft, so a 0.5 mm half-joint is 0.42 px)
-  a.fillStyle='#f4f1e9';a.beginPath();a.moveTo(x+k,y+e);a.lineTo(x+128-k,y+e);a.lineTo(x+f,y+k);a.lineTo(x+f,y+128-k);a.lineTo(x+128-k,y+f);a.lineTo(x+k,y+f);a.lineTo(x+e,y+128-k);a.lineTo(x+e,y+k);a.closePath();a.fill();
-  a.fillStyle='#343633';a.beginPath();a.moveTo(x,y-13);a.lineTo(x+13,y);a.lineTo(x,y+13);a.lineTo(x-13,y);a.closePath();a.fill();
- }
- const tx=new T.CanvasTexture(c);tx.wrapS=tx.wrapT=T.RepeatWrapping;tx.colorSpace=T.SRGBColorSpace;tx.anisotropy=renderer.capabilities.getMaxAnisotropy();return tx;
+// Client-selected master bathroom Set 6 Option 1. The two image swatches are
+// visual approximations of the approved concept, not vendor print scans.
+function masterSet6Texture(kind,grout){
+ const c=document.createElement('canvas');c.width=887;c.height=1774;
+ const ctx=c.getContext('2d');ctx.fillStyle=kind==='focus'?'#543725':'#f4ece2';ctx.fillRect(0,0,c.width,c.height);
+ const map=new T.CanvasTexture(c);map.wrapS=map.wrapT=T.RepeatWrapping;
+ map.colorSpace=T.SRGBColorSpace;map.anisotropy=renderer.capabilities.getMaxAnisotropy();
+ map.repeat.set(.5,.25); // 2 ft x 4 ft, portrait on walls; long edge along room depth on floor
+ const ready=new Promise(resolve=>{const img=new Image();img.onload=()=>{
+  ctx.drawImage(img,0,0,c.width,c.height);
+  ctx.strokeStyle=grout;ctx.lineWidth=1.46;ctx.strokeRect(.73,.73,c.width-1.46,c.height-1.46);
+  map.needsUpdate=true;resolve();
+ };img.onerror=()=>{window.JAIPUR_MASTER_SET6_TILE_ERROR=kind+' swatch failed to decode';resolve();};
+ img.src=window.JAIPUR_MASTER_SET6_TILE_DATA[kind];});
+ return {map,ready};
 }
-const texMasterBathFloor=masterBathFloorTexture();texMasterBathFloor.repeat.set(.5,.5); // R-008 floor UVs are in feet: keep about 150 mm octagons
+const masterSet6FocusTex=masterSet6Texture('focus','rgba(64,43,34,.70)'),
+ masterSet6OverallTex=masterSet6Texture('overall','rgba(193,181,168,.70)');
+const masterSet6Ready=Promise.all([masterSet6FocusTex.ready,masterSet6OverallTex.ready]);
 function mat(name,color,roughness=.7,metalness=0,extra={}){const {physical,bevel,grain,...rest}=extra;const M=physical?T.MeshPhysicalMaterial:T.MeshStandardMaterial;const m=new M({color,roughness,metalness,...rest});m.name=name;m.userData.bevel=!!bevel;m.userData.grain=!!grain;mats[name]=m;return m;}
 const ivory=mat('Washable warm chalk paint','#f1e9dc',1,0,pbr(TX.plaster,.8)),white=mat('White ceramic','#f1f0e9',.14,0,{physical:true,clearcoat:.6,clearcoatRoughness:.06}),
  oak=mat('Walnut laminate','#f7ead8',1,0,{...pbr(TX.walnut,1),physical:true,clearcoat:.22,clearcoatRoughness:.38,bevel:true,grain:true}),
@@ -107,12 +113,10 @@ const ivory=mat('Washable warm chalk paint','#f1e9dc',1,0,pbr(TX.plaster,.8)),wh
  rugMat=mat('Living low-pile warm greige rug','#cbbdaa',1,0,{...pbr(TX.pile,1.4),physical:true,sheen:.3,sheenRoughness:.8,sheenColor:new T.Color('#cdbfa8')}),
  oliveStool=mat('Living muted olive upholstered stool','#65704d',1,0,{...pbr(TX.linen,1.4),physical:true,sheen:.5,sheenRoughness:.7,sheenColor:new T.Color('#7b8464')}),
  stoolLiner=mat('Living storage stool dark washable liner','#343a31',.95),
- masterBathFloor=mat('Master bath matte octagon and black-dot anti-slip floor','#ffffff',.88,0,{map:texMasterBathFloor}),
- masterBathLimestone=mat('Master bath warm pale stone wall tile','#e2ddd1',.74),
+ masterSet6Focus=mat('Master bath Set 6 dark amber focus tile','#ffffff',.35,0,{map:masterSet6FocusTex.map,physical:true,clearcoat:.20,clearcoatRoughness:.27}),
+ masterSet6Overall=mat('Master bath Set 6 pale beige overall-wall tile','#ffffff',.42,0,{map:masterSet6OverallTex.map,physical:true,clearcoat:.16,clearcoatRoughness:.32}),
+ masterSet6Floor=mat('Master bath Set 6 pale beige floor tile, wet grip unverified','#ffffff',.82,0,{map:masterSet6OverallTex.map}),
  masterBathSage=mat('Master bath moisture-resistant sage cabinet','#737c66',.7),
- masterBathGreenA=mat('Master bath glazed forest-green vertical tile A','#425748',.31),
- masterBathGreenB=mat('Master bath glazed forest-green vertical tile B','#354d3e',.3),
- masterBathGreenC=mat('Master bath glazed forest-green vertical tile C','#536650',.34),
  masterBathMarble=mat('Master washer sealed light marble slab','#ece8df',.34),
  masterBathSupport=mat('Master washer tile-faced structural support concept','#e4e0d8',.85),
  masterBathBasket=mat('Master laundry basket woven seagrass-look polypropylene','#b49a72',.92);
@@ -221,7 +225,7 @@ function ceilingRing(name,x0,z0,x1,z1,width,drop,accent,eastWidth=width){
 {const pass=[[12.1275,17.13],[15.63,17.13],[15.63,21.0075],[12.1275,21.0075]];polyPlane(pass,.008,stone,building,'Passage flooring (Bedroom 2 / common bath)');
  const cp=ivory.clone();cp.side=T.DoubleSide;polyPlane(pass,10,cp,ceilings,'Passage slab soffit');
  const fp=falseCeilingPaint.clone();fp.side=T.DoubleSide;polyPlane(pass,9.82,fp,ceilings,'Passage flat false ceiling');}
-for(const r of P.rooms){if(r.id==='stairs')continue;polyPlane(r.polygon,.008,r.id==='bath-master'?masterBathFloor:r.id==='bath-common'?commonSet4Floor:r.finish==='bath'?bathStone:r.finish==='outdoor'?bathStone:stone,building,r.name+' flooring');
+for(const r of P.rooms){if(r.id==='stairs')continue;polyPlane(r.polygon,.008,r.id==='bath-master'?masterSet6Floor:r.id==='bath-common'?commonSet4Floor:r.finish==='bath'?bathStone:r.finish==='outdoor'?bathStone:stone,building,r.name+' flooring');
  if(!['stairs','terrace','lift'].includes(r.id)){
   const soffit=ivory.clone();soffit.side=T.DoubleSide;polyPlane(r.polygon,10,soffit,ceilings,r.name+' slab soffit');
   if(r.id==='living')continue; // a ring-shaped opening is cut below after its contours are defined
@@ -1762,32 +1766,31 @@ function tileSpan(along,c,a,b,y0,y1,m,name,t=.04){if(b-a<.01||y1-y0<.01)return;
  if(along==='x')box(b-a,y1-y0,t,(a+b)/2,(y0+y1)/2,c,m,building,name);else box(t,y1-y0,b-a,c,(y0+y1)/2,(a+b)/2,m,building,name);}
 function bathroomWalls(x0,z0,x1,z1,master=false){
  const Y0=bathTileY0,Y1=bathTileY1,nm=master?'Bathroom full-height wall tile':'Common bath Set 4 overall-wall tile';
- if(master)tileSpan('z',x0+.03,z0,z1,Y0,Y1,bathStone,nm);
+ if(master)tileSpan('z',x0+.03,z0,z1,Y0,Y1,masterSet6Focus,nm);
  else{tileSpan('z',x0+.03,z0,pz(342.96),Y0,Y1,commonSet4Wall,nm+' west before D5');tileSpan('z',x0+.03,pz(342.96),pz(387),8.25,Y1,commonSet4Wall,nm+' above D5');tileSpan('z',x0+.03,pz(387),z1,Y0,Y1,commonSet4Wall,nm+' west after D5');}
- if(master)tileSpan('z',x1-.03,z0,z1,Y0,Y1,bathStone,nm);
+ if(master)tileSpan('z',x1-.03,z0,z1,Y0,Y1,masterSet6Overall,nm);
  else{const w0=13.01,w1=14.88;tileSpan('z',x1-.03,z0,w1,Y0,7.5,commonSet4Wall,nm+' below W4');tileSpan('z',x1-.03,z0,w1,9.0,Y1,commonSet4Wall,nm+' above W4');tileSpan('z',x1-.03,w1,z1,Y0,Y1,commonSet4Wall,nm+' east after W4');}
  // Solid shower-end wall full height; above the door aperture the tile continues from the lintel to the ceiling.
- const xe=master?px(250.32):x1;tileSpan('x',z0+.025,x0,xe,Y0,Y1,master?bathStone:commonSet4Focus,master?nm:'Common bath Set 4 focus tile — full shower end wall');
- if(master)tileSpan('x',z0+.025,xe,x1,8.25,Y1,bathStone,nm+' above D3');
+ const xe=master?px(250.32):x1;tileSpan('x',z0+.025,x0,xe,Y0,Y1,master?masterSet6Overall:commonSet4Focus,master?nm:'Common bath Set 4 focus tile — full shower end wall');
+ if(master)tileSpan('x',z0+.025,xe,x1,8.25,Y1,masterSet6Overall,nm+' above D3');
  // Client correction: the wall opposite the blue shower-end wall is also blue.
  if(!master)tileSpan('x',z1-.025,x0,x1,Y0,Y1,commonSet4Focus,'Common bath Set 4 focus tile — opposite end wall');
- // Subtle horizontal tile joints improve scale and maintenance realism.
- if(master)for(let y=2;y<Y1;y+=2){box(.005,.015,z1-z0,x0+.057,y,(z0+z1)/2,trim);box(.005,.015,z1-z0,x1-.057,y,(z0+z1)/2,trim);}
+ // The portrait Set 6 tiles carry their own 2 x 4 ft joint grid in the texture.
 }
 function toilet(name,x,z,rotation=0){
  const g=new T.Group();g.name=name;g.position.set(x,0,z);g.rotation.y=rotation;building.add(g);
- const master=name==='Master WC',fitting=master?brass:metal;
+ const master=name==='Master WC',fitting=metal;
  sphere(1.07,.75,1.80,0,1.10,.03,white,g);rb(.72,1.0,1.1,0,.62,-.12,white,g,.17,'WC pedestal');
  const outer=new T.Shape(),inner=new T.Path();outer.absellipse(0,0,.50,.70,0,Math.PI*2,false);inner.absellipse(0,.025,.32,.47,0,Math.PI*2,true);outer.holes.push(inner);const seat=mesh(new T.ExtrudeGeometry(outer,{depth:.045,bevelEnabled:true,bevelSize:.02,bevelThickness:.015,bevelSegments:2,steps:1}),white,g,'WC seat ring');seat.rotation.x=-Math.PI/2;seat.position.set(0,1.46,.05);
  const bowl=mesh(new T.SphereGeometry(.5,24,12),charcoal,g,'WC inner bowl');bowl.scale.set(.62,.13,.91);bowl.position.set(0,1.415,.065);
- box(1.4,3.8,.32,0,1.90,-.94,master?masterBathLimestone:commonSet4Wall,g,'Concealed cistern tile enclosure');
+ box(1.4,3.8,.32,0,1.90,-.94,master?masterSet6Focus:commonSet4Wall,g,'Concealed cistern tile enclosure');
  rb(.48,.24,.04,0,3.14,-.755,fitting,g,.02,'Dual flush plate');for(const xx of [-.12,.12])box(.18,.16,.012,xx,3.14,-.728,fitting,g);
  lineTube([[.85,2.1,-.77],[.85,.65,-.70],[.92,1.75,-.65]],.018,fitting,g);box(.09,.25,.08,.92,1.81,-.65,fitting,g,'Health faucet');
  cylinder(.025,.5,-.83,2.16,-.56,fitting,g).rotation.z=Math.PI/2;cylinder(.16,.33,-.83,2.16,-.56,white,g).rotation.z=Math.PI/2;
  if(master){
   box(1.66,2.35,.55,0,7.85,-.83,masterBathSage,g,'Master WC shallow sage upper cupboard');
-  box(.025,2.10,.57,0,7.85,-.53,brass,g,'Master WC cupboard door joint');
-  for(const xx of [-.43,.43])box(.27,.025,.045,xx,7.76,-.53,brass,g,'Master WC cupboard pull');
+  box(.025,2.10,.57,0,7.85,-.53,metal,g,'Master WC cupboard door joint');
+  for(const xx of [-.43,.43])box(.27,.025,.045,xx,7.76,-.53,metal,g,'Master WC cupboard pull');
   feature('Master WC shallow upper storage','storage',x,z,1.66,.55,9.03,'Concept only: moisture-resistant board, sealed edges and wall fixing to be checked');
  }
  feature(name,'WC',x,z,1.5,2.2,1.5,'Architect plan: WC and concealed cistern positions');const r90=Math.abs(Math.sin(rotation))>.5,hx=r90?1.1:.75,hz=r90?.75:1.1;collision(name,x-hx,z-hz,x+hx,z+hz,3.8,'WC');
@@ -1809,12 +1812,12 @@ function masterReferenceVanity(x,z,rotation){
  const g=new T.Group();g.name='Master vanity';g.position.set(x,0,z);g.rotation.y=rotation;building.add(g);
  box(1.64,.77,1.60,0,2.42,0,white,g,'Master floating white vanity body');
  box(1.67,.07,1.65,0,2.84,0,masterBathMarble,g,'Master vanity stone top');
- box(1.50,.055,.03,0,2.36,.82,brass,g,'Master vanity discreet brass pull');
- basin('Master vanity ceramic sink',x,z,1.5,1.1,2.95,rotation,false,building,brass);
+ box(1.50,.055,.03,0,2.36,.82,metal,g,'Master vanity discreet silver pull');
+ basin('Master vanity ceramic sink',x,z,1.5,1.1,2.95,rotation,false,building,metal);
  const mg=new T.Group();mg.position.set(x,3.72,z);mg.rotation.y=rotation;building.add(mg);
  const arched=(w,h)=>{const s=new T.Shape();s.moveTo(-w/2,0);s.lineTo(w/2,0);s.lineTo(w/2,h-w/2);s.absarc(0,h-w/2,w/2,0,Math.PI,false);s.closePath();return new T.ShapeGeometry(s);};
  const back=mesh(arched(1.62,2.95),warmLight,mg,'Master vanity arched mirror backlight');back.position.z=-.725;
- const rim=mesh(arched(1.52,2.86),brass,mg,'Master vanity arched brass mirror rim');rim.position.set(0,.035,-.70);
+ const rim=mesh(arched(1.52,2.86),metal,mg,'Master vanity arched silver mirror rim');rim.position.set(0,.035,-.70);
  const pane=mesh(arched(1.44,2.78),mirror,mg,'Master vanity arched mirror');pane.position.set(0,.08,-.67);
  collision('Master vanity',x-.80,z-.82,x+.80,z+.82,2.9,'cabinet');
  furniture.push({name:'Master vanity',type:'cabinet',x,z,w:1.6,d:1.6,h:2.9});
@@ -1824,44 +1827,37 @@ function masterReferenceVanity(x,z,rotation){
 // R-012 rev 2 fixed the mixer set to the tiled wall and kept the washer services reachable above the machine.
 // R-015 (user decision 27 Oct 2026): the arched glass returns are removed; the shower is fully open.
 const mb=P.rooms.find(r=>r.id==='bath-master').bounds; bathroomWalls(...mb,true);
-tileSpan('z',mb[0]+.075,mb[1],mb[3],bathTileY0,bathTileY1,masterBathLimestone,'Master west pale stone wall',.045);
-tileSpan('z',mb[2]-.075,mb[1],mb[3],bathTileY0,bathTileY1,masterBathLimestone,'Master east pale stone wall',.045);
+tileSpan('z',mb[0]+.075,mb[1],mb[3],bathTileY0,bathTileY1,masterSet6Focus,'Master Set 6 full focus wall behind shower and vanity',.045);
+tileSpan('z',mb[2]-.075,mb[1],mb[3],bathTileY0,bathTileY1,masterSet6Overall,'Master Set 6 east overall wall',.045);
 // WC-side (W9) wall is a splash zone for the health faucet: tile it around the window.
 {const wz0=mb[3]-.025;
- tileSpan('x',wz0,mb[0],1.5,bathTileY0,bathTileY1,masterBathLimestone,'Master WC-side pale stone wall',.045);
- tileSpan('x',wz0,3.375,3.75,bathTileY0,bathTileY1,masterBathLimestone,'Master WC-side pale stone wall',.045);
- tileSpan('x',wz0,1.5,3.375,bathTileY0,1.5,masterBathLimestone,'Master WC-side pale stone wall below W9',.045);
- tileSpan('x',wz0,1.5,3.375,9.5,bathTileY1,masterBathLimestone,'Master WC-side pale stone wall above W9',.045);}
+ tileSpan('x',wz0,mb[0],1.5,bathTileY0,bathTileY1,masterSet6Overall,'Master Set 6 WC-side overall wall',.045);
+ tileSpan('x',wz0,3.375,3.75,bathTileY0,bathTileY1,masterSet6Overall,'Master Set 6 WC-side overall wall',.045);
+ tileSpan('x',wz0,1.5,3.375,bathTileY0,1.5,masterSet6Overall,'Master Set 6 WC-side overall wall below W9',.045);
+ tileSpan('x',wz0,1.5,3.375,9.5,bathTileY1,masterSet6Overall,'Master Set 6 WC-side overall wall above W9',.045);}
 // Washing niche walls get the same washable stone tile, floor to ceiling (R-018).
-tileSpan('z',mb[2]-.075,30.0075,33.877,bathTileY0,bathTileY1,masterBathLimestone,'Washing niche east tiled wall',.045);
-tileSpan('z',3.75+.025,30.3825,33.877,bathTileY0,bathTileY1,masterBathLimestone,'Washing niche west tiled wall',.045);
-tileSpan('x',33.877-.025,3.75,6.375,bathTileY0,bathTileY1,masterBathLimestone,'Washing niche back tiled wall',.045);
+tileSpan('z',mb[2]-.075,30.0075,33.877,bathTileY0,bathTileY1,masterSet6Overall,'Washing niche east tiled wall',.045);
+tileSpan('z',3.75+.025,30.3825,33.877,bathTileY0,bathTileY1,masterSet6Overall,'Washing niche west tiled wall',.045);
+tileSpan('x',33.877-.025,3.75,6.375,bathTileY0,bathTileY1,masterSet6Overall,'Washing niche back tiled wall',.045);
 
 // Shower zone: 4 ft (1,220 mm) along the wall × 2 ft 11 in (900 mm) deep, centred on the existing mixer point.
-const SHX=mb[0]+.134,SHZ=pz(474.4),SHW=4.0,SHD=2.95,SZ0=SHZ-SHW/2,SZ1=SHZ+SHW/2;
-const greenTileW=.31,greenTileH=1.18;
-for(let z=SZ0;z<SZ1-.02;z+=greenTileW)for(let y=.06;y<bathTileY1-.02;y+=greenTileH){
- const zw=Math.min(greenTileW-.018,SZ1-z-.018),yh=Math.min(greenTileH-.025,bathTileY1-y);
- if(zw<=0||yh<=0)continue;
- const tileMat=[masterBathGreenA,masterBathGreenB,masterBathGreenC][(Math.round((z-SZ0)/greenTileW)+Math.round(y/greenTileH))%3];
- box(.04,yh,zw,mb[0]+.114,y+yh/2,z+zw/2,tileMat,building,'Master shower vertical green tile');
-}
-feature('Master shower green tile','wall finish',mb[0]+.114,SHZ,.04,SHW,bathTileY1,'Floor to ceiling (R-018). Reference palette inside the shower only; waterproof substrate and grout specification pending (RFI-004)');
+const SHX=mb[0]+.134,SHZ=pz(474.4),SHW=4.0,SHD=2.95;
+feature('Master Set 6 focus wall','wall finish',mb[0]+.114,SHZ,.04,mb[3]-mb[1],bathTileY1,'Floor-to-ceiling dark Set 6 focus tile behind shower, mirror and WC cistern; waterproof substrate and grout specification pending (RFI-004)');
 function masterReferenceShower(x,z,width,depth){
  // Local frame: +z points out of the tiled wall (world +x); local x runs along the wall (world -z).
  const g=new T.Group();g.position.set(x,0,z);g.rotation.y=Math.PI/2;building.add(g);g.name='Master shower';
  // Mixer set is fixed to the tile face (rev 1 left it floating 220 mm off the wall).
- lineTube([[0,3.40,.09],[0,6.62,.09],[0,6.98,.30],[0,7.02,.80],[0,7.02,1.30]],.027,brass,g);
- cylinder(.40,.045,0,6.98,1.30,brass,g);
- rb(.52,.19,.10,0,3.55,.13,brass,g,.03,'Master shower thermostatic mixer');
- for(const xx of [-.17,.17])cylinder(.055,.06,xx,3.55,.20,brass,g).rotation.x=Math.PI/2;
- lineTube([[.30,3.50,.10],[.50,2.40,.24],[.36,4.75,.11]],.017,brass,g);box(.12,.65,.08,.36,4.90,.12,brass,g,'Master handheld shower on holder');
- rb(.80,.07,.30,-.95,4.10,.15,brass,g,.02,'Master shower brass shelf');cylinder(.10,.30,-1.12,4.29,.17,porcelain,g);cylinder(.08,.24,-.86,4.26,.17,white,g);
+ lineTube([[0,3.40,.09],[0,6.62,.09],[0,6.98,.30],[0,7.02,.80],[0,7.02,1.30]],.027,metal,g);
+ cylinder(.40,.045,0,6.98,1.30,metal,g);
+ rb(.52,.19,.10,0,3.55,.13,metal,g,.03,'Master shower thermostatic mixer');
+ for(const xx of [-.17,.17])cylinder(.055,.06,xx,3.55,.20,metal,g).rotation.x=Math.PI/2;
+ lineTube([[.30,3.50,.10],[.50,2.40,.24],[.36,4.75,.11]],.017,metal,g);box(.12,.65,.08,.36,4.90,.12,metal,g,'Master handheld shower on holder');
+ rb(.80,.07,.30,-.95,4.10,.15,metal,g,.02,'Master shower silver shelf');cylinder(.10,.30,-1.12,4.29,.17,porcelain,g);cylinder(.08,.24,-.86,4.26,.17,white,g);
  // R-015 (user decision 27 Oct 2026): fully open shower, no glass returns, frames or floor channels.
  // R-012 rev 4 (user decision 27 Oct 2026): the linear drain runs along the back wall under the mixer, close to the
  // architect's floor drain (plan ≈ x 1.27 ft, z 26.37 ft), so the outlet barely moves and the floor falls AWAY from the
  // open front and the walkway. Grate top is flush with the finished floor; no border strip across the shower front (R-015).
- rb(width-.30,.02,.22,0,-.0015,.14,brass,g,.01,'Master shower linear drain along back wall');
+ rb(width-.30,.02,.22,0,-.0015,.14,metal,g,.01,'Master shower linear drain along back wall');
  for(let xx=-width/2+.30;xx<width/2-.25;xx+=.09)box(.03,.001,.14,xx,.0085,.14,charcoal,g,'Linear drain slot');
  feature('Master shower','shower',x+depth/2,z,depth,width,7.02,'Existing mixer/drain zone retained; 900 × 1,220 mm open shower zone with no glass returns or screen (R-015): spray reaches the vanity and WC zone, so the whole bathroom floor is treated as wet. Linear drain along the back wall under the mixer, flush, falls away from the open front (about 1:80–1:100); outlet stays near the architect floor-drain point, under the south end of the channel (plumber to confirm, RFI-004)');
  feature('Master shower drain outlet','drain',x+.14,26.37,.25,.25,0,'Architect plan floor drain read at about x 1.27 ft, z 26.37 ft (raster, ±30 mm); channel outlet placed under it, about 75 mm toward the wall. Site to confirm against the actual sleeve');
@@ -1873,7 +1869,7 @@ exhaust(px(232),8.68,pz(553.3),.65,Math.PI);
 ceilingLight('bath-master',px(271),pz(484),24);downlight('bath-master',px(228),pz(475));
 feature('Master shower downlight wet-zone rating','light',px(228),pz(475),.34,.34,9.95,'This downlight is over the open shower zone: IP65 wet-zone fitting on an RCD-protected circuit (RFI-005)');
 for(const [n,x,z,h,note] of [
- ['Grab-bar blocking: vertical, beside the shower mixer',mb[0]+.134,SHZ-.85,5.0,'Marine ply/solid blocking or anchor plate behind the green tile, 700–1,500 mm high, for a future vertical grab bar'],
+ ['Grab-bar blocking: vertical, beside the shower mixer',mb[0]+.134,SHZ-.85,5.0,'Marine ply/solid blocking or anchor plate behind the focus tile, 700–1,500 mm high, for a future vertical grab bar'],
  ['Fold-down seat blocking: shower back wall, south end',mb[0]+.134,SHZ+1.25,1.6,'Blocking for a wall-hung fold-down seat (seat about 450 mm high); seat folds over the drain, no legs'],
  ['Fold-up grab-bar blocking beside the WC (back wall)',mb[0]+.134,pz(528)+.95,2.6,'W9 sill is at about 440 mm, so the side wall cannot take a bar; blocking on the back wall beside the cistern enclosure for a fold-up bar']])
  feature(n,'blocking',x,z,.10,.6,h,note);
@@ -1881,12 +1877,12 @@ switchPanel('Master bathroom external light switch',px(310),3.7,pz(397.6),Math.P
 // Towels and clothes: a bar and two robe hooks on the east wall SOUTH of the shower line (R-016: with the glass gone,
 // the old position directly opposite the open front was in the spray), beside the walk to the WC; a hand-towel ring by the vanity.
 {const ex=mb[2]-.10,g=new T.Group();g.position.set(ex,0,0);building.add(g);
- const bar=cylinder(.022,1.55,-.20,4.35,28.225,brass,g);bar.rotation.x=Math.PI/2;bar.name='Master towel bar';
- for(const zz of [27.45,29.00]){cylinder(.05,.03,-.01,4.35,zz,brass,g).rotation.z=Math.PI/2;cylinder(.018,.20,-.10,4.35,zz,brass,g).rotation.z=Math.PI/2;}
- for(const zz of [29.35,29.75]){cylinder(.045,.03,-.01,5.55,zz,brass,g).rotation.z=Math.PI/2;lineTube([[-.01,5.55,zz],[-.16,5.55,zz],[-.20,5.62,zz]],.02,brass,g);}
- feature('Master towel bar and robe hooks','accessory',ex-.1,28.6,.22,2.4,5.6,'R-016: moved south of the open shower line (bar starts about 145 mm past the shower edge, 745 mm across the floor), about two steps from the shower; side splash still possible, so use a brass or SS fixing and fix into masonry behind tile');}
-{const ring=mesh(new T.TorusGeometry(.26,.022,10,32),brass,building,'Master hand-towel ring');ring.position.set(2.98,3.78,mb[1]+.13);
- box(.10,.10,.08,2.98,4.06,mb[1]+.09,brass,building,'Hand-towel ring bracket');
+ const bar=cylinder(.022,1.55,-.20,4.35,28.225,metal,g);bar.rotation.x=Math.PI/2;bar.name='Master towel bar';
+ for(const zz of [27.45,29.00]){cylinder(.05,.03,-.01,4.35,zz,metal,g).rotation.z=Math.PI/2;cylinder(.018,.20,-.10,4.35,zz,metal,g).rotation.z=Math.PI/2;}
+ for(const zz of [29.35,29.75]){cylinder(.045,.03,-.01,5.55,zz,metal,g).rotation.z=Math.PI/2;lineTube([[-.01,5.55,zz],[-.16,5.55,zz],[-.20,5.62,zz]],.02,metal,g);}
+ feature('Master towel bar and robe hooks','accessory',ex-.1,28.6,.22,2.4,5.6,'R-016: moved south of the open shower line (bar starts about 145 mm past the shower edge, 745 mm across the floor), about two steps from the shower; side splash still possible, so use stainless-steel fixings into masonry behind tile');}
+{const ring=mesh(new T.TorusGeometry(.26,.022,10,32),metal,building,'Master hand-towel ring');ring.position.set(2.98,3.78,mb[1]+.13);
+ box(.10,.10,.08,2.98,4.06,mb[1]+.09,metal,building,'Hand-towel ring bracket');
  feature('Master hand-towel ring','accessory',2.98,mb[1]+.12,.6,.1,4.1,'Beside the vanity, clear of the door swing');}
 // Hot water (R-012 rev 3, user decision 25 Oct 2026): a 25 L VERTICAL storage geyser. About 570 mm between
 // the D3 leaf and the ceiling is too little for a vertical tank, so it sits high in the corner of the door wall
@@ -2048,9 +2044,9 @@ const viewpoints={
  'bedroom-2-study':{name:'Bedroom 2 study unit',pos:[px(430),5.0,pz(150)],target:[18.69,4.4,12.1],room:'bedroom-2',fov:72,detail:'Study unit 5 ft x 1 ft 6 in replaces the TV unit · AC now on the south wall above it · 3 ft 9 in from the bed foot'},
  'bedroom-3':{name:'Bedroom 3',pos:[px(552),5.0,pz(939)],target:[px(473),3.0,pz(795)],detail:'Wall-end paired wardrobes · inner singles · stepped walnut shelves and folding table · central fan'},
  'bedroom-3-iron':{name:'Bedroom 3 folding table',pos:[17.2,5.0,52.6],target:[25.6,3.7,47.07],room:'bedroom-3',fov:70,detail:'Rounded marble-look folding top · tall walnut surround and stepped lit display shelves · 610 mm lofts above'},
- 'bath-master':{name:'Master bathroom',pos:[px(281),5.1,pz(435)],target:[px(242),3.05,pz(516)],fov:82,detail:'Open shower, no glass returns · 745 mm route to WC and washer · towel bar and hooks on the east wall beyond the shower'},
- 'bath-master-entry':{name:'Master bathroom — from the door',pos:[5.35,5.2,21.55],target:[2.3,3.3,27.6],fov:80,room:'bath-master',detail:'Vanity, open 3 ft × 4 ft shower with the linear drain along the back wall under the mixer, WC beyond · floor falls away from the walkway'},
- 'bath-master-reverse':{name:'Master bathroom vanity',pos:[px(281),5.1,pz(548)],target:[px(221),4.5,pz(443)],fov:76,room:'bath-master',detail:'Floating white vanity · arched mirror kept within the vanity · 25 L vertical geyser high in the corner above the counter · open shower, no glass'},
+ 'bath-master':{name:'Master bathroom',pos:[px(281),5.1,pz(435)],target:[px(242),3.05,pz(516)],fov:82,detail:'Set 6 Option 1 · dark amber focus tile across the full shower, mirror and WC-side wall · pale beige other walls and floor · silver fittings'},
+ 'bath-master-entry':{name:'Master bathroom — from the door',pos:[5.35,5.2,21.55],target:[2.3,3.3,27.6],fov:80,room:'bath-master',detail:'Set 6 full focus wall, open 3 ft × 4 ft shower and linear drain · pale beige floor · no glass'},
+ 'bath-master-reverse':{name:'Master bathroom vanity',pos:[px(281),5.1,pz(548)],target:[px(221),4.5,pz(443)],fov:76,room:'bath-master',detail:'Set 6 focus tile behind the arched mirror · silver fittings · 25 L geyser high above the counter'},
  'bath-common':{name:'Common bathroom',pos:[px(456),5.1,pz(296)],target:[px(494),2.7,pz(389)],fov:82,closedDoors:['D5'],detail:'4 ft 6 in width preserved · door closed for the fixture view'},
  'bath-common-shower':{name:'Common bathroom — Set 4 shower and end wall',pos:[16.7,5.15,20.5],target:[19.1,4.1,13.8],fov:76,room:'bath-common',closedDoors:['D5'],detail:'Shower beneath W4/exhaust · deep blue on both short end walls · white/cyan long walls · pale blue floor · no glass'},
  washing:{name:'Washing niche — raised washer draft',pos:[px(272),5.1,pz(527)],target:[px(273),3.9,pz(593)],room:'bath-master',fov:75,detail:'Washer base 2 ft / 610 mm · inlet valve and RCD socket on opposite walls above the machine · drain behind · laundry baskets below · cupboard lifted to 6 ft 7 in'},
@@ -2094,7 +2090,7 @@ const walkthroughNav=[
  {id:'master',name:'Master bedroom',detail:'Sliding wardrobes, curved dressing unit and corner storage.',views:[['master','Room'],['master-reverse','Wardrobes'],['master-mirror','Dressing'],['master-mirror-open','Mirror opening'],['master-corner-wardrobe','Corner wardrobe'],['master-ceiling','Ceiling'],['master-door','Entrance'],['master-d1','Shaft door'],['rear-shaft-shelf','Shaft shelf']]},
  {id:'bedroom-2',name:'Bedroom 2',detail:'Sliding wardrobe, bedside niche and study.',views:[['bedroom-2','Room'],['bedroom-2-wardrobe','Wardrobe'],['bedroom-2-wardrobe-detail','Wardrobe detail'],['bedroom-2-wardrobe-upper','Lofts'],['bedroom-2-niche','Bedside niche'],['bedroom-2-study','Study'],['bedroom-2-ceiling','Ceiling'],['bedroom-2-entry','Entrance']]},
  {id:'bedroom-3',name:'Bedroom 3',detail:'Wardrobes, folding table and pull-out mirror.',views:[['bedroom-3','Room'],['bedroom-3-storage','Wardrobes'],['bedroom-3-iron','Folding table'],['bedroom-3-mirror','Mirror'],['bedroom-3-ceiling','Ceiling']]},
- {id:'bath-master',name:'Master bathroom',detail:'Open shower, vanity and washing niche.',views:[['bath-master','Room'],['bath-master-entry','Entrance'],['bath-master-reverse','Vanity'],['washing','Washing niche']]},
+ {id:'bath-master',name:'Master bathroom',detail:'Set 6 Option 1: dark focus wall and pale beige walls/floor.',views:[['bath-master','Room'],['bath-master-entry','Entrance'],['bath-master-reverse','Vanity'],['washing','Washing niche']]},
  {id:'bath-common',name:'Common bathroom',detail:'Set 4 Option 1, open shower, washbasin and WC.',views:[['bath-common-shower','Shower / tiles'],['bath-common','WC / vanity']]},
  {id:'store',name:'Store',detail:'Shelves beside the kitchen.',views:[['store','Room']]},
  {id:'lobby',name:'Lift lobby',detail:'Lift entrance and shoe storage.',views:[['lobby','Lift'],['lobby-shoe-rack','Shoe rack']]},
@@ -2410,5 +2406,5 @@ window.JAIPUR={scene,building,renderer,camera,go,viewpoints,fixtures,furniture,c
 root.querySelector('[data-action="model"]').addEventListener('click',async()=>{const button=root.querySelector('[data-action="model"]');button.disabled=true;try{const bytes=await window.JAIPUR.glb();const url=URL.createObjectURL(new Blob([new Uint8Array(bytes)],{type:'model/gltf-binary'}));const a=document.createElement('a');a.href=url;a.download='jaipur-home-main.glb';a.click();setTimeout(()=>URL.revokeObjectURL(url),1000);}finally{button.disabled=false;}});
 root.dataset.kitchenQa=JSON.stringify(kitchenQA());
 function enterHash(){const id=decodeURIComponent(location.hash.slice(1));go(viewpoints[id]?id:'overview');}
-window.addEventListener('hashchange',enterHash);setNight(true);enterHash();requestAnimationFrame(animate);Promise.all([RZB.ready,floorTileReady,commonSet4Ready]).then(()=>{render();window.JAIPUR_READY=true;});
+window.addEventListener('hashchange',enterHash);setNight(true);enterHash();requestAnimationFrame(animate);Promise.all([RZB.ready,floorTileReady,commonSet4Ready,masterSet6Ready]).then(()=>{render();window.JAIPUR_READY=true;});
 })();
