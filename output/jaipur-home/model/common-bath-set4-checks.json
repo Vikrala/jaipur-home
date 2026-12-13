@@ -1,0 +1,45 @@
+{
+  "date": "2026-12-13",
+  "zone": "common bathroom",
+  "decision": "Set 4 Option 1",
+  "source": "model/interior.js",
+  "sourceSha256": "e700b3f5d22c990dfd316b0b4e229a7abb2ef8e7a5c3f47a364e8db8d3cc8a60",
+  "walkthroughSha256": "833b2ea4149fc00fc444840dbfe32170745e91baf96e6a164f2e2676382a7ac0",
+  "glbSha256": "9c322d2c1d0730ce72dce2467c665e327d4b5fe175eca3a30547433ed3d9e34a",
+  "glbBytes": 34930180,
+  "errors": [],
+  "audit": {
+    "textureError": null,
+    "commonFloor": "Common bath Set 4 pale blue floor tile, wet grip unverified",
+    "focus": "Common bath Set 4 deep blue focus tile",
+    "focusRepeat": [
+      0.5,
+      0.25
+    ],
+    "overallWalls": 7,
+    "overallWallMaterials": [
+      "Common bath Set 4 white cyan-veined overall-wall tile"
+    ],
+    "cistern": "Common bath Set 4 white cyan-veined overall-wall tile",
+    "masterFloor": "Master bath matte octagon and black-dot anti-slip floor",
+    "shower": true,
+    "drain": true,
+    "glassNodes": [],
+    "otherBathFocus": true
+  },
+  "images": [
+    {
+      "id": "bath-common-shower",
+      "file": "bath-common-set4-shower-wall.png",
+      "size": 3326799,
+      "sha256": "3f9ec1515bce0becf85ae11812f1e7070d3531a6ce46fdd0b4cee87bfa0cb9a5"
+    },
+    {
+      "id": "bath-common",
+      "file": "bath-common-set4-wc-vanity.png",
+      "size": 2931920,
+      "sha256": "e311ce5897563f9d32bd82d3bb91eb69b948495570959e35b12095b95de0ea84"
+    }
+  ],
+  "executionHold": "RFI-004: field measurements, waterproofing, falls, drain/threshold and wet grip of the selected floor tile"
+}

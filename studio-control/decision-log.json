@@ -566,6 +566,18 @@
         "output/jaipur-home/model/kitchen-d052-checks.json",
         "studio-control/qa/QA-KITCHEN-2026-12-09/QA-FINDINGS.md"
       ]
+    },
+    {
+      "id": "D-053",
+      "status": "implemented-user-authorised",
+      "topic": "Bathroom 2 / common bathroom: Set 4 Option 1 selected",
+      "decision": "13 December 2026: the client finalised Option 1 of tile Set 4 for bathroom 2 (the common bathroom). The complete short shower end wall takes the deep mineral-blue focus tile; all other walls and the concealed cistern enclosure take white tile with cyan-blue veins; the floor takes the pale blue tile. Nominal modules are 610 x 1,220 mm, portrait on walls. The open shower without glass, silver fittings, vanity, WC, square drain, exhaust, door and room geometry are retained. The maintained model and walkthrough use visual texture approximations based on the approved Set 4 comparisons. Actual delivered tile shade and print, site setting-out, wet grip, waterproofing, falls, drain and threshold remain checks under RFI-004.",
+      "sources": [
+        "User finalisation 13 December 2026: 'for bathroom 2, we've finalised option 1 of set 4'",
+        "output/jaipur-home/concepts/common-bathroom-set-4-option-a-full-shower-wall-2026-12-10.png",
+        "output/jaipur-home/concepts/common-bathroom-all-8-sets-2026-12-10.md",
+        "output/jaipur-home/model/common-bath-set4-checks.json"
+      ]
     }
   ]
 }

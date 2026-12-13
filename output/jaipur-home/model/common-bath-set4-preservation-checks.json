@@ -1,0 +1,34 @@
+{
+  "date": "2026-12-13",
+  "passed": true,
+  "old_nodes": 2980,
+  "new_nodes": 2976,
+  "old_meshes": 1905,
+  "new_meshes": 1901,
+  "removed_names": {
+    "Ivory skirting and trim": 4,
+    "Bathroom full-height wall tile": 4,
+    "Bathroom full-height wall tile above D5": 1,
+    "Bathroom full-height wall tile below W4": 1,
+    "Bathroom full-height wall tile above W4": 1,
+    "Bathroom full-height wall tile north wall": 1
+  },
+  "added_names": {
+    "Common bath Set 4 overall-wall tile west before D5": 1,
+    "Common bath Set 4 overall-wall tile above D5": 1,
+    "Common bath Set 4 overall-wall tile west after D5": 1,
+    "Common bath Set 4 overall-wall tile below W4": 1,
+    "Common bath Set 4 overall-wall tile above W4": 1,
+    "Common bath Set 4 overall-wall tile east after W4": 1,
+    "Common bath Set 4 focus tile \u2014 full shower end wall": 1,
+    "Common bath Set 4 overall-wall tile north wall": 1
+  },
+  "expected_tile_relabeling": true,
+  "preserved_other_node_geometry_and_transforms": true,
+  "preserved_other_node_signatures": 2896,
+  "mismatched_other_names": [],
+  "mismatch_before_sample": [],
+  "mismatch_after_sample": [],
+  "method": "Compare named-node multisets, and exact transform and raw mesh-attribute hashes outside the Set 4 wall-tile and four prior decorative grout-overlay nodes.",
+  "limit": "Tile colour and wet performance still require physical sample and site tests under RFI-004."
+}

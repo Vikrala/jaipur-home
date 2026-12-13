@@ -80,15 +80,15 @@
     "RFI-024"
   ],
   "unresolved_conflicts": [],
-  "updated_at": "2026-12-10",
+  "updated_at": "2026-12-13",
   "update_rule": "Update with a completed, user-authorised direct Git change or a user-approved control-state correction.",
   "latest_room_update": {
-    "date": "2026-12-10",
-    "decision": "Client correction: common bathroom shower without glass partition",
-    "zone": "Common bathroom shower",
-    "checks": "output/jaipur-home/model/common-bath-open-checks.json",
-    "preservation_checks": "GLB named-node comparison against the prior committed model: only shower screen and support removed",
-    "visual_confirmation": "Walkthrough WebGL capture from the common shower end; Set 8 tile placements remain separate concepts",
+    "date": "2026-12-13",
+    "decision": "D-053: bathroom 2 / common bathroom Set 4 Option 1 finalised",
+    "zone": "Common bathroom wall and floor finishes",
+    "checks": "output/jaipur-home/model/common-bath-set4-checks.json",
+    "preservation_checks": "output/jaipur-home/model/common-bath-set4-preservation-checks.json: 2,896 other named-node geometry/transform signatures preserved; only common-bath tile relabeling and four prior joint overlays changed",
+    "visual_confirmation": "Two actual-model walkthrough captures: bath-common-set4-shower-wall.png and bath-common-set4-wc-vanity.png",
     "specialists_activated": 0,
     "site_holds": [
       "RFI-004",
