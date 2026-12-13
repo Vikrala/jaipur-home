@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "generated_for": "MODEL-STORAGE-CLEANUP-2026-12-13",
+  "generated_for": "SHALLOW-LOCAL-GIT-POLICY-2026-12-13",
   "hash_algorithm": "sha256",
   "artifacts": [
     {
@@ -15,7 +15,7 @@
       "path": "docs/PROJECT_HANDOFF.md",
       "role": "Human-readable approved design continuity",
       "authority_rank": 2,
-      "sha256": "230e6f278c3ef06c6417c6ecf754fec02e73cbb6234233f8dfdcce0dc545e5f1"
+      "sha256": "80210d3a0b277ee60104c15c0d797708e60098b6bf795853b89b5c75f7b99304"
     },
     {
       "id": "design-state",
@@ -50,7 +50,7 @@
       "path": "output/jaipur-home/CHANGELOG.md",
       "role": "Dated approved revision history",
       "authority_rank": 2,
-      "sha256": "7f7f5ef90cfe49d2c1464e0c090363a6c2c0d83412c14052e5ecf75ea5179031"
+      "sha256": "fabb9237522b98cefc847ab4a2994ae2c0a29d3a6c48df12d39b0280228e7c8a"
     },
     {
       "id": "baseline-qa",
@@ -225,7 +225,7 @@
       "path": "studio-control/project-state.json",
       "role": "Compact current project state and source pointers",
       "authority_rank": 2,
-      "sha256": "2a6e62c98332c31e44aeef6423b676599656530eddd03cfa86e1aaaf4188d2e4"
+      "sha256": "fbcafc129b785f7f33c78bf9c5d11b5944c5346f8eaaca19f160cc5d0c146db8"
     },
     {
       "id": "export_ceilings_offline",
@@ -1065,7 +1065,7 @@
       "path": "studio-control/storage-policy.json",
       "role": "Current model storage scope and generated-cache policy",
       "authority_rank": 2,
-      "sha256": "1f0821b19146de1c00d0b21fe8ac1dcde044105b02425f06d27b2f8498ac3837"
+      "sha256": "6951f13dc0324f7cce81d4d1012537e33a94c5017d14702aa98c093f530ec3d3"
     },
     {
       "id": "output/jaipur-home/model/storage-cleanup-checks.json",
@@ -1073,6 +1073,20 @@
       "role": "Storage dependency and unchanged model verification",
       "authority_rank": 2,
       "sha256": "4027b91ec7115e194a44e4031b6e4a45605b3a53bd878c2d3ccd6b81dd683920"
+    },
+    {
+      "id": "studio-control/scripts/slim_local_git.py",
+      "path": "studio-control/scripts/slim_local_git.py",
+      "role": "Current local Git storage maintenance utility; model working files preserved",
+      "authority_rank": 4,
+      "sha256": "d74b54601ee0f672ea9a92753659bf2ba2fbb895cdf8944ba1ad398951d5ca59"
+    },
+    {
+      "id": "studio-control/local-git-cleanup-checks.json",
+      "path": "studio-control/local-git-cleanup-checks.json",
+      "role": "Local shallow-checkout utility tests and execution hold",
+      "authority_rank": 4,
+      "sha256": "0e5d519194e6c660bdeb2ac515df72942e5ba449681d68bad4e4572eaeb75a13"
     }
   ],
   "verification_rule": "Manifest covers existing model inputs, outputs and coordination records. Regenerated views and removed historical outputs are not active authorities; retrieve their original versions from Git. Verify source hashes before changes."

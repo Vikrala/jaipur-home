@@ -16,6 +16,12 @@ The builder includes the current floor and both bathroom tile textures. Geometry
 
 ## Storage
 
-Keep the current source, runtime libraries, texture inputs, standalone walkthrough, GLB, controlling design references and compact coordination/check records. Generated renders, native Blender caches, concepts, old packages, ZIPs and Git transfer bundles are excluded. Generate previews on demand from the current model; previous deliverables remain in Git history. The [storage policy](studio-control/storage-policy.json) documents the retained scope.
+Keep the current source, runtime libraries, texture inputs, standalone walkthrough, GLB, controlling design references and compact coordination/check records. Generated renders, native Blender caches, concepts, old packages, ZIPs and Git transfer bundles are excluded. Generate previews on demand from the current model; previous deliverables remain in GitHub history. The [storage policy](studio-control/storage-policy.json) documents the retained scope.
 
 The model is for visual coordination. Site measurements, vendor details, structure, services, waterproofing and statutory approvals remain subject to their recorded professional/site checks.
+
+## Local Git storage
+
+Keep the full commit history on GitHub and a shallow, latest-snapshot checkout on this Mac. Keep the text changelog, decisions, RFIs and QA records locally. Use `python3 studio-control/scripts/slim_local_git.py` from an ordinary Terminal to publish pending commits, verify them on the remote, prepare a depth-one clone, and replace only local Git metadata. The utility also removes clean older linked worktrees whose commits are already in the published history. It stops if it finds unique work, ignored local files or a failed network/verification step. Model working files stay in place; no force push is used.
+
+`--check` prints the plan without applying it. Rerun the utility when accumulated local history needs compacting. Fetch only `main` and avoid fetching tags or unshallowing for routine work.

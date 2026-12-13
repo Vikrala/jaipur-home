@@ -20,3 +20,7 @@ The walkthrough, GLB, scene/template, runtime libraries, plan and material input
 ## Execution holds
 
 All open RFIs remain in `studio-control/rfis.json`. Confirm finished measurements, layout/site tolerances, tile products and wet grip, waterproofing/falls/drains, gas and ventilation, electrical/service routing, joinery and stone support, stair section/headroom/guards and vendor details with the appropriate site team. The cleanup changes storage only and gives no construction or statutory approval.
+
+## Local Git history policy — 13 December 2026
+
+The user wants current design/change/RFI logs on the Mac, with the full Git commit history retained on GitHub. `studio-control/scripts/slim_local_git.py` prepares a depth-one local checkout after a normal push and remote verification, preserving every model working file. It removes only clean older worktrees already included in the published history and temporary transfer repositories after independent replacement checks. No remote history is rewritten. The managed session cannot replace the original `.git` directory, so this operation runs once from the user's ordinary Terminal. Read live Git metadata to determine whether it has been applied; the recorded target is a storage policy, not evidence of execution.

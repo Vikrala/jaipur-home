@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
   "updated_at": "2026-12-13",
-  "user_authorisation": "Simplify project storage; remove old unnecessary images/files and anything not contributing to the 3D model.",
+  "user_authorisation": "Simplify project storage; remove old unnecessary images/files and anything not contributing to the 3D model. Keep text logs locally; retain full Git history on GitHub and remove historical Git objects from this Mac.",
   "maintained_model": "output/jaipur-home",
   "retain": [
     "Current GLB and standalone walkthrough",
@@ -19,8 +19,21 @@
     "transfer Git bundles"
   ],
   "historical_artifacts": "Retrieve removed tracked files from Git 895abc15cd6c3e25acbe7935c2b3d9e640b0b013 or earlier. Historical changelog/QA/decision references describe those versions, not active local deliverables.",
-  "history_policy": "No rewrite or deletion of Git commit history. Removing working files does not shrink historical Git objects.",
+  "history_policy": "GitHub retains the full existing commit history. The local checkout keeps only the latest main snapshot with depth one; no remote history rewrite or force push. Keep text change, decision and RFI logs in the current working files.",
   "geometry_changed": false,
   "materials_changed": false,
-  "check_record": "output/jaipur-home/model/storage-cleanup-checks.json"
+  "check_record": "output/jaipur-home/model/storage-cleanup-checks.json",
+  "local_git": {
+    "target_history_depth": 1,
+    "remote_retains_full_history": true,
+    "keep_local_text_logs": true,
+    "script": "studio-control/scripts/slim_local_git.py",
+    "repeatable": true,
+    "preconditions": [
+      "Normal push and remote HEAD verification must succeed before removing local historical objects.",
+      "Verify the replacement shallow repository independently and preserve all working files.",
+      "Stop for unpublished branches or dirty/ignored files in linked worktrees."
+    ],
+    "routine_fetch_scope": "main only; no tags; do not unshallow for routine model work."
+  }
 }

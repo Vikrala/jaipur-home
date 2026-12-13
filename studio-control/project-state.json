@@ -131,6 +131,13 @@
     "geometry_changed": false,
     "materials_changed": false,
     "archived_reference_commit": "895abc15cd6c3e25acbe7935c2b3d9e640b0b013",
-    "specialists_activated": 0
+    "specialists_activated": 0,
+    "local_git_history_policy": {
+      "local_depth_target": 1,
+      "full_history_location": "GitHub origin/main",
+      "text_logs_retained": true,
+      "script": "studio-control/scripts/slim_local_git.py",
+      "execution_evidence": "Check live local Git shallow status; script preparation does not mean the original repository has been compacted."
+    }
   }
 }

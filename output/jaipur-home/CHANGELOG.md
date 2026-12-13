@@ -1,5 +1,11 @@
 # Jaipur Home 3D Model - Change Log
 
+## 13 December 2026 — Keep full history on GitHub, shallow history on the Mac
+
+- Retain local text change/decision/QA/RFI records. Keep the full existing Git commit graph on GitHub; no force push or remote history rewrite.
+- Add a repeatable local storage utility that pushes pending commits, verifies the remote, independently checks a depth-one clone and swaps only local Git metadata. Remove clean, remote-backed older worktrees and the obsolete transfer repository after validation; stop for any unique work or ignored local files.
+- Five disposable-repository checks pass: ordinary checkout, unpublished cleanup in a transfer repository, dirty linked worktree, ignored linked files and unpublished branch. Preparation does not claim that the managed session has replaced its protected original `.git` directory.
+
 ## 13 December 2026 — Keep only the maintained model and its dependencies
 
 - Removed old concepts, generated renders/realistic images, draft and duplicate packages, ZIPs/transfer bundles, superseded drawing exports, stale gallery scripts and cached Blender scenes. Previous tracked artifacts remain in Git history at `895abc1` and earlier.

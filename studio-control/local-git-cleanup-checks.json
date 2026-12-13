@@ -1,0 +1,41 @@
+{
+  "date": "2026-12-13",
+  "mode": "Prepared and tested; actual protected local Git metadata has not been replaced",
+  "tests": [
+    {
+      "case": "ordinary-checkout",
+      "passed": true,
+      "local_commits": 1,
+      "remote_commits": 3,
+      "working_files_preserved": true,
+      "old_worktree_removed": true
+    },
+    {
+      "case": "pending-transfer-commit",
+      "passed": true,
+      "local_commits": 1,
+      "remote_commits": 3,
+      "working_files_preserved": true,
+      "old_worktree_removed": true
+    },
+    {
+      "case": "dirty-linked-worktree",
+      "passed": true,
+      "stopped_before_deletion": true
+    },
+    {
+      "case": "ignored-linked-files",
+      "passed": true,
+      "stopped_before_deletion": true
+    },
+    {
+      "case": "unpublished-branch",
+      "passed": true,
+      "stopped_before_deletion": true
+    }
+  ],
+  "remote_history_rewrite": false,
+  "current_model_working_files_modified": false,
+  "test_tool": "studio-control/scripts/slim_local_git.py",
+  "execution_hold": "Run from ordinary Mac Terminal: the managed session cannot write the original .git directory."
+}
