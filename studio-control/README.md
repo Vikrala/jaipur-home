@@ -23,3 +23,7 @@ The single maintained working model is `output/jaipur-home/`. `studio-control/` 
 ## Safety boundary
 
 This layer is for interior-design coordination. It cannot certify structure, approvals, electrical loads, fire/life safety, waterproofing systems, lift work, HVAC engineering, drainage capacity, or MEP design. Those requirements become RFIs or professional/vendor sign-off dependencies.
+
+## Model storage
+
+`storage-policy.json` defines the current model inputs and generated caches. The 13 December 2026 cleanup removes old imagery/packages from the working tree; historical QA/decision/changelog references remain provenance in their Git revisions. `artifact-manifest.json` lists only existing active files. Generate renders from the current model instead of maintaining a preview archive.

@@ -88,7 +88,7 @@
     "zone": "Master bathroom wall and floor finishes, silver fittings",
     "checks": "output/jaipur-home/model/master-bath-set6-checks.json",
     "preservation_checks": "output/jaipur-home/model/master-bath-set6-preservation-checks.json: 2,679 other named-node geometry/transform signatures preserved",
-    "visual_confirmation": "Actual-model captures: bath-master-set6-entry.png, bath-master-set6-vanity.png and bath-master-set6-washing-niche.png",
+    "visual_confirmation": "Previous actual-model captures archived in Git; generate current views from the maintained walkthrough on demand.",
     "specialists_activated": 0,
     "site_holds": [
       "RFI-004",
@@ -107,37 +107,30 @@
     "git_status": "Committed in current Git revision"
   },
   "latest_visualisation_update": {
-    "date": "2026-12-09",
-    "status": "complete for kitchen; common-bathroom Blender still is stale after 10 December shower-screen removal",
-    "mode": "Blender kitchen visualisation; house geometry unchanged by rendering",
-    "source_design": "D-051/D-052 with QA corrections",
+    "date": "2026-12-13",
+    "status": "Generated caches removed; regenerate from the current GLB on demand.",
+    "source_glb_sha256": "0e808a13deeafe58af987011226144bfa15a0c64263a6d8b17edf53d73f41649",
     "geometry_changed": false,
-    "source_glb_sha256": "8e2b805cbb9de9d6df02dfebcbed49698f2bec85514f6c2b945837058eb1906f",
-    "blender_model": "output/jaipur-home/model/jaipur-home.blend",
-    "image_index": "output/jaipur-home/renders/BLENDER-KITCHEN-IMAGES.md",
-    "contact_sheet": "output/jaipur-home/renders/blender-kitchen-contact-sheet.jpg",
-    "image_count": 10,
-    "image_size_px": [
-      1440,
-      960
-    ],
-    "angle_count": 5,
-    "camera_count": 21,
-    "packed_images": 64,
-    "rendering": "Blender 5.2.4 LTS / Cycles CPU / AgX / 32 samples",
-    "checks": [
-      "output/jaipur-home/model/blender-scene-checks.json",
-      "output/jaipur-home/model/blender-render-checks.json",
-      "output/jaipur-home/model/blender-kitchen-image-checks.json"
-    ],
-    "other_room_stills": "D-050 render set, 30 November 2026",
-    "specialists_activated": 0,
+    "workflow": "output/jaipur-home/model/BLENDER-WORKFLOW.md",
+    "render_tools": "output/jaipur-home/model/build-tools",
     "site_holds": [
+      "RFI-004",
+      "RFI-005",
+      "RFI-013",
       "RFI-014",
       "RFI-022",
       "RFI-023",
       "RFI-024"
     ],
-    "limitations": "Illustrative daylight direction, fixture output and product appearance; E-05, R1 layout and furnished plan still need kitchen regeneration. No construction or photometric approval."
+    "limitations": "No cached render scene is current. Illustrative material/lighting appearance; existing site/vendor/professional holds unchanged."
+  },
+  "storage_cleanup": {
+    "date": "2026-12-13",
+    "policy": "studio-control/storage-policy.json",
+    "checks": "output/jaipur-home/model/storage-cleanup-checks.json",
+    "geometry_changed": false,
+    "materials_changed": false,
+    "archived_reference_commit": "895abc15cd6c3e25acbe7935c2b3d9e640b0b013",
+    "specialists_activated": 0
   }
 }

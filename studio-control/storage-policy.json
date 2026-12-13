@@ -1,0 +1,26 @@
+{
+  "schema_version": "1.0",
+  "updated_at": "2026-12-13",
+  "user_authorisation": "Simplify project storage; remove old unnecessary images/files and anything not contributing to the 3D model.",
+  "maintained_model": "output/jaipur-home",
+  "retain": [
+    "Current GLB and standalone walkthrough",
+    "Editable scene, template, traced plan, runtime libraries and licences",
+    "Active texture data and original swatches",
+    "Controlling architect PDF, approved kitchen PPT and selected material/furniture references",
+    "Build, export, render and focused geometry/control-check tools",
+    "Compact current decisions, open RFIs, source manifest and historical text QA records needed for design continuity"
+  ],
+  "generated_on_demand": [
+    "renders",
+    "concept comparisons",
+    "native Blender scene and rolling backup",
+    "distribution ZIPs",
+    "transfer Git bundles"
+  ],
+  "historical_artifacts": "Retrieve removed tracked files from Git 895abc15cd6c3e25acbe7935c2b3d9e640b0b013 or earlier. Historical changelog/QA/decision references describe those versions, not active local deliverables.",
+  "history_policy": "No rewrite or deletion of Git commit history. Removing working files does not shrink historical Git objects.",
+  "geometry_changed": false,
+  "materials_changed": false,
+  "check_record": "output/jaipur-home/model/storage-cleanup-checks.json"
+}

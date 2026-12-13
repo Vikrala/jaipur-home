@@ -1,29 +1,21 @@
-# Jaipur Home — first-floor 3D model
+# Jaipur Home — current 3D model
 
-This private repository tracks one maintained first-floor interior model for the Jaipur home. Git commits record model and documentation changes; the architect layout and site measurements govern construction decisions.
+Open the [offline walkthrough](output/jaipur-home/walkthrough.html) to explore the current first-floor home, change views and lighting, and operate the storage controls. Download the file to run it locally; GitHub displays its source. The [GLB](output/jaipur-home/model/jaipur-first-floor.glb) is the static 3D scene in metres.
 
-## Open the model
+The editable model lives only in `output/jaipur-home/`. [Model notes](output/jaipur-home/README.md), [current handoff](docs/PROJECT_HANDOFF.md), [design state](docs/LATEST_COMPLETE_HOUSE_DESIGN.json) and [open RFIs](studio-control/rfis.json) carry the design context. The [architect layout](output/jaipur-home/architect-layout.pdf) and traced geometry govern constructed dimensions; later approved decisions are recorded in the decision log.
 
-1. Download or clone the repository.
-2. Open [the standalone walkthrough](output/jaipur-home/walkthrough.html) locally in a modern desktop browser. It works offline and has room views, walking controls, daylight/evening lighting and a GLB download button.
-3. For a static 3D file, use [jaipur-first-floor.glb](output/jaipur-home/model/jaipur-first-floor.glb). The walkthrough contains the interactive door and puja controls; the GLB is a static scene.
+## Rebuild
 
-GitHub shows the walkthrough as a file. Download it to run the interactive viewer.
+Edit `output/jaipur-home/model/interior.js` and run:
 
-## Current model
+```sh
+python3 build_walkthrough.py
+```
 
-- The kitchen–living storage ledge (`R-019`) sits back near the sofa, meets the west wall, and has kitchen-facing drawers. Its model dimensions are about 1,067 × 600 mm with a 762 mm top; site fit and joinery details remain to be checked.
-- Both kitchen worktop runs show the client's black-and-copper granite **under consideration** (`R-020`). The [site photo](output/jaipur-home/kitchen-granite-reference.jpg) is the reference; the rendered pattern is an approximation, not a final slab selection. Other granite in the house is unchanged.
-- The architect-traced walls, openings, columns, shafts and 10 ft model ceiling remain in place.
+The builder includes the current floor and both bathroom tile textures. Geometry or material changes also require a fresh GLB export from the walkthrough's **Download model** control and focused checks. `build_geometry.py` records the architect trace; do not use it to override later approved opening or layout corrections without reviewing the current geometry.
 
-Read the [model notes](output/jaipur-home/README.md), [change log](output/jaipur-home/CHANGELOG.md) and [project handoff](docs/PROJECT_HANDOFF.md) for design context and outstanding checks.
+## Storage
 
-![Current kitchen worktops in the walkthrough](output/jaipur-home/renders/current-kitchen-granite.png)
+Keep the current source, runtime libraries, texture inputs, standalone walkthrough, GLB, controlling design references and compact coordination/check records. Generated renders, native Blender caches, concepts, old packages, ZIPs and Git transfer bundles are excluded. Generate previews on demand from the current model; previous deliverables remain in Git history. The [storage policy](studio-control/storage-policy.json) documents the retained scope.
 
-![Current kitchen–living ledge in the walkthrough](output/jaipur-home/renders/current-kitchen-living-ledge.png)
-
-## Editing
-
-The editable scene is [model/interior.js](output/jaipur-home/model/interior.js), with material generation in [model/realism.js](output/jaipur-home/model/realism.js) and baked textures in `model/textures-baked.js`. Run `python3 build_walkthrough.py` after changing source files. Update the checked-in GLB when geometry or materials change, run focused checks, and commit the model, outputs and documentation together.
-
-This is a visual coordination model. Verify finished dimensions, stone slab and fabrication details, structure, services and approvals with the relevant site team before execution.
+The model is for visual coordination. Site measurements, vendor details, structure, services, waterproofing and statutory approvals remain subject to their recorded professional/site checks.

@@ -1,5 +1,12 @@
 # Jaipur Home 3D Model - Change Log
 
+## 13 December 2026 — Keep only the maintained model and its dependencies
+
+- Removed old concepts, generated renders/realistic images, draft and duplicate packages, ZIPs/transfer bundles, superseded drawing exports, stale gallery scripts and cached Blender scenes. Previous tracked artifacts remain in Git history at `895abc1` and earlier.
+- Retained current walkthrough/GLB, editable scene, all active texture inputs, runtime libraries, architect/PPT sources, selected material/furniture references, build/check tools and compact coordination records. The 22 protected model/source/material files retain identical SHA-256 hashes.
+- Replaced the old gallery with links to the current model; consolidated active handoff/model notes; removed missing artifacts from the active manifest. Corrected the root walkthrough command to delegate to the maintained builder, including current floor/common/master tile data.
+- Added storage exclusions for regenerated images, draft packages, transfer bundles and Blender caches. Geometry, materials, interaction, approved decisions and all site/professional holds are unchanged.
+
 ## 13 December 2026 — Master bathroom: Set 6 Option 1 selected
 
 - Applied the client's selected Set 6 layout directly to the maintained model. A dark brown/amber 610 × 1,220 mm portrait focus tile covers the full long shower/vanity wall and concealed cistern face; pale beige tile covers the other walls, washing niche and floor. Removed the old green shower mosaic and octagon floor, while retaining the open shower, linear drain, WC, washer, mirror, window, geyser and room geometry. Silver shower, basin, WC and accessory hardware follows the client's washroom direction. Embedded two derived visual swatches in the standalone walkthrough and rebuilt the full GLB. Actual-model [entry](renders/bath-master-set6-entry.png), [vanity](renders/bath-master-set6-vanity.png) and [washing-niche](renders/bath-master-set6-washing-niche.png) views, [browser audit](model/master-bath-set6-checks.json) and [GLB preservation check](model/master-bath-set6-preservation-checks.json) document the change. Delivered sample, wet grip, waterproofing, floor falls, drain and wet-area services remain under RFI-004/005/013.

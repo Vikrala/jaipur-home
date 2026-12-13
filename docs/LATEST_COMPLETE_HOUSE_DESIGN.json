@@ -9,10 +9,9 @@
   },
   "authority_order": [
     "output/jaipur-home/architect-layout.pdf and output/jaipur-home/model/plan-geometry.json",
-    "Current output/jaipur-home model, README, CHANGELOG and Git history",
-    "Kitchen-editable-layout-vivek.pptx and output/jaipur-home/renders/approved-kitchen-reference.png",
-    "output/hall-concepts/final-selection/final-specification.md, unless a later current-model changelog entry supersedes it",
-    "Historical output/jaipur-home-v2 through output/jaipur-home-v7 folders only for provenance"
+    "Current output/jaipur-home model, README, CHANGELOG and docs/PROJECT_HANDOFF.md",
+    "Approved source references and latest compatible decisions in studio-control/decision-log.json",
+    "Historical concepts, imagery and older versions in Git only; not current layout authority"
   ],
   "project_brief": {
     "location_assumption": "Jaipur, Rajasthan; exact orientation/site exposure was not recorded",
@@ -45,7 +44,7 @@
     ]
   },
   "model_and_drawing": {
-    "layout_source": "Suresh Ji F_F OP-1 Interior Layout.pdf, revised by the architect on 2026-10-14 and held as architect-layout.pdf (original archived as architect-layout-2026-09-10-superseded.pdf)",
+    "layout_source": "Architect OP-1 Interior Layout, revised 14 October 2026, retained as output/jaipur-home/architect-layout.pdf. Earlier versions are in Git history.",
     "layout_source_date": "2026-10-14 (revision of the 2026-09-10 original)",
     "plot_model_envelope_ft": [
       27,
@@ -145,7 +144,7 @@
       "status": "approved visual/cabinet direction; site and appliance fit still required",
       "controlling_sources": [
         "Kitchen-editable-layout-vivek.pptx",
-        "output/jaipur-home/renders/approved-kitchen-reference.png"
+        "git:895abc15cd6c3e25acbe7935c2b3d9e640b0b013:output/jaipur-home/renders/approved-kitchen-reference.png"
       ],
       "base_cabinet_logic": [
         "two light drawer stacks",
@@ -557,38 +556,22 @@
       ]
     },
     "blender_visualisation": {
-      "date": "2026-12-09",
-      "status": "complete",
-      "mode": "Blender kitchen visualisation; house geometry unchanged by rendering",
-      "source_design": "D-051/D-052 with QA corrections",
+      "date": "2026-12-13",
+      "status": "Generated caches removed; regenerate from the current GLB on demand.",
+      "source_glb_sha256": "0e808a13deeafe58af987011226144bfa15a0c64263a6d8b17edf53d73f41649",
       "geometry_changed": false,
-      "source_glb_sha256": "8e2b805cbb9de9d6df02dfebcbed49698f2bec85514f6c2b945837058eb1906f",
-      "blender_model": "output/jaipur-home/model/jaipur-home.blend",
-      "image_index": "output/jaipur-home/renders/BLENDER-KITCHEN-IMAGES.md",
-      "contact_sheet": "output/jaipur-home/renders/blender-kitchen-contact-sheet.jpg",
-      "image_count": 10,
-      "image_size_px": [
-        1440,
-        960
-      ],
-      "angle_count": 5,
-      "camera_count": 21,
-      "packed_images": 64,
-      "rendering": "Blender 5.2.4 LTS / Cycles CPU / AgX / 32 samples",
-      "checks": [
-        "output/jaipur-home/model/blender-scene-checks.json",
-        "output/jaipur-home/model/blender-render-checks.json",
-        "output/jaipur-home/model/blender-kitchen-image-checks.json"
-      ],
-      "other_room_stills": "D-050 render set, 30 November 2026",
-      "specialists_activated": 0,
+      "workflow": "output/jaipur-home/model/BLENDER-WORKFLOW.md",
+      "render_tools": "output/jaipur-home/model/build-tools",
       "site_holds": [
+        "RFI-004",
+        "RFI-005",
+        "RFI-013",
         "RFI-014",
         "RFI-022",
         "RFI-023",
         "RFI-024"
       ],
-      "limitations": "Illustrative daylight direction, fixture output and product appearance; E-05, R1 layout and furnished plan still need kitchen regeneration. No construction or photometric approval."
+      "limitations": "No cached render scene is current. Illustrative material/lighting appearance; existing site/vendor/professional holds unchanged."
     },
     "current_kitchen_checks": {
       "decision": "D-051/D-052 with QA corrections, 9 December 2026",
@@ -750,5 +733,6 @@
       "checks": "output/jaipur-home/model/bedroom-2-ceiling-checks.json",
       "supersedes": "D-042 twin bands, circular centre and four added border downlights"
     }
-  }
+  },
+  "storage_policy": "studio-control/storage-policy.json"
 }

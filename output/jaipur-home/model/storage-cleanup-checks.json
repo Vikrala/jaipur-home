@@ -1,0 +1,92 @@
+{
+  "date": "2026-12-13",
+  "work_mode": "Storage cleanup only",
+  "previous_commit": "895abc15cd6c3e25acbe7935c2b3d9e640b0b013",
+  "passed": true,
+  "failures": [],
+  "geometry_changed": false,
+  "materials_changed": false,
+  "protected_model_files_unchanged": {
+    "output/jaipur-home/walkthrough.html": true,
+    "output/jaipur-home/walkthrough.template.html": true,
+    "output/jaipur-home/architect-layout.pdf": true,
+    "Kitchen-editable-layout-vivek.pptx": true,
+    "output/jaipur-home/model/interior.js": true,
+    "output/jaipur-home/model/common-bath-set4-focus-tile.png": true,
+    "output/jaipur-home/model/textures-baked.js": true,
+    "output/jaipur-home/model/plan-data.js": true,
+    "output/jaipur-home/model/floor-tile-reference.png": true,
+    "output/jaipur-home/model/three.min.js": true,
+    "output/jaipur-home/model/master-bath-set6-focus-tile.png": true,
+    "output/jaipur-home/model/master-bath-set6-data.js": true,
+    "output/jaipur-home/model/common-bath-set4-floor-tile.png": true,
+    "output/jaipur-home/model/realism.js": true,
+    "output/jaipur-home/model/master-bath-set6-overall-tile.png": true,
+    "output/jaipur-home/model/gltf-exporter.js": true,
+    "output/jaipur-home/model/jaipur-first-floor.glb": true,
+    "output/jaipur-home/model/common-bath-set4-wall-tile.png": true,
+    "output/jaipur-home/model/three-postfx.js": true,
+    "output/jaipur-home/model/floor-tile-data.js": true,
+    "output/jaipur-home/model/kitchen-matka-reference.png": true,
+    "output/jaipur-home/model/common-bath-set4-data.js": true
+  },
+  "walkthrough_rebuild_byte_identical": true,
+  "offline_script_dependencies": [
+    "three.min.js",
+    "three-postfx.js",
+    "gltf-exporter.js",
+    "plan-data.js",
+    "textures-baked.js",
+    "realism.js",
+    "floor-tile-data.js",
+    "common-bath-set4-data.js",
+    "master-bath-set6-data.js",
+    "interior.js"
+  ],
+  "source_texture_matches": {
+    "common-bath-set4-focus-tile.png": true,
+    "common-bath-set4-wall-tile.png": true,
+    "common-bath-set4-floor-tile.png": true,
+    "master-bath-set6-focus-tile.png": true,
+    "master-bath-set6-overall-tile.png": true,
+    "floor-tile-reference.png": true
+  },
+  "glb": {
+    "bytes": 36030888,
+    "nodes": 2851,
+    "meshes": 1879,
+    "images": 68,
+    "external_file_dependencies": false,
+    "all_buffer_views_in_bounds": true
+  },
+  "viewer_links_checked": [
+    "output/jaipur-home/../../docs/PROJECT_HANDOFF.md",
+    "output/jaipur-home/../../studio-control/rfis.json",
+    "output/jaipur-home/README.md",
+    "output/jaipur-home/architect-layout.pdf",
+    "output/jaipur-home/index.html",
+    "output/jaipur-home/model/jaipur-first-floor.glb",
+    "output/jaipur-home/walkthrough.html"
+  ],
+  "navigation_and_controls": {
+    "passed": true,
+    "room_options": 15,
+    "views": 59,
+    "routes_checked": 59,
+    "real_handler_checks": [
+      "Bedroom3 wardrobe and loft toggles twice",
+      "All3 dressing toggles twice",
+      "Counter chairs/storage interlock"
+    ]
+  },
+  "removed_working_files": 495,
+  "removed_working_bytes": 907738765,
+  "before_working_bytes": 1015671355,
+  "removed_tracked_artifacts_recoverable_from_git": true,
+  "git_history_rewritten": false,
+  "limitations": [
+    "No live WebGL/browser or new render was necessary for unchanged model bytes.",
+    "Existing site/vendor/professional holds are unchanged.",
+    "Original checkout Git metadata remains read-only in this session; changes use the transfer Git repository."
+  ]
+}

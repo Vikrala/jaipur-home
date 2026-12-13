@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "generated_for": "MASTER-BATH-SET6-OPTION1-2026-12-13",
+  "generated_for": "MODEL-STORAGE-CLEANUP-2026-12-13",
   "hash_algorithm": "sha256",
   "artifacts": [
     {
@@ -15,14 +15,14 @@
       "path": "docs/PROJECT_HANDOFF.md",
       "role": "Human-readable approved design continuity",
       "authority_rank": 2,
-      "sha256": "835932aa7a3f0549df3a11d8e8f839d284d4bec0ca1bf40bf625cecedbd46db9"
+      "sha256": "230e6f278c3ef06c6417c6ecf754fec02e73cbb6234233f8dfdcce0dc545e5f1"
     },
     {
       "id": "design-state",
       "path": "docs/LATEST_COMPLETE_HOUSE_DESIGN.json",
       "role": "Structured approved design context",
       "authority_rank": 2,
-      "sha256": "610918d3305df6a1de8b22170debc08c7f4d011e13b509280ff1f8fb0d269bd1"
+      "sha256": "700f4be33169c887bcd5067c55119ace60c97a03ff65cdde8d3a708164307729"
     },
     {
       "id": "architect-layout",
@@ -43,14 +43,14 @@
       "path": "output/jaipur-home/README.md",
       "role": "Current maintained-model summary",
       "authority_rank": 2,
-      "sha256": "a0b183e2f9b587c7cf218bbbc421f6c1c671b4e0b76c30ebccd614fe3ce018b5"
+      "sha256": "7137312fff77e55d4f6d08697103a5c8122d9c877712cd50cf4ac9e5abe0de6d"
     },
     {
       "id": "baseline-changelog",
       "path": "output/jaipur-home/CHANGELOG.md",
       "role": "Dated approved revision history",
       "authority_rank": 2,
-      "sha256": "4af883e178629b5cff94fe57def7bd0fc8f674321c59c902abdf36823c5d997c"
+      "sha256": "7f7f5ef90cfe49d2c1464e0c090363a6c2c0d83412c14052e5ecf75ea5179031"
     },
     {
       "id": "baseline-qa",
@@ -65,20 +65,6 @@
       "role": "Approved kitchen elevation source",
       "authority_rank": 3,
       "sha256": "ab49aa876b11187fbcddc7c3b34a491382e08ca02e4d227153660bb31c848da6"
-    },
-    {
-      "id": "kitchen-reference",
-      "path": "output/jaipur-home/renders/approved-kitchen-reference.png",
-      "role": "Approved kitchen visual reference",
-      "authority_rank": 3,
-      "sha256": "548081a390dd4e0157a5d1f79c36a3032bfa7b76b46e1fd83cb7dbe26b7c910f"
-    },
-    {
-      "id": "hall-puja-selection",
-      "path": "output/hall-concepts/final-selection/final-specification.md",
-      "role": "Approved hall/puja selection; current changelog supersedes conflicts",
-      "authority_rank": 3,
-      "sha256": "99eb7a9e6915b97cc9fcb388a331c20ef0ee81e7209d1860c1156b36a043fffa"
     },
     {
       "id": "model-routing-policy",
@@ -148,7 +134,7 @@
       "path": "output/jaipur-home/index.html",
       "role": "Current maintained model landing page",
       "authority_rank": 2,
-      "sha256": "b81f19ba59412313d23b0e8ef1357d683782e08d33ed2bf515639ebab42e0bdb"
+      "sha256": "b7b103e2f7f4e6156ff57f8ef3fe00914020b32754dada2585a29f9042ed8cd6"
     },
     {
       "id": "floor-tile-source-photo",
@@ -186,13 +172,6 @@
       "sha256": "4cc70d4424e545abeb2b36d61e312283558ca89b5a9e1932991f120e820ab814"
     },
     {
-      "id": "false-ceiling-plan",
-      "path": "output/jaipur-home/renders/false-ceiling-reflected-plan.png",
-      "role": "Current reflected ceiling concept plan for the five client PDF rooms and retained utility zones",
-      "authority_rank": 2,
-      "sha256": "c53fa22e3d9914fb1355822d364156dec9a5b48eec83a0facf0f280b336013f9"
-    },
-    {
       "id": "false-ceiling-checks",
       "path": "output/jaipur-home/model/false-ceiling-checks.json",
       "role": "Static GLB and ceiling-coordinate verification",
@@ -205,13 +184,6 @@
       "role": "Client coffee-table form reference screenshot",
       "authority_rank": 3,
       "sha256": "176766f81e5f10622d3550a6a54de2fc3083916bd8836c3678660d93e8f6730f"
-    },
-    {
-      "id": "living-table-detail",
-      "path": "output/jaipur-home/renders/living-table-detail.png",
-      "role": "Updated living coffee-table detail render",
-      "authority_rank": 2,
-      "sha256": "5e350b2128acc2a178e3930754fc52d2acf0c2f3c10f1b64f2a3113b18ba770e"
     },
     {
       "id": "living-table-checks",
@@ -228,83 +200,6 @@
       "sha256": "fcd395972932b87e31bc1701b3621032637a9ce9d1b8ca0704fb384e838b7928"
     },
     {
-      "id": "living-table-underframe",
-      "path": "output/jaipur-home/renders/living-table-underframe.png",
-      "role": "Four-stool and plus-support inspection view with tabletop temporarily hidden",
-      "authority_rank": 2,
-      "sha256": "d3407916e07870da3a8a8a7a6dfef3627db861a96fb2afbb33b133ed18a6322c"
-    },
-    {
-      "id": "living-without-rug",
-      "path": "output/jaipur-home/renders/living-without-rug.png",
-      "role": "Living floor visualization with walkthrough rug hidden",
-      "authority_rank": 2,
-      "sha256": "95904704f3e6c0f351882e77e0e5df80be8bc339e8daa9cbec5c78ab453362e3"
-    },
-    {
-      "id": "bedroom-2-wardrobe-corner-sketch-2026-11-01",
-      "path": "output/jaipur-home/concepts/bedroom-2-wardrobe-corner-sketch-2026-11-01.png",
-      "role": "Unapproved Bedroom 2 bedside and sliding-wardrobe concept sketch",
-      "authority_rank": 4,
-      "sha256": "15a6d5ded71aa3175b3b90721017d256c8a23d21dc0f1e7d22cf69fb395e6c2c"
-    },
-    {
-      "id": "README",
-      "path": "output/jaipur-home/concepts/README.md",
-      "role": "Bedroom 2 concept sketch status, sources and prompt summary",
-      "authority_rank": 4,
-      "sha256": "0e1494c0073d9d544aaaf7a87a0fdf11dea23d1e619fd89433962a0d7fda1c3a"
-    },
-    {
-      "id": "bedroom-2-wardrobe-corner-sketch-v2",
-      "path": "output/jaipur-home/concepts/bedroom-2-wardrobe-corner-sketch-2026-11-01-v2.png",
-      "role": "Current unapproved Bedroom 2 corner concept sketch with corrected table, mirror and switchboard",
-      "authority_rank": 4,
-      "sha256": "5d34a3a52c3a9be086ba38011d784ebc323fdb9f71dc593dcdff12afaf133c0a"
-    },
-    {
-      "id": "bedroom-2-sliding-wardrobe-loft-sketch",
-      "path": "output/jaipur-home/concepts/bedroom-2-sliding-wardrobe-loft-sketch-2026-11-01.png",
-      "role": "Earlier unapproved Bedroom 2 sliding-wardrobe and top-storage review sketch",
-      "authority_rank": 4,
-      "sha256": "d68aeee58da76b0ed267c7abfda5b0521966f1f5268397be1c2e97771ec37d7a"
-    },
-    {
-      "id": "bedroom-2-sliding-wardrobe-two-bays-sketch",
-      "path": "output/jaipur-home/concepts/bedroom-2-sliding-wardrobe-two-bays-sketch-2026-11-01.png",
-      "role": "Superseded Bedroom 2 four-shutter review sketch",
-      "authority_rank": 4,
-      "sha256": "47f4c2d922ab44887f09841150f01481ac0fc08c86d486be5e304e1f29908cc2"
-    },
-    {
-      "id": "bedroom-2-two-sliding-doors-closed",
-      "path": "output/jaipur-home/concepts/bedroom-2-two-sliding-doors-closed-2026-11-01.png",
-      "role": "Superseded unapproved Bedroom 2 two-shutter wardrobe and loft closed review sketch",
-      "authority_rank": 4,
-      "sha256": "2451cf9f3ed8d8489f2c6eeebe8ed565973fd09bb7ad033fb9e32cd23f2d3822"
-    },
-    {
-      "id": "bedroom-2-two-sliding-doors-right-open",
-      "path": "output/jaipur-home/concepts/bedroom-2-two-sliding-doors-right-open-2026-11-01.png",
-      "role": "Superseded unapproved Bedroom 2 right-bay and upper-storage open review sketch",
-      "authority_rank": 4,
-      "sha256": "5914c06e8ada86103b70dfc8e3e6177c794406cd8644ea2b50c22a25c95136d7"
-    },
-    {
-      "id": "bedroom-2-hinged-loft-closed",
-      "path": "output/jaipur-home/concepts/bedroom-2-hinged-loft-closed-2026-11-01.png",
-      "role": "Client-authorised Bedroom 2 closed design reference, implemented in maintained model",
-      "authority_rank": 3,
-      "sha256": "9e3c116a8ce6fa59252be771edf6c3eab6b2db3043a93f73ee0f1e6536e450e0"
-    },
-    {
-      "id": "bedroom-2-hinged-loft-right-open",
-      "path": "output/jaipur-home/concepts/bedroom-2-hinged-loft-right-open-2026-11-01.png",
-      "role": "Client-authorised Bedroom 2 right-open design reference, implemented in maintained model",
-      "authority_rank": 3,
-      "sha256": "bca42d7b328538a80a0dd742faecb27bca3b96593a9e5f0fe0f401c8d1d63ab2"
-    },
-    {
       "id": "bedroom-2-wardrobe-qa",
       "path": "output/jaipur-home/model/bedroom-2-wardrobe-checks.json",
       "role": "Browser geometry, control and GLB export checks for current Bedroom 2 model",
@@ -319,41 +214,6 @@
       "sha256": "c70a4a0f540808b5eba99808a827bcae59abeda43fb83e5300f54e3d289c04e5"
     },
     {
-      "id": "bedroom-2-wardrobe-closed-render",
-      "path": "output/jaipur-home/renders/bedroom-2-wardrobe-closed.png",
-      "role": "Current Bedroom 2 wardrobe and ceiling closed inspection render",
-      "authority_rank": 2,
-      "sha256": "a321f4f51536d5b785c8d780efbef59222b6b214ef892a73609eb28d9a0955c8"
-    },
-    {
-      "id": "bedroom-2-wardrobe-right-open-render",
-      "path": "output/jaipur-home/renders/bedroom-2-wardrobe-right-open.png",
-      "role": "Current Bedroom 2 right bay and upper storage open inspection render",
-      "authority_rank": 2,
-      "sha256": "9f978cf67b4530025a8a9da68239dc912df831db65c4612c56a19fbf58fd5fe0"
-    },
-    {
-      "id": "bedroom-2-ceiling-render",
-      "path": "output/jaipur-home/renders/bedroom-2-ceiling-and-upper-storage.png",
-      "role": "Current Bedroom 2 false-ceiling and upper-joinery inspection render",
-      "authority_rank": 2,
-      "sha256": "8da82088d26b67191cc3f13c2603c32d215633b83e116272549c8f22840a6cb5"
-    },
-    {
-      "id": "current-overview-render",
-      "path": "output/jaipur-home/renders/overview.png",
-      "role": "Current whole-floor overview after Bedroom 2 joinery revision",
-      "authority_rank": 2,
-      "sha256": "282d17f57c43d68d5bab9b64b9ad1513401e2a3b228c8f274d8406b477ea8a71"
-    },
-    {
-      "id": "current-bedroom-2-render",
-      "path": "output/jaipur-home/renders/bedroom-2.png",
-      "role": "Current Bedroom 2 overall view after approved joinery revision",
-      "authority_rank": 2,
-      "sha256": "37d3a88d70946e292ffeb5b79cffa5b2160f5a7698f5470b19c9d8ef81f664b1"
-    },
-    {
       "id": "decision-log",
       "path": "studio-control/decision-log.json",
       "role": "Current client decisions and approvals",
@@ -365,42 +225,7 @@
       "path": "studio-control/project-state.json",
       "role": "Compact current project state and source pointers",
       "authority_rank": 2,
-      "sha256": "8e653096d1ac04dadc48cc17140bae39053b5f79f5f07573fc67cb30853cd4fa"
-    },
-    {
-      "id": "drawing-room-ceiling",
-      "path": "output/jaipur-home/renders/drawing-room-ceiling.png",
-      "role": "Current ceiling design source, documentation or preview",
-      "authority_rank": 2,
-      "sha256": "3565a246d7e0412685bc9c5f894ccf1f287614e5c316cd0eb03f0489cf5bfbe2"
-    },
-    {
-      "id": "master-ceiling",
-      "path": "output/jaipur-home/renders/master-ceiling.png",
-      "role": "Current ceiling design source, documentation or preview",
-      "authority_rank": 2,
-      "sha256": "b83ab029af0965ff074612aaa019dd62290288225f0cb6d45d8b37f19351202a"
-    },
-    {
-      "id": "bedroom-2-wave-ceiling",
-      "path": "output/jaipur-home/renders/bedroom-2-wave-ceiling.png",
-      "role": "Current Bedroom2 twin curved ceiling/fan concept; legacy filename retained",
-      "authority_rank": 2,
-      "sha256": "73b1b4012a1af303fa6ac4b5f2f529f55b4059cbdba349fe851b0cc66f5d92e3"
-    },
-    {
-      "id": "bedroom-3-ceiling",
-      "path": "output/jaipur-home/renders/bedroom-3-ceiling.png",
-      "role": "Current ceiling design source, documentation or preview",
-      "authority_rank": 2,
-      "sha256": "bf58ae9127d38b668eb860e6f659c3065167bcd3ac1735f54e2539827371add1"
-    },
-    {
-      "id": "kitchen-ceiling",
-      "path": "output/jaipur-home/renders/kitchen-ceiling.png",
-      "role": "Current ceiling design source, documentation or preview",
-      "authority_rank": 2,
-      "sha256": "9c9eb23f677c961176d3db1c67923227a482b731bbd5082ceb35fa682889c0a9"
+      "sha256": "2a6e62c98332c31e44aeef6423b676599656530eddd03cfa86e1aaaf4188d2e4"
     },
     {
       "id": "export_ceilings_offline",
@@ -445,95 +270,11 @@
       "sha256": "88b7dc35e889939b416d2f55833eda8ff2dd7682351be858f9c535cfbf8a6433"
     },
     {
-      "id": "master-render",
-      "path": "output/jaipur-home/renders/master.png",
-      "role": "Master bedroom view",
-      "authority_rank": 3,
-      "sha256": "f490706aa22d5ce8eb369da88499734956b52d5306952d77a7c5e96086b8d70e"
-    },
-    {
-      "id": "master-reverse-render",
-      "path": "output/jaipur-home/renders/master-reverse.png",
-      "role": "Master wardrobe wall view",
-      "authority_rank": 3,
-      "sha256": "de53ec611a6bfcc8375a92882467c94ae0a0c3465ddf2985790bf754b3deae81"
-    },
-    {
-      "id": "master-d1-render",
-      "path": "output/jaipur-home/renders/master-d1.png",
-      "role": "Master shaft door D1 view",
-      "authority_rank": 3,
-      "sha256": "08dc1ecfaf3823980d781f23d65ac9117ed9285fc6a0321c95c9cb537d1f3cc7"
-    },
-    {
-      "id": "master-wardrobe-open-render",
-      "path": "output/jaipur-home/renders/master-wardrobe-open.png",
-      "role": "Master wardrobes with bi-fold, loft and sliding doors open",
-      "authority_rank": 3,
-      "sha256": "c55cdc6e9a6f277edc63364945ae5110e23fd6355ecebaf644cefa4b4f778660"
-    },
-    {
-      "id": "master-sketch-v2",
-      "path": "output/jaipur-home/concepts/master-bedroom-three-wardrobe-sketch-2026-11-28-v2.png",
-      "role": "Client-approved master bedroom sketch rev 2",
-      "authority_rank": 3,
-      "sha256": "9381f9aadf8247dca1f8701421efc96c963f2ab678f713e307f7e009e8dd85ae"
-    },
-    {
-      "id": "master-sketch-v1",
-      "path": "output/jaipur-home/concepts/master-bedroom-three-wardrobe-sketch-2026-11-28.png",
-      "role": "Superseded master bedroom sketch v1",
-      "authority_rank": 3,
-      "sha256": "e86a631fad9916ef5c779c99dec8145c0811895bccc0a8a8012f2eb9ae38b5ae"
-    },
-    {
-      "id": "master-hinged-swing-check",
-      "path": "output/jaipur-home/concepts/master-bedroom-hinged-door-swing-check-2026-11-28.png",
-      "role": "Hinged-door swing check that led to bi-folds",
-      "authority_rank": 3,
-      "sha256": "22d2fd744cfed179dd88ad771390c6d028d86fe91334b7322f17731209da33c2"
-    },
-    {
       "id": "qa-record-master",
       "path": "studio-control/qa/QA-MASTER-2026-11-28/qa-record.json",
       "role": "Independent QA record for the master bedroom update",
       "authority_rank": 3,
       "sha256": "c54c1cf3b5661d2e24b36187b182d5d2d063176cb9248ac44ad0da5a11a5c6ed"
-    },
-    {
-      "id": "master-door-render",
-      "path": "output/jaipur-home/renders/master-door.png",
-      "role": "Master bedroom straight view in through the room gate",
-      "authority_rank": 3,
-      "sha256": "dc9e380aecfc377fc747890b7e959ebfd8d7d83d94d1f0580d5836d64c2656b4"
-    },
-    {
-      "id": "master-plan-rev3",
-      "path": "output/jaipur-home/concepts/master-bedroom-plan-rev3-2026-11-28.png",
-      "role": "Master bedroom revision 3 plan as built",
-      "authority_rank": 3,
-      "sha256": "2a1b908803212936392af2fc5127d747adbdb2099726cc8b518a011ffbe330a0"
-    },
-    {
-      "id": "master-corner-wardrobe-render",
-      "path": "output/jaipur-home/renders/master-corner-wardrobe.png",
-      "role": "Master shaft-side corner wardrobe",
-      "authority_rank": 3,
-      "sha256": "510c49b2736562b4f4a361e3cad75b3dd4569709b9101a77b69ae8c8c74365fd"
-    },
-    {
-      "id": "master-corner-wardrobe-open-render",
-      "path": "output/jaipur-home/renders/master-corner-wardrobe-open.png",
-      "role": "Master corner wardrobe doors and loft open",
-      "authority_rank": 3,
-      "sha256": "ac5654e80285b1c6d38101ac01ac1c9e49fd9cc3d7925df324cb3e893ef12825"
-    },
-    {
-      "id": "master-mirror-render",
-      "path": "output/jaipur-home/renders/master-mirror.png",
-      "role": "Master curved dressing mirror storage, continuous lower arc and aligned loft",
-      "authority_rank": 3,
-      "sha256": "2c254f4bd07bc606d9749a6500491bdf40c117f248efdc1e90d60aa3e1c9b65b"
     },
     {
       "id": "coordination-corrections-checks",
@@ -585,13 +326,6 @@
       "sha256": "dddc0f5d87f86b86719eb2959a2b612ad214c9d080494c27cce94acc7c83542c"
     },
     {
-      "id": "master-entry-switch-render",
-      "path": "output/jaipur-home/renders/master-entry-switch.png",
-      "role": "Current master wall-mounted entry controls inspection view",
-      "authority_rank": 2,
-      "sha256": "2e94a33a69002375e1e480e2b137819cde9540efac269192e625b6955d167736"
-    },
-    {
       "id": "bedroom3-joinery-checks",
       "path": "output/jaipur-home/model/bedroom-3-joinery-checks.json",
       "role": "Current exact source/GLB and table fold/control checks",
@@ -627,34 +361,6 @@
       "sha256": "f0bcdf70c3e3e42a51907134ffd9cd1ecd240c45c5ee945d426f5b50a87048f8"
     },
     {
-      "id": "bedroom-3-storage",
-      "path": "output/jaipur-home/renders/bedroom-3-storage.png",
-      "role": "Current Bedroom3 software inspection view",
-      "authority_rank": 2,
-      "sha256": "48c5de39755f4c0d3307c1f1f2769ed7fccc533e67809707fdd48b50df8003f2"
-    },
-    {
-      "id": "bedroom-3-lofts-open",
-      "path": "output/jaipur-home/renders/bedroom-3-lofts-open.png",
-      "role": "Current Bedroom3 software inspection view",
-      "authority_rank": 2,
-      "sha256": "780edcf3a4f7ceb980446fdfdd40981c0773a457ebd47fa2f6ab66c7fca0b88f"
-    },
-    {
-      "id": "bedroom-3-iron-open",
-      "path": "output/jaipur-home/renders/bedroom-3-iron-open.png",
-      "role": "Current Bedroom3 software inspection view",
-      "authority_rank": 2,
-      "sha256": "dc1c4558c7ec3596f94e023ef50b16b67472c27fabdef23736688d4cdae7693a"
-    },
-    {
-      "id": "bedroom-3-iron-folded",
-      "path": "output/jaipur-home/renders/bedroom-3-iron-folded.png",
-      "role": "Current Bedroom3 software inspection view",
-      "authority_rank": 2,
-      "sha256": "d63c5eaee7288984a12f5c83eb7dfddbd0c2228c2fc02d1768659a0c5fe32875"
-    },
-    {
       "id": "d033-output-jaipur-home-model-bedroom-3-preservation-checks-json",
       "path": "output/jaipur-home/model/bedroom-3-preservation-checks.json",
       "role": "D-033 approved model, implementation, coordination evidence or project record",
@@ -667,34 +373,6 @@
       "role": "D-033 approved model, implementation, coordination evidence or project record",
       "authority_rank": 3,
       "sha256": "4b5fc5d99c5226fc0a215458eef878f9dc805e371cdd0e695c98fce30c177884"
-    },
-    {
-      "id": "d033-output-jaipur-home-renders-bedroom-3-iron-closed-png",
-      "path": "output/jaipur-home/renders/bedroom-3-iron-closed.png",
-      "role": "D-033 approved model, implementation, coordination evidence or project record",
-      "authority_rank": 3,
-      "sha256": "483262d8199756e608f9e46a7543d5a91e3ccc3259e8595f3f2815cc1a400946"
-    },
-    {
-      "id": "d033-output-jaipur-home-renders-bedroom-3-mirror-png",
-      "path": "output/jaipur-home/renders/bedroom-3-mirror.png",
-      "role": "D-033 approved model, implementation, coordination evidence or project record",
-      "authority_rank": 3,
-      "sha256": "9d5042ae325c9033d7214579abb84e8f9145d030926fe88f543a1ca295995f41"
-    },
-    {
-      "id": "d033-output-jaipur-home-renders-bedroom-3-wardrobes-open-png",
-      "path": "output/jaipur-home/renders/bedroom-3-wardrobes-open.png",
-      "role": "D-033 approved model, implementation, coordination evidence or project record",
-      "authority_rank": 3,
-      "sha256": "1bf11c7db277281f280cac76e15549099829c70f17512315410b115caa4a49b5"
-    },
-    {
-      "id": "d033-output-jaipur-home-renders-bedroom-3-png",
-      "path": "output/jaipur-home/renders/bedroom-3.png",
-      "role": "D-033 approved model, implementation, coordination evidence or project record",
-      "authority_rank": 3,
-      "sha256": "a06f3da675ad8ba808af58306f31910120c451924cc6810d257bac5e756f942b"
     },
     {
       "id": "d033-studio-control-qa-QA-B3-MECHANISMS-2026-11-29-ceiling-and-services-checks-json",
@@ -793,41 +471,6 @@
       "role": "D-036 maintained model, source-derived visual/check or delivery record",
       "authority_rank": 2,
       "sha256": "8a0bd119defe179cf5da90102dce5e6e53ce27a37ef308a53b55ad723eff3db4"
-    },
-    {
-      "id": "d036-output-jaipur-home-renders-living-counter-kitchen-png",
-      "path": "output/jaipur-home/renders/living-counter-kitchen.png",
-      "role": "D-036 maintained model, source-derived visual/check or delivery record",
-      "authority_rank": 2,
-      "sha256": "6b03a63a34347b19a1a31a168565cd6a720f4c41c95f8571f8c14dc9786e3f6a"
-    },
-    {
-      "id": "d036-output-jaipur-home-renders-living-counter-rounded-end-png",
-      "path": "output/jaipur-home/renders/living-counter-rounded-end.png",
-      "role": "D-036 maintained model, source-derived visual/check or delivery record",
-      "authority_rank": 2,
-      "sha256": "bf2a7f5ab828672d5cc488a6e709cb4470f3e4b30d60f36f40e494abd8f73cd7"
-    },
-    {
-      "id": "d036-output-jaipur-home-renders-living-counter-storage-open-png",
-      "path": "output/jaipur-home/renders/living-counter-storage-open.png",
-      "role": "D-036 maintained model, source-derived visual/check or delivery record",
-      "authority_rank": 2,
-      "sha256": "62ec8cf32252a0c1dcca3072437724fae597d56b6b1ae53c837aa4c6e92224a4"
-    },
-    {
-      "id": "d036-output-jaipur-home-renders-living-counter-ceiling-png",
-      "path": "output/jaipur-home/renders/living-counter-ceiling.png",
-      "role": "D-036 maintained model, source-derived visual/check or delivery record",
-      "authority_rank": 2,
-      "sha256": "d2b0a84f033bfeb247a347aec1f37de8c9395d75ae64865a68ecd60fd9198258"
-    },
-    {
-      "id": "d036-output-jaipur-home-renders-living-counter-png",
-      "path": "output/jaipur-home/renders/living-counter.png",
-      "role": "D-036 maintained model, source-derived visual/check or delivery record",
-      "authority_rank": 2,
-      "sha256": "470f14e79f8bfe8a9e0920e6af494320311eb9a2882460f1b85053f8c6cd308b"
     },
     {
       "id": "d036-output-jaipur-home-model-living-counter-checks-json",
@@ -1068,48 +711,6 @@
       "sha256": "ba056022079cd43fae54a16aa3fd44a1bec88de58bde82e7f1dd63ebeb6b49fa"
     },
     {
-      "id": "master-mirror-open.png-D039-D040",
-      "path": "output/jaipur-home/renders/master-mirror-open.png",
-      "role": "Current D039 dressing / D040 stair artifact or compatible rebuild/check tool",
-      "authority_rank": 2,
-      "sha256": "355c1fe079384051019ddb70403fcbde4ce6183cfa7ce468b33d62b3e2d52ca1"
-    },
-    {
-      "id": "master-dressing-loft-open.png-D039-D040",
-      "path": "output/jaipur-home/renders/master-dressing-loft-open.png",
-      "role": "Current D039 dressing / D040 stair artifact or compatible rebuild/check tool",
-      "authority_rank": 2,
-      "sha256": "2f2b231bcf5fadd465a7482ea0748c43ae706c688c919fc0c90038c6e753ea58"
-    },
-    {
-      "id": "master-wardrobe-south-open.png-D039-D040",
-      "path": "output/jaipur-home/renders/master-wardrobe-south-open.png",
-      "role": "Current D039 dressing / D040 stair artifact or compatible rebuild/check tool",
-      "authority_rank": 2,
-      "sha256": "221f44413b567347c2e9ec053a0f9335c6774e3f1521fb23d4a09f422b73c8bf"
-    },
-    {
-      "id": "lobby.png-D039-D040",
-      "path": "output/jaipur-home/renders/lobby.png",
-      "role": "Current D039 dressing / D040 stair artifact or compatible rebuild/check tool",
-      "authority_rank": 2,
-      "sha256": "952d25d8ab0597d554263cc72e7f5f5a3fbe010bdc12283aa72d60043bd6839c"
-    },
-    {
-      "id": "stairs.png-D039-D040",
-      "path": "output/jaipur-home/renders/stairs.png",
-      "role": "Current D039 dressing / D040 stair artifact or compatible rebuild/check tool",
-      "authority_rank": 2,
-      "sha256": "0d5c7152759912daf8651d4d161ef1fe99105426db03f857f5d88cbcbd518349"
-    },
-    {
-      "id": "stairs-arriving.png-D039-D040",
-      "path": "output/jaipur-home/renders/stairs-arriving.png",
-      "role": "Current D039 dressing / D040 stair artifact or compatible rebuild/check tool",
-      "authority_rank": 2,
-      "sha256": "09cc978a86f161641d2392e59750ebffb6f8267a7965c75cf0db16da1f882960"
-    },
-    {
       "id": "walkthrough-ui-checks.json-D041",
       "path": "output/jaipur-home/model/walkthrough-ui-checks.json",
       "role": "Walkthrough interface/navigation and control-handler checks",
@@ -1180,13 +781,6 @@
       "sha256": "7e0cf3caa4e2775afdabd771b5e63f0e2b94bd01e950ca40fabd7e2ccded44f0"
     },
     {
-      "id": "bedroom-2-ceiling.png-D043",
-      "path": "output/jaipur-home/renders/bedroom-2-ceiling.png",
-      "role": "Current D-043 Bedroom 2 reference-contour model, view or verification tool",
-      "authority_rank": 2,
-      "sha256": "b7fbb7784e7c1eef50cf7ed645bc35c4c3fa44d0bf19b52d6164b203b5004ac9"
-    },
-    {
       "id": "bedroom-2-ceiling-reference-trace.json-D043",
       "path": "output/jaipur-home/model/bedroom-2-ceiling-reference-trace.json",
       "role": "D-043 Bedroom 2 reference-contour model, view or control evidence",
@@ -1222,32 +816,11 @@
       "sha256": "f84d8ca0506f3dba72db68b7924679678236fc408a495783896eee41aaac1880"
     },
     {
-      "id": "kitchen-matka.png",
-      "path": "output/jaipur-home/renders/kitchen-matka.png",
-      "role": "D-044 reference, author check or current actual-model inspection view",
-      "authority_rank": 2,
-      "sha256": "c64505bd9cfd8a2ef209d46c5ceca44a8b9a9891da2e106dd8135aca9def859f"
-    },
-    {
-      "id": "kitchen-ro-wall.png",
-      "path": "output/jaipur-home/renders/kitchen-ro-wall.png",
-      "role": "D-044 reference, author check or current actual-model inspection view",
-      "authority_rank": 2,
-      "sha256": "a95fdaac1bf3185e2bfba8b48d08902f6182ef2bf763f9a7e43924183208346d"
-    },
-    {
       "id": "fridge-storage-checks.json",
       "path": "output/jaipur-home/model/fridge-storage-checks.json",
       "role": "D-046 source/GLB cabinet geometry check or inspection view",
       "authority_rank": 2,
       "sha256": "e2baf8c0955d33468ae25e03fbd647850f128c72476ce5cc1a683327776714a4"
-    },
-    {
-      "id": "kitchen-fridge-storage.png",
-      "path": "output/jaipur-home/renders/kitchen-fridge-storage.png",
-      "role": "D-046 source/GLB cabinet geometry check or inspection view",
-      "authority_rank": 2,
-      "sha256": "d06f7642795b59261ee6aa255b032eeac81b075b274a889470de8b1c3f1dc60d"
     },
     {
       "id": "kitchen-loft-checks.json",
@@ -1257,27 +830,6 @@
       "sha256": "f35ca3324302cfa7c939d1316694a6eb065f0124cf3b1f847a619727083c264c"
     },
     {
-      "id": "kitchen-lofts.png",
-      "path": "output/jaipur-home/renders/kitchen-lofts.png",
-      "role": "D-047 source/GLB loft geometry check or inspection view",
-      "authority_rank": 2,
-      "sha256": "8a8b48d02413914e7b677424bb1f78110e87cbb79476ed4e760e4529e2c8f87e"
-    },
-    {
-      "id": "kitchen-window-wall.png",
-      "path": "output/jaipur-home/renders/kitchen-window-wall.png",
-      "role": "D-047 source/GLB loft geometry check or inspection view",
-      "authority_rank": 2,
-      "sha256": "4c97aceed2fb2a59daf32baf87b29d8e7c175fabdf7a26a3b525e3bc78960222"
-    },
-    {
-      "id": "kitchen-w8-loft-wall.png",
-      "path": "output/jaipur-home/renders/kitchen-w8-loft-wall.png",
-      "role": "D-048 actual-GLB software inspection view",
-      "authority_rank": 2,
-      "sha256": "49ab85087aa8468f690d025502f1e36d028d73fc0dc77a9e8195c9d00ac23396"
-    },
-    {
       "id": "store-shelf-checks.json",
       "path": "output/jaipur-home/model/store-shelf-checks.json",
       "role": "D-049 store shelf check or actual-GLB inspection view",
@@ -1285,25 +837,11 @@
       "sha256": "2c0550c4839ce9f5b00ec1edfa5e796fb3662309e333498428bc4213cf45f5d5"
     },
     {
-      "id": "store-shelves-raised.png",
-      "path": "output/jaipur-home/renders/store-shelves-raised.png",
-      "role": "D-049 store shelf check or actual-GLB inspection view",
-      "authority_rank": 2,
-      "sha256": "d2a675c003ce3254cfe5b92a1a1465c084cf9de6569344f44bb0415373091666"
-    },
-    {
-      "id": "blender-model-jaipur-home-blend",
-      "path": "output/jaipur-home/model/jaipur-home.blend",
-      "role": "Current derived Blender visualisation or reproducibility evidence; not geometry or construction authority",
-      "authority_rank": 4,
-      "sha256": "c4afa777f0ab570624ec9c5f6ad5dc2dd01dafcd83885cba4edda5573f7f05f9"
-    },
-    {
       "id": "blender-model-blender-workflow-md",
       "path": "output/jaipur-home/model/BLENDER-WORKFLOW.md",
       "role": "Current derived Blender visualisation or reproducibility evidence; not geometry or construction authority",
       "authority_rank": 4,
-      "sha256": "981297df773a3e272deb3d0e58e343840e78d7c8a8f8ecb9588ac47a81224e98"
+      "sha256": "7b606a57192ff46d906dda9f1009e775f259c00748b740d0b724653f8e39b000"
     },
     {
       "id": "blender-model-blender-shots-json",
@@ -1311,34 +849,6 @@
       "role": "Current derived Blender visualisation or reproducibility evidence; not geometry or construction authority",
       "authority_rank": 4,
       "sha256": "c7afd01e7c20d61f78eff399fbecf0f9d6ee3f9e4f39350b78bfa57f3cf86471"
-    },
-    {
-      "id": "blender-model-blender-render-checks-json",
-      "path": "output/jaipur-home/model/blender-render-checks.json",
-      "role": "Current derived Blender visualisation or reproducibility evidence; not geometry or construction authority",
-      "authority_rank": 4,
-      "sha256": "1517293ad543ece332d2a30d0991d26a948526d8914f929abc6232f9919294ec"
-    },
-    {
-      "id": "blender-model-blender-scene-checks-json",
-      "path": "output/jaipur-home/model/blender-scene-checks.json",
-      "role": "Current derived Blender visualisation or reproducibility evidence; not geometry or construction authority",
-      "authority_rank": 4,
-      "sha256": "7f5b392ac21c5ecfdf68cbd121a1324f6fad298ebd7648c0125a6d33f09b8577"
-    },
-    {
-      "id": "blender-model-blender-image-checks-json",
-      "path": "output/jaipur-home/model/blender-image-checks.json",
-      "role": "Current derived Blender visualisation or reproducibility evidence; not geometry or construction authority",
-      "authority_rank": 4,
-      "sha256": "5eee5fd166f619226f09dec4161947bc65024025ab78c094b1bb228dde7cd564"
-    },
-    {
-      "id": "blender-model-blender-notion-sources-json",
-      "path": "output/jaipur-home/model/blender-notion-sources.json",
-      "role": "Current derived Blender visualisation or reproducibility evidence; not geometry or construction authority",
-      "authority_rank": 4,
-      "sha256": "c14104095b9dc0265180c4ae83366b6a4eb5ee2ad2dc7505daa84dfc3d3b3bd9"
     },
     {
       "id": "blender-model-build-tools-blender-render-py",
@@ -1369,207 +879,11 @@
       "sha256": "80f214eab0611ace672e7691efa50d9ede21099fca0e819973bb84ade0185e55"
     },
     {
-      "id": "blender-renders-blender-images-md",
-      "path": "output/jaipur-home/renders/BLENDER-IMAGES.md",
-      "role": "Current derived Blender visualisation or reproducibility evidence; not geometry or construction authority",
-      "authority_rank": 4,
-      "sha256": "67c246eca24add455a16265c9978c9eb9d6816f8bde74a71b60146fe8d449cfb"
-    },
-    {
-      "id": "blender-renders-blender-contact-sheet-jpg",
-      "path": "output/jaipur-home/renders/blender-contact-sheet.jpg",
-      "role": "Current derived Blender visualisation or reproducibility evidence; not geometry or construction authority",
-      "authority_rank": 4,
-      "sha256": "84a232cc3e5288c37e1b59707b501557156892522cd657f475c20b142aa2d0b4"
-    },
-    {
-      "id": "blender-renders-blender-living-day-png",
-      "path": "output/jaipur-home/renders/blender-living-day.png",
-      "role": "Current derived Blender visualisation or reproducibility evidence; not geometry or construction authority",
-      "authority_rank": 4,
-      "sha256": "ab58f650b98e8c2b06663555f90dee0adf15c833d3ae99dd2dfc482c7c634f09"
-    },
-    {
-      "id": "blender-renders-blender-living-reverse-day-png",
-      "path": "output/jaipur-home/renders/blender-living-reverse-day.png",
-      "role": "Current derived Blender visualisation or reproducibility evidence; not geometry or construction authority",
-      "authority_rank": 4,
-      "sha256": "1c547a6db3e8d60b4aac709be25a84e235367f183d71d23c1eafb959fed71066"
-    },
-    {
-      "id": "blender-renders-blender-living-evening-png",
-      "path": "output/jaipur-home/renders/blender-living-evening.png",
-      "role": "Current derived Blender visualisation or reproducibility evidence; not geometry or construction authority",
-      "authority_rank": 4,
-      "sha256": "1dd689cd039bfbf479a3d7862cbf0f5dc099817727ebf3c58c1205ca0f1c4e40"
-    },
-    {
-      "id": "blender-renders-blender-kitchen-day-png",
-      "path": "output/jaipur-home/renders/blender-kitchen-day.png",
-      "role": "Current derived Blender visualisation or reproducibility evidence; not geometry or construction authority",
-      "authority_rank": 4,
-      "sha256": "0fdabb80269af91e59d4926b85158e8afa58edecaad00a79636ec3211f425fa9"
-    },
-    {
-      "id": "blender-renders-blender-kitchen-evening-png",
-      "path": "output/jaipur-home/renders/blender-kitchen-evening.png",
-      "role": "Current derived Blender visualisation or reproducibility evidence; not geometry or construction authority",
-      "authority_rank": 4,
-      "sha256": "3935d6b5b7a322a992a5418ac42caf5bd79464be0e8fab9800d24ade1e047723"
-    },
-    {
-      "id": "blender-renders-blender-living-counter-day-png",
-      "path": "output/jaipur-home/renders/blender-living-counter-day.png",
-      "role": "Current derived Blender visualisation or reproducibility evidence; not geometry or construction authority",
-      "authority_rank": 4,
-      "sha256": "e02252d6ab2f8f239127cfb7f7e408f3520e734e3015b9efd39e5e8b9c49dd5b"
-    },
-    {
-      "id": "blender-renders-blender-master-day-png",
-      "path": "output/jaipur-home/renders/blender-master-day.png",
-      "role": "Current derived Blender visualisation or reproducibility evidence; not geometry or construction authority",
-      "authority_rank": 4,
-      "sha256": "45654bbbe0a2d8c57f86255bdb5479933f05a3ff924df884405866e3c49381a3"
-    },
-    {
-      "id": "blender-renders-blender-master-reverse-day-png",
-      "path": "output/jaipur-home/renders/blender-master-reverse-day.png",
-      "role": "Current derived Blender visualisation or reproducibility evidence; not geometry or construction authority",
-      "authority_rank": 4,
-      "sha256": "ee4d5b299d9ce126c3586cc96e25d24bcb48d3a98050a5170f189b3feeab3c93"
-    },
-    {
-      "id": "blender-renders-blender-bedroom-2-day-png",
-      "path": "output/jaipur-home/renders/blender-bedroom-2-day.png",
-      "role": "Current derived Blender visualisation or reproducibility evidence; not geometry or construction authority",
-      "authority_rank": 4,
-      "sha256": "304a0481d5bca4682a98fc3c56eb4ef3a191bc1249313e1f5b953c34c8dfc408"
-    },
-    {
-      "id": "blender-renders-blender-bedroom-3-day-png",
-      "path": "output/jaipur-home/renders/blender-bedroom-3-day.png",
-      "role": "Current derived Blender visualisation or reproducibility evidence; not geometry or construction authority",
-      "authority_rank": 4,
-      "sha256": "6dda668c57fe37ffaf01007288aa38429501b35b4876ab468627ca7413159ff8"
-    },
-    {
-      "id": "blender-renders-blender-bedroom-3-storage-evening-png",
-      "path": "output/jaipur-home/renders/blender-bedroom-3-storage-evening.png",
-      "role": "Current derived Blender visualisation or reproducibility evidence; not geometry or construction authority",
-      "authority_rank": 4,
-      "sha256": "4b5559e4620b6ab89a5357021dcc7dd43fdc2eaff7fcbb4fc67e43b7a6611f7d"
-    },
-    {
-      "id": "blender-renders-blender-bath-master-day-png",
-      "path": "output/jaipur-home/renders/blender-bath-master-day.png",
-      "role": "Current derived Blender visualisation or reproducibility evidence; not geometry or construction authority",
-      "authority_rank": 4,
-      "sha256": "787f09b9585eab2c8742f02011f8d0f86dcb8d232ca4535c6c7194a0f6e84d65"
-    },
-    {
-      "id": "blender-renders-blender-bath-common-day-png",
-      "path": "output/jaipur-home/renders/blender-bath-common-day.png",
-      "role": "Current derived Blender visualisation or reproducibility evidence; not geometry or construction authority",
-      "authority_rank": 4,
-      "sha256": "780fd8ac0b93d415a009e77f13769247e7728f19fdf88530655311cdd34c129b"
-    },
-    {
-      "id": "blender-renders-blender-store-day-png",
-      "path": "output/jaipur-home/renders/blender-store-day.png",
-      "role": "Current derived Blender visualisation or reproducibility evidence; not geometry or construction authority",
-      "authority_rank": 4,
-      "sha256": "b5317f713a41720763014864c02c4028e89e2ac315c90b1b9bee614f1ec97bdb"
-    },
-    {
-      "id": "blender-renders-blender-lobby-day-png",
-      "path": "output/jaipur-home/renders/blender-lobby-day.png",
-      "role": "Current derived Blender visualisation or reproducibility evidence; not geometry or construction authority",
-      "authority_rank": 4,
-      "sha256": "c6605aba3af849748fdebf51f5359cdd7d6f8ab7c55af93ac227827d1b3b099e"
-    },
-    {
-      "id": "blender-renders-blender-terrace-day-png",
-      "path": "output/jaipur-home/renders/blender-terrace-day.png",
-      "role": "Current derived Blender visualisation or reproducibility evidence; not geometry or construction authority",
-      "authority_rank": 4,
-      "sha256": "59c41e37d45e3109392a95f9b364d162d7f51c65fdaebfcce6a0d17686b6ba3c"
-    },
-    {
-      "id": "architect-layout-client-R1-pdf",
-      "path": "output/jaipur-home/architect-layout-client-R1.pdf",
-      "role": "Client revision R1 of the architect interior layout sheet redrawn to the 3D concept model (D-050); concept coordination only, not architect-issued, not construction authority",
-      "authority_rank": 4,
-      "sha256": "a7d1d26c7d9eeb722d0efffddde8df35239b27265675f4768f65aade5db1250e"
-    },
-    {
-      "id": "architect-layout-client-R1-png",
-      "path": "output/jaipur-home/renders/architect-layout-client-R1.png",
-      "role": "Preview of client revision R1 layout sheet; not construction authority",
-      "authority_rank": 4,
-      "sha256": "08142debeda2e6a7d75b644ad06c1499a8b0790e61924d1ce20a1ef2b6f3f6e1"
-    },
-    {
-      "id": "interior-elevations-client-R1-pdf",
-      "path": "output/jaipur-home/interior-elevations-client-R1.pdf",
-      "role": "Client interior elevations (R1) projected from the 3D concept model (D-050); concept coordination only, not architect-issued, not construction authority",
-      "authority_rank": 4,
-      "sha256": "5483d083fc45963524caf65457d428b91f0ad63fc8fd8cc34497aec11e697557"
-    },
-    {
-      "id": "interior-elevations-E01-png",
-      "path": "output/jaipur-home/renders/interior-elevations-E01.png",
-      "role": "Client interior elevations (R1) projected from the 3D concept model (D-050); concept coordination only, not architect-issued, not construction authority",
-      "authority_rank": 4,
-      "sha256": "79701fbcb0eed3eef05d74488a1e7acaa72c1999a45a76decb8597240064ffe1"
-    },
-    {
-      "id": "interior-elevations-E02-png",
-      "path": "output/jaipur-home/renders/interior-elevations-E02.png",
-      "role": "Client interior elevations (R1) projected from the 3D concept model (D-050); concept coordination only, not architect-issued, not construction authority",
-      "authority_rank": 4,
-      "sha256": "390d9a5fbfadd76d7d2560787e3ab1bfd800db2ea259705fef6963316a37755f"
-    },
-    {
-      "id": "interior-elevations-E03-png",
-      "path": "output/jaipur-home/renders/interior-elevations-E03.png",
-      "role": "Client interior elevations (R1) projected from the 3D concept model (D-050); concept coordination only, not architect-issued, not construction authority",
-      "authority_rank": 4,
-      "sha256": "6b4e49d0039b88e5ab894b7297633ba3a79208c116a556ed6a85feae88e611b9"
-    },
-    {
-      "id": "interior-elevations-E04-png",
-      "path": "output/jaipur-home/renders/interior-elevations-E04.png",
-      "role": "Client interior elevations (R1) projected from the 3D concept model (D-050); concept coordination only, not architect-issued, not construction authority",
-      "authority_rank": 4,
-      "sha256": "7eca879e624c70a3b092b6e15cba6e35144828afe67d9475e6a791f4408bdd27"
-    },
-    {
-      "id": "interior-elevations-E05-png",
-      "path": "output/jaipur-home/renders/interior-elevations-E05.png",
-      "role": "Client interior elevations (R1) projected from the 3D concept model (D-050); concept coordination only, not architect-issued, not construction authority",
-      "authority_rank": 4,
-      "sha256": "5bf9bf02a0fcbebe51d48bc1712ecc02d86ffd75a2818080cc7add125c804052"
-    },
-    {
-      "id": "interior-elevations-E06-png",
-      "path": "output/jaipur-home/renders/interior-elevations-E06.png",
-      "role": "Client interior elevations (R1) projected from the 3D concept model (D-050); concept coordination only, not architect-issued, not construction authority",
-      "authority_rank": 4,
-      "sha256": "fe44fedefbe0421d3c97cd0d07838476aa09110fa946dabb1488acb3a0a3a12a"
-    },
-    {
       "id": "kitchen-2026-12-09-blender-kitchen-shots",
       "path": "output/jaipur-home/model/blender-kitchen-shots.json",
       "role": "Current derived kitchen visualisation or QA evidence; not geometry or construction authority",
       "authority_rank": 4,
       "sha256": "e7ef7db3c7823d046b07536d2e0c6fe633445829eed6124141cb1d68bf20421e"
-    },
-    {
-      "id": "kitchen-2026-12-09-blender-kitchen-image-checks",
-      "path": "output/jaipur-home/model/blender-kitchen-image-checks.json",
-      "role": "Current derived kitchen visualisation or QA evidence; not geometry or construction authority",
-      "authority_rank": 4,
-      "sha256": "9126f22c6dc4a391d43ca217f4e23ad9395e95d3c56269b0a4f936beacb0edf7"
     },
     {
       "id": "kitchen-2026-12-09-kitchen-d051-checks",
@@ -1586,109 +900,11 @@
       "sha256": "c4ed92c0a60a1ccdd57807bf8d16ba5a3ce151dd09bd2b017187a7d9d1845db8"
     },
     {
-      "id": "kitchen-2026-12-09-BLENDER-KITCHEN-IMAGES",
-      "path": "output/jaipur-home/renders/BLENDER-KITCHEN-IMAGES.md",
-      "role": "Current derived kitchen visualisation or QA evidence; not geometry or construction authority",
-      "authority_rank": 4,
-      "sha256": "0269aff69b85f8e6a4948049b76288bd5de5ca2e7fbcf7a1db4356187f43261b"
-    },
-    {
-      "id": "kitchen-2026-12-09-blender-kitchen-contact-sheet",
-      "path": "output/jaipur-home/renders/blender-kitchen-contact-sheet.jpg",
-      "role": "Current derived kitchen visualisation or QA evidence; not geometry or construction authority",
-      "authority_rank": 4,
-      "sha256": "a0ae6723dc8cfc4008913f430bb42083bc0e6192d32adca7ec99aef439787780"
-    },
-    {
-      "id": "kitchen-2026-12-09-blender-window-wall-day",
-      "path": "output/jaipur-home/renders/blender-window-wall-day.png",
-      "role": "Current derived kitchen visualisation or QA evidence; not geometry or construction authority",
-      "authority_rank": 4,
-      "sha256": "1c18252150a33eb9fb2e69cd8b674e8e2112bc1d8b301f842528b1845cdbc964"
-    },
-    {
-      "id": "kitchen-2026-12-09-blender-window-wall-evening",
-      "path": "output/jaipur-home/renders/blender-window-wall-evening.png",
-      "role": "Current derived kitchen visualisation or QA evidence; not geometry or construction authority",
-      "authority_rank": 4,
-      "sha256": "bb26a6b57f58e606d53ba878343265193d362ed06843fa2b463f6d6d98bf26da"
-    },
-    {
-      "id": "kitchen-2026-12-09-blender-ro-wall-day",
-      "path": "output/jaipur-home/renders/blender-ro-wall-day.png",
-      "role": "Current derived kitchen visualisation or QA evidence; not geometry or construction authority",
-      "authority_rank": 4,
-      "sha256": "df48ce49f676a820618053a74153901bfca24f56587a81a9d3bd0da9a218abbb"
-    },
-    {
-      "id": "kitchen-2026-12-09-blender-ro-wall-evening",
-      "path": "output/jaipur-home/renders/blender-ro-wall-evening.png",
-      "role": "Current derived kitchen visualisation or QA evidence; not geometry or construction authority",
-      "authority_rank": 4,
-      "sha256": "4786bd06da4d38da9e6a56cb7ce2e56655d49e532d8adb4d76a484ce3da1c167"
-    },
-    {
-      "id": "kitchen-2026-12-09-blender-matka-fridge-day",
-      "path": "output/jaipur-home/renders/blender-matka-fridge-day.png",
-      "role": "Current derived kitchen visualisation or QA evidence; not geometry or construction authority",
-      "authority_rank": 4,
-      "sha256": "b28c65256ad856a0790ac08c2b81dcbfbce24c518da3aaec73f7d37157a4539f"
-    },
-    {
-      "id": "kitchen-2026-12-09-blender-matka-fridge-evening",
-      "path": "output/jaipur-home/renders/blender-matka-fridge-evening.png",
-      "role": "Current derived kitchen visualisation or QA evidence; not geometry or construction authority",
-      "authority_rank": 4,
-      "sha256": "f4531581abb2b274495cef05a45ff5592454f747c60d5abed51c795c619d6d63"
-    },
-    {
-      "id": "kitchen-2026-12-09-blender-window-wall-full-day",
-      "path": "output/jaipur-home/renders/blender-window-wall-full-day.png",
-      "role": "Complete window-wall kitchen Blender still; derived visualisation, not construction authority",
-      "authority_rank": 4,
-      "sha256": "de96fc627ad654dc2d988383fdeeeca07d88b7e295bbc484bacbca51e3626196"
-    },
-    {
-      "id": "kitchen-2026-12-09-blender-window-wall-full-evening",
-      "path": "output/jaipur-home/renders/blender-window-wall-full-evening.png",
-      "role": "Complete window-wall kitchen Blender still; derived visualisation, not construction authority",
-      "authority_rank": 4,
-      "sha256": "f0659c172b80530fcbf5b59f985f1f435a54aebb5069eb7e6d57fc6c6811c806"
-    },
-    {
       "id": "common-bath-open-checks",
       "path": "output/jaipur-home/model/common-bath-open-checks.json",
       "role": "Browser and GLB verification for the open common shower",
       "authority_rank": 3,
       "sha256": "9fb44336563b266c5c9b94f3bc1b32ac08c17218abc910c2d015909c3ec53cff"
-    },
-    {
-      "id": "common-bath-open-model-view",
-      "path": "output/jaipur-home/renders/bath-common-open-shower.png",
-      "role": "Direct maintained-model verification view; not construction authority",
-      "authority_rank": 4,
-      "sha256": "8706a03470e6cd2bc598985798b8ba8fc9e792efef936b10657c3564006d4756"
-    },
-    {
-      "id": "common-bath-set8-open-options",
-      "path": "output/jaipur-home/concepts/common-bathroom-set-8-three-distinct-open-shower-options-2026-12-10.png",
-      "role": "Client comparison of three illustrative Set 8 tile placements",
-      "authority_rank": 4,
-      "sha256": "5ca25b38d6f4c08c48ff675f6a5fc21022bc5b9478072b6ad6808295ff96e1a0"
-    },
-    {
-      "id": "common-bath-set8-open-options-note",
-      "path": "output/jaipur-home/concepts/common-bathroom-set-8-three-distinct-open-shower-options-2026-12-10.md",
-      "role": "Placement options, provenance and execution holds; no selected tile for main model",
-      "authority_rank": 4,
-      "sha256": "78cbe8a60fd51f099bd73d4a9ff7f3e3918a52c406b4f32417c60e55790baca6"
-    },
-    {
-      "id": "common-bath-set4-approved-option",
-      "path": "output/jaipur-home/concepts/common-bathroom-set-4-option-a-full-shower-wall-2026-12-10.png",
-      "role": "Client-approved visual placement reference; concept only",
-      "authority_rank": 4,
-      "sha256": "f7d69726f13b809ea1383203831448722f7c39f1e13733ae8d98f223241050ef"
     },
     {
       "id": "common-bath-set4-focus-image",
@@ -1740,20 +956,6 @@
       "sha256": "13a7a1310a818655072ed7842a53dde1f1ef378813aed283f22c591b880e2b69"
     },
     {
-      "id": "common-bath-set4-shower-view",
-      "path": "output/jaipur-home/renders/bath-common-set4-shower-wall.png",
-      "role": "Actual maintained-model view of selected shower finish",
-      "authority_rank": 4,
-      "sha256": "3f9ec1515bce0becf85ae11812f1e7070d3531a6ce46fdd0b4cee87bfa0cb9a5"
-    },
-    {
-      "id": "common-bath-set4-wc-view",
-      "path": "output/jaipur-home/renders/bath-common-set4-wc-vanity.png",
-      "role": "Actual maintained-model view of common bathroom vanity and cistern",
-      "authority_rank": 4,
-      "sha256": "e311ce5897563f9d32bd82d3bb91eb69b948495570959e35b12095b95de0ea84"
-    },
-    {
       "id": "walkthrough-rebuild-tool",
       "path": "output/jaipur-home/rebuild_walkthrough.py",
       "role": "Offline standalone walkthrough rebuild script",
@@ -1801,27 +1003,6 @@
       "role": "GLB evidence that other geometry and transforms were preserved",
       "authority_rank": 3,
       "sha256": "9243ae8be753dd2aa85cd721a10b01aebd4da3768ec18e2dad0196916582931a"
-    },
-    {
-      "id": "common-bath-set4-corrected-shower-view",
-      "path": "output/jaipur-home/renders/bath-common-set4-corrected-shower.png",
-      "role": "Actual-model view of shower below W4/exhaust",
-      "authority_rank": 4,
-      "sha256": "0fd680d681412068083996046641b92380a0a9896f0a64404003ca26cf055499"
-    },
-    {
-      "id": "common-bath-set4-corrected-opposite-view",
-      "path": "output/jaipur-home/renders/bath-common-set4-corrected-opposite-wall.png",
-      "role": "Actual-model view of opposite blue end wall",
-      "authority_rank": 4,
-      "sha256": "891261f1bc59b8581edcbf69f5a39049bd5bf9a6c1e3801bd29895251eba02d6"
-    },
-    {
-      "id": "master-bath-set6-approved-option",
-      "path": "output/jaipur-home/concepts/master-bathroom-set-6-option-1-2026-12-10.png",
-      "role": "Client-approved visual placement reference; conceptual image",
-      "authority_rank": 4,
-      "sha256": "a48d88ca55bb177d64dca40ca781f3c2eef924b9e7f83e52d910c5f28a2fcdb0"
     },
     {
       "id": "master-bath-set6-focus-image",
@@ -1880,26 +1061,19 @@
       "sha256": "01f2f30513cb8ac752a07ed2f50f9b12847f42f136b9514ee619ff4d77457653"
     },
     {
-      "id": "master-bath-set6-entry-view",
-      "path": "output/jaipur-home/renders/bath-master-set6-entry.png",
-      "role": "Actual-model entry view of selected master bath finish",
-      "authority_rank": 4,
-      "sha256": "9cfdab95ce7c9eff1eec9656f1920b4bb18f5a8712ad66fa301c26413aa7018e"
+      "id": "studio-control/storage-policy.json",
+      "path": "studio-control/storage-policy.json",
+      "role": "Current model storage scope and generated-cache policy",
+      "authority_rank": 2,
+      "sha256": "1f0821b19146de1c00d0b21fe8ac1dcde044105b02425f06d27b2f8498ac3837"
     },
     {
-      "id": "master-bath-set6-vanity-view",
-      "path": "output/jaipur-home/renders/bath-master-set6-vanity.png",
-      "role": "Actual-model vanity view of selected master bath finish",
-      "authority_rank": 4,
-      "sha256": "e516f2952b75167ea453c08d473e4d429b7425b7a0ff5c80e8ffb6dc0de351d9"
-    },
-    {
-      "id": "master-bath-set6-washing-view",
-      "path": "output/jaipur-home/renders/bath-master-set6-washing-niche.png",
-      "role": "Actual-model washing niche view of selected master bath finish",
-      "authority_rank": 4,
-      "sha256": "c1188d7d277c60cd0227bceb020779545c9359e5ea06fecb1e759315c538f930"
+      "id": "output/jaipur-home/model/storage-cleanup-checks.json",
+      "path": "output/jaipur-home/model/storage-cleanup-checks.json",
+      "role": "Storage dependency and unchanged model verification",
+      "authority_rank": 2,
+      "sha256": "4027b91ec7115e194a44e4031b6e4a45605b3a53bd878c2d3ccd6b81dd683920"
     }
   ],
-  "verification_rule": "A hash mismatch triggers targeted source review. User-authorised main-model changes are recorded by Git."
+  "verification_rule": "Manifest covers existing model inputs, outputs and coordination records. Regenerated views and removed historical outputs are not active authorities; retrieve their original versions from Git. Verify source hashes before changes."
 }
