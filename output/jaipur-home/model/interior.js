@@ -1769,8 +1769,8 @@ function bathroomWalls(x0,z0,x1,z1,master=false){
  // Solid shower-end wall full height; above the door aperture the tile continues from the lintel to the ceiling.
  const xe=master?px(250.32):x1;tileSpan('x',z0+.025,x0,xe,Y0,Y1,master?bathStone:commonSet4Focus,master?nm:'Common bath Set 4 focus tile — full shower end wall');
  if(master)tileSpan('x',z0+.025,xe,x1,8.25,Y1,bathStone,nm+' above D3');
- // Common bath lobby-side (north) wall beside the WC is tiled too, so no bathroom wall is left in paint.
- if(!master)tileSpan('x',z1-.025,x0,x1,Y0,Y1,commonSet4Wall,nm+' north wall');
+ // Client correction: the wall opposite the blue shower-end wall is also blue.
+ if(!master)tileSpan('x',z1-.025,x0,x1,Y0,Y1,commonSet4Focus,'Common bath Set 4 focus tile — opposite end wall');
  // Subtle horizontal tile joints improve scale and maintenance realism.
  if(master)for(let y=2;y<Y1;y+=2){box(.005,.015,z1-z0,x0+.057,y,(z0+z1)/2,trim);box(.005,.015,z1-z0,x1-.057,y,(z0+z1)/2,trim);}
 }
@@ -1955,7 +1955,8 @@ feature('Utility overhead storage','storage',wx,33.37,2.25,.80,8.55,'Proposed wa
 const cb=P.rooms.find(r=>r.id==='bath-common').bounds;bathroomWalls(...cb);
 vanity('Common vanity',px(507),pz(354.5),-Math.PI/2);
 toilet('Common WC',px(495),pz(396),-Math.PI/2);
-shower('Common shower',px(483),pz(284.2),0,4.2);
+// The shower fittings sit on the east wall directly below the W4/exhaust opening.
+shower('Common shower',cb[2]-.25,pz(305),-Math.PI/2,4.2);
 exhaust(px(516.8),8.30,pz(305),.62,-Math.PI/2);
 ceilingLight('bath-common',px(480),pz(348),22);downlight('bath-common',px(482),pz(304));
 switchPanel('Common bathroom external switch',px(440.9),3.7,pz(397),-Math.PI/2,2);
@@ -2051,7 +2052,7 @@ const viewpoints={
  'bath-master-entry':{name:'Master bathroom — from the door',pos:[5.35,5.2,21.55],target:[2.3,3.3,27.6],fov:80,room:'bath-master',detail:'Vanity, open 3 ft × 4 ft shower with the linear drain along the back wall under the mixer, WC beyond · floor falls away from the walkway'},
  'bath-master-reverse':{name:'Master bathroom vanity',pos:[px(281),5.1,pz(548)],target:[px(221),4.5,pz(443)],fov:76,room:'bath-master',detail:'Floating white vanity · arched mirror kept within the vanity · 25 L vertical geyser high in the corner above the counter · open shower, no glass'},
  'bath-common':{name:'Common bathroom',pos:[px(456),5.1,pz(296)],target:[px(494),2.7,pz(389)],fov:82,closedDoors:['D5'],detail:'4 ft 6 in width preserved · door closed for the fixture view'},
- 'bath-common-shower':{name:'Common bathroom — Set 4 shower wall',pos:[16.7,5.15,20.5],target:[18.25,4.1,13.05],fov:76,room:'bath-common',closedDoors:['D5'],detail:'Set 4 Option 1: deep blue full shower wall · white/cyan other walls · pale blue floor · no glass'},
+ 'bath-common-shower':{name:'Common bathroom — Set 4 shower and end wall',pos:[16.7,5.15,20.5],target:[19.1,4.1,13.8],fov:76,room:'bath-common',closedDoors:['D5'],detail:'Shower beneath W4/exhaust · deep blue on both short end walls · white/cyan long walls · pale blue floor · no glass'},
  washing:{name:'Washing niche — raised washer draft',pos:[px(272),5.1,pz(527)],target:[px(273),3.9,pz(593)],room:'bath-master',fov:75,detail:'Washer base 2 ft / 610 mm · inlet valve and RCD socket on opposite walls above the machine · drain behind · laundry baskets below · cupboard lifted to 6 ft 7 in'},
  store:{name:'Store',pos:[px(366),5.0,pz(697)],target:[px(276),3.7,pz(637)],fov:69,detail:'Five store shelves raised 2 ft (991–2600 mm) · open floor zone below · beside the living-to-kitchen transition'},
  lobby:{name:'Lift lobby / stairs',pos:[px(573),4.3,pz(497)],target:[px(573),3.65,pz(424.5)],fov:90,closedDoors:['D6'],detail:'5 ft × 5 ft lift · lobby door closed for the lift view'},

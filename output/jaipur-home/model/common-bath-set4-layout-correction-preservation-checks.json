@@ -1,0 +1,22 @@
+{
+  "date": "2026-12-13",
+  "passed": true,
+  "old_nodes": 2976,
+  "new_nodes": 2976,
+  "old_meshes": 1901,
+  "new_meshes": 1901,
+  "removed_names": {
+    "Common bath Set 4 overall-wall tile north wall": 1
+  },
+  "added_names": {
+    "Common bath Set 4 focus tile \u2014 opposite end wall": 1
+  },
+  "expected_tile_relabeling": true,
+  "preserved_other_node_geometry_and_transforms": true,
+  "preserved_other_node_signatures": 2967,
+  "mismatched_other_names": [],
+  "mismatch_before_sample": [],
+  "mismatch_after_sample": [],
+  "method": "Compare named-node multisets and exact transform/raw mesh-attribute hashes outside the Set 4 wall tiles and relocated common-shower group. The audit report checks the shower against the exhaust position.",
+  "limit": "Tile colour and wet performance still require physical sample and site tests under RFI-004."
+}

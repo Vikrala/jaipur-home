@@ -1,0 +1,55 @@
+{
+  "date": "2026-12-13",
+  "zone": "common bathroom",
+  "decision": "Set 4 Option 1 — corrected shower position and both blue end walls",
+  "source": "model/interior.js",
+  "sourceSha256": "4864decbe6b4fb68becafb30aa0b645ae3f3cad7855a1d752956b620b3e3dd3a",
+  "walkthroughSha256": "71d3405e91eabe44d57fda033bf69fc61b8bc2faeed7c94d54f627a8ca1cbd2c",
+  "glbSha256": "fc22fe08b5270502a4d4ea8b2ec6264cac282e6240113f4d35a9f9b272879552",
+  "glbBytes": 34930224,
+  "errors": [],
+  "audit": {
+    "textureError": null,
+    "commonFloor": "Common bath Set 4 pale blue floor tile, wet grip unverified",
+    "focus": "Common bath Set 4 deep blue focus tile",
+    "opposite": "Common bath Set 4 deep blue focus tile",
+    "focusRepeat": [
+      0.5,
+      0.25
+    ],
+    "overallWalls": 6,
+    "overallWallMaterials": [
+      "Common bath Set 4 white cyan-veined overall-wall tile"
+    ],
+    "cistern": "Common bath Set 4 white cyan-veined overall-wall tile",
+    "masterFloor": "Master bath matte octagon and black-dot anti-slip floor",
+    "shower": true,
+    "showerPosition": [
+      20.255,
+      14.3825
+    ],
+    "showerRotation": -1.5707963267948966,
+    "exhaustPosition": [
+      20.277499999999996,
+      14.3825
+    ],
+    "drain": true,
+    "glassNodes": [],
+    "otherBathFocus": true
+  },
+  "images": [
+    {
+      "id": "bath-common-shower",
+      "file": "bath-common-set4-corrected-shower.png",
+      "size": 3451685,
+      "sha256": "0fd680d681412068083996046641b92380a0a9896f0a64404003ca26cf055499"
+    },
+    {
+      "id": "bath-common",
+      "file": "bath-common-set4-corrected-opposite-wall.png",
+      "size": 3200667,
+      "sha256": "891261f1bc59b8581edcbf69f5a39049bd5bf9a6c1e3801bd29895251eba02d6"
+    }
+  ],
+  "executionHold": "RFI-004: field measurements, waterproofing, falls, drain/threshold and wet grip of the selected floor tile"
+}

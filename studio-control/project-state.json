@@ -84,11 +84,11 @@
   "update_rule": "Update with a completed, user-authorised direct Git change or a user-approved control-state correction.",
   "latest_room_update": {
     "date": "2026-12-13",
-    "decision": "D-053: bathroom 2 / common bathroom Set 4 Option 1 finalised",
-    "zone": "Common bathroom wall and floor finishes",
-    "checks": "output/jaipur-home/model/common-bath-set4-checks.json",
-    "preservation_checks": "output/jaipur-home/model/common-bath-set4-preservation-checks.json: 2,896 other named-node geometry/transform signatures preserved; only common-bath tile relabeling and four prior joint overlays changed",
-    "visual_confirmation": "Two actual-model walkthrough captures: bath-common-set4-shower-wall.png and bath-common-set4-wc-vanity.png",
+    "decision": "D-054: bathroom 2 shower below W4/exhaust, deep-blue Set 4 tile on both short end walls",
+    "zone": "Common bathroom shower and opposite end-wall finish",
+    "checks": "output/jaipur-home/model/common-bath-set4-layout-correction-checks.json",
+    "preservation_checks": "output/jaipur-home/model/common-bath-set4-layout-correction-preservation-checks.json: all 2,967 other node geometry/transform signatures preserved",
+    "visual_confirmation": "Actual-model captures: bath-common-set4-corrected-shower.png and bath-common-set4-corrected-opposite-wall.png",
     "specialists_activated": 0,
     "site_holds": [
       "RFI-004",

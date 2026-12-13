@@ -578,6 +578,17 @@
         "output/jaipur-home/concepts/common-bathroom-all-8-sets-2026-12-10.md",
         "output/jaipur-home/model/common-bath-set4-checks.json"
       ]
+    },
+    {
+      "id": "D-054",
+      "status": "implemented-user-authorised",
+      "topic": "Bathroom 2 Set 4 shower position and opposite focus wall correction",
+      "decision": "13 December 2026: client corrected the common-bathroom Set 4 placement. Move the shower fittings to the long east wall directly below W4/exhaust; use deep-blue focus tile on both opposite short end walls. Keep white/cyan-veined tile on the long walls and cistern enclosure, pale-blue floor, silver fittings and no glass partition. This supersedes D-053 only for shower position and the north end-wall finish. Site plumbing route, drain, waterproofing, falls, threshold and wet grip remain RFI-004.",
+      "sources": [
+        "User correction 13 December 2026: shower unit below the exhaust window and dark tiles on the opposite wall as well",
+        "output/jaipur-home/model/common-bath-set4-layout-correction-checks.json",
+        "output/jaipur-home/model/common-bath-set4-layout-correction-preservation-checks.json"
+      ]
     }
   ]
 }
