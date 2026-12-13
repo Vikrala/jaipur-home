@@ -1,0 +1,153 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1500" height="1500" viewBox="0 0 1500 1500">
+<defs><style>
+text{font-family:Arial,Helvetica,sans-serif;fill:#233448}.title{font-size:33px;font-weight:700}.subtitle{font-size:16px;fill:#677787}.paneltitle{font-size:21px;font-weight:700}.section{font-size:13px;font-weight:700;fill:#4f667a}.caption{font-size:15px;font-weight:700;fill:#50687a}.small{font-size:13px;fill:#647587}.tiny{font-size:11px;font-weight:700;fill:#3c5668}.bedlabel{font-size:15px;font-weight:700;fill:#6b4a43}.change{font-size:15px;font-weight:700;fill:#bd6635}.detail{font-size:16px;font-weight:700;fill:#3b5367}
+</style><marker id="arrow" markerWidth="8" markerHeight="8" refX="4" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 Z" fill="#cf6e37"/></marker></defs>
+<rect x="0.0" y="0.0" width="1500.0" height="1500.0" rx="0.0" fill="#f2f5f6" stroke="none" stroke-width="1" />
+<text x="95.0" y="62.0" class="title" text-anchor="start" >MASTER BEDROOM  |  2D LAYOUT TRIAL</text>
+<text x="95.0" y="95.0" class="subtitle" text-anchor="start" >Move the hinged wardrobe toward the bathroom; slide the bed toward the rear shaft.</text>
+<rect x="70.0" y="135.0" width="620.0" height="940.0" rx="20.0" fill="#fff" stroke="#d9e1e6" stroke-width="1.6" />
+<text x="100.0" y="177.0" class="paneltitle" text-anchor="start" >CURRENT LAYOUT</text>
+<text x="100.0" y="202.0" class="subtitle" text-anchor="start" >Maintained layout  ·  before the trial</text>
+<rect x="175.0" y="275.0" width="440.1" height="610.2" rx="0.0" fill="#faf9f5" stroke="#263649" stroke-width="8" />
+<line x1="215.0" y1="280.0" x2="215.0" y2="880.2" stroke="#e7e8e4" stroke-width="0.7" />
+<line x1="255.0" y1="280.0" x2="255.0" y2="880.2" stroke="#e7e8e4" stroke-width="0.7" />
+<line x1="295.0" y1="280.0" x2="295.0" y2="880.2" stroke="#e7e8e4" stroke-width="0.7" />
+<line x1="335.0" y1="280.0" x2="335.0" y2="880.2" stroke="#e7e8e4" stroke-width="0.7" />
+<line x1="375.0" y1="280.0" x2="375.0" y2="880.2" stroke="#e7e8e4" stroke-width="0.7" />
+<line x1="415.0" y1="280.0" x2="415.0" y2="880.2" stroke="#e7e8e4" stroke-width="0.7" />
+<line x1="455.0" y1="280.0" x2="455.0" y2="880.2" stroke="#e7e8e4" stroke-width="0.7" />
+<line x1="495.0" y1="280.0" x2="495.0" y2="880.2" stroke="#e7e8e4" stroke-width="0.7" />
+<line x1="535.0" y1="280.0" x2="535.0" y2="880.2" stroke="#e7e8e4" stroke-width="0.7" />
+<line x1="575.0" y1="280.0" x2="575.0" y2="880.2" stroke="#e7e8e4" stroke-width="0.7" />
+<line x1="180.0" y1="315.0" x2="610.1" y2="315.0" stroke="#e7e8e4" stroke-width="0.7" />
+<line x1="180.0" y1="355.0" x2="610.1" y2="355.0" stroke="#e7e8e4" stroke-width="0.7" />
+<line x1="180.0" y1="395.0" x2="610.1" y2="395.0" stroke="#e7e8e4" stroke-width="0.7" />
+<line x1="180.0" y1="435.0" x2="610.1" y2="435.0" stroke="#e7e8e4" stroke-width="0.7" />
+<line x1="180.0" y1="475.0" x2="610.1" y2="475.0" stroke="#e7e8e4" stroke-width="0.7" />
+<line x1="180.0" y1="515.0" x2="610.1" y2="515.0" stroke="#e7e8e4" stroke-width="0.7" />
+<line x1="180.0" y1="555.0" x2="610.1" y2="555.0" stroke="#e7e8e4" stroke-width="0.7" />
+<line x1="180.0" y1="595.0" x2="610.1" y2="595.0" stroke="#e7e8e4" stroke-width="0.7" />
+<line x1="180.0" y1="635.0" x2="610.1" y2="635.0" stroke="#e7e8e4" stroke-width="0.7" />
+<line x1="180.0" y1="675.0" x2="610.1" y2="675.0" stroke="#e7e8e4" stroke-width="0.7" />
+<line x1="180.0" y1="715.0" x2="610.1" y2="715.0" stroke="#e7e8e4" stroke-width="0.7" />
+<line x1="180.0" y1="755.0" x2="610.1" y2="755.0" stroke="#e7e8e4" stroke-width="0.7" />
+<line x1="180.0" y1="795.0" x2="610.1" y2="795.0" stroke="#e7e8e4" stroke-width="0.7" />
+<line x1="180.0" y1="835.0" x2="610.1" y2="835.0" stroke="#e7e8e4" stroke-width="0.7" />
+<line x1="310.0" y1="275.0" x2="430.0" y2="275.0" stroke="#faf9f5" stroke-width="11" />
+<line x1="430.0" y1="275.0" x2="570.1" y2="275.0" stroke="#faf9f5" stroke-width="11" />
+<line x1="310.0" y1="275.0" x2="430.0" y2="275.0" stroke="#4c9dc8" stroke-width="5" />
+<line x1="430.0" y1="273.0" x2="570.1" y2="273.0" stroke="#768b9b" stroke-width="2" />
+<line x1="430.0" y1="278.0" x2="570.1" y2="278.0" stroke="#768b9b" stroke-width="2" />
+<line x1="503.0" y1="273.0" x2="503.0" y2="280.0" stroke="#768b9b" stroke-width="2" />
+<line x1="289.9" y1="885.2" x2="400.0" y2="885.2" stroke="#faf9f5" stroke-width="11" />
+<line x1="615.1" y1="745.1" x2="615.1" y2="885.2" stroke="#faf9f5" stroke-width="11" />
+<line x1="400.0" y1="885.2" x2="400.0" y2="923.2" stroke="#8897a2" stroke-width="2" />
+<line x1="615.1" y1="745.1" x2="660.1" y2="745.1" stroke="#8897a2" stroke-width="2" />
+<rect x="556.0" y="290.0" width="59.1" height="151.7" rx="3.0" fill="#d8eee8" stroke="#487f78" stroke-width="1.8" />
+<rect x="556.0" y="407.6" width="59.1" height="34.1" rx="3.0" fill="#a7cfc6" stroke="#487f78" stroke-width="1.2" />
+<text x="587.0" y="342.9" class="tiny" text-anchor="middle" >CURVED</text>
+<text x="587.0" y="358.1" class="tiny" text-anchor="middle" >MIRROR</text>
+<text x="587.0" y="426.1" class="tiny" text-anchor="middle" >SHELVES</text>
+<rect x="535.1" y="441.7" width="80.0" height="151.7" rx="3.0" fill="#dbe4ec" stroke="#536f88" stroke-width="1.5" />
+<rect x="535.1" y="593.4" width="80.0" height="151.7" rx="3.0" fill="#dbe4ec" stroke="#536f88" stroke-width="1.5" />
+<text x="575.0" y="518.9" class="tiny" text-anchor="middle" >SLIDING</text>
+<text x="575.0" y="534.9" class="tiny" text-anchor="middle" >WARDROBES</text>
+<rect x="175.0" y="290.0" width="75.2" height="146.7" rx="3.0" fill="#ead8be" stroke="#967b58" stroke-width="2.4" />
+<text x="212.6" y="352.0" class="tiny" text-anchor="middle" >HINGED</text>
+<text x="212.6" y="370.0" class="tiny" text-anchor="middle" >WARDROBE</text>
+<rect x="185.0" y="501.5" width="260.0" height="243.2" rx="7.0" fill="#eacfc1" stroke="#aa7463" stroke-width="2.4" />
+<rect x="192.2" y="508.7" width="244.8" height="228.8" rx="14.0" fill="#f5ddd5" stroke="#c18f83" stroke-width="1.2" />
+<rect x="187.8" y="506.3" width="12.0" height="233.6" rx="5.0" fill="#916a55" stroke="none" stroke-width="0" />
+<rect x="204.2" y="517.5" width="42.0" height="76.0" rx="12.0" fill="#fbf9f4" stroke="#c5bbb0" stroke-width="1.2" />
+<rect x="204.2" y="613.5" width="42.0" height="76.0" rx="12.0" fill="#fbf9f4" stroke="#c5bbb0" stroke-width="1.2" />
+<text x="321.0" y="617.1" class="bedlabel" text-anchor="middle" >BED  6′ × 6′6″</text>
+<text x="321.0" y="637.1" class="tiny" text-anchor="middle" >headboard on west wall</text>
+<rect x="176.2" y="439.6" width="52.0" height="59.1" rx="3.0" fill="#f1e5c8" stroke="#a4885a" stroke-width="1.4" />
+<text x="202.2" y="473.9" class="tiny" text-anchor="middle" >B.S.</text>
+<rect x="176.2" y="747.6" width="52.0" height="59.1" rx="3.0" fill="#f1e5c8" stroke="#a4885a" stroke-width="1.4" />
+<text x="202.2" y="781.9" class="tiny" text-anchor="middle" >B.S.</text>
+<text x="370.0" y="239.0" class="section" text-anchor="middle" >REAR SHAFT / W1 WINDOW + D1 SLIDER</text>
+<text x="370.0" y="265.0" class="tiny" text-anchor="middle" >W1</text>
+<text x="501.0" y="265.0" class="tiny" text-anchor="middle" >D1</text>
+<text x="345.0" y="935.2" class="section" text-anchor="middle" >D3  →  MASTER BATHROOM</text>
+<text x="648.1" y="814.9" class="section" text-anchor="middle" >D2</text>
+<text x="395.0" y="961.2" class="caption" text-anchor="middle" >ROOM  11′0″ × 15′3″  (model plan)</text>
+<text x="105.0" y="1005.0" class="detail" text-anchor="start" >Wardrobe is beside the rear shaft.</text>
+<text x="105.0" y="1030.0" class="detail" text-anchor="start" >Bed group sits nearer the bathroom.</text>
+<rect x="810.0" y="135.0" width="620.0" height="940.0" rx="20.0" fill="#fff" stroke="#d9e1e6" stroke-width="1.6" />
+<text x="840.0" y="177.0" class="paneltitle" text-anchor="start" >OPTION — WARDROBE BY BATHROOM</text>
+<text x="840.0" y="202.0" class="subtitle" text-anchor="start" >Proposed 2D trial  ·  610 mm bed shift</text>
+<rect x="915.0" y="275.0" width="440.1" height="610.2" rx="0.0" fill="#faf9f5" stroke="#263649" stroke-width="8" />
+<line x1="955.0" y1="280.0" x2="955.0" y2="880.2" stroke="#e7e8e4" stroke-width="0.7" />
+<line x1="995.0" y1="280.0" x2="995.0" y2="880.2" stroke="#e7e8e4" stroke-width="0.7" />
+<line x1="1035.0" y1="280.0" x2="1035.0" y2="880.2" stroke="#e7e8e4" stroke-width="0.7" />
+<line x1="1075.0" y1="280.0" x2="1075.0" y2="880.2" stroke="#e7e8e4" stroke-width="0.7" />
+<line x1="1115.0" y1="280.0" x2="1115.0" y2="880.2" stroke="#e7e8e4" stroke-width="0.7" />
+<line x1="1155.0" y1="280.0" x2="1155.0" y2="880.2" stroke="#e7e8e4" stroke-width="0.7" />
+<line x1="1195.0" y1="280.0" x2="1195.0" y2="880.2" stroke="#e7e8e4" stroke-width="0.7" />
+<line x1="1235.0" y1="280.0" x2="1235.0" y2="880.2" stroke="#e7e8e4" stroke-width="0.7" />
+<line x1="1275.0" y1="280.0" x2="1275.0" y2="880.2" stroke="#e7e8e4" stroke-width="0.7" />
+<line x1="1315.0" y1="280.0" x2="1315.0" y2="880.2" stroke="#e7e8e4" stroke-width="0.7" />
+<line x1="920.0" y1="315.0" x2="1350.1" y2="315.0" stroke="#e7e8e4" stroke-width="0.7" />
+<line x1="920.0" y1="355.0" x2="1350.1" y2="355.0" stroke="#e7e8e4" stroke-width="0.7" />
+<line x1="920.0" y1="395.0" x2="1350.1" y2="395.0" stroke="#e7e8e4" stroke-width="0.7" />
+<line x1="920.0" y1="435.0" x2="1350.1" y2="435.0" stroke="#e7e8e4" stroke-width="0.7" />
+<line x1="920.0" y1="475.0" x2="1350.1" y2="475.0" stroke="#e7e8e4" stroke-width="0.7" />
+<line x1="920.0" y1="515.0" x2="1350.1" y2="515.0" stroke="#e7e8e4" stroke-width="0.7" />
+<line x1="920.0" y1="555.0" x2="1350.1" y2="555.0" stroke="#e7e8e4" stroke-width="0.7" />
+<line x1="920.0" y1="595.0" x2="1350.1" y2="595.0" stroke="#e7e8e4" stroke-width="0.7" />
+<line x1="920.0" y1="635.0" x2="1350.1" y2="635.0" stroke="#e7e8e4" stroke-width="0.7" />
+<line x1="920.0" y1="675.0" x2="1350.1" y2="675.0" stroke="#e7e8e4" stroke-width="0.7" />
+<line x1="920.0" y1="715.0" x2="1350.1" y2="715.0" stroke="#e7e8e4" stroke-width="0.7" />
+<line x1="920.0" y1="755.0" x2="1350.1" y2="755.0" stroke="#e7e8e4" stroke-width="0.7" />
+<line x1="920.0" y1="795.0" x2="1350.1" y2="795.0" stroke="#e7e8e4" stroke-width="0.7" />
+<line x1="920.0" y1="835.0" x2="1350.1" y2="835.0" stroke="#e7e8e4" stroke-width="0.7" />
+<line x1="1050.0" y1="275.0" x2="1170.0" y2="275.0" stroke="#faf9f5" stroke-width="11" />
+<line x1="1170.0" y1="275.0" x2="1310.1" y2="275.0" stroke="#faf9f5" stroke-width="11" />
+<line x1="1050.0" y1="275.0" x2="1170.0" y2="275.0" stroke="#4c9dc8" stroke-width="5" />
+<line x1="1170.0" y1="273.0" x2="1310.1" y2="273.0" stroke="#768b9b" stroke-width="2" />
+<line x1="1170.0" y1="278.0" x2="1310.1" y2="278.0" stroke="#768b9b" stroke-width="2" />
+<line x1="1243.0" y1="273.0" x2="1243.0" y2="280.0" stroke="#768b9b" stroke-width="2" />
+<line x1="1029.9" y1="885.2" x2="1140.0" y2="885.2" stroke="#faf9f5" stroke-width="11" />
+<line x1="1355.1" y1="745.1" x2="1355.1" y2="885.2" stroke="#faf9f5" stroke-width="11" />
+<line x1="1140.0" y1="885.2" x2="1140.0" y2="923.2" stroke="#8897a2" stroke-width="2" />
+<line x1="1355.1" y1="745.1" x2="1400.1" y2="745.1" stroke="#8897a2" stroke-width="2" />
+<rect x="1296.0" y="290.0" width="59.1" height="151.7" rx="3.0" fill="#d8eee8" stroke="#487f78" stroke-width="1.8" />
+<rect x="1296.0" y="407.6" width="59.1" height="34.1" rx="3.0" fill="#a7cfc6" stroke="#487f78" stroke-width="1.2" />
+<text x="1327.0" y="342.9" class="tiny" text-anchor="middle" >CURVED</text>
+<text x="1327.0" y="358.1" class="tiny" text-anchor="middle" >MIRROR</text>
+<text x="1327.0" y="426.1" class="tiny" text-anchor="middle" >SHELVES</text>
+<rect x="1275.1" y="441.7" width="80.0" height="151.7" rx="3.0" fill="#dbe4ec" stroke="#536f88" stroke-width="1.5" />
+<rect x="1275.1" y="593.4" width="80.0" height="151.7" rx="3.0" fill="#dbe4ec" stroke="#536f88" stroke-width="1.5" />
+<text x="1315.0" y="518.9" class="tiny" text-anchor="middle" >SLIDING</text>
+<text x="1315.0" y="534.9" class="tiny" text-anchor="middle" >WARDROBES</text>
+<rect x="915.0" y="738.5" width="75.2" height="146.7" rx="3.0" fill="#e8b477" stroke="#b66e25" stroke-width="2.4" />
+<text x="952.6" y="800.5" class="tiny" text-anchor="middle" >HINGED</text>
+<text x="952.6" y="818.5" class="tiny" text-anchor="middle" >WARDROBE</text>
+<rect x="925.0" y="421.4" width="260.0" height="243.2" rx="7.0" fill="#eacfc1" stroke="#aa7463" stroke-width="2.4" />
+<rect x="932.2" y="428.6" width="244.8" height="228.8" rx="14.0" fill="#f5ddd5" stroke="#c18f83" stroke-width="1.2" />
+<rect x="927.8" y="426.2" width="12.0" height="233.6" rx="5.0" fill="#916a55" stroke="none" stroke-width="0" />
+<rect x="944.2" y="437.4" width="42.0" height="76.0" rx="12.0" fill="#fbf9f4" stroke="#c5bbb0" stroke-width="1.2" />
+<rect x="944.2" y="533.4" width="42.0" height="76.0" rx="12.0" fill="#fbf9f4" stroke="#c5bbb0" stroke-width="1.2" />
+<text x="1061.0" y="537.0" class="bedlabel" text-anchor="middle" >BED  6′ × 6′6″</text>
+<text x="1061.0" y="557.0" class="tiny" text-anchor="middle" >headboard on west wall</text>
+<rect x="916.2" y="359.5" width="52.0" height="59.1" rx="3.0" fill="#f1e5c8" stroke="#a4885a" stroke-width="1.4" />
+<text x="942.2" y="393.8" class="tiny" text-anchor="middle" >B.S.</text>
+<rect x="916.2" y="667.5" width="52.0" height="59.1" rx="3.0" fill="#f1e5c8" stroke="#a4885a" stroke-width="1.4" />
+<text x="942.2" y="701.9" class="tiny" text-anchor="middle" >B.S.</text>
+<text x="1110.0" y="239.0" class="section" text-anchor="middle" >REAR SHAFT / W1 WINDOW + D1 SLIDER</text>
+<text x="1110.0" y="265.0" class="tiny" text-anchor="middle" >W1</text>
+<text x="1241.0" y="265.0" class="tiny" text-anchor="middle" >D1</text>
+<text x="1085.0" y="935.2" class="section" text-anchor="middle" >D3  →  MASTER BATHROOM</text>
+<text x="1388.1" y="814.9" class="section" text-anchor="middle" >D2</text>
+<text x="1135.0" y="961.2" class="caption" text-anchor="middle" >ROOM  11′0″ × 15′3″  (model plan)</text>
+<line x1="891.0" y1="672.9" x2="891.0" y2="594.9" stroke="#cf6e37" stroke-width="3" marker-end="url(#arrow)"/>
+<text x="882.0" y="584.9" class="change" text-anchor="end" >610 mm</text>
+<text x="882.0" y="602.1" class="small" text-anchor="end" >toward shaft</text>
+<text x="845.0" y="1005.0" class="detail" text-anchor="start" >Wardrobe: 1,118 × 610 mm</text>
+<text x="845.0" y="1030.0" class="detail" text-anchor="start" >Bedside-to-wardrobe gap: ≈90 mm</text>
+<rect x="70.0" y="1110.0" width="1360.0" height="113.0" rx="15.0" fill="#e6eff0" stroke="none" stroke-width="0" />
+<text x="96.0" y="1145.0" class="caption" text-anchor="start" >PLAN REVIEW  ·  12 DEC 2026</text>
+<text x="96.0" y="1174.0" class="small" text-anchor="start" >Existing east sliding wardrobes, curved dressing unit and all room openings are retained.</text>
+<text x="96.0" y="1200.0" class="small" text-anchor="start" >Concept geometry only. Verify D3 door and wardrobe shutter sweeps, wall measurements, bedside wiring and bathroom-side damp protection before joinery drawings.</text>
+</svg>
